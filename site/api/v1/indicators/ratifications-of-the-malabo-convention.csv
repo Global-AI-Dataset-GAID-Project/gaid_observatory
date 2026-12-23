@@ -1,0 +1,44 @@
+# Hung, J. (2027). Ratifications of the Malabo Convention [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ratifications-of-the-malabo-convention
+# Data: African Union Commission (2026), List of countries which have signed, ratified/acceded to the African Union Convention on Cyber Security and Personal Data Protection, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: Not stated on the treaty page or the status list. Facts (treaty actions) only are included.
+Entity,Code,Year,AU Malabo Convention (cyber security and personal data protection): ratification or accession,AU Malabo Convention (cyber security and personal data protection): signature
+Angola,AGO,2020,1.0,
+Benin,BEN,2015,,1.0
+Benin,BEN,2024,1.0,
+Cote D'Ivoire,CIV,2023,1.0,
+Cameroon,CMR,2021,,1.0
+Dr Congo,COD,2025,1.0,
+Congo Republic,COG,2015,,1.0
+Congo Republic,COG,2020,1.0,
+Comoros,COM,2018,,1.0
+Cabo Verde,CPV,2020,1.0,
+Djibouti,DJI,2023,,1.0
+Ghana,GHA,2017,,1.0
+Ghana,GHA,2019,1.0,
+Guinea,GIN,2018,1.0,
+Gambia,GMB,2022,,1.0
+Guinea-Bissau,GNB,2015,,1.0
+Lesotho,LSO,2023,,1.0
+Lesotho,LSO,2025,1.0,
+Madagascar,MDG,2025,1.0,
+Mozambique,MOZ,2018,,1.0
+Mozambique,MOZ,2019,1.0,
+Mauritania,MRT,2015,,1.0
+Mauritania,MRT,2023,1.0,
+Mauritius,MUS,2018,1.0,
+Namibia,NAM,2019,1.0,
+Niger,NER,2022,1.0,
+Nigeria,NGA,2024,,1.0
+Rwanda,RWA,2019,1.0,1.0
+Sudan,SDN,2023,,1.0
+Senegal,SEN,2016,1.0,
+Sierra Leone,SLE,2016,,1.0
+São Tomé and Principe,STP,2016,,1.0
+São Tomé and Principe,STP,2023,1.0,
+Chad,TCD,2015,,1.0
+Togo,TGO,2019,,1.0
+Togo,TGO,2021,1.0,
+Tunisia,TUN,2019,,1.0
+South Africa,ZAF,2023,,1.0
+Zambia,ZMB,2016,,1.0
+Zambia,ZMB,2020,1.0,

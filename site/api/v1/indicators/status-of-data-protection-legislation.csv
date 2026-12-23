@@ -1,0 +1,197 @@
+# Hung, J. (2027). Status of data protection legislation [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/status-of-data-protection-legislation
+# Data: UN Trade and Development (UNCTAD) (2026), Global Cyberlaw Tracker, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: Not confirmed: the file states no licence, and the unctad.org terms of use could not be read when the data were compiled.
+Entity,Code,Year,Global Cyberlaw Tracker: Privacy and Data Protection legislation status
+Afghanistan,AFG,2026,0.0
+Angola,AGO,2026,2.0
+Albania,ALB,2026,2.0
+Andorra,AND,2026,2.0
+United Arab Emirates,ARE,2026,2.0
+Argentina,ARG,2026,2.0
+Armenia,ARM,2026,2.0
+Antigua and Barbuda,ATG,2026,2.0
+Australia,AUS,2026,2.0
+Austria,AUT,2026,2.0
+Azerbaijan,AZE,2026,2.0
+Burundi,BDI,2026,0.0
+Belgium,BEL,2026,2.0
+Benin,BEN,2026,2.0
+Burkina Faso,BFA,2026,2.0
+Bangladesh,BGD,2026,1.0
+Bulgaria,BGR,2026,2.0
+Bahrain,BHR,2026,2.0
+Bahamas,BHS,2026,2.0
+Bosnia And Herzegovina,BIH,2026,2.0
+Belarus,BLR,2026,2.0
+Belize,BLZ,2026,2.0
+Bolivia,BOL,2026,2.0
+Brazil,BRA,2026,2.0
+Barbados,BRB,2026,2.0
+Brunei Darussalam,BRN,2026,0.0
+Bhutan,BTN,2026,2.0
+Botswana,BWA,2026,2.0
+Central African Republic,CAF,2026,0.0
+Canada,CAN,2026,2.0
+Switzerland,CHE,2026,2.0
+Chile,CHL,2026,2.0
+China,CHN,2026,2.0
+Cote D'Ivoire,CIV,2026,2.0
+Cameroon,CMR,2026,2.0
+Dr Congo,COD,2026,2.0
+Congo Republic,COG,2026,2.0
+Colombia,COL,2026,2.0
+Comoros,COM,2026,0.0
+Cabo Verde,CPV,2026,2.0
+Costa Rica,CRI,2026,2.0
+Cuba,CUB,2026,2.0
+Cyprus,CYP,2026,2.0
+Czechia,CZE,2026,2.0
+Germany,DEU,2026,2.0
+Djibouti,DJI,2026,0.0
+Dominica,DMA,2026,0.0
+Denmark,DNK,2026,2.0
+Dominican Republic,DOM,2026,2.0
+Algeria,DZA,2026,2.0
+Ecuador,ECU,2026,2.0
+Egypt,EGY,2026,2.0
+Eritrea,ERI,2026,0.0
+Spain,ESP,2026,2.0
+Estonia,EST,2026,2.0
+Ethiopia,ETH,2026,2.0
+Finland,FIN,2026,2.0
+Fiji,FJI,2026,0.0
+France,FRA,2026,2.0
+Micronesia,FSM,2026,0.0
+Gabon,GAB,2026,2.0
+United Kingdom,GBR,2026,2.0
+Georgia,GEO,2026,2.0
+Ghana,GHA,2026,2.0
+Guinea,GIN,2026,2.0
+Gambia,GMB,2026,2.0
+Guinea-Bissau,GNB,2026,0.0
+Equatorial Guinea,GNQ,2026,2.0
+Greece,GRC,2026,2.0
+Grenada,GRD,2026,2.0
+Guatemala,GTM,2026,2.0
+Guyana,GUY,2026,2.0
+Honduras,HND,2026,2.0
+Croatia,HRV,2026,2.0
+Haiti,HTI,2026,0.0
+Hungary,HUN,2026,2.0
+Indonesia,IDN,2026,2.0
+India,IND,2026,2.0
+Ireland,IRL,2026,2.0
+Iran,IRN,2026,2.0
+Iraq,IRQ,2026,0.0
+Iceland,ISL,2026,2.0
+Israel,ISR,2026,2.0
+Italy,ITA,2026,2.0
+Jamaica,JAM,2026,2.0
+Jordan,JOR,2026,2.0
+Japan,JPN,2026,2.0
+Kazakhstan,KAZ,2026,2.0
+Kenya,KEN,2026,2.0
+Kyrgyzstan,KGZ,2026,2.0
+Cambodia,KHM,2026,2.0
+Kiribati,KIR,2026,0.0
+St. Kitts And Nevis,KNA,2026,2.0
+South Korea,KOR,2026,2.0
+Kuwait,KWT,2026,2.0
+Laos,LAO,2026,2.0
+Lebanon,LBN,2026,2.0
+Liberia,LBR,2026,0.0
+Libya,LBY,2026,0.0
+St. Lucia,LCA,2026,2.0
+Liechtenstein,LIE,2026,2.0
+Sri Lanka,LKA,2026,2.0
+Lesotho,LSO,2026,2.0
+Lithuania,LTU,2026,2.0
+Luxembourg,LUX,2026,2.0
+Latvia,LVA,2026,2.0
+Morocco,MAR,2026,2.0
+Monaco,MCO,2026,2.0
+Moldova,MDA,2026,2.0
+Madagascar,MDG,2026,2.0
+Maldives,MDV,2026,1.0
+Mexico,MEX,2026,2.0
+Marshall Islands,MHL,2026,0.0
+North Macedonia,MKD,2026,2.0
+Mali,MLI,2026,2.0
+Malta,MLT,2026,2.0
+Myanmar,MMR,2026,0.0
+Montenegro,MNE,2026,2.0
+Mongolia,MNG,2026,2.0
+Mozambique,MOZ,2026,0.0
+Mauritania,MRT,2026,2.0
+Mauritius,MUS,2026,2.0
+Malawi,MWI,2026,2.0
+Malaysia,MYS,2026,2.0
+Namibia,NAM,2026,1.0
+Niger,NER,2026,2.0
+Nigeria,NGA,2026,2.0
+Nicaragua,NIC,2026,2.0
+Netherlands,NLD,2026,2.0
+Norway,NOR,2026,2.0
+Nepal,NPL,2026,2.0
+Nauru,NRU,2026,0.0
+New Zealand,NZL,2026,2.0
+Oman,OMN,2026,2.0
+Pakistan,PAK,2026,1.0
+Panama,PAN,2026,2.0
+Peru,PER,2026,2.0
+Philippines,PHL,2026,2.0
+Palau,PLW,2026,0.0
+Papua New Guinea,PNG,2026,0.0
+Poland,POL,2026,2.0
+Portugal,PRT,2026,2.0
+Paraguay,PRY,2026,2.0
+Palestine,PSE,2026,0.0
+Qatar,QAT,2026,2.0
+Romania,ROU,2026,2.0
+Russia,RUS,2026,2.0
+Rwanda,RWA,2026,2.0
+Saudi Arabia,SAU,2026,2.0
+Sudan,SDN,2026,0.0
+Senegal,SEN,2026,2.0
+Singapore,SGP,2026,2.0
+Solomon Islands,SLB,2026,0.0
+Sierra Leone,SLE,2026,0.0
+El Salvador,SLV,2026,1.0
+San Marino,SMR,2026,2.0
+Somalia,SOM,2026,2.0
+Serbia,SRB,2026,2.0
+South Sudan,SSD,2026,0.0
+São Tomé and Principe,STP,2026,2.0
+Suriname,SUR,2026,2.0
+Slovakia,SVK,2026,2.0
+Slovenia,SVN,2026,2.0
+Sweden,SWE,2026,2.0
+Eswatini,SWZ,2026,2.0
+Seychelles,SYC,2026,2.0
+Syria,SYR,2026,2.0
+Chad,TCD,2026,2.0
+Togo,TGO,2026,2.0
+Thailand,THA,2026,2.0
+Tajikistan,TJK,2026,2.0
+Turkmenistan,TKM,2026,2.0
+Timor-Leste,TLS,2026,0.0
+Tonga,TON,2026,0.0
+Trinidad And Tobago,TTO,2026,2.0
+Tunisia,TUN,2026,2.0
+Turkey,TUR,2026,2.0
+Tuvalu,TUV,2026,0.0
+Tanzania,TZA,2026,2.0
+Uganda,UGA,2026,2.0
+Ukraine,UKR,2026,2.0
+Uruguay,URY,2026,2.0
+United States,USA,2026,2.0
+Uzbekistan,UZB,2026,2.0
+St. Vincent And The Grenadines,VCT,2026,2.0
+Venezuela,VEN,2026,0.0
+Vietnam,VNM,2026,2.0
+Vanuatu,VUT,2026,0.0
+Samoa,WSM,2026,0.0
+Yemen,YEM,2026,2.0
+South Africa,ZAF,2026,2.0
+Zambia,ZMB,2026,2.0
+Zimbabwe,ZWE,2026,2.0

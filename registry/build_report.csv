@@ -1,0 +1,88 @@
+indicator_id,slug,countries,years,options,views,licence_group
+W2-001,share-of-developers-using-ai-tools-in-their-work,108,2023-2025,5,table map line slope bar,4
+W2-002,share-of-the-working-age-population-using-ai,147,2026-2026,4,table map bar,1
+W2-003,rank-of-chatgpt-messages-per-person,173,2025-2026,15,table map line slope bar,1
+W2-004,share-of-people-using-ai-chatbots-for-news-each-week,43,2026-2026,1,table map bar,1
+W2-005,share-of-people-using-generative-ai-tools,35,2025-2025,288,table map bar,1
+W2-006,share-of-businesses-using-ai,38,2017-2025,14,table map line slope bar,3
+W2-007,claude-usage-relative-to-working-age-population,121,2026-2026,2,table map bar,1
+W2-008,adherence-to-the-oecd-ai-principles,46,2026-2026,1,table map,2
+W2-009,un-vote-on-the-international-day-of-safe-secure-and-trustworthy-ai,193,2026-2026,1,table map,1
+W2-010,signatories-of-the-paris-ai-action-summit-statement,63,2025-2025,1,table map,1
+W2-011,endorsements-of-the-bletchley-declaration,29,2023-2024,1,table map,1
+W2-012,members-of-the-international-network-of-ai-safety-institutes,9,2026-2026,1,table map,2
+W2-013,members-of-the-hiroshima-ai-process-friends-group,69,2026-2026,1,table map,2
+W2-014,ai-and-democratic-values-index-score,90,2026-2026,13,table map bar,5
+W2-015,status-of-national-ai-strategies,188,2019-2025,1,table map,5
+W2-016,countries-receiving-us-ai-chips-without-licence-limits,19,2025-2025,1,table map,1
+W2-017,implementation-of-ai-regulation,196,2026-2026,4,table map bar,4
+W2-018,ai-related-bills-passed-into-law,14,2025-2025,1,table map bar,5
+W2-019,ai-policy-initiatives-reported-by-governments,65,2017-2025,2,table map line slope bar,3
+W2-020,share-of-people-nervous-about-ai-products,32,2026-2026,2,table map bar,5
+W2-021,share-of-people-willing-to-trust-ai-systems,47,2025-2025,1,table map bar,4
+W2-022,share-of-people-who-think-ai-regulation-is-needed,47,2025-2025,4,table map bar,4
+W2-023,share-of-people-who-think-ai-products-have-more-benefits-than-drawbacks,32,2026-2026,2,table map bar,5
+W2-024,share-of-people-who-expect-ai-to-mostly-help,144,2019-2021,3,table map line slope bar,4
+W2-026,private-investment-in-ai-companies,123,2016-2026,37,table map line slope bar,1
+W2-027,ai-firms-valued-at-usd-500-million-or-more,83,2025-2025,1,table map bar,5
+W2-028,ai-investment-potential-index-score,193,2026-2026,3,table map bar,1
+W2-029,ai-start-ups-in-african-countries,22,2022-2026,2,table map line slope bar,1
+W2-030,hyperscale-cloud-availability-zones,45,2006-2025,10,table map line slope bar,1
+W2-031,ai-computing-capacity-imported,215,2022-2026,8,table map line slope bar,1
+W2-032,number-of-data-centres,97,2025-2025,1,table map bar,5
+W2-033,operational-ai-supercomputing-capacity,33,2010-2026,6,table map line slope bar,1
+W2-034,share-of-global-top-supercomputing-performance,58,1993-2026,6,table map line slope bar,5
+W2-035,open-useful-and-reusable-government-data-ourdata-index,44,2022-2025,11,table map line slope bar,3
+W2-036,public-sector-ai-use-cases-in-europe,37,2026-2026,7,table map bar,1
+W2-037,e-government-development-index,194,2026-2026,1,table map bar,3
+W2-038,government-use-of-ai-for-public-surveillance,97,2022-2022,7,table map,1
+W2-039,govtech-maturity-index,198,2020-2025,5,table map line slope bar,1
+W2-040,fixed-broadband-subscriptions-per-100-people,208,1998-2024,1,table map line slope bar,1
+W2-041,active-internet-exchange-points,161,2026-2026,2,table map bar,4
+W2-042,ict-development-index-score,159,2026-2026,12,table map bar,5
+W2-043,median-internet-download-speed,221,2009-2026,3,table map line slope bar,1
+W2-044,status-of-data-protection-legislation,193,2026-2026,1,table map,2
+W2-045,eu-adequacy-decisions-on-personal-data-protection,16,2000-2026,1,table map,1
+W2-046,ratifications-of-the-malabo-convention,20,2016-2025,2,table map,2
+W2-047,members-of-the-global-cross-border-privacy-rules-forum,9,2026-2026,2,table map,2
+W2-048,ai-preparedness-index,165,2023-2023,5,table map bar,1
+W2-049,global-innovation-index-score,139,2026-2026,10,table map bar,1
+W2-050,arab-digital-economy-index-score,22,2024-2026,8,table map line slope bar,5
+W2-051,latin-american-ai-index-ilia-score,20,2026-2026,4,table map bar,5
+W2-052,electricity-demand,209,1985-2025,2,table map line slope bar,1
+W2-053,carbon-intensity-of-electricity,209,1985-2025,1,table map line slope bar,1
+W2-055,share-of-electricity-from-clean-sources,209,1985-2025,11,table map line slope bar,1
+W2-056,open-weight-ai-models-published,39,2008-2026,1,table map line slope bar,1
+W2-057,notable-ai-models-developed,34,1950-2026,3,table map line slope bar,1
+W2-058,large-scale-ai-models-published,20,2019-2026,1,table map line slope bar,1
+W2-059,largest-training-compute-of-a-model-published,42,1950-2026,1,table map line slope bar,1
+W2-060,share-of-job-postings-mentioning-ai,9,2019-2026,2,table line slope bar,1
+W2-061,ai-engineering-skills-diffusion,47,2016-2025,2,table map line slope bar,5
+W2-062,worker-exposure-to-generative-ai,141,2009-2025,5,table map bar,5
+W2-063,net-ai-talent-migration,50,2021-2025,1,table map line slope bar,5
+W2-064,support-for-a-treaty-on-autonomous-weapons,195,2026-2026,1,table map,5
+W2-065,un-vote-on-ai-in-the-military-domain,193,2024-2024,1,table map,1
+W2-066,endorsements-of-the-reaim-2026-declaration-on-military-ai,45,2026-2026,1,table map,5
+W2-067,un-vote-on-lethal-autonomous-weapons-2025,193,2025-2025,1,table map,1
+W2-068,share-of-adults-who-can-write-a-computer-program,102,2011-2024,15,table map line slope bar,5
+W2-069,share-of-tertiary-graduates-in-ict,164,1998-2026,3,table map line slope bar,4
+W2-070,top-ai-authors-and-inventors,21,2025-2025,1,table map bar,5
+W2-071,share-of-employment-in-ict-specialist-jobs,36,2004-2025,2,table map line slope bar,1
+W2-072,exports-of-processor-chips,219,2022-2024,5,table map line slope bar,1
+W2-073,participants-in-the-wassenaar-arrangement,42,2026-2026,1,table map,2
+W2-074,imports-of-processor-chips,223,2022-2024,5,table map line slope bar,1
+W2-075,ai-patent-applications,100,1978-2023,4,table map line slope bar,3
+W2-076,generative-ai-patent-families,7,2023-2023,34,table bar,1
+W2-077,ai-patents-granted,65,2016-2026,33,table map line slope bar,1
+W2-078,protection-against-ai-bias-and-discrimination,138,2024-2024,3,table map bar,5
+W2-079,protection-of-data-and-privacy-in-ai,138,2024-2024,1,table map bar,5
+W2-080,recorded-ai-incidents-and-controversies,121,2009-2026,2,table map line slope bar,4
+W2-081,ict-services-as-a-share-of-service-exports,190,1960-2025,2,table map line slope bar,1
+W2-082,ict-goods-as-a-share-of-goods-exports,191,2000-2024,1,table map line slope bar,1
+W2-083,restrictions-on-trade-in-digital-services,128,2014-2025,6,table map line slope bar,3
+W2-084,gender-gap-in-internet-use,213,2015-2026,3,table map line slope bar,1
+W2-085,gender-gap-in-mobile-phone-ownership,214,2015-2026,3,table map line slope bar,1
+W2-086,developers-working-on-ai-repositories,60,2020-2026,34,table map line slope bar,1
+W2-087,software-developers-active-on-github,231,2020-2026,4,table map line slope bar,1
+W2-088,citations-of-ai-research,191,2016-2026,6,table map line slope bar,1
+W2-089,ai-research-works,208,2000-2025,2,table map line slope bar,1

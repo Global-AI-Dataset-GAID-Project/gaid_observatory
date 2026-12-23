@@ -1,0 +1,41 @@
+# Hung, J. (2027). Public-sector AI use cases in Europe [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/public-sector-ai-use-cases-in-europe
+# Data: European Commission, Joint Research Centre (JRC) (2026), PSTW: Public Sector Tech Watch latest dataset of selected cases, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), as listed for each file in the JRC Data Catalogue entry
+Entity,Code,Year,"JRC Public Sector Tech Watch: public-sector AI use cases recorded, all statuses (in file)","JRC Public Sector Tech Watch: public-sector AI use cases recorded, status: Implemented (in file)","JRC Public Sector Tech Watch: public-sector AI use cases recorded, status: In development (in file)","JRC Public Sector Tech Watch: public-sector AI use cases recorded, status: Not in use (in file)","JRC Public Sector Tech Watch: public-sector AI use cases recorded, status: Pilot (in file)","JRC Public Sector Tech Watch: public-sector AI use cases recorded, status: Planned (in file)","JRC Public Sector Tech Watch: public-sector AI use cases recorded, tagged generative AI (in file)"
+Albania,ALB,2026,2.0,1.0,,,,1.0,1.0
+Austria,AUT,2026,16.0,11.0,,1.0,4.0,,1.0
+Belgium,BEL,2026,78.0,35.0,15.0,3.0,25.0,,2.0
+Bulgaria,BGR,2026,4.0,2.0,,,2.0,,1.0
+Switzerland,CHE,2026,14.0,8.0,1.0,1.0,4.0,,1.0
+Cyprus,CYP,2026,4.0,,,,4.0,,
+Czechia,CZE,2026,10.0,4.0,2.0,1.0,2.0,1.0,
+Germany,DEU,2026,180.0,61.0,12.0,2.0,105.0,,12.0
+Denmark,DNK,2026,63.0,17.0,2.0,,44.0,,2.0
+Spain,ESP,2026,84.0,36.0,4.0,4.0,40.0,,5.0
+Estonia,EST,2026,71.0,47.0,5.0,2.0,17.0,,2.0
+Finland,FIN,2026,74.0,41.0,4.0,5.0,24.0,,7.0
+France,FRA,2026,69.0,29.0,5.0,5.0,30.0,,6.0
+United Kingdom,GBR,2026,89.0,43.0,4.0,8.0,33.0,1.0,9.0
+Greece,GRC,2026,25.0,8.0,2.0,1.0,14.0,,2.0
+Croatia,HRV,2026,6.0,3.0,,2.0,1.0,,
+Hungary,HUN,2026,8.0,3.0,2.0,1.0,2.0,,
+Ireland,IRL,2026,15.0,5.0,2.0,,8.0,,2.0
+Iceland,ISL,2026,2.0,1.0,1.0,,,,1.0
+Italy,ITA,2026,148.0,69.0,19.0,10.0,46.0,4.0,10.0
+Lithuania,LTU,2026,7.0,1.0,1.0,,5.0,,
+Luxembourg,LUX,2026,6.0,2.0,1.0,,3.0,,
+Latvia,LVA,2026,12.0,8.0,,2.0,2.0,,
+Moldova,MDA,2026,1.0,1.0,,,,,
+North Macedonia,MKD,2026,2.0,1.0,1.0,,,,
+Malta,MLT,2026,1.0,1.0,,,,,
+Netherlands,NLD,2026,160.0,62.0,17.0,9.0,72.0,,4.0
+Norway,NOR,2026,63.0,15.0,8.0,2.0,38.0,,1.0
+Poland,POL,2026,30.0,18.0,2.0,2.0,8.0,,1.0
+Portugal,PRT,2026,69.0,11.0,2.0,3.0,53.0,,3.0
+Romania,ROU,2026,6.0,4.0,,1.0,1.0,,1.0
+Serbia,SRB,2026,3.0,2.0,,,1.0,,
+Slovakia,SVK,2026,3.0,2.0,,,1.0,,
+Slovenia,SVN,2026,11.0,7.0,,,4.0,,
+Sweden,SWE,2026,34.0,14.0,2.0,,18.0,,2.0
+Ukraine,UKR,2026,4.0,3.0,,,1.0,,
+Vatican,VAT,2026,1.0,1.0,,,,,

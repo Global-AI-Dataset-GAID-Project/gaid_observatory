@@ -1,0 +1,3946 @@
+# Hung, J. (2027). ICT goods as a share of goods exports [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ict-goods-as-a-share-of-goods-exports
+# Data: World Bank - World Development Indicators (2026), WDI - ICT goods and services trade, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (series metadata License_Type ‘CC BY-4.0’, https://datacatalog.worldbank.org/public-licenses#cc-by)
+Entity,Code,Year,ICT goods exports (% of total goods exports)
+Aruba,ABW,2009,0.51
+Aruba,ABW,2010,0.4
+Aruba,ABW,2011,0.42
+Aruba,ABW,2012,0.71
+Aruba,ABW,2013,0.41
+Aruba,ABW,2014,0.93
+Aruba,ABW,2015,0.54
+Aruba,ABW,2016,0.99
+Aruba,ABW,2017,1.19
+Aruba,ABW,2018,1.33
+Aruba,ABW,2019,1.38
+Aruba,ABW,2020,1.0
+Aruba,ABW,2021,0.65
+Aruba,ABW,2022,0.65
+Aruba,ABW,2023,0.7
+Afghanistan,AFG,2018,0.0
+Afghanistan,AFG,2019,0.01
+Angola,AGO,2004,0.02
+Angola,AGO,2005,0.01
+Angola,AGO,2006,0.01
+Angola,AGO,2008,0.01
+Angola,AGO,2015,0.02
+Angola,AGO,2016,0.03
+Angola,AGO,2017,0.02
+Angola,AGO,2018,0.01
+Angola,AGO,2019,0.01
+Angola,AGO,2020,0.01
+Angola,AGO,2021,0.01
+Angola,AGO,2022,0.02
+Angola,AGO,2023,0.01
+Angola,AGO,2024,0.05
+Albania,ALB,2000,0.39
+Albania,ALB,2001,0.48
+Albania,ALB,2002,0.46
+Albania,ALB,2003,0.75
+Albania,ALB,2004,0.47
+Albania,ALB,2005,0.59
+Albania,ALB,2006,0.88
+Albania,ALB,2007,0.82
+Albania,ALB,2008,0.57
+Albania,ALB,2009,0.85
+Albania,ALB,2010,0.84
+Albania,ALB,2011,0.52
+Albania,ALB,2012,0.39
+Albania,ALB,2013,0.36
+Albania,ALB,2014,0.07
+Albania,ALB,2015,0.79
+Albania,ALB,2016,0.27
+Albania,ALB,2017,0.03
+Albania,ALB,2018,0.02
+Albania,ALB,2019,0.02
+Albania,ALB,2020,0.04
+Albania,ALB,2021,0.08
+Albania,ALB,2022,0.01
+Albania,ALB,2023,0.13
+Albania,ALB,2024,0.07
+Andorra,AND,2000,8.07
+Andorra,AND,2001,7.79
+Andorra,AND,2002,8.66
+Andorra,AND,2003,14.17
+Andorra,AND,2004,25.68
+Andorra,AND,2005,18.85
+Andorra,AND,2006,14.73
+Andorra,AND,2007,26.4
+Andorra,AND,2008,18.28
+Andorra,AND,2009,16.13
+Andorra,AND,2010,24.99
+Andorra,AND,2011,20.66
+Andorra,AND,2012,22.79
+Andorra,AND,2013,24.09
+Andorra,AND,2014,21.64
+Andorra,AND,2015,21.37
+Andorra,AND,2016,24.21
+Andorra,AND,2017,22.52
+Andorra,AND,2018,26.37
+Andorra,AND,2019,30.0
+Andorra,AND,2020,21.3
+Andorra,AND,2021,21.09
+Andorra,AND,2022,12.56
+Andorra,AND,2023,20.08
+United Arab Emirates,ARE,2005,4.29
+United Arab Emirates,ARE,2007,2.7
+United Arab Emirates,ARE,2008,1.94
+United Arab Emirates,ARE,2012,7.48
+United Arab Emirates,ARE,2013,1.78
+United Arab Emirates,ARE,2014,2.25
+United Arab Emirates,ARE,2015,2.51
+United Arab Emirates,ARE,2016,2.08
+United Arab Emirates,ARE,2017,7.45
+United Arab Emirates,ARE,2018,7.04
+United Arab Emirates,ARE,2019,7.78
+United Arab Emirates,ARE,2020,9.05
+United Arab Emirates,ARE,2021,8.43
+United Arab Emirates,ARE,2022,7.49
+United Arab Emirates,ARE,2023,7.49
+United Arab Emirates,ARE,2024,8.29
+Argentina,ARG,2000,0.36
+Argentina,ARG,2001,0.36
+Argentina,ARG,2002,0.43
+Argentina,ARG,2003,0.23
+Argentina,ARG,2004,0.22
+Argentina,ARG,2005,0.19
+Argentina,ARG,2006,0.25
+Argentina,ARG,2007,0.26
+Argentina,ARG,2008,0.21
+Argentina,ARG,2009,0.18
+Argentina,ARG,2010,0.11
+Argentina,ARG,2011,0.11
+Argentina,ARG,2012,0.11
+Argentina,ARG,2013,0.15
+Argentina,ARG,2014,0.23
+Argentina,ARG,2015,0.12
+Argentina,ARG,2016,0.09
+Argentina,ARG,2017,0.11
+Argentina,ARG,2018,0.06
+Argentina,ARG,2019,0.07
+Argentina,ARG,2020,0.07
+Argentina,ARG,2021,0.03
+Argentina,ARG,2022,0.03
+Argentina,ARG,2023,0.04
+Argentina,ARG,2024,0.02
+Armenia,ARM,2000,0.36
+Armenia,ARM,2001,2.02
+Armenia,ARM,2002,0.76
+Armenia,ARM,2003,0.29
+Armenia,ARM,2004,0.46
+Armenia,ARM,2005,0.29
+Armenia,ARM,2006,0.3
+Armenia,ARM,2007,1.22
+Armenia,ARM,2008,0.9
+Armenia,ARM,2009,1.05
+Armenia,ARM,2010,0.75
+Armenia,ARM,2011,0.73
+Armenia,ARM,2012,1.26
+Armenia,ARM,2013,0.16
+Armenia,ARM,2014,0.26
+Armenia,ARM,2015,0.15
+Armenia,ARM,2016,0.18
+Armenia,ARM,2017,0.19
+Armenia,ARM,2018,0.31
+Armenia,ARM,2019,0.24
+Armenia,ARM,2020,0.42
+Armenia,ARM,2021,0.44
+Armenia,ARM,2022,10.01
+Armenia,ARM,2023,11.6
+Armenia,ARM,2024,8.28
+Antigua and Barbuda,ATG,2000,39.06
+Antigua and Barbuda,ATG,2005,4.63
+Antigua and Barbuda,ATG,2007,8.58
+Antigua and Barbuda,ATG,2009,5.12
+Antigua and Barbuda,ATG,2010,2.11
+Antigua and Barbuda,ATG,2011,12.11
+Antigua and Barbuda,ATG,2012,11.6
+Antigua and Barbuda,ATG,2013,4.88
+Antigua and Barbuda,ATG,2014,2.23
+Antigua and Barbuda,ATG,2015,11.78
+Antigua and Barbuda,ATG,2016,0.8
+Antigua and Barbuda,ATG,2017,0.96
+Antigua and Barbuda,ATG,2018,1.16
+Antigua and Barbuda,ATG,2019,0.7
+Antigua and Barbuda,ATG,2020,1.11
+Antigua and Barbuda,ATG,2021,4.86
+Antigua and Barbuda,ATG,2022,1.8
+Antigua and Barbuda,ATG,2023,0.47
+Antigua and Barbuda,ATG,2024,5.24
+Australia,AUS,2000,2.84
+Australia,AUS,2001,2.67
+Australia,AUS,2002,2.2
+Australia,AUS,2003,2.17
+Australia,AUS,2004,1.9
+Australia,AUS,2005,1.61
+Australia,AUS,2006,1.38
+Australia,AUS,2007,1.3
+Australia,AUS,2008,1.05
+Australia,AUS,2009,1.05
+Australia,AUS,2010,0.95
+Australia,AUS,2011,0.82
+Australia,AUS,2012,0.87
+Australia,AUS,2013,0.91
+Australia,AUS,2014,1.07
+Australia,AUS,2015,1.39
+Australia,AUS,2016,1.3
+Australia,AUS,2017,1.1
+Australia,AUS,2018,0.98
+Australia,AUS,2019,1.08
+Australia,AUS,2020,1.02
+Australia,AUS,2021,0.86
+Australia,AUS,2022,0.7
+Australia,AUS,2023,0.82
+Australia,AUS,2024,1.01
+Austria,AUT,2000,6.11
+Austria,AUT,2001,6.0
+Austria,AUT,2002,6.17
+Austria,AUT,2003,5.57
+Austria,AUT,2004,5.29
+Austria,AUT,2005,5.36
+Austria,AUT,2006,4.8
+Austria,AUT,2007,4.44
+Austria,AUT,2008,4.05
+Austria,AUT,2009,3.8
+Austria,AUT,2010,3.62
+Austria,AUT,2011,3.61
+Austria,AUT,2012,3.75
+Austria,AUT,2013,4.12
+Austria,AUT,2014,4.21
+Austria,AUT,2015,3.99
+Austria,AUT,2016,3.68
+Austria,AUT,2017,3.37
+Austria,AUT,2018,3.33
+Austria,AUT,2019,3.05
+Austria,AUT,2020,3.02
+Austria,AUT,2021,2.92
+Austria,AUT,2022,2.95
+Austria,AUT,2023,2.89
+Austria,AUT,2024,3.02
+Azerbaijan,AZE,2000,0.14
+Azerbaijan,AZE,2001,0.04
+Azerbaijan,AZE,2002,0.03
+Azerbaijan,AZE,2003,0.02
+Azerbaijan,AZE,2004,0.01
+Azerbaijan,AZE,2005,0.01
+Azerbaijan,AZE,2006,0.04
+Azerbaijan,AZE,2007,0.03
+Azerbaijan,AZE,2008,0.0
+Azerbaijan,AZE,2009,0.01
+Azerbaijan,AZE,2010,0.01
+Azerbaijan,AZE,2011,0.0
+Azerbaijan,AZE,2012,0.0
+Azerbaijan,AZE,2013,0.04
+Azerbaijan,AZE,2014,0.01
+Azerbaijan,AZE,2015,0.02
+Azerbaijan,AZE,2016,0.02
+Azerbaijan,AZE,2017,0.02
+Azerbaijan,AZE,2018,0.02
+Azerbaijan,AZE,2019,0.02
+Azerbaijan,AZE,2020,0.14
+Azerbaijan,AZE,2021,0.02
+Azerbaijan,AZE,2022,0.07
+Azerbaijan,AZE,2023,0.06
+Azerbaijan,AZE,2024,0.04
+Burundi,BDI,2000,0.0
+Burundi,BDI,2001,0.01
+Burundi,BDI,2002,0.39
+Burundi,BDI,2003,0.72
+Burundi,BDI,2004,0.28
+Burundi,BDI,2005,0.11
+Burundi,BDI,2006,0.27
+Burundi,BDI,2007,0.5
+Burundi,BDI,2008,0.35
+Burundi,BDI,2009,0.78
+Burundi,BDI,2010,0.44
+Burundi,BDI,2011,0.17
+Burundi,BDI,2012,0.15
+Burundi,BDI,2013,0.04
+Burundi,BDI,2014,0.57
+Burundi,BDI,2015,0.5
+Burundi,BDI,2016,0.59
+Burundi,BDI,2017,0.1
+Burundi,BDI,2018,0.14
+Burundi,BDI,2019,0.09
+Burundi,BDI,2020,0.03
+Burundi,BDI,2021,0.32
+Burundi,BDI,2022,0.1
+Burundi,BDI,2023,0.05
+Belgium,BEL,2000,6.09
+Belgium,BEL,2001,5.98
+Belgium,BEL,2002,4.48
+Belgium,BEL,2003,4.5
+Belgium,BEL,2004,4.14
+Belgium,BEL,2005,3.79
+Belgium,BEL,2006,3.21
+Belgium,BEL,2007,2.58
+Belgium,BEL,2008,2.42
+Belgium,BEL,2009,2.34
+Belgium,BEL,2010,1.91
+Belgium,BEL,2011,1.63
+Belgium,BEL,2012,1.68
+Belgium,BEL,2013,1.66
+Belgium,BEL,2014,1.72
+Belgium,BEL,2015,2.16
+Belgium,BEL,2016,2.0
+Belgium,BEL,2017,1.94
+Belgium,BEL,2018,1.75
+Belgium,BEL,2019,2.14
+Belgium,BEL,2020,2.26
+Belgium,BEL,2021,1.8
+Belgium,BEL,2022,1.58
+Belgium,BEL,2023,1.98
+Belgium,BEL,2024,1.94
+Benin,BEN,2000,0.01
+Benin,BEN,2001,0.01
+Benin,BEN,2002,0.12
+Benin,BEN,2003,0.04
+Benin,BEN,2004,0.01
+Benin,BEN,2005,0.01
+Benin,BEN,2006,0.08
+Benin,BEN,2007,0.07
+Benin,BEN,2008,0.0
+Benin,BEN,2009,0.09
+Benin,BEN,2010,0.03
+Benin,BEN,2011,0.01
+Benin,BEN,2012,0.01
+Benin,BEN,2013,0.03
+Benin,BEN,2014,0.17
+Benin,BEN,2015,0.03
+Benin,BEN,2016,0.07
+Benin,BEN,2017,0.21
+Benin,BEN,2018,0.12
+Benin,BEN,2019,0.19
+Benin,BEN,2020,0.05
+Benin,BEN,2021,0.04
+Benin,BEN,2022,0.05
+Benin,BEN,2023,0.06
+Benin,BEN,2024,0.18
+Burkina Faso,BFA,2000,0.3
+Burkina Faso,BFA,2001,0.96
+Burkina Faso,BFA,2002,0.13
+Burkina Faso,BFA,2003,0.16
+Burkina Faso,BFA,2004,0.38
+Burkina Faso,BFA,2005,0.22
+Burkina Faso,BFA,2006,0.08
+Burkina Faso,BFA,2007,0.14
+Burkina Faso,BFA,2008,0.05
+Burkina Faso,BFA,2009,0.15
+Burkina Faso,BFA,2010,0.03
+Burkina Faso,BFA,2011,0.05
+Burkina Faso,BFA,2012,0.05
+Burkina Faso,BFA,2013,0.04
+Burkina Faso,BFA,2014,0.04
+Burkina Faso,BFA,2015,0.02
+Burkina Faso,BFA,2016,0.02
+Burkina Faso,BFA,2017,0.02
+Burkina Faso,BFA,2018,0.03
+Burkina Faso,BFA,2019,0.04
+Burkina Faso,BFA,2020,0.01
+Burkina Faso,BFA,2021,0.01
+Burkina Faso,BFA,2022,0.02
+Burkina Faso,BFA,2023,0.02
+Burkina Faso,BFA,2024,0.01
+Bangladesh,BGD,2000,0.07
+Bangladesh,BGD,2001,0.02
+Bangladesh,BGD,2002,0.03
+Bangladesh,BGD,2003,0.07
+Bangladesh,BGD,2004,0.09
+Bangladesh,BGD,2005,0.06
+Bangladesh,BGD,2006,0.09
+Bangladesh,BGD,2007,0.56
+Bangladesh,BGD,2008,0.09
+Bangladesh,BGD,2009,0.06
+Bangladesh,BGD,2010,0.05
+Bangladesh,BGD,2011,0.04
+Bangladesh,BGD,2012,0.05
+Bangladesh,BGD,2013,0.06
+Bangladesh,BGD,2015,0.05
+Bangladesh,BGD,2016,0.04
+Bangladesh,BGD,2017,0.06
+Bangladesh,BGD,2018,0.03
+Bulgaria,BGR,2000,0.79
+Bulgaria,BGR,2001,0.94
+Bulgaria,BGR,2002,1.5
+Bulgaria,BGR,2003,1.73
+Bulgaria,BGR,2004,1.36
+Bulgaria,BGR,2005,1.49
+Bulgaria,BGR,2006,1.35
+Bulgaria,BGR,2007,1.9
+Bulgaria,BGR,2008,2.1
+Bulgaria,BGR,2009,3.0
+Bulgaria,BGR,2010,2.42
+Bulgaria,BGR,2011,2.07
+Bulgaria,BGR,2012,1.91
+Bulgaria,BGR,2013,2.12
+Bulgaria,BGR,2014,2.5
+Bulgaria,BGR,2015,2.89
+Bulgaria,BGR,2016,2.84
+Bulgaria,BGR,2017,2.75
+Bulgaria,BGR,2018,3.25
+Bulgaria,BGR,2019,3.2
+Bulgaria,BGR,2020,3.4
+Bulgaria,BGR,2021,3.27
+Bulgaria,BGR,2022,3.31
+Bulgaria,BGR,2023,3.62
+Bulgaria,BGR,2024,3.75
+Bahrain,BHR,2000,0.03
+Bahrain,BHR,2001,0.02
+Bahrain,BHR,2002,0.11
+Bahrain,BHR,2003,0.11
+Bahrain,BHR,2004,0.17
+Bahrain,BHR,2005,0.11
+Bahrain,BHR,2006,0.04
+Bahrain,BHR,2007,0.06
+Bahrain,BHR,2008,0.11
+Bahrain,BHR,2009,0.39
+Bahrain,BHR,2010,0.25
+Bahrain,BHR,2011,0.57
+Bahrain,BHR,2012,1.44
+Bahrain,BHR,2013,2.39
+Bahrain,BHR,2014,1.3
+Bahrain,BHR,2015,4.02
+Bahrain,BHR,2016,2.17
+Bahrain,BHR,2017,0.56
+Bahrain,BHR,2018,0.39
+Bahrain,BHR,2019,0.64
+Bahrain,BHR,2020,1.11
+Bahrain,BHR,2021,0.9
+Bahrain,BHR,2022,0.68
+Bahrain,BHR,2023,1.45
+Bahamas,BHS,2000,0.41
+Bahamas,BHS,2001,1.82
+Bahamas,BHS,2002,0.5
+Bahamas,BHS,2003,0.61
+Bahamas,BHS,2004,0.37
+Bahamas,BHS,2006,0.26
+Bahamas,BHS,2007,0.28
+Bahamas,BHS,2008,0.18
+Bahamas,BHS,2009,0.36
+Bahamas,BHS,2010,0.16
+Bahamas,BHS,2011,1.63
+Bahamas,BHS,2012,0.18
+Bahamas,BHS,2013,0.22
+Bahamas,BHS,2014,0.27
+Bahamas,BHS,2015,0.74
+Bahamas,BHS,2016,1.01
+Bahamas,BHS,2017,4.2
+Bahamas,BHS,2018,0.62
+Bahamas,BHS,2019,0.65
+Bahamas,BHS,2020,0.71
+Bahamas,BHS,2021,1.79
+Bahamas,BHS,2022,0.57
+Bahamas,BHS,2023,0.21
+Bosnia And Herzegovina,BIH,2003,0.27
+Bosnia And Herzegovina,BIH,2004,0.24
+Bosnia And Herzegovina,BIH,2005,0.27
+Bosnia And Herzegovina,BIH,2006,0.22
+Bosnia And Herzegovina,BIH,2007,0.21
+Bosnia And Herzegovina,BIH,2008,0.26
+Bosnia And Herzegovina,BIH,2009,0.23
+Bosnia And Herzegovina,BIH,2010,0.15
+Bosnia And Herzegovina,BIH,2011,0.14
+Bosnia And Herzegovina,BIH,2012,0.19
+Bosnia And Herzegovina,BIH,2013,0.18
+Bosnia And Herzegovina,BIH,2014,0.16
+Bosnia And Herzegovina,BIH,2015,0.25
+Bosnia And Herzegovina,BIH,2016,0.17
+Bosnia And Herzegovina,BIH,2017,0.15
+Bosnia And Herzegovina,BIH,2018,0.17
+Bosnia And Herzegovina,BIH,2019,0.2
+Bosnia And Herzegovina,BIH,2020,0.16
+Bosnia And Herzegovina,BIH,2021,0.16
+Bosnia And Herzegovina,BIH,2022,0.24
+Bosnia And Herzegovina,BIH,2023,0.34
+Bosnia And Herzegovina,BIH,2024,0.33
+Belarus,BLR,2000,1.37
+Belarus,BLR,2001,1.52
+Belarus,BLR,2002,1.44
+Belarus,BLR,2003,1.22
+Belarus,BLR,2004,1.08
+Belarus,BLR,2005,0.96
+Belarus,BLR,2006,0.48
+Belarus,BLR,2007,0.42
+Belarus,BLR,2008,0.34
+Belarus,BLR,2009,0.4
+Belarus,BLR,2010,0.5
+Belarus,BLR,2011,0.38
+Belarus,BLR,2012,0.63
+Belarus,BLR,2013,0.66
+Belarus,BLR,2014,0.56
+Belarus,BLR,2015,0.52
+Belarus,BLR,2016,0.61
+Belarus,BLR,2017,0.7
+Belarus,BLR,2018,0.74
+Belarus,BLR,2019,0.8
+Belarus,BLR,2020,1.01
+Belarus,BLR,2021,1.09
+Belize,BLZ,2000,0.07
+Belize,BLZ,2003,0.25
+Belize,BLZ,2004,0.05
+Belize,BLZ,2005,0.01
+Belize,BLZ,2006,0.04
+Belize,BLZ,2007,0.02
+Belize,BLZ,2008,0.0
+Belize,BLZ,2009,0.01
+Belize,BLZ,2010,0.09
+Belize,BLZ,2011,0.5
+Belize,BLZ,2012,0.03
+Belize,BLZ,2013,0.17
+Belize,BLZ,2014,0.07
+Belize,BLZ,2015,0.04
+Belize,BLZ,2016,0.18
+Belize,BLZ,2017,0.08
+Belize,BLZ,2018,0.13
+Belize,BLZ,2019,0.43
+Belize,BLZ,2020,0.05
+Belize,BLZ,2021,0.27
+Belize,BLZ,2022,0.14
+Belize,BLZ,2023,0.03
+Belize,BLZ,2024,0.18
+Bermuda,BMU,2012,6.63
+Bermuda,BMU,2013,9.6
+Bermuda,BMU,2014,12.59
+Bermuda,BMU,2015,5.2
+Bermuda,BMU,2016,1.95
+Bermuda,BMU,2017,3.95
+Bermuda,BMU,2018,5.36
+Bermuda,BMU,2019,3.86
+Bermuda,BMU,2020,1.86
+Bermuda,BMU,2021,4.53
+Bermuda,BMU,2022,2.5
+Bermuda,BMU,2023,3.29
+Bermuda,BMU,2024,0.73
+Bolivia,BOL,2000,0.2
+Bolivia,BOL,2001,0.8
+Bolivia,BOL,2002,0.14
+Bolivia,BOL,2003,0.1
+Bolivia,BOL,2004,0.07
+Bolivia,BOL,2005,0.05
+Bolivia,BOL,2006,0.03
+Bolivia,BOL,2007,0.05
+Bolivia,BOL,2008,0.03
+Bolivia,BOL,2009,0.07
+Bolivia,BOL,2010,0.05
+Bolivia,BOL,2011,0.03
+Bolivia,BOL,2012,0.03
+Bolivia,BOL,2013,0.03
+Bolivia,BOL,2014,0.02
+Bolivia,BOL,2015,0.04
+Bolivia,BOL,2016,0.07
+Bolivia,BOL,2017,0.11
+Bolivia,BOL,2018,0.08
+Bolivia,BOL,2019,0.04
+Bolivia,BOL,2020,0.08
+Bolivia,BOL,2021,0.06
+Bolivia,BOL,2022,0.03
+Bolivia,BOL,2023,0.08
+Bolivia,BOL,2024,0.09
+Brazil,BRA,2000,4.05
+Brazil,BRA,2001,4.0
+Brazil,BRA,2002,3.6
+Brazil,BRA,2003,2.88
+Brazil,BRA,2004,2.1
+Brazil,BRA,2005,3.14
+Brazil,BRA,2006,2.88
+Brazil,BRA,2007,1.86
+Brazil,BRA,2008,1.6
+Brazil,BRA,2009,1.52
+Brazil,BRA,2010,1.01
+Brazil,BRA,2011,0.7
+Brazil,BRA,2012,0.55
+Brazil,BRA,2013,0.5
+Brazil,BRA,2014,0.4
+Brazil,BRA,2015,0.46
+Brazil,BRA,2016,0.4
+Brazil,BRA,2017,0.36
+Brazil,BRA,2018,0.36
+Brazil,BRA,2019,0.35
+Brazil,BRA,2020,0.32
+Brazil,BRA,2021,0.26
+Brazil,BRA,2022,0.27
+Brazil,BRA,2023,0.23
+Brazil,BRA,2024,0.23
+Barbados,BRB,2000,1.63
+Barbados,BRB,2001,1.37
+Barbados,BRB,2002,0.76
+Barbados,BRB,2003,1.19
+Barbados,BRB,2004,2.19
+Barbados,BRB,2005,4.88
+Barbados,BRB,2006,5.41
+Barbados,BRB,2007,2.11
+Barbados,BRB,2008,1.06
+Barbados,BRB,2009,2.89
+Barbados,BRB,2010,1.51
+Barbados,BRB,2011,0.66
+Barbados,BRB,2012,0.76
+Barbados,BRB,2013,0.69
+Barbados,BRB,2014,0.76
+Barbados,BRB,2015,1.54
+Barbados,BRB,2016,1.53
+Barbados,BRB,2017,0.66
+Barbados,BRB,2018,0.62
+Barbados,BRB,2019,0.28
+Barbados,BRB,2020,0.51
+Barbados,BRB,2021,0.52
+Barbados,BRB,2022,0.57
+Barbados,BRB,2023,0.56
+Barbados,BRB,2024,0.57
+Brunei Darussalam,BRN,2001,0.22
+Brunei Darussalam,BRN,2002,0.11
+Brunei Darussalam,BRN,2003,0.29
+Brunei Darussalam,BRN,2004,0.3
+Brunei Darussalam,BRN,2006,0.13
+Brunei Darussalam,BRN,2007,0.23
+Brunei Darussalam,BRN,2008,0.16
+Brunei Darussalam,BRN,2009,0.22
+Brunei Darussalam,BRN,2010,0.41
+Brunei Darussalam,BRN,2011,0.35
+Brunei Darussalam,BRN,2012,0.28
+Brunei Darussalam,BRN,2013,0.13
+Brunei Darussalam,BRN,2014,0.18
+Brunei Darussalam,BRN,2015,0.19
+Brunei Darussalam,BRN,2016,0.8
+Brunei Darussalam,BRN,2017,0.18
+Brunei Darussalam,BRN,2018,0.17
+Brunei Darussalam,BRN,2019,0.07
+Brunei Darussalam,BRN,2020,0.04
+Brunei Darussalam,BRN,2021,0.04
+Brunei Darussalam,BRN,2022,0.03
+Brunei Darussalam,BRN,2023,0.03
+Brunei Darussalam,BRN,2024,0.06
+Bhutan,BTN,2005,0.94
+Bhutan,BTN,2006,0.12
+Bhutan,BTN,2007,15.35
+Bhutan,BTN,2008,0.0
+Bhutan,BTN,2009,2.58
+Bhutan,BTN,2010,11.35
+Bhutan,BTN,2011,15.87
+Bhutan,BTN,2022,0.01
+Botswana,BWA,2000,0.68
+Botswana,BWA,2001,0.18
+Botswana,BWA,2002,0.18
+Botswana,BWA,2003,0.11
+Botswana,BWA,2004,0.16
+Botswana,BWA,2005,0.17
+Botswana,BWA,2006,0.22
+Botswana,BWA,2007,0.16
+Botswana,BWA,2008,0.2
+Botswana,BWA,2009,0.36
+Botswana,BWA,2010,0.26
+Botswana,BWA,2011,0.14
+Botswana,BWA,2012,0.13
+Botswana,BWA,2013,0.08
+Botswana,BWA,2014,0.12
+Botswana,BWA,2015,0.16
+Botswana,BWA,2016,0.11
+Botswana,BWA,2017,0.21
+Botswana,BWA,2018,0.23
+Botswana,BWA,2019,0.17
+Botswana,BWA,2020,0.24
+Botswana,BWA,2021,0.11
+Botswana,BWA,2022,0.15
+Botswana,BWA,2023,0.33
+Central African Republic,CAF,2000,0.02
+Central African Republic,CAF,2001,0.07
+Central African Republic,CAF,2002,0.03
+Central African Republic,CAF,2003,0.05
+Central African Republic,CAF,2004,0.02
+Central African Republic,CAF,2005,0.03
+Central African Republic,CAF,2006,0.01
+Central African Republic,CAF,2007,0.0
+Central African Republic,CAF,2008,0.0
+Central African Republic,CAF,2009,0.01
+Central African Republic,CAF,2010,0.19
+Central African Republic,CAF,2012,0.0
+Central African Republic,CAF,2013,0.02
+Central African Republic,CAF,2015,0.0
+Central African Republic,CAF,2016,0.05
+Central African Republic,CAF,2017,0.01
+Central African Republic,CAF,2018,0.09
+Central African Republic,CAF,2019,0.04
+Central African Republic,CAF,2020,0.26
+Central African Republic,CAF,2021,0.2
+Central African Republic,CAF,2022,0.02
+Central African Republic,CAF,2023,0.2
+Central African Republic,CAF,2024,3.47
+Canada,CAN,2000,7.51
+Canada,CAN,2001,4.99
+Canada,CAN,2002,4.0
+Canada,CAN,2003,3.66
+Canada,CAN,2004,3.71
+Canada,CAN,2005,3.86
+Canada,CAN,2006,3.81
+Canada,CAN,2007,3.56
+Canada,CAN,2008,3.06
+Canada,CAN,2009,3.44
+Canada,CAN,2010,2.74
+Canada,CAN,2011,2.46
+Canada,CAN,2012,2.23
+Canada,CAN,2013,2.07
+Canada,CAN,2014,1.89
+Canada,CAN,2015,2.06
+Canada,CAN,2016,2.04
+Canada,CAN,2017,1.89
+Canada,CAN,2018,1.79
+Canada,CAN,2019,1.79
+Canada,CAN,2020,1.65
+Canada,CAN,2021,1.43
+Canada,CAN,2022,1.36
+Canada,CAN,2023,1.43
+Canada,CAN,2024,1.37
+Switzerland,CHE,2000,3.19
+Switzerland,CHE,2001,2.79
+Switzerland,CHE,2002,1.97
+Switzerland,CHE,2003,1.97
+Switzerland,CHE,2004,1.96
+Switzerland,CHE,2005,2.22
+Switzerland,CHE,2006,1.77
+Switzerland,CHE,2007,1.5
+Switzerland,CHE,2008,1.37
+Switzerland,CHE,2009,1.29
+Switzerland,CHE,2010,1.55
+Switzerland,CHE,2011,1.4
+Switzerland,CHE,2012,1.02
+Switzerland,CHE,2013,0.93
+Switzerland,CHE,2014,1.0
+Switzerland,CHE,2015,1.04
+Switzerland,CHE,2016,1.03
+Switzerland,CHE,2017,1.06
+Switzerland,CHE,2018,1.07
+Switzerland,CHE,2019,1.05
+Switzerland,CHE,2020,0.99
+Switzerland,CHE,2021,0.94
+Switzerland,CHE,2022,0.86
+Switzerland,CHE,2023,0.85
+Switzerland,CHE,2024,0.82
+Chile,CHL,2000,0.16
+Chile,CHL,2001,0.18
+Chile,CHL,2002,0.21
+Chile,CHL,2003,0.73
+Chile,CHL,2004,0.45
+Chile,CHL,2005,0.53
+Chile,CHL,2006,0.48
+Chile,CHL,2007,0.46
+Chile,CHL,2008,0.5
+Chile,CHL,2009,0.58
+Chile,CHL,2010,0.39
+Chile,CHL,2011,0.38
+Chile,CHL,2012,0.42
+Chile,CHL,2013,0.35
+Chile,CHL,2014,0.41
+Chile,CHL,2015,0.4
+Chile,CHL,2016,0.5
+Chile,CHL,2017,0.37
+Chile,CHL,2018,0.29
+Chile,CHL,2019,0.35
+Chile,CHL,2020,0.27
+Chile,CHL,2021,0.27
+Chile,CHL,2022,0.29
+Chile,CHL,2023,0.21
+Chile,CHL,2024,0.29
+China,CHN,2000,17.53
+China,CHN,2001,19.85
+China,CHN,2002,23.86
+China,CHN,2003,27.53
+China,CHN,2004,29.8
+China,CHN,2005,30.52
+China,CHN,2006,30.43
+China,CHN,2007,28.88
+China,CHN,2008,26.86
+China,CHN,2009,28.74
+China,CHN,2010,27.5
+China,CHN,2011,25.27
+China,CHN,2012,26.17
+China,CHN,2013,26.68
+China,CHN,2014,25.08
+China,CHN,2015,25.6
+China,CHN,2016,25.67
+China,CHN,2017,26.32
+China,CHN,2018,26.61
+China,CHN,2019,25.51
+China,CHN,2020,26.16
+China,CHN,2021,24.71
+China,CHN,2022,22.64
+China,CHN,2023,21.34
+China,CHN,2024,21.32
+Cote D'Ivoire,CIV,2000,0.04
+Cote D'Ivoire,CIV,2001,0.06
+Cote D'Ivoire,CIV,2002,0.04
+Cote D'Ivoire,CIV,2003,0.34
+Cote D'Ivoire,CIV,2004,0.79
+Cote D'Ivoire,CIV,2005,0.63
+Cote D'Ivoire,CIV,2006,0.58
+Cote D'Ivoire,CIV,2007,0.42
+Cote D'Ivoire,CIV,2008,0.29
+Cote D'Ivoire,CIV,2009,0.42
+Cote D'Ivoire,CIV,2010,0.21
+Cote D'Ivoire,CIV,2011,0.05
+Cote D'Ivoire,CIV,2012,0.06
+Cote D'Ivoire,CIV,2013,0.08
+Cote D'Ivoire,CIV,2014,0.18
+Cote D'Ivoire,CIV,2015,0.14
+Cote D'Ivoire,CIV,2016,0.11
+Cote D'Ivoire,CIV,2017,0.08
+Cote D'Ivoire,CIV,2018,0.05
+Cote D'Ivoire,CIV,2019,0.05
+Cote D'Ivoire,CIV,2020,0.03
+Cote D'Ivoire,CIV,2021,0.04
+Cote D'Ivoire,CIV,2022,0.05
+Cote D'Ivoire,CIV,2023,0.14
+Cote D'Ivoire,CIV,2024,0.26
+Cameroon,CMR,2000,0.0
+Cameroon,CMR,2001,0.02
+Cameroon,CMR,2002,0.02
+Cameroon,CMR,2003,0.03
+Cameroon,CMR,2004,0.03
+Cameroon,CMR,2005,0.03
+Cameroon,CMR,2006,0.02
+Cameroon,CMR,2007,0.02
+Cameroon,CMR,2008,0.06
+Cameroon,CMR,2009,0.11
+Cameroon,CMR,2010,0.02
+Cameroon,CMR,2011,0.04
+Cameroon,CMR,2012,0.02
+Cameroon,CMR,2013,0.03
+Cameroon,CMR,2014,0.03
+Cameroon,CMR,2015,0.03
+Cameroon,CMR,2016,0.03
+Cameroon,CMR,2017,0.05
+Cameroon,CMR,2018,0.17
+Cameroon,CMR,2019,0.18
+Cameroon,CMR,2020,0.01
+Cameroon,CMR,2021,0.04
+Cameroon,CMR,2022,0.01
+Cameroon,CMR,2023,0.02
+Dr Congo,COD,2015,0.01
+Dr Congo,COD,2016,0.04
+Dr Congo,COD,2017,0.01
+Dr Congo,COD,2018,0.01
+Dr Congo,COD,2019,0.02
+Dr Congo,COD,2020,0.01
+Dr Congo,COD,2021,0.01
+Dr Congo,COD,2022,0.01
+Dr Congo,COD,2023,0.01
+Congo Republic,COG,2007,0.03
+Congo Republic,COG,2008,0.03
+Congo Republic,COG,2009,0.01
+Congo Republic,COG,2010,0.01
+Congo Republic,COG,2011,0.0
+Congo Republic,COG,2012,0.07
+Congo Republic,COG,2013,0.01
+Congo Republic,COG,2014,0.01
+Congo Republic,COG,2015,0.01
+Congo Republic,COG,2016,0.03
+Congo Republic,COG,2017,0.02
+Congo Republic,COG,2018,0.01
+Congo Republic,COG,2019,0.01
+Congo Republic,COG,2020,0.02
+Congo Republic,COG,2021,0.09
+Congo Republic,COG,2022,0.01
+Congo Republic,COG,2023,0.02
+Colombia,COL,2000,0.12
+Colombia,COL,2001,0.16
+Colombia,COL,2002,0.21
+Colombia,COL,2003,0.23
+Colombia,COL,2004,0.3
+Colombia,COL,2005,0.25
+Colombia,COL,2006,0.26
+Colombia,COL,2007,0.15
+Colombia,COL,2008,0.15
+Colombia,COL,2009,0.22
+Colombia,COL,2010,0.15
+Colombia,COL,2011,0.1
+Colombia,COL,2012,0.12
+Colombia,COL,2013,0.15
+Colombia,COL,2014,0.18
+Colombia,COL,2015,0.23
+Colombia,COL,2016,0.28
+Colombia,COL,2017,0.25
+Colombia,COL,2018,0.21
+Colombia,COL,2019,0.27
+Colombia,COL,2020,0.44
+Colombia,COL,2021,0.29
+Colombia,COL,2022,0.27
+Colombia,COL,2023,0.34
+Colombia,COL,2024,0.35
+Comoros,COM,2000,0.05
+Comoros,COM,2001,0.06
+Comoros,COM,2002,0.01
+Comoros,COM,2003,0.15
+Comoros,COM,2004,0.04
+Comoros,COM,2005,0.02
+Comoros,COM,2006,0.13
+Comoros,COM,2008,0.55
+Comoros,COM,2009,0.87
+Comoros,COM,2010,0.09
+Comoros,COM,2011,0.04
+Comoros,COM,2012,0.07
+Comoros,COM,2013,0.06
+Comoros,COM,2014,0.17
+Comoros,COM,2015,0.04
+Comoros,COM,2016,0.06
+Comoros,COM,2017,5.24
+Comoros,COM,2018,0.06
+Comoros,COM,2019,0.51
+Comoros,COM,2020,0.07
+Comoros,COM,2021,0.09
+Cabo Verde,CPV,2000,1.69
+Cabo Verde,CPV,2005,0.55
+Cabo Verde,CPV,2006,1.35
+Cabo Verde,CPV,2007,0.31
+Cabo Verde,CPV,2009,0.21
+Cabo Verde,CPV,2010,0.52
+Cabo Verde,CPV,2011,0.18
+Cabo Verde,CPV,2012,0.17
+Cabo Verde,CPV,2018,0.0
+Cabo Verde,CPV,2019,0.43
+Cabo Verde,CPV,2020,0.07
+Cabo Verde,CPV,2021,0.67
+Cabo Verde,CPV,2022,0.67
+Cabo Verde,CPV,2023,0.27
+Costa Rica,CRI,2000,30.27
+Costa Rica,CRI,2001,18.81
+Costa Rica,CRI,2002,19.73
+Costa Rica,CRI,2003,25.61
+Costa Rica,CRI,2004,21.05
+Costa Rica,CRI,2005,23.62
+Costa Rica,CRI,2006,27.8
+Costa Rica,CRI,2007,27.08
+Costa Rica,CRI,2008,22.4
+Costa Rica,CRI,2009,17.59
+Costa Rica,CRI,2010,19.8
+Costa Rica,CRI,2011,19.38
+Costa Rica,CRI,2012,19.4
+Costa Rica,CRI,2013,21.86
+Costa Rica,CRI,2014,16.42
+Costa Rica,CRI,2015,1.69
+Costa Rica,CRI,2016,0.65
+Costa Rica,CRI,2017,0.79
+Costa Rica,CRI,2018,0.89
+Costa Rica,CRI,2019,0.81
+Costa Rica,CRI,2020,0.71
+Costa Rica,CRI,2021,0.83
+Costa Rica,CRI,2022,0.78
+Costa Rica,CRI,2023,0.96
+Costa Rica,CRI,2024,1.01
+Cuba,CUB,2000,0.08
+Cuba,CUB,2001,0.19
+Cuba,CUB,2002,0.26
+Cuba,CUB,2003,1.95
+Cuba,CUB,2004,0.81
+Cuba,CUB,2005,0.79
+Cuba,CUB,2006,0.45
+Cuba,CUB,2016,0.35
+Cuba,CUB,2017,0.21
+Cuba,CUB,2018,0.19
+Cuba,CUB,2019,0.19
+Cuba,CUB,2020,0.24
+Cuba,CUB,2021,0.24
+Cuba,CUB,2022,0.17
+Curacao,CUW,2017,1.23
+Curacao,CUW,2018,2.86
+Curacao,CUW,2019,2.19
+Curacao,CUW,2020,1.37
+Cayman Islands,CYM,2020,45.34
+Cayman Islands,CYM,2021,43.17
+Cayman Islands,CYM,2022,20.24
+Cayman Islands,CYM,2023,14.48
+Cayman Islands,CYM,2024,21.32
+Cyprus,CYP,2000,1.61
+Cyprus,CYP,2001,2.11
+Cyprus,CYP,2002,1.99
+Cyprus,CYP,2003,1.55
+Cyprus,CYP,2004,9.99
+Cyprus,CYP,2005,23.96
+Cyprus,CYP,2006,11.43
+Cyprus,CYP,2007,2.04
+Cyprus,CYP,2008,1.57
+Cyprus,CYP,2009,2.24
+Cyprus,CYP,2010,1.48
+Cyprus,CYP,2011,1.27
+Cyprus,CYP,2012,2.34
+Cyprus,CYP,2013,3.88
+Cyprus,CYP,2014,2.93
+Cyprus,CYP,2015,3.55
+Cyprus,CYP,2016,4.8
+Cyprus,CYP,2017,4.89
+Cyprus,CYP,2018,4.53
+Cyprus,CYP,2019,2.3
+Cyprus,CYP,2020,1.91
+Cyprus,CYP,2021,2.14
+Cyprus,CYP,2022,1.66
+Cyprus,CYP,2023,1.43
+Cyprus,CYP,2024,2.17
+Czechia,CZE,2000,4.52
+Czechia,CZE,2001,7.66
+Czechia,CZE,2002,11.59
+Czechia,CZE,2003,10.67
+Czechia,CZE,2004,12.01
+Czechia,CZE,2005,10.98
+Czechia,CZE,2006,12.74
+Czechia,CZE,2007,13.62
+Czechia,CZE,2008,13.59
+Czechia,CZE,2009,13.85
+Czechia,CZE,2010,14.28
+Czechia,CZE,2011,14.68
+Czechia,CZE,2012,14.23
+Czechia,CZE,2013,12.98
+Czechia,CZE,2014,13.27
+Czechia,CZE,2015,13.42
+Czechia,CZE,2016,12.62
+Czechia,CZE,2017,13.25
+Czechia,CZE,2018,15.02
+Czechia,CZE,2019,16.12
+Czechia,CZE,2020,17.91
+Czechia,CZE,2021,15.49
+Czechia,CZE,2022,16.15
+Czechia,CZE,2023,14.65
+Czechia,CZE,2024,16.2
+Germany,DEU,2000,8.3
+Germany,DEU,2001,8.05
+Germany,DEU,2002,7.81
+Germany,DEU,2003,7.27
+Germany,DEU,2004,7.82
+Germany,DEU,2005,7.75
+Germany,DEU,2006,7.17
+Germany,DEU,2007,5.62
+Germany,DEU,2008,4.93
+Germany,DEU,2009,4.69
+Germany,DEU,2010,4.6
+Germany,DEU,2011,4.12
+Germany,DEU,2012,4.17
+Germany,DEU,2013,4.08
+Germany,DEU,2014,4.3
+Germany,DEU,2015,4.41
+Germany,DEU,2016,4.49
+Germany,DEU,2017,4.82
+Germany,DEU,2018,4.79
+Germany,DEU,2019,4.73
+Germany,DEU,2020,4.99
+Germany,DEU,2021,4.93
+Germany,DEU,2022,4.79
+Germany,DEU,2023,4.79
+Germany,DEU,2024,4.55
+Djibouti,DJI,2009,0.15
+Djibouti,DJI,2021,0.14
+Djibouti,DJI,2022,0.24
+Djibouti,DJI,2023,0.58
+Dominica,DMA,2000,0.47
+Dominica,DMA,2001,0.33
+Dominica,DMA,2002,0.26
+Dominica,DMA,2003,0.14
+Dominica,DMA,2004,0.12
+Dominica,DMA,2005,0.24
+Dominica,DMA,2006,0.28
+Dominica,DMA,2007,0.25
+Dominica,DMA,2008,0.41
+Dominica,DMA,2009,0.08
+Dominica,DMA,2010,2.45
+Dominica,DMA,2012,7.77
+Dominica,DMA,2013,5.09
+Dominica,DMA,2016,1.26
+Dominica,DMA,2017,2.96
+Dominica,DMA,2018,3.06
+Dominica,DMA,2019,5.16
+Dominica,DMA,2020,0.59
+Dominica,DMA,2021,1.79
+Dominica,DMA,2022,13.21
+Dominica,DMA,2023,0.68
+Denmark,DNK,2000,7.17
+Denmark,DNK,2001,6.72
+Denmark,DNK,2002,8.4
+Denmark,DNK,2003,6.6
+Denmark,DNK,2004,6.21
+Denmark,DNK,2005,4.92
+Denmark,DNK,2006,4.55
+Denmark,DNK,2007,4.63
+Denmark,DNK,2008,3.33
+Denmark,DNK,2009,3.36
+Denmark,DNK,2010,3.61
+Denmark,DNK,2011,3.36
+Denmark,DNK,2012,3.25
+Denmark,DNK,2013,3.18
+Denmark,DNK,2014,3.53
+Denmark,DNK,2015,3.61
+Denmark,DNK,2016,3.63
+Denmark,DNK,2017,3.83
+Denmark,DNK,2018,3.65
+Denmark,DNK,2019,3.6
+Denmark,DNK,2020,3.9
+Denmark,DNK,2021,4.05
+Denmark,DNK,2022,3.7
+Denmark,DNK,2023,3.61
+Denmark,DNK,2024,3.43
+Dominican Republic,DOM,2001,0.32
+Dominican Republic,DOM,2002,3.84
+Dominican Republic,DOM,2003,3.52
+Dominican Republic,DOM,2004,3.85
+Dominican Republic,DOM,2005,7.08
+Dominican Republic,DOM,2006,4.73
+Dominican Republic,DOM,2007,4.45
+Dominican Republic,DOM,2008,4.22
+Dominican Republic,DOM,2009,3.29
+Dominican Republic,DOM,2010,1.97
+Dominican Republic,DOM,2011,2.06
+Dominican Republic,DOM,2012,0.92
+Dominican Republic,DOM,2013,0.95
+Dominican Republic,DOM,2014,1.0
+Dominican Republic,DOM,2015,0.9
+Dominican Republic,DOM,2016,1.1
+Dominican Republic,DOM,2017,2.23
+Dominican Republic,DOM,2018,1.74
+Dominican Republic,DOM,2019,1.58
+Dominican Republic,DOM,2020,2.28
+Dominican Republic,DOM,2021,2.26
+Dominican Republic,DOM,2022,0.56
+Dominican Republic,DOM,2023,1.03
+Dominican Republic,DOM,2024,0.87
+Algeria,DZA,2000,0.01
+Algeria,DZA,2001,0.0
+Algeria,DZA,2002,0.01
+Algeria,DZA,2003,0.0
+Algeria,DZA,2004,0.01
+Algeria,DZA,2005,0.01
+Algeria,DZA,2006,0.01
+Algeria,DZA,2007,0.0
+Algeria,DZA,2008,0.0
+Algeria,DZA,2009,0.0
+Algeria,DZA,2010,0.0
+Algeria,DZA,2011,0.0
+Algeria,DZA,2012,0.0
+Algeria,DZA,2013,0.0
+Algeria,DZA,2014,0.0
+Algeria,DZA,2015,0.0
+Algeria,DZA,2016,0.02
+Algeria,DZA,2017,0.03
+Ecuador,ECU,2000,0.03
+Ecuador,ECU,2001,0.04
+Ecuador,ECU,2002,0.12
+Ecuador,ECU,2003,0.1
+Ecuador,ECU,2004,0.08
+Ecuador,ECU,2005,0.23
+Ecuador,ECU,2006,0.27
+Ecuador,ECU,2007,0.23
+Ecuador,ECU,2008,0.21
+Ecuador,ECU,2009,0.13
+Ecuador,ECU,2010,0.12
+Ecuador,ECU,2011,0.12
+Ecuador,ECU,2012,0.07
+Ecuador,ECU,2013,0.07
+Ecuador,ECU,2014,0.05
+Ecuador,ECU,2015,0.08
+Ecuador,ECU,2016,0.1
+Ecuador,ECU,2017,0.11
+Ecuador,ECU,2018,0.08
+Ecuador,ECU,2019,0.05
+Ecuador,ECU,2020,0.05
+Ecuador,ECU,2021,0.04
+Ecuador,ECU,2022,0.06
+Ecuador,ECU,2023,0.07
+Ecuador,ECU,2024,0.05
+Egypt,EGY,2000,0.11
+Egypt,EGY,2001,0.11
+Egypt,EGY,2002,0.11
+Egypt,EGY,2003,0.06
+Egypt,EGY,2004,0.17
+Egypt,EGY,2005,0.13
+Egypt,EGY,2006,0.1
+Egypt,EGY,2007,0.03
+Egypt,EGY,2008,0.34
+Egypt,EGY,2009,0.16
+Egypt,EGY,2010,0.12
+Egypt,EGY,2011,0.22
+Egypt,EGY,2012,0.24
+Egypt,EGY,2013,0.42
+Egypt,EGY,2014,2.84
+Egypt,EGY,2015,3.7
+Egypt,EGY,2016,2.82
+Egypt,EGY,2017,2.93
+Egypt,EGY,2018,2.4
+Egypt,EGY,2019,2.86
+Egypt,EGY,2020,2.75
+Egypt,EGY,2021,2.69
+Egypt,EGY,2022,2.32
+Egypt,EGY,2023,2.26
+Egypt,EGY,2024,2.27
+Eritrea,ERI,2003,0.23
+Spain,ESP,2000,4.65
+Spain,ESP,2001,4.46
+Spain,ESP,2002,3.87
+Spain,ESP,2003,3.96
+Spain,ESP,2004,3.73
+Spain,ESP,2005,3.59
+Spain,ESP,2006,3.31
+Spain,ESP,2007,2.56
+Spain,ESP,2008,2.31
+Spain,ESP,2009,1.84
+Spain,ESP,2010,1.52
+Spain,ESP,2011,1.2
+Spain,ESP,2012,1.13
+Spain,ESP,2013,1.02
+Spain,ESP,2014,1.12
+Spain,ESP,2015,1.23
+Spain,ESP,2016,1.34
+Spain,ESP,2017,1.5
+Spain,ESP,2018,1.44
+Spain,ESP,2019,1.61
+Spain,ESP,2020,1.66
+Spain,ESP,2021,1.55
+Spain,ESP,2022,1.37
+Spain,ESP,2023,1.49
+Spain,ESP,2024,1.56
+Estonia,EST,2000,25.25
+Estonia,EST,2001,21.31
+Estonia,EST,2002,13.3
+Estonia,EST,2003,14.47
+Estonia,EST,2004,17.21
+Estonia,EST,2005,16.89
+Estonia,EST,2006,13.01
+Estonia,EST,2007,6.12
+Estonia,EST,2008,5.33
+Estonia,EST,2009,4.64
+Estonia,EST,2010,7.89
+Estonia,EST,2011,11.44
+Estonia,EST,2012,10.87
+Estonia,EST,2013,11.58
+Estonia,EST,2014,12.78
+Estonia,EST,2015,11.88
+Estonia,EST,2016,12.51
+Estonia,EST,2017,9.26
+Estonia,EST,2018,8.49
+Estonia,EST,2019,7.57
+Estonia,EST,2020,9.57
+Estonia,EST,2021,9.77
+Estonia,EST,2022,7.16
+Estonia,EST,2023,7.01
+Estonia,EST,2024,8.38
+Ethiopia,ETH,2001,0.01
+Ethiopia,ETH,2002,0.0
+Ethiopia,ETH,2003,0.0
+Ethiopia,ETH,2004,0.03
+Ethiopia,ETH,2005,0.07
+Ethiopia,ETH,2006,0.0
+Ethiopia,ETH,2007,0.4
+Ethiopia,ETH,2008,0.8
+Ethiopia,ETH,2009,0.54
+Ethiopia,ETH,2010,0.24
+Ethiopia,ETH,2011,0.19
+Ethiopia,ETH,2012,0.24
+Ethiopia,ETH,2013,0.18
+Ethiopia,ETH,2014,0.41
+Ethiopia,ETH,2015,0.54
+Ethiopia,ETH,2016,1.26
+Ethiopia,ETH,2017,2.65
+Ethiopia,ETH,2018,2.42
+Ethiopia,ETH,2019,1.42
+Ethiopia,ETH,2020,1.26
+Ethiopia,ETH,2021,0.71
+Ethiopia,ETH,2022,0.17
+Ethiopia,ETH,2023,0.06
+Finland,FIN,2000,23.54
+Finland,FIN,2001,19.89
+Finland,FIN,2002,19.99
+Finland,FIN,2003,19.08
+Finland,FIN,2004,17.07
+Finland,FIN,2005,20.26
+Finland,FIN,2006,17.1
+Finland,FIN,2007,15.54
+Finland,FIN,2008,14.84
+Finland,FIN,2009,10.68
+Finland,FIN,2010,6.32
+Finland,FIN,2011,4.89
+Finland,FIN,2012,3.96
+Finland,FIN,2013,2.29
+Finland,FIN,2014,2.58
+Finland,FIN,2015,2.42
+Finland,FIN,2016,2.67
+Finland,FIN,2017,2.67
+Finland,FIN,2018,2.58
+Finland,FIN,2019,2.57
+Finland,FIN,2020,2.49
+Finland,FIN,2021,2.55
+Finland,FIN,2022,2.7
+Finland,FIN,2023,2.37
+Finland,FIN,2024,2.06
+Fiji,FJI,2002,0.37
+Fiji,FJI,2003,0.01
+Fiji,FJI,2004,0.01
+Fiji,FJI,2005,0.31
+Fiji,FJI,2006,0.29
+Fiji,FJI,2007,0.66
+Fiji,FJI,2008,0.46
+Fiji,FJI,2009,0.7
+Fiji,FJI,2010,0.23
+Fiji,FJI,2011,0.83
+Fiji,FJI,2012,0.82
+Fiji,FJI,2013,0.81
+Fiji,FJI,2014,1.69
+Fiji,FJI,2015,0.74
+Fiji,FJI,2016,3.27
+Fiji,FJI,2017,6.41
+Fiji,FJI,2018,4.05
+Fiji,FJI,2019,5.93
+Fiji,FJI,2020,2.29
+Fiji,FJI,2021,2.04
+Fiji,FJI,2022,0.5
+Fiji,FJI,2023,0.83
+Fiji,FJI,2024,0.81
+France,FRA,2000,10.78
+France,FRA,2001,9.05
+France,FRA,2002,7.72
+France,FRA,2003,6.47
+France,FRA,2004,6.45
+France,FRA,2005,6.24
+France,FRA,2006,6.54
+France,FRA,2007,4.79
+France,FRA,2008,4.19
+France,FRA,2009,4.16
+France,FRA,2010,4.28
+France,FRA,2011,4.14
+France,FRA,2012,3.98
+France,FRA,2013,3.87
+France,FRA,2014,3.78
+France,FRA,2015,3.94
+France,FRA,2016,3.89
+France,FRA,2017,3.85
+France,FRA,2018,3.86
+France,FRA,2019,3.68
+France,FRA,2020,3.68
+France,FRA,2021,3.51
+France,FRA,2022,3.65
+France,FRA,2023,3.41
+France,FRA,2024,2.96
+Faroe Islands,FRO,2006,0.01
+Faroe Islands,FRO,2007,0.01
+Faroe Islands,FRO,2008,0.01
+Faroe Islands,FRO,2009,0.02
+Gabon,GAB,2000,0.03
+Gabon,GAB,2001,0.11
+Gabon,GAB,2002,0.11
+Gabon,GAB,2003,0.05
+Gabon,GAB,2004,0.04
+Gabon,GAB,2005,0.03
+Gabon,GAB,2006,0.02
+Gabon,GAB,2007,0.02
+Gabon,GAB,2008,0.02
+Gabon,GAB,2009,0.02
+Gabon,GAB,2010,0.05
+Gabon,GAB,2011,0.08
+Gabon,GAB,2012,0.14
+Gabon,GAB,2013,0.04
+Gabon,GAB,2014,0.05
+Gabon,GAB,2015,0.06
+Gabon,GAB,2016,0.06
+Gabon,GAB,2017,0.19
+Gabon,GAB,2018,0.02
+Gabon,GAB,2019,0.03
+Gabon,GAB,2020,0.03
+Gabon,GAB,2021,0.04
+Gabon,GAB,2022,0.03
+Gabon,GAB,2023,0.03
+United Kingdom,GBR,2000,17.37
+United Kingdom,GBR,2001,17.13
+United Kingdom,GBR,2002,16.36
+United Kingdom,GBR,2003,11.94
+United Kingdom,GBR,2004,10.69
+United Kingdom,GBR,2005,13.37
+United Kingdom,GBR,2006,18.86
+United Kingdom,GBR,2007,6.44
+United Kingdom,GBR,2008,5.62
+United Kingdom,GBR,2009,3.21
+United Kingdom,GBR,2010,5.58
+United Kingdom,GBR,2011,4.53
+United Kingdom,GBR,2012,4.14
+United Kingdom,GBR,2013,3.73
+United Kingdom,GBR,2014,4.11
+United Kingdom,GBR,2015,4.06
+United Kingdom,GBR,2016,4.45
+United Kingdom,GBR,2017,4.19
+United Kingdom,GBR,2018,3.82
+United Kingdom,GBR,2019,3.95
+United Kingdom,GBR,2020,4.14
+United Kingdom,GBR,2021,3.63
+United Kingdom,GBR,2022,3.38
+United Kingdom,GBR,2023,3.32
+United Kingdom,GBR,2024,3.43
+Georgia,GEO,2000,0.1
+Georgia,GEO,2001,0.72
+Georgia,GEO,2002,0.37
+Georgia,GEO,2003,0.4
+Georgia,GEO,2004,0.2
+Georgia,GEO,2005,0.06
+Georgia,GEO,2006,0.23
+Georgia,GEO,2007,0.23
+Georgia,GEO,2008,0.37
+Georgia,GEO,2009,0.28
+Georgia,GEO,2010,0.28
+Georgia,GEO,2011,0.3
+Georgia,GEO,2012,0.46
+Georgia,GEO,2013,0.69
+Georgia,GEO,2014,0.64
+Georgia,GEO,2015,1.04
+Georgia,GEO,2016,0.45
+Georgia,GEO,2017,0.56
+Georgia,GEO,2018,0.45
+Georgia,GEO,2019,0.36
+Georgia,GEO,2020,0.32
+Georgia,GEO,2021,1.49
+Georgia,GEO,2022,1.13
+Georgia,GEO,2023,0.98
+Georgia,GEO,2024,0.45
+Ghana,GHA,2000,0.14
+Ghana,GHA,2001,0.03
+Ghana,GHA,2003,0.01
+Ghana,GHA,2005,0.02
+Ghana,GHA,2006,0.0
+Ghana,GHA,2007,0.02
+Ghana,GHA,2008,0.04
+Ghana,GHA,2009,0.03
+Ghana,GHA,2010,0.02
+Ghana,GHA,2011,0.05
+Ghana,GHA,2012,0.06
+Ghana,GHA,2013,0.19
+Ghana,GHA,2014,0.12
+Ghana,GHA,2015,0.22
+Ghana,GHA,2016,0.08
+Ghana,GHA,2017,0.02
+Ghana,GHA,2018,0.26
+Ghana,GHA,2019,0.02
+Ghana,GHA,2021,0.04
+Ghana,GHA,2022,0.08
+Ghana,GHA,2023,0.06
+Guinea,GIN,2000,0.05
+Guinea,GIN,2001,0.01
+Guinea,GIN,2004,0.03
+Guinea,GIN,2005,0.02
+Guinea,GIN,2006,0.0
+Guinea,GIN,2007,0.02
+Guinea,GIN,2008,0.03
+Guinea,GIN,2013,0.04
+Guinea,GIN,2014,0.03
+Guinea,GIN,2015,0.01
+Guinea,GIN,2016,0.01
+Gambia,GMB,2000,0.49
+Gambia,GMB,2001,1.81
+Gambia,GMB,2002,0.06
+Gambia,GMB,2003,0.26
+Gambia,GMB,2004,0.05
+Gambia,GMB,2005,0.4
+Gambia,GMB,2006,0.14
+Gambia,GMB,2007,0.04
+Gambia,GMB,2008,0.62
+Gambia,GMB,2009,0.04
+Gambia,GMB,2010,0.12
+Gambia,GMB,2011,0.11
+Gambia,GMB,2012,0.07
+Gambia,GMB,2013,0.1
+Gambia,GMB,2014,0.14
+Gambia,GMB,2015,0.01
+Gambia,GMB,2016,0.22
+Gambia,GMB,2017,0.02
+Gambia,GMB,2018,0.06
+Gambia,GMB,2019,0.04
+Gambia,GMB,2020,0.18
+Gambia,GMB,2021,0.0
+Gambia,GMB,2022,0.03
+Gambia,GMB,2023,0.02
+Gambia,GMB,2024,0.0
+Greece,GRC,2000,4.25
+Greece,GRC,2001,3.37
+Greece,GRC,2002,3.13
+Greece,GRC,2003,2.84
+Greece,GRC,2004,3.35
+Greece,GRC,2005,2.79
+Greece,GRC,2006,2.99
+Greece,GRC,2007,2.39
+Greece,GRC,2008,2.19
+Greece,GRC,2009,2.07
+Greece,GRC,2010,1.82
+Greece,GRC,2011,1.68
+Greece,GRC,2012,1.53
+Greece,GRC,2013,1.26
+Greece,GRC,2014,2.29
+Greece,GRC,2015,3.06
+Greece,GRC,2016,3.48
+Greece,GRC,2017,2.77
+Greece,GRC,2018,3.1
+Greece,GRC,2019,3.1
+Greece,GRC,2020,3.46
+Greece,GRC,2021,2.9
+Greece,GRC,2022,2.82
+Greece,GRC,2023,2.69
+Greece,GRC,2024,2.53
+Grenada,GRD,2000,18.44
+Grenada,GRD,2001,13.61
+Grenada,GRD,2002,5.47
+Grenada,GRD,2003,1.65
+Grenada,GRD,2004,3.02
+Grenada,GRD,2005,1.48
+Grenada,GRD,2006,1.62
+Grenada,GRD,2007,22.05
+Grenada,GRD,2008,2.02
+Grenada,GRD,2010,1.54
+Grenada,GRD,2011,0.71
+Grenada,GRD,2012,0.46
+Grenada,GRD,2013,2.0
+Grenada,GRD,2014,4.09
+Grenada,GRD,2015,2.31
+Grenada,GRD,2016,5.15
+Grenada,GRD,2017,1.75
+Grenada,GRD,2018,6.93
+Grenada,GRD,2019,2.26
+Grenada,GRD,2020,1.39
+Grenada,GRD,2021,0.4
+Grenada,GRD,2022,1.79
+Grenada,GRD,2023,3.64
+Grenada,GRD,2024,5.36
+Greenland,GRL,2000,0.1
+Greenland,GRL,2001,0.15
+Greenland,GRL,2002,0.2
+Greenland,GRL,2003,0.4
+Greenland,GRL,2004,0.08
+Greenland,GRL,2005,0.12
+Greenland,GRL,2006,0.41
+Greenland,GRL,2007,0.28
+Greenland,GRL,2008,0.03
+Greenland,GRL,2009,0.09
+Greenland,GRL,2010,0.11
+Greenland,GRL,2011,0.09
+Greenland,GRL,2012,0.03
+Greenland,GRL,2013,0.03
+Greenland,GRL,2014,0.01
+Greenland,GRL,2015,0.08
+Greenland,GRL,2016,0.01
+Greenland,GRL,2017,0.03
+Greenland,GRL,2018,0.02
+Guatemala,GTM,2000,0.04
+Guatemala,GTM,2001,0.15
+Guatemala,GTM,2002,0.33
+Guatemala,GTM,2003,0.5
+Guatemala,GTM,2004,0.58
+Guatemala,GTM,2005,0.28
+Guatemala,GTM,2006,0.45
+Guatemala,GTM,2007,0.37
+Guatemala,GTM,2008,0.4
+Guatemala,GTM,2009,0.51
+Guatemala,GTM,2010,0.88
+Guatemala,GTM,2011,0.32
+Guatemala,GTM,2012,0.32
+Guatemala,GTM,2013,0.25
+Guatemala,GTM,2014,0.24
+Guatemala,GTM,2015,0.26
+Guatemala,GTM,2016,0.23
+Guatemala,GTM,2017,0.19
+Guatemala,GTM,2018,0.21
+Guatemala,GTM,2019,0.19
+Guatemala,GTM,2020,0.17
+Guatemala,GTM,2021,0.3
+Guatemala,GTM,2022,0.26
+Guatemala,GTM,2023,0.26
+Guatemala,GTM,2024,0.2
+Guyana,GUY,2000,0.03
+Guyana,GUY,2001,0.06
+Guyana,GUY,2002,0.04
+Guyana,GUY,2003,0.1
+Guyana,GUY,2004,0.01
+Guyana,GUY,2005,0.03
+Guyana,GUY,2006,0.05
+Guyana,GUY,2007,1.09
+Guyana,GUY,2008,0.07
+Guyana,GUY,2009,0.05
+Guyana,GUY,2010,0.06
+Guyana,GUY,2011,0.25
+Guyana,GUY,2012,0.06
+Guyana,GUY,2013,0.06
+Guyana,GUY,2014,0.09
+Guyana,GUY,2015,0.06
+Guyana,GUY,2016,0.17
+Guyana,GUY,2017,0.05
+Guyana,GUY,2018,0.03
+Guyana,GUY,2019,0.04
+Guyana,GUY,2020,0.01
+Guyana,GUY,2021,0.02
+Guyana,GUY,2022,0.01
+Guyana,GUY,2023,0.03
+Guyana,GUY,2024,0.01
+Hong Kong,HKG,2000,24.68
+Hong Kong,HKG,2001,25.85
+Hong Kong,HKG,2002,29.34
+Hong Kong,HKG,2003,31.9
+Hong Kong,HKG,2004,34.79
+Hong Kong,HKG,2005,37.95
+Hong Kong,HKG,2006,39.46
+Hong Kong,HKG,2007,39.95
+Hong Kong,HKG,2008,40.54
+Hong Kong,HKG,2009,42.63
+Hong Kong,HKG,2010,43.63
+Hong Kong,HKG,2011,41.95
+Hong Kong,HKG,2012,41.64
+Hong Kong,HKG,2013,40.97
+Hong Kong,HKG,2014,44.88
+Hong Kong,HKG,2015,48.06
+Hong Kong,HKG,2016,49.42
+Hong Kong,HKG,2017,51.06
+Hong Kong,HKG,2018,54.82
+Hong Kong,HKG,2019,56.02
+Hong Kong,HKG,2020,57.34
+Hong Kong,HKG,2021,60.55
+Hong Kong,HKG,2022,62.47
+Hong Kong,HKG,2023,59.7
+Hong Kong,HKG,2024,61.45
+Honduras,HND,2000,0.18
+Honduras,HND,2001,0.1
+Honduras,HND,2002,0.15
+Honduras,HND,2003,0.08
+Honduras,HND,2004,0.11
+Honduras,HND,2005,1.1
+Honduras,HND,2006,0.24
+Honduras,HND,2007,0.21
+Honduras,HND,2009,0.13
+Honduras,HND,2010,0.15
+Honduras,HND,2011,0.2
+Honduras,HND,2012,0.31
+Honduras,HND,2014,0.17
+Honduras,HND,2015,0.16
+Honduras,HND,2016,0.51
+Honduras,HND,2017,0.44
+Honduras,HND,2018,0.07
+Honduras,HND,2019,0.14
+Honduras,HND,2020,0.3
+Honduras,HND,2021,0.33
+Honduras,HND,2023,0.2
+Honduras,HND,2024,0.19
+Croatia,HRV,2000,1.93
+Croatia,HRV,2001,2.9
+Croatia,HRV,2002,3.49
+Croatia,HRV,2003,3.07
+Croatia,HRV,2004,3.04
+Croatia,HRV,2005,2.48
+Croatia,HRV,2006,2.56
+Croatia,HRV,2007,2.69
+Croatia,HRV,2008,2.12
+Croatia,HRV,2009,1.57
+Croatia,HRV,2010,1.06
+Croatia,HRV,2011,1.09
+Croatia,HRV,2012,1.76
+Croatia,HRV,2013,1.37
+Croatia,HRV,2014,1.88
+Croatia,HRV,2015,2.25
+Croatia,HRV,2016,2.44
+Croatia,HRV,2017,1.95
+Croatia,HRV,2018,2.06
+Croatia,HRV,2019,2.12
+Croatia,HRV,2020,2.19
+Croatia,HRV,2021,1.95
+Croatia,HRV,2022,1.6
+Croatia,HRV,2023,1.56
+Croatia,HRV,2024,1.57
+Hungary,HUN,2000,25.72
+Hungary,HUN,2001,23.7
+Hungary,HUN,2002,25.59
+Hungary,HUN,2003,25.3
+Hungary,HUN,2004,28.23
+Hungary,HUN,2005,25.46
+Hungary,HUN,2006,23.79
+Hungary,HUN,2007,22.26
+Hungary,HUN,2008,22.23
+Hungary,HUN,2009,25.52
+Hungary,HUN,2010,25.06
+Hungary,HUN,2011,21.07
+Hungary,HUN,2012,17.12
+Hungary,HUN,2013,14.61
+Hungary,HUN,2014,11.88
+Hungary,HUN,2015,11.59
+Hungary,HUN,2016,11.35
+Hungary,HUN,2017,11.39
+Hungary,HUN,2018,11.3
+Hungary,HUN,2019,12.78
+Hungary,HUN,2020,13.05
+Hungary,HUN,2021,12.24
+Hungary,HUN,2022,10.36
+Hungary,HUN,2023,9.89
+Hungary,HUN,2024,10.49
+Indonesia,IDN,2003,9.18
+Indonesia,IDN,2004,8.97
+Indonesia,IDN,2005,7.98
+Indonesia,IDN,2006,5.98
+Indonesia,IDN,2007,5.16
+Indonesia,IDN,2008,4.66
+Indonesia,IDN,2009,5.83
+Indonesia,IDN,2010,4.85
+Indonesia,IDN,2011,3.77
+Indonesia,IDN,2012,3.98
+Indonesia,IDN,2013,3.52
+Indonesia,IDN,2014,3.36
+Indonesia,IDN,2015,3.43
+Indonesia,IDN,2016,3.3
+Indonesia,IDN,2017,2.9
+Indonesia,IDN,2018,2.81
+Indonesia,IDN,2019,2.95
+Indonesia,IDN,2020,3.27
+Indonesia,IDN,2021,2.87
+Indonesia,IDN,2022,2.56
+Indonesia,IDN,2023,2.92
+Indonesia,IDN,2024,2.66
+India,IND,2000,1.6
+India,IND,2001,1.85
+India,IND,2002,1.4
+India,IND,2003,1.51
+India,IND,2004,1.27
+India,IND,2005,0.99
+India,IND,2006,0.98
+India,IND,2007,0.91
+India,IND,2008,0.67
+India,IND,2009,3.19
+India,IND,2010,1.72
+India,IND,2011,2.07
+India,IND,2012,1.94
+India,IND,2013,1.53
+India,IND,2014,0.91
+India,IND,2015,0.83
+India,IND,2016,0.9
+India,IND,2017,0.81
+India,IND,2018,1.14
+India,IND,2019,1.9
+India,IND,2020,2.01
+India,IND,2021,2.18
+India,IND,2022,2.77
+India,IND,2023,4.2
+India,IND,2024,5.71
+Ireland,IRL,2000,36.5
+Ireland,IRL,2001,36.38
+Ireland,IRL,2002,31.16
+Ireland,IRL,2003,24.09
+Ireland,IRL,2004,22.31
+Ireland,IRL,2005,21.85
+Ireland,IRL,2006,21.95
+Ireland,IRL,2007,18.32
+Ireland,IRL,2008,15.24
+Ireland,IRL,2009,10.64
+Ireland,IRL,2010,6.85
+Ireland,IRL,2011,5.61
+Ireland,IRL,2012,5.51
+Ireland,IRL,2013,5.65
+Ireland,IRL,2014,5.52
+Ireland,IRL,2015,5.97
+Ireland,IRL,2016,8.87
+Ireland,IRL,2017,7.82
+Ireland,IRL,2018,6.73
+Ireland,IRL,2019,8.77
+Ireland,IRL,2020,8.39
+Ireland,IRL,2021,9.11
+Ireland,IRL,2022,8.6
+Ireland,IRL,2023,5.71
+Ireland,IRL,2024,6.59
+Iran,IRN,2000,0.01
+Iran,IRN,2001,0.03
+Iran,IRN,2002,0.04
+Iran,IRN,2003,0.06
+Iran,IRN,2004,0.03
+Iran,IRN,2005,0.03
+Iran,IRN,2006,0.08
+Iran,IRN,2010,0.04
+Iran,IRN,2011,0.01
+Iran,IRN,2013,0.03
+Iran,IRN,2014,0.04
+Iran,IRN,2015,0.07
+Iran,IRN,2016,0.01
+Iran,IRN,2017,0.01
+Iran,IRN,2018,0.02
+Iran,IRN,2019,0.02
+Iran,IRN,2020,0.02
+Iran,IRN,2021,0.01
+Iran,IRN,2022,0.01
+Iceland,ISL,2000,0.11
+Iceland,ISL,2001,0.09
+Iceland,ISL,2002,0.07
+Iceland,ISL,2003,0.11
+Iceland,ISL,2004,0.07
+Iceland,ISL,2005,0.1
+Iceland,ISL,2006,0.16
+Iceland,ISL,2007,0.16
+Iceland,ISL,2008,0.18
+Iceland,ISL,2009,0.07
+Iceland,ISL,2010,0.07
+Iceland,ISL,2011,0.07
+Iceland,ISL,2012,0.17
+Iceland,ISL,2013,0.1
+Iceland,ISL,2014,0.15
+Iceland,ISL,2015,0.18
+Iceland,ISL,2016,0.15
+Iceland,ISL,2017,0.17
+Iceland,ISL,2018,0.18
+Iceland,ISL,2019,0.17
+Iceland,ISL,2020,0.24
+Iceland,ISL,2021,0.32
+Iceland,ISL,2022,0.19
+Iceland,ISL,2023,0.21
+Iceland,ISL,2024,0.38
+Israel,ISR,2000,12.88
+Israel,ISR,2001,11.95
+Israel,ISR,2002,9.08
+Israel,ISR,2003,10.67
+Israel,ISR,2004,9.87
+Israel,ISR,2005,7.49
+Israel,ISR,2006,7.53
+Israel,ISR,2007,2.71
+Israel,ISR,2008,10.26
+Israel,ISR,2009,16.37
+Israel,ISR,2010,12.26
+Israel,ISR,2011,10.65
+Israel,ISR,2012,11.67
+Israel,ISR,2013,11.67
+Israel,ISR,2014,11.1
+Israel,ISR,2015,14.31
+Israel,ISR,2016,11.68
+Israel,ISR,2017,10.73
+Israel,ISR,2018,11.47
+Israel,ISR,2019,9.82
+Israel,ISR,2020,14.11
+Israel,ISR,2021,13.77
+Israel,ISR,2022,13.48
+Israel,ISR,2023,16.52
+Israel,ISR,2024,17.66
+Italy,ITA,2000,4.46
+Italy,ITA,2001,4.35
+Italy,ITA,2002,3.63
+Italy,ITA,2003,3.29
+Italy,ITA,2004,3.24
+Italy,ITA,2005,3.1
+Italy,ITA,2006,2.7
+Italy,ITA,2007,2.2
+Italy,ITA,2008,1.89
+Italy,ITA,2009,1.94
+Italy,ITA,2010,2.07
+Italy,ITA,2011,2.03
+Italy,ITA,2012,1.78
+Italy,ITA,2013,1.67
+Italy,ITA,2014,1.61
+Italy,ITA,2015,1.8
+Italy,ITA,2016,1.77
+Italy,ITA,2017,1.82
+Italy,ITA,2018,1.93
+Italy,ITA,2019,1.9
+Italy,ITA,2020,2.11
+Italy,ITA,2021,1.95
+Italy,ITA,2022,2.11
+Italy,ITA,2023,2.12
+Italy,ITA,2024,2.29
+Jamaica,JAM,2000,0.21
+Jamaica,JAM,2001,0.15
+Jamaica,JAM,2002,0.11
+Jamaica,JAM,2003,0.28
+Jamaica,JAM,2004,0.29
+Jamaica,JAM,2005,0.3
+Jamaica,JAM,2006,0.22
+Jamaica,JAM,2007,0.23
+Jamaica,JAM,2008,0.25
+Jamaica,JAM,2009,0.72
+Jamaica,JAM,2010,0.39
+Jamaica,JAM,2011,0.74
+Jamaica,JAM,2012,0.39
+Jamaica,JAM,2013,0.34
+Jamaica,JAM,2014,0.29
+Jamaica,JAM,2015,0.27
+Jamaica,JAM,2016,0.54
+Jamaica,JAM,2017,1.04
+Jamaica,JAM,2018,0.19
+Jamaica,JAM,2019,0.47
+Jamaica,JAM,2020,0.34
+Jamaica,JAM,2021,0.33
+Jamaica,JAM,2022,0.28
+Jamaica,JAM,2023,0.33
+Jordan,JOR,2000,1.83
+Jordan,JOR,2001,2.39
+Jordan,JOR,2002,1.83
+Jordan,JOR,2003,2.32
+Jordan,JOR,2004,3.02
+Jordan,JOR,2005,3.24
+Jordan,JOR,2006,3.78
+Jordan,JOR,2007,6.88
+Jordan,JOR,2008,3.77
+Jordan,JOR,2009,1.56
+Jordan,JOR,2010,1.27
+Jordan,JOR,2011,1.38
+Jordan,JOR,2012,1.56
+Jordan,JOR,2013,1.36
+Jordan,JOR,2014,1.84
+Jordan,JOR,2015,1.74
+Jordan,JOR,2016,3.15
+Jordan,JOR,2017,3.31
+Jordan,JOR,2018,1.95
+Jordan,JOR,2019,2.03
+Jordan,JOR,2020,0.86
+Jordan,JOR,2021,0.72
+Jordan,JOR,2022,0.68
+Jordan,JOR,2023,0.34
+Japan,JPN,2000,22.16
+Japan,JPN,2001,19.83
+Japan,JPN,2002,19.28
+Japan,JPN,2003,18.59
+Japan,JPN,2004,17.6
+Japan,JPN,2005,16.12
+Japan,JPN,2006,15.13
+Japan,JPN,2007,12.38
+Japan,JPN,2008,11.03
+Japan,JPN,2009,11.24
+Japan,JPN,2010,9.8
+Japan,JPN,2011,8.4
+Japan,JPN,2012,8.39
+Japan,JPN,2013,7.96
+Japan,JPN,2014,7.69
+Japan,JPN,2015,7.85
+Japan,JPN,2016,7.68
+Japan,JPN,2017,7.78
+Japan,JPN,2018,7.56
+Japan,JPN,2019,7.48
+Japan,JPN,2020,8.33
+Japan,JPN,2021,8.09
+Japan,JPN,2022,8.16
+Japan,JPN,2023,7.65
+Japan,JPN,2024,7.64
+Kazakhstan,KAZ,2000,0.0
+Kazakhstan,KAZ,2001,0.28
+Kazakhstan,KAZ,2002,0.2
+Kazakhstan,KAZ,2003,0.17
+Kazakhstan,KAZ,2004,0.13
+Kazakhstan,KAZ,2005,0.06
+Kazakhstan,KAZ,2006,0.03
+Kazakhstan,KAZ,2007,0.03
+Kazakhstan,KAZ,2008,0.03
+Kazakhstan,KAZ,2009,0.06
+Kazakhstan,KAZ,2010,0.05
+Kazakhstan,KAZ,2011,0.14
+Kazakhstan,KAZ,2012,0.44
+Kazakhstan,KAZ,2013,0.33
+Kazakhstan,KAZ,2014,0.84
+Kazakhstan,KAZ,2015,0.19
+Kazakhstan,KAZ,2016,0.15
+Kazakhstan,KAZ,2017,0.12
+Kazakhstan,KAZ,2018,0.11
+Kazakhstan,KAZ,2019,0.11
+Kazakhstan,KAZ,2020,0.07
+Kazakhstan,KAZ,2021,0.13
+Kazakhstan,KAZ,2022,1.22
+Kazakhstan,KAZ,2023,1.01
+Kazakhstan,KAZ,2024,0.87
+Kenya,KEN,2000,0.03
+Kenya,KEN,2001,0.12
+Kenya,KEN,2002,0.71
+Kenya,KEN,2003,0.21
+Kenya,KEN,2004,0.11
+Kenya,KEN,2005,0.21
+Kenya,KEN,2006,0.31
+Kenya,KEN,2007,0.68
+Kenya,KEN,2008,1.07
+Kenya,KEN,2009,1.12
+Kenya,KEN,2010,1.33
+Kenya,KEN,2013,0.72
+Kenya,KEN,2015,0.48
+Kenya,KEN,2016,1.5
+Kenya,KEN,2017,0.31
+Kenya,KEN,2018,0.27
+Kenya,KEN,2019,0.37
+Kenya,KEN,2020,0.27
+Kenya,KEN,2021,0.25
+Kenya,KEN,2022,0.21
+Kenya,KEN,2023,0.37
+Kyrgyzstan,KGZ,2000,0.18
+Kyrgyzstan,KGZ,2001,0.16
+Kyrgyzstan,KGZ,2002,0.59
+Kyrgyzstan,KGZ,2003,0.07
+Kyrgyzstan,KGZ,2004,0.06
+Kyrgyzstan,KGZ,2005,0.06
+Kyrgyzstan,KGZ,2006,0.15
+Kyrgyzstan,KGZ,2007,0.61
+Kyrgyzstan,KGZ,2008,0.24
+Kyrgyzstan,KGZ,2009,0.2
+Kyrgyzstan,KGZ,2010,0.56
+Kyrgyzstan,KGZ,2011,0.24
+Kyrgyzstan,KGZ,2012,0.08
+Kyrgyzstan,KGZ,2013,0.06
+Kyrgyzstan,KGZ,2014,0.06
+Kyrgyzstan,KGZ,2015,0.07
+Kyrgyzstan,KGZ,2016,0.37
+Kyrgyzstan,KGZ,2017,0.15
+Kyrgyzstan,KGZ,2018,0.13
+Kyrgyzstan,KGZ,2019,0.17
+Kyrgyzstan,KGZ,2020,0.26
+Kyrgyzstan,KGZ,2021,2.2
+Kyrgyzstan,KGZ,2022,4.62
+Kyrgyzstan,KGZ,2023,3.97
+Kyrgyzstan,KGZ,2024,2.76
+Cambodia,KHM,2000,0.04
+Cambodia,KHM,2001,0.04
+Cambodia,KHM,2002,0.12
+Cambodia,KHM,2003,0.12
+Cambodia,KHM,2004,0.06
+Cambodia,KHM,2005,0.05
+Cambodia,KHM,2006,0.06
+Cambodia,KHM,2007,0.05
+Cambodia,KHM,2008,0.06
+Cambodia,KHM,2009,0.08
+Cambodia,KHM,2010,0.09
+Cambodia,KHM,2011,0.05
+Cambodia,KHM,2012,0.25
+Cambodia,KHM,2013,1.61
+Cambodia,KHM,2014,0.42
+Cambodia,KHM,2015,2.18
+Cambodia,KHM,2016,1.9
+Cambodia,KHM,2017,1.45
+Cambodia,KHM,2018,1.43
+Cambodia,KHM,2019,0.81
+Cambodia,KHM,2020,0.85
+Cambodia,KHM,2021,1.01
+Cambodia,KHM,2022,3.36
+Cambodia,KHM,2023,1.29
+Cambodia,KHM,2024,1.46
+Kiribati,KIR,2007,0.85
+Kiribati,KIR,2009,7.29
+Kiribati,KIR,2012,1.94
+Kiribati,KIR,2013,0.01
+Kiribati,KIR,2014,0.1
+Kiribati,KIR,2015,0.03
+Kiribati,KIR,2016,0.1
+Kiribati,KIR,2017,0.05
+Kiribati,KIR,2018,0.07
+Kiribati,KIR,2020,0.19
+Kiribati,KIR,2021,0.0
+St. Kitts And Nevis,KNA,2000,1.06
+St. Kitts And Nevis,KNA,2001,4.43
+St. Kitts And Nevis,KNA,2002,3.33
+St. Kitts And Nevis,KNA,2003,0.25
+St. Kitts And Nevis,KNA,2004,0.81
+St. Kitts And Nevis,KNA,2005,2.4
+St. Kitts And Nevis,KNA,2006,25.96
+St. Kitts And Nevis,KNA,2007,35.02
+St. Kitts And Nevis,KNA,2008,26.5
+St. Kitts And Nevis,KNA,2009,33.34
+St. Kitts And Nevis,KNA,2010,19.27
+St. Kitts And Nevis,KNA,2011,22.52
+St. Kitts And Nevis,KNA,2012,30.41
+St. Kitts And Nevis,KNA,2013,34.99
+St. Kitts And Nevis,KNA,2014,30.82
+St. Kitts And Nevis,KNA,2015,24.33
+St. Kitts And Nevis,KNA,2016,31.06
+St. Kitts And Nevis,KNA,2017,26.47
+South Korea,KOR,2000,34.38
+South Korea,KOR,2001,29.74
+South Korea,KOR,2002,32.82
+South Korea,KOR,2003,33.59
+South Korea,KOR,2004,33.18
+South Korea,KOR,2005,29.88
+South Korea,KOR,2006,26.34
+South Korea,KOR,2007,25.33
+South Korea,KOR,2008,21.21
+South Korea,KOR,2009,21.5
+South Korea,KOR,2010,20.57
+South Korea,KOR,2011,17.27
+South Korea,KOR,2012,16.44
+South Korea,KOR,2013,18.45
+South Korea,KOR,2014,19.17
+South Korea,KOR,2015,21.0
+South Korea,KOR,2016,21.39
+South Korea,KOR,2017,23.9
+South Korea,KOR,2018,27.09
+South Korea,KOR,2019,25.08
+South Korea,KOR,2020,28.23
+South Korea,KOR,2021,28.66
+South Korea,KOR,2022,27.66
+South Korea,KOR,2023,22.83
+South Korea,KOR,2024,28.33
+Kuwait,KWT,2000,0.04
+Kuwait,KWT,2001,0.07
+Kuwait,KWT,2002,0.07
+Kuwait,KWT,2003,0.12
+Kuwait,KWT,2004,0.08
+Kuwait,KWT,2006,0.05
+Kuwait,KWT,2007,0.16
+Kuwait,KWT,2008,0.18
+Kuwait,KWT,2009,0.29
+Kuwait,KWT,2010,0.16
+Kuwait,KWT,2011,0.1
+Kuwait,KWT,2013,0.05
+Kuwait,KWT,2014,0.06
+Kuwait,KWT,2015,0.15
+Kuwait,KWT,2016,0.14
+Kuwait,KWT,2017,0.26
+Kuwait,KWT,2018,0.2
+Kuwait,KWT,2019,0.14
+Kuwait,KWT,2020,0.19
+Kuwait,KWT,2021,0.15
+Kuwait,KWT,2022,0.12
+Kuwait,KWT,2023,0.26
+Laos,LAO,2010,0.08
+Laos,LAO,2011,0.03
+Laos,LAO,2012,0.0
+Laos,LAO,2013,0.28
+Laos,LAO,2014,6.91
+Laos,LAO,2015,9.64
+Laos,LAO,2016,9.97
+Laos,LAO,2017,7.82
+Laos,LAO,2018,7.63
+Laos,LAO,2019,5.95
+Laos,LAO,2020,4.48
+Laos,LAO,2021,2.97
+Laos,LAO,2022,1.89
+Laos,LAO,2023,2.62
+Lebanon,LBN,2000,1.32
+Lebanon,LBN,2001,1.31
+Lebanon,LBN,2002,0.98
+Lebanon,LBN,2003,0.92
+Lebanon,LBN,2004,1.05
+Lebanon,LBN,2005,1.84
+Lebanon,LBN,2006,1.07
+Lebanon,LBN,2007,1.22
+Lebanon,LBN,2008,1.14
+Lebanon,LBN,2009,2.86
+Lebanon,LBN,2010,7.11
+Lebanon,LBN,2011,0.82
+Lebanon,LBN,2012,0.65
+Lebanon,LBN,2013,0.86
+Lebanon,LBN,2014,1.04
+Lebanon,LBN,2015,0.82
+Lebanon,LBN,2016,0.83
+Lebanon,LBN,2017,0.91
+Lebanon,LBN,2018,0.68
+Lebanon,LBN,2019,0.67
+Lebanon,LBN,2020,0.68
+Lebanon,LBN,2021,0.54
+Lebanon,LBN,2022,0.89
+Lebanon,LBN,2023,0.86
+Lebanon,LBN,2024,0.5
+Liberia,LBR,2017,0.02
+Liberia,LBR,2018,1.85
+Liberia,LBR,2019,0.02
+Liberia,LBR,2020,0.0
+Liberia,LBR,2022,0.01
+Liberia,LBR,2023,0.0
+Libya,LBY,2016,0.0
+Libya,LBY,2017,0.0
+Libya,LBY,2018,0.0
+Libya,LBY,2019,0.0
+St. Lucia,LCA,2000,0.55
+St. Lucia,LCA,2001,0.54
+St. Lucia,LCA,2002,6.42
+St. Lucia,LCA,2003,10.41
+St. Lucia,LCA,2004,5.59
+St. Lucia,LCA,2005,4.78
+St. Lucia,LCA,2006,5.09
+St. Lucia,LCA,2007,3.72
+St. Lucia,LCA,2008,4.23
+St. Lucia,LCA,2009,7.19
+St. Lucia,LCA,2010,8.04
+St. Lucia,LCA,2011,14.27
+St. Lucia,LCA,2012,10.88
+St. Lucia,LCA,2013,11.9
+St. Lucia,LCA,2014,11.55
+St. Lucia,LCA,2015,10.11
+St. Lucia,LCA,2016,10.92
+St. Lucia,LCA,2017,8.67
+St. Lucia,LCA,2018,10.36
+St. Lucia,LCA,2019,6.52
+St. Lucia,LCA,2020,5.56
+Sri Lanka,LKA,2000,2.79
+Sri Lanka,LKA,2001,2.09
+Sri Lanka,LKA,2002,1.41
+Sri Lanka,LKA,2003,1.59
+Sri Lanka,LKA,2004,1.37
+Sri Lanka,LKA,2005,1.09
+Sri Lanka,LKA,2006,0.74
+Sri Lanka,LKA,2007,1.12
+Sri Lanka,LKA,2008,0.8
+Sri Lanka,LKA,2009,0.33
+Sri Lanka,LKA,2010,0.46
+Sri Lanka,LKA,2011,0.39
+Sri Lanka,LKA,2012,0.5
+Sri Lanka,LKA,2013,0.3
+Sri Lanka,LKA,2014,0.62
+Sri Lanka,LKA,2015,0.35
+Sri Lanka,LKA,2016,0.39
+Sri Lanka,LKA,2017,0.56
+Sri Lanka,LKA,2019,0.3
+Sri Lanka,LKA,2020,0.25
+Sri Lanka,LKA,2021,0.2
+Sri Lanka,LKA,2022,0.18
+Sri Lanka,LKA,2023,0.27
+Sri Lanka,LKA,2024,0.26
+Lesotho,LSO,2001,2.73
+Lesotho,LSO,2002,0.88
+Lesotho,LSO,2003,1.21
+Lesotho,LSO,2004,0.59
+Lesotho,LSO,2005,4.64
+Lesotho,LSO,2006,3.94
+Lesotho,LSO,2007,10.4
+Lesotho,LSO,2008,6.93
+Lesotho,LSO,2009,5.78
+Lesotho,LSO,2010,1.38
+Lesotho,LSO,2011,0.65
+Lesotho,LSO,2012,2.68
+Lesotho,LSO,2013,1.55
+Lesotho,LSO,2014,0.68
+Lesotho,LSO,2015,1.16
+Lesotho,LSO,2016,1.73
+Lesotho,LSO,2017,2.41
+Lesotho,LSO,2018,2.31
+Lesotho,LSO,2019,1.38
+Lesotho,LSO,2020,0.62
+Lesotho,LSO,2021,0.54
+Lesotho,LSO,2022,0.46
+Lesotho,LSO,2023,0.1
+Lesotho,LSO,2024,0.05
+Lithuania,LTU,2000,4.76
+Lithuania,LTU,2001,4.73
+Lithuania,LTU,2002,4.27
+Lithuania,LTU,2003,4.41
+Lithuania,LTU,2004,5.29
+Lithuania,LTU,2005,4.98
+Lithuania,LTU,2006,4.66
+Lithuania,LTU,2007,3.86
+Lithuania,LTU,2008,3.01
+Lithuania,LTU,2009,2.47
+Lithuania,LTU,2010,2.7
+Lithuania,LTU,2011,2.39
+Lithuania,LTU,2012,2.25
+Lithuania,LTU,2013,2.38
+Lithuania,LTU,2014,2.82
+Lithuania,LTU,2015,3.8
+Lithuania,LTU,2016,3.77
+Lithuania,LTU,2017,3.94
+Lithuania,LTU,2018,3.43
+Lithuania,LTU,2019,3.36
+Lithuania,LTU,2020,3.89
+Lithuania,LTU,2021,3.39
+Lithuania,LTU,2022,3.2
+Lithuania,LTU,2023,3.83
+Lithuania,LTU,2024,4.43
+Luxembourg,LUX,2000,11.23
+Luxembourg,LUX,2001,14.25
+Luxembourg,LUX,2002,10.99
+Luxembourg,LUX,2003,7.21
+Luxembourg,LUX,2004,7.04
+Luxembourg,LUX,2005,7.69
+Luxembourg,LUX,2006,5.84
+Luxembourg,LUX,2007,4.64
+Luxembourg,LUX,2008,2.91
+Luxembourg,LUX,2009,2.69
+Luxembourg,LUX,2010,1.98
+Luxembourg,LUX,2011,1.89
+Luxembourg,LUX,2012,2.04
+Luxembourg,LUX,2013,1.72
+Luxembourg,LUX,2014,1.83
+Luxembourg,LUX,2015,2.0
+Luxembourg,LUX,2016,2.08
+Luxembourg,LUX,2017,1.95
+Luxembourg,LUX,2018,1.72
+Luxembourg,LUX,2019,1.73
+Luxembourg,LUX,2020,1.39
+Luxembourg,LUX,2021,1.41
+Luxembourg,LUX,2022,1.24
+Luxembourg,LUX,2023,1.06
+Luxembourg,LUX,2024,1.24
+Latvia,LVA,2000,0.87
+Latvia,LVA,2001,1.07
+Latvia,LVA,2002,1.05
+Latvia,LVA,2003,1.46
+Latvia,LVA,2004,1.8
+Latvia,LVA,2005,2.11
+Latvia,LVA,2006,2.83
+Latvia,LVA,2007,3.42
+Latvia,LVA,2008,4.6
+Latvia,LVA,2009,5.64
+Latvia,LVA,2010,5.77
+Latvia,LVA,2011,5.39
+Latvia,LVA,2012,6.13
+Latvia,LVA,2013,7.66
+Latvia,LVA,2014,9.63
+Latvia,LVA,2015,11.24
+Latvia,LVA,2016,10.43
+Latvia,LVA,2017,9.35
+Latvia,LVA,2018,8.68
+Latvia,LVA,2019,8.95
+Latvia,LVA,2020,10.94
+Latvia,LVA,2021,8.88
+Latvia,LVA,2022,7.31
+Latvia,LVA,2023,8.2
+Latvia,LVA,2024,7.56
+Macau,MAC,2000,0.54
+Macau,MAC,2001,0.21
+Macau,MAC,2002,0.35
+Macau,MAC,2003,1.09
+Macau,MAC,2004,1.51
+Macau,MAC,2005,1.76
+Macau,MAC,2006,0.3
+Macau,MAC,2007,2.49
+Macau,MAC,2008,2.71
+Macau,MAC,2009,3.25
+Macau,MAC,2010,7.51
+Macau,MAC,2011,5.38
+Macau,MAC,2012,4.33
+Macau,MAC,2013,3.53
+Macau,MAC,2014,3.18
+Macau,MAC,2015,6.42
+Macau,MAC,2016,2.85
+Macau,MAC,2017,3.02
+Macau,MAC,2018,1.59
+Macau,MAC,2019,23.69
+Macau,MAC,2020,19.17
+Macau,MAC,2021,21.55
+Macau,MAC,2022,18.95
+Macau,MAC,2023,22.24
+Macau,MAC,2024,19.61
+Morocco,MAR,2000,6.84
+Morocco,MAR,2001,5.68
+Morocco,MAR,2002,6.73
+Morocco,MAR,2003,7.39
+Morocco,MAR,2004,6.93
+Morocco,MAR,2005,6.04
+Morocco,MAR,2006,5.97
+Morocco,MAR,2007,4.88
+Morocco,MAR,2008,3.24
+Morocco,MAR,2009,4.12
+Morocco,MAR,2010,3.76
+Morocco,MAR,2011,3.25
+Morocco,MAR,2012,3.06
+Morocco,MAR,2013,2.85
+Morocco,MAR,2014,2.69
+Morocco,MAR,2015,2.2
+Morocco,MAR,2016,2.24
+Morocco,MAR,2017,2.13
+Morocco,MAR,2018,2.1
+Morocco,MAR,2019,2.38
+Morocco,MAR,2020,1.9
+Morocco,MAR,2021,2.13
+Morocco,MAR,2022,2.36
+Morocco,MAR,2023,2.97
+Moldova,MDA,2000,0.7
+Moldova,MDA,2001,0.48
+Moldova,MDA,2002,0.35
+Moldova,MDA,2003,0.23
+Moldova,MDA,2004,0.26
+Moldova,MDA,2005,0.3
+Moldova,MDA,2006,0.26
+Moldova,MDA,2007,0.22
+Moldova,MDA,2008,0.17
+Moldova,MDA,2009,0.53
+Moldova,MDA,2010,0.67
+Moldova,MDA,2011,0.56
+Moldova,MDA,2012,0.26
+Moldova,MDA,2013,0.17
+Moldova,MDA,2014,0.19
+Moldova,MDA,2015,0.26
+Moldova,MDA,2016,0.28
+Moldova,MDA,2017,0.27
+Moldova,MDA,2018,0.23
+Moldova,MDA,2019,0.26
+Moldova,MDA,2020,0.21
+Moldova,MDA,2021,0.17
+Moldova,MDA,2022,0.27
+Moldova,MDA,2023,0.46
+Moldova,MDA,2024,0.58
+Madagascar,MDG,2000,0.56
+Madagascar,MDG,2001,0.21
+Madagascar,MDG,2002,0.12
+Madagascar,MDG,2003,0.12
+Madagascar,MDG,2004,0.16
+Madagascar,MDG,2005,0.35
+Madagascar,MDG,2006,0.3
+Madagascar,MDG,2007,0.18
+Madagascar,MDG,2008,0.15
+Madagascar,MDG,2009,0.48
+Madagascar,MDG,2010,0.22
+Madagascar,MDG,2011,0.22
+Madagascar,MDG,2012,0.12
+Madagascar,MDG,2013,0.11
+Madagascar,MDG,2014,0.06
+Madagascar,MDG,2015,0.1
+Madagascar,MDG,2016,0.14
+Madagascar,MDG,2017,0.06
+Madagascar,MDG,2018,0.05
+Madagascar,MDG,2019,0.05
+Madagascar,MDG,2020,0.07
+Madagascar,MDG,2021,0.03
+Madagascar,MDG,2022,0.02
+Madagascar,MDG,2023,0.04
+Maldives,MDV,2004,0.04
+Maldives,MDV,2005,0.17
+Maldives,MDV,2016,0.0
+Maldives,MDV,2017,0.0
+Maldives,MDV,2019,0.0
+Maldives,MDV,2020,0.0
+Maldives,MDV,2021,0.0
+Maldives,MDV,2022,0.0
+Maldives,MDV,2023,0.0
+Mexico,MEX,2000,20.82
+Mexico,MEX,2001,22.02
+Mexico,MEX,2002,20.71
+Mexico,MEX,2003,19.26
+Mexico,MEX,2004,19.63
+Mexico,MEX,2005,17.92
+Mexico,MEX,2006,18.67
+Mexico,MEX,2007,17.63
+Mexico,MEX,2008,19.39
+Mexico,MEX,2009,21.42
+Mexico,MEX,2010,19.92
+Mexico,MEX,2011,16.72
+Mexico,MEX,2012,16.65
+Mexico,MEX,2013,16.06
+Mexico,MEX,2014,15.59
+Mexico,MEX,2015,15.78
+Mexico,MEX,2016,15.76
+Mexico,MEX,2017,15.9
+Mexico,MEX,2018,15.02
+Mexico,MEX,2019,14.8
+Mexico,MEX,2020,15.95
+Mexico,MEX,2021,14.34
+Mexico,MEX,2022,13.73
+Mexico,MEX,2023,11.82
+Mexico,MEX,2024,12.45
+North Macedonia,MKD,2000,0.29
+North Macedonia,MKD,2001,0.29
+North Macedonia,MKD,2002,0.4
+North Macedonia,MKD,2003,0.56
+North Macedonia,MKD,2004,0.49
+North Macedonia,MKD,2005,0.39
+North Macedonia,MKD,2006,0.39
+North Macedonia,MKD,2007,0.37
+North Macedonia,MKD,2008,0.43
+North Macedonia,MKD,2009,0.4
+North Macedonia,MKD,2010,0.32
+North Macedonia,MKD,2011,0.33
+North Macedonia,MKD,2012,0.31
+North Macedonia,MKD,2013,0.35
+North Macedonia,MKD,2014,0.41
+North Macedonia,MKD,2015,0.62
+North Macedonia,MKD,2016,1.01
+North Macedonia,MKD,2017,0.87
+North Macedonia,MKD,2018,0.58
+North Macedonia,MKD,2019,0.68
+North Macedonia,MKD,2020,0.72
+North Macedonia,MKD,2021,0.59
+North Macedonia,MKD,2022,0.63
+North Macedonia,MKD,2023,0.86
+North Macedonia,MKD,2024,0.65
+Mali,MLI,2000,0.1
+Mali,MLI,2001,0.03
+Mali,MLI,2002,0.06
+Mali,MLI,2003,0.08
+Mali,MLI,2004,0.12
+Mali,MLI,2005,0.18
+Mali,MLI,2006,0.15
+Mali,MLI,2007,0.17
+Mali,MLI,2008,0.15
+Mali,MLI,2010,0.1
+Mali,MLI,2011,0.09
+Mali,MLI,2012,0.05
+Mali,MLI,2016,0.07
+Mali,MLI,2017,0.05
+Mali,MLI,2018,0.02
+Mali,MLI,2019,0.09
+Mali,MLI,2021,0.52
+Mali,MLI,2022,0.05
+Mali,MLI,2023,0.09
+Malta,MLT,2000,63.64
+Malta,MLT,2001,59.27
+Malta,MLT,2002,26.6
+Malta,MLT,2003,3.14
+Malta,MLT,2004,2.47
+Malta,MLT,2005,3.25
+Malta,MLT,2006,2.18
+Malta,MLT,2007,2.58
+Malta,MLT,2008,2.78
+Malta,MLT,2009,2.59
+Malta,MLT,2010,2.67
+Malta,MLT,2011,9.6
+Malta,MLT,2012,19.66
+Malta,MLT,2013,14.63
+Malta,MLT,2014,8.81
+Malta,MLT,2015,9.19
+Malta,MLT,2016,8.76
+Malta,MLT,2017,12.91
+Malta,MLT,2018,15.68
+Malta,MLT,2019,13.57
+Malta,MLT,2020,20.33
+Malta,MLT,2021,16.56
+Malta,MLT,2022,25.7
+Malta,MLT,2023,29.5
+Malta,MLT,2024,24.26
+Myanmar,MMR,2010,0.02
+Myanmar,MMR,2011,0.03
+Myanmar,MMR,2012,0.01
+Myanmar,MMR,2013,0.06
+Myanmar,MMR,2014,0.01
+Myanmar,MMR,2015,0.04
+Myanmar,MMR,2016,1.64
+Myanmar,MMR,2017,0.19
+Myanmar,MMR,2018,0.6
+Myanmar,MMR,2019,0.59
+Myanmar,MMR,2020,0.58
+Myanmar,MMR,2021,0.56
+Myanmar,MMR,2022,0.17
+Myanmar,MMR,2023,0.68
+Myanmar,MMR,2024,0.97
+Montenegro,MNE,2008,0.32
+Montenegro,MNE,2009,0.54
+Montenegro,MNE,2010,0.27
+Montenegro,MNE,2011,0.24
+Montenegro,MNE,2012,0.44
+Montenegro,MNE,2013,0.41
+Montenegro,MNE,2014,0.59
+Montenegro,MNE,2015,0.55
+Montenegro,MNE,2016,0.75
+Montenegro,MNE,2017,0.45
+Montenegro,MNE,2018,0.5
+Montenegro,MNE,2019,0.79
+Montenegro,MNE,2020,1.06
+Montenegro,MNE,2021,1.14
+Montenegro,MNE,2022,0.79
+Montenegro,MNE,2023,0.77
+Montenegro,MNE,2024,0.71
+Mongolia,MNG,2000,0.01
+Mongolia,MNG,2001,0.02
+Mongolia,MNG,2002,0.12
+Mongolia,MNG,2003,0.01
+Mongolia,MNG,2004,0.02
+Mongolia,MNG,2005,0.0
+Mongolia,MNG,2006,0.09
+Mongolia,MNG,2007,0.04
+Mongolia,MNG,2013,0.1
+Mongolia,MNG,2014,0.01
+Mongolia,MNG,2015,0.03
+Mongolia,MNG,2016,0.09
+Mongolia,MNG,2017,0.02
+Mongolia,MNG,2018,0.02
+Mongolia,MNG,2019,0.01
+Mongolia,MNG,2020,0.01
+Mongolia,MNG,2021,0.01
+Mongolia,MNG,2022,0.02
+Mongolia,MNG,2023,0.01
+Mozambique,MOZ,2000,0.23
+Mozambique,MOZ,2001,0.02
+Mozambique,MOZ,2002,0.14
+Mozambique,MOZ,2003,0.18
+Mozambique,MOZ,2004,0.4
+Mozambique,MOZ,2005,0.1
+Mozambique,MOZ,2006,0.06
+Mozambique,MOZ,2007,0.08
+Mozambique,MOZ,2008,0.12
+Mozambique,MOZ,2009,0.23
+Mozambique,MOZ,2010,0.11
+Mozambique,MOZ,2011,0.02
+Mozambique,MOZ,2012,0.01
+Mozambique,MOZ,2013,0.11
+Mozambique,MOZ,2014,0.03
+Mozambique,MOZ,2015,0.09
+Mozambique,MOZ,2016,0.12
+Mozambique,MOZ,2017,0.04
+Mozambique,MOZ,2018,0.4
+Mozambique,MOZ,2019,0.02
+Mozambique,MOZ,2020,0.02
+Mozambique,MOZ,2021,0.02
+Mozambique,MOZ,2022,0.06
+Mozambique,MOZ,2023,0.01
+Mozambique,MOZ,2024,0.02
+Mauritania,MRT,2020,0.03
+Mauritania,MRT,2021,0.0
+Mauritania,MRT,2022,0.02
+Mauritania,MRT,2023,0.05
+Mauritania,MRT,2024,0.01
+Mauritius,MUS,2000,0.13
+Mauritius,MUS,2001,0.35
+Mauritius,MUS,2002,0.8
+Mauritius,MUS,2003,0.8
+Mauritius,MUS,2004,2.25
+Mauritius,MUS,2005,13.29
+Mauritius,MUS,2006,13.72
+Mauritius,MUS,2007,4.49
+Mauritius,MUS,2008,3.82
+Mauritius,MUS,2009,0.77
+Mauritius,MUS,2010,1.12
+Mauritius,MUS,2011,0.55
+Mauritius,MUS,2012,0.76
+Mauritius,MUS,2013,2.84
+Mauritius,MUS,2014,11.76
+Mauritius,MUS,2015,12.79
+Mauritius,MUS,2016,5.43
+Mauritius,MUS,2017,1.8
+Mauritius,MUS,2018,2.39
+Mauritius,MUS,2019,1.6
+Mauritius,MUS,2020,1.11
+Mauritius,MUS,2021,0.89
+Mauritius,MUS,2022,0.81
+Mauritius,MUS,2023,1.12
+Mauritius,MUS,2024,1.26
+Malawi,MWI,2000,0.15
+Malawi,MWI,2001,0.47
+Malawi,MWI,2002,0.21
+Malawi,MWI,2003,0.23
+Malawi,MWI,2004,0.2
+Malawi,MWI,2005,0.17
+Malawi,MWI,2006,0.24
+Malawi,MWI,2007,0.35
+Malawi,MWI,2008,0.1
+Malawi,MWI,2009,0.29
+Malawi,MWI,2010,0.35
+Malawi,MWI,2011,0.25
+Malawi,MWI,2012,0.08
+Malawi,MWI,2013,0.06
+Malawi,MWI,2014,0.61
+Malawi,MWI,2015,0.13
+Malawi,MWI,2016,0.37
+Malawi,MWI,2017,0.09
+Malawi,MWI,2018,0.05
+Malawi,MWI,2019,0.36
+Malawi,MWI,2020,0.11
+Malawi,MWI,2021,0.23
+Malawi,MWI,2022,0.11
+Malawi,MWI,2023,0.03
+Malawi,MWI,2024,0.14
+Malaysia,MYS,2000,52.13
+Malaysia,MYS,2001,50.68
+Malaysia,MYS,2002,49.96
+Malaysia,MYS,2003,47.8
+Malaysia,MYS,2004,44.47
+Malaysia,MYS,2005,42.76
+Malaysia,MYS,2006,42.04
+Malaysia,MYS,2007,38.76
+Malaysia,MYS,2008,23.99
+Malaysia,MYS,2009,35.88
+Malaysia,MYS,2010,32.68
+Malaysia,MYS,2011,28.16
+Malaysia,MYS,2012,26.73
+Malaysia,MYS,2013,26.7
+Malaysia,MYS,2014,27.15
+Malaysia,MYS,2015,27.99
+Malaysia,MYS,2016,28.12
+Malaysia,MYS,2017,29.08
+Malaysia,MYS,2018,31.08
+Malaysia,MYS,2019,30.15
+Malaysia,MYS,2020,32.76
+Malaysia,MYS,2021,30.48
+Malaysia,MYS,2022,32.75
+Malaysia,MYS,2023,34.53
+Malaysia,MYS,2024,35.21
+Namibia,NAM,2000,0.41
+Namibia,NAM,2001,0.38
+Namibia,NAM,2002,0.7
+Namibia,NAM,2003,2.2
+Namibia,NAM,2004,0.64
+Namibia,NAM,2005,0.54
+Namibia,NAM,2006,0.44
+Namibia,NAM,2007,0.45
+Namibia,NAM,2008,0.54
+Namibia,NAM,2009,0.7
+Namibia,NAM,2010,0.51
+Namibia,NAM,2011,0.62
+Namibia,NAM,2012,0.63
+Namibia,NAM,2013,0.63
+Namibia,NAM,2014,0.86
+Namibia,NAM,2015,0.58
+Namibia,NAM,2016,0.16
+Namibia,NAM,2017,0.3
+Namibia,NAM,2018,0.24
+Namibia,NAM,2019,0.12
+Namibia,NAM,2020,0.18
+Namibia,NAM,2021,0.07
+Namibia,NAM,2022,0.21
+Namibia,NAM,2023,0.15
+Namibia,NAM,2024,0.08
+New Caledonia,NCL,2000,0.17
+New Caledonia,NCL,2001,0.33
+New Caledonia,NCL,2002,0.32
+New Caledonia,NCL,2003,0.16
+New Caledonia,NCL,2004,0.28
+New Caledonia,NCL,2005,0.2
+New Caledonia,NCL,2006,0.21
+New Caledonia,NCL,2007,0.06
+New Caledonia,NCL,2008,0.16
+New Caledonia,NCL,2009,4.88
+New Caledonia,NCL,2010,0.13
+New Caledonia,NCL,2011,0.13
+New Caledonia,NCL,2012,0.21
+New Caledonia,NCL,2013,0.34
+New Caledonia,NCL,2014,0.23
+New Caledonia,NCL,2015,0.51
+Niger,NER,2000,0.1
+Niger,NER,2001,0.03
+Niger,NER,2002,0.16
+Niger,NER,2003,0.17
+Niger,NER,2004,0.13
+Niger,NER,2005,0.18
+Niger,NER,2006,0.23
+Niger,NER,2007,0.21
+Niger,NER,2008,0.07
+Niger,NER,2009,0.15
+Niger,NER,2010,0.33
+Niger,NER,2011,0.27
+Niger,NER,2012,0.18
+Niger,NER,2013,0.45
+Niger,NER,2014,0.4
+Niger,NER,2015,0.25
+Niger,NER,2016,0.26
+Niger,NER,2017,0.19
+Niger,NER,2018,0.16
+Niger,NER,2019,0.26
+Niger,NER,2020,0.21
+Niger,NER,2021,0.09
+Niger,NER,2022,0.14
+Niger,NER,2023,0.04
+Niger,NER,2024,0.01
+Nigeria,NGA,2000,0.0
+Nigeria,NGA,2001,0.0
+Nigeria,NGA,2002,0.0
+Nigeria,NGA,2003,0.0
+Nigeria,NGA,2006,0.0
+Nigeria,NGA,2007,0.0
+Nigeria,NGA,2008,0.0
+Nigeria,NGA,2009,0.01
+Nigeria,NGA,2010,0.0
+Nigeria,NGA,2011,0.02
+Nigeria,NGA,2012,0.0
+Nigeria,NGA,2013,0.01
+Nigeria,NGA,2014,0.0
+Nigeria,NGA,2015,0.0
+Nigeria,NGA,2017,0.0
+Nigeria,NGA,2018,0.0
+Nigeria,NGA,2019,0.0
+Nigeria,NGA,2021,0.09
+Nigeria,NGA,2022,0.0
+Nigeria,NGA,2023,0.0
+Nigeria,NGA,2024,0.0
+Nicaragua,NIC,2000,0.13
+Nicaragua,NIC,2001,0.13
+Nicaragua,NIC,2002,0.06
+Nicaragua,NIC,2003,0.19
+Nicaragua,NIC,2004,0.31
+Nicaragua,NIC,2005,0.14
+Nicaragua,NIC,2006,0.21
+Nicaragua,NIC,2007,0.14
+Nicaragua,NIC,2008,0.11
+Nicaragua,NIC,2009,0.32
+Nicaragua,NIC,2010,0.14
+Nicaragua,NIC,2011,0.14
+Nicaragua,NIC,2014,0.08
+Nicaragua,NIC,2015,0.07
+Nicaragua,NIC,2016,0.07
+Nicaragua,NIC,2017,0.07
+Nicaragua,NIC,2018,0.07
+Nicaragua,NIC,2019,0.06
+Nicaragua,NIC,2020,0.04
+Nicaragua,NIC,2021,0.04
+Nicaragua,NIC,2022,0.03
+Nicaragua,NIC,2023,0.05
+Nicaragua,NIC,2024,0.05
+Netherlands,NLD,2000,17.82
+Netherlands,NLD,2001,15.32
+Netherlands,NLD,2002,12.99
+Netherlands,NLD,2003,16.02
+Netherlands,NLD,2004,16.8
+Netherlands,NLD,2005,16.69
+Netherlands,NLD,2006,15.48
+Netherlands,NLD,2007,14.08
+Netherlands,NLD,2008,11.46
+Netherlands,NLD,2009,12.11
+Netherlands,NLD,2010,12.04
+Netherlands,NLD,2011,10.88
+Netherlands,NLD,2012,10.23
+Netherlands,NLD,2013,10.08
+Netherlands,NLD,2014,10.54
+Netherlands,NLD,2015,10.48
+Netherlands,NLD,2016,10.57
+Netherlands,NLD,2017,10.28
+Netherlands,NLD,2018,9.99
+Netherlands,NLD,2019,10.06
+Netherlands,NLD,2020,10.83
+Netherlands,NLD,2021,9.55
+Netherlands,NLD,2022,7.44
+Netherlands,NLD,2023,8.17
+Netherlands,NLD,2024,8.14
+Norway,NOR,2000,1.84
+Norway,NOR,2001,1.96
+Norway,NOR,2002,1.59
+Norway,NOR,2003,1.46
+Norway,NOR,2004,1.38
+Norway,NOR,2005,1.17
+Norway,NOR,2006,1.12
+Norway,NOR,2007,1.12
+Norway,NOR,2008,1.03
+Norway,NOR,2009,1.28
+Norway,NOR,2010,1.23
+Norway,NOR,2011,1.01
+Norway,NOR,2012,0.79
+Norway,NOR,2013,0.8
+Norway,NOR,2014,0.88
+Norway,NOR,2015,1.08
+Norway,NOR,2016,1.11
+Norway,NOR,2017,1.08
+Norway,NOR,2018,0.92
+Norway,NOR,2019,1.13
+Norway,NOR,2020,1.38
+Norway,NOR,2021,0.69
+Norway,NOR,2022,0.46
+Norway,NOR,2023,0.85
+Norway,NOR,2024,0.98
+Nepal,NPL,2009,0.03
+Nepal,NPL,2010,0.4
+Nepal,NPL,2011,0.15
+Nepal,NPL,2012,0.0
+Nepal,NPL,2013,0.07
+Nepal,NPL,2014,0.01
+Nepal,NPL,2015,0.0
+Nepal,NPL,2016,0.04
+Nepal,NPL,2017,0.63
+Nepal,NPL,2018,0.24
+Nepal,NPL,2019,0.11
+Nepal,NPL,2020,0.03
+Nepal,NPL,2021,0.21
+Nepal,NPL,2022,0.04
+New Zealand,NZL,2000,1.84
+New Zealand,NZL,2001,1.62
+New Zealand,NZL,2002,1.68
+New Zealand,NZL,2003,1.69
+New Zealand,NZL,2004,1.69
+New Zealand,NZL,2005,1.68
+New Zealand,NZL,2006,1.66
+New Zealand,NZL,2007,1.53
+New Zealand,NZL,2008,1.31
+New Zealand,NZL,2009,1.38
+New Zealand,NZL,2010,1.19
+New Zealand,NZL,2011,1.17
+New Zealand,NZL,2012,1.12
+New Zealand,NZL,2013,0.97
+New Zealand,NZL,2014,0.88
+New Zealand,NZL,2015,1.07
+New Zealand,NZL,2016,1.03
+New Zealand,NZL,2017,1.02
+New Zealand,NZL,2018,1.04
+New Zealand,NZL,2019,1.03
+New Zealand,NZL,2020,1.01
+New Zealand,NZL,2021,1.04
+New Zealand,NZL,2022,1.08
+New Zealand,NZL,2023,1.16
+New Zealand,NZL,2024,1.23
+Oman,OMN,2000,0.43
+Oman,OMN,2001,0.46
+Oman,OMN,2002,0.48
+Oman,OMN,2003,0.36
+Oman,OMN,2004,0.32
+Oman,OMN,2005,0.18
+Oman,OMN,2006,0.16
+Oman,OMN,2007,0.24
+Oman,OMN,2008,0.27
+Oman,OMN,2009,0.28
+Oman,OMN,2010,0.1
+Oman,OMN,2011,0.14
+Oman,OMN,2012,0.11
+Oman,OMN,2013,0.09
+Oman,OMN,2014,0.14
+Oman,OMN,2015,0.14
+Oman,OMN,2016,0.02
+Oman,OMN,2017,0.5
+Oman,OMN,2018,0.44
+Oman,OMN,2019,0.53
+Oman,OMN,2020,0.75
+Oman,OMN,2021,0.46
+Oman,OMN,2022,0.35
+Oman,OMN,2023,0.63
+Pakistan,PAK,2003,0.13
+Pakistan,PAK,2004,0.15
+Pakistan,PAK,2005,0.51
+Pakistan,PAK,2006,0.61
+Pakistan,PAK,2007,0.53
+Pakistan,PAK,2008,0.43
+Pakistan,PAK,2009,0.19
+Pakistan,PAK,2010,0.2
+Pakistan,PAK,2011,0.24
+Pakistan,PAK,2012,0.24
+Pakistan,PAK,2013,0.23
+Pakistan,PAK,2014,0.19
+Pakistan,PAK,2015,0.24
+Pakistan,PAK,2016,0.3
+Pakistan,PAK,2017,0.2
+Pakistan,PAK,2018,0.16
+Pakistan,PAK,2019,0.07
+Pakistan,PAK,2020,0.09
+Pakistan,PAK,2021,0.08
+Pakistan,PAK,2022,0.05
+Pakistan,PAK,2023,0.08
+Pakistan,PAK,2024,0.06
+Panama,PAN,2000,0.0
+Panama,PAN,2001,0.09
+Panama,PAN,2002,0.12
+Panama,PAN,2003,0.09
+Panama,PAN,2004,0.19
+Panama,PAN,2005,0.07
+Panama,PAN,2006,14.3
+Panama,PAN,2007,11.57
+Panama,PAN,2008,11.3
+Panama,PAN,2009,8.17
+Panama,PAN,2010,9.6
+Panama,PAN,2011,8.36
+Panama,PAN,2012,8.29
+Panama,PAN,2013,6.99
+Panama,PAN,2014,6.98
+Panama,PAN,2015,6.75
+Panama,PAN,2016,8.59
+Panama,PAN,2017,10.45
+Panama,PAN,2018,11.17
+Panama,PAN,2019,13.24
+Panama,PAN,2020,17.69
+Panama,PAN,2024,0.69
+Peru,PER,2000,0.38
+Peru,PER,2001,0.16
+Peru,PER,2002,0.16
+Peru,PER,2003,0.13
+Peru,PER,2004,0.15
+Peru,PER,2005,0.24
+Peru,PER,2006,0.05
+Peru,PER,2007,0.04
+Peru,PER,2008,0.05
+Peru,PER,2009,0.09
+Peru,PER,2010,0.09
+Peru,PER,2011,0.05
+Peru,PER,2012,0.12
+Peru,PER,2013,0.2
+Peru,PER,2014,0.1
+Peru,PER,2015,0.16
+Peru,PER,2016,0.1
+Peru,PER,2017,0.09
+Peru,PER,2018,0.08
+Peru,PER,2019,0.06
+Peru,PER,2020,0.07
+Peru,PER,2021,0.06
+Peru,PER,2022,0.08
+Peru,PER,2023,0.06
+Peru,PER,2024,0.04
+Philippines,PHL,2000,36.85
+Philippines,PHL,2001,38.62
+Philippines,PHL,2002,38.02
+Philippines,PHL,2003,36.58
+Philippines,PHL,2004,34.75
+Philippines,PHL,2005,44.6
+Philippines,PHL,2006,44.88
+Philippines,PHL,2007,31.08
+Philippines,PHL,2008,27.86
+Philippines,PHL,2009,33.33
+Philippines,PHL,2010,22.46
+Philippines,PHL,2011,18.03
+Philippines,PHL,2012,25.89
+Philippines,PHL,2013,23.58
+Philippines,PHL,2014,31.22
+Philippines,PHL,2015,38.85
+Philippines,PHL,2016,39.77
+Philippines,PHL,2017,34.04
+Philippines,PHL,2018,37.0
+Philippines,PHL,2019,47.76
+Philippines,PHL,2020,49.47
+Philippines,PHL,2021,47.3
+Philippines,PHL,2022,49.77
+Philippines,PHL,2023,47.4
+Philippines,PHL,2024,43.57
+Palau,PLW,2012,0.95
+Palau,PLW,2014,4.37
+Palau,PLW,2015,1.58
+Palau,PLW,2016,3.02
+Palau,PLW,2017,0.84
+Palau,PLW,2018,0.03
+Papua New Guinea,PNG,2000,0.0
+Papua New Guinea,PNG,2001,0.02
+Papua New Guinea,PNG,2002,0.05
+Papua New Guinea,PNG,2003,0.05
+Papua New Guinea,PNG,2004,0.03
+Papua New Guinea,PNG,2011,0.01
+Papua New Guinea,PNG,2012,0.01
+Papua New Guinea,PNG,2019,0.02
+Papua New Guinea,PNG,2020,0.01
+Papua New Guinea,PNG,2021,0.05
+Papua New Guinea,PNG,2022,0.02
+Papua New Guinea,PNG,2023,0.02
+Poland,POL,2000,4.01
+Poland,POL,2001,4.49
+Poland,POL,2002,4.86
+Poland,POL,2003,4.38
+Poland,POL,2004,3.82
+Poland,POL,2005,4.01
+Poland,POL,2006,5.05
+Poland,POL,2007,5.66
+Poland,POL,2008,6.97
+Poland,POL,2009,9.38
+Poland,POL,2010,9.52
+Poland,POL,2011,7.0
+Poland,POL,2012,7.02
+Poland,POL,2013,6.72
+Poland,POL,2014,7.51
+Poland,POL,2015,7.9
+Poland,POL,2016,7.07
+Poland,POL,2017,6.88
+Poland,POL,2018,6.89
+Poland,POL,2019,6.53
+Poland,POL,2020,7.2
+Poland,POL,2021,6.75
+Poland,POL,2022,6.71
+Poland,POL,2023,5.55
+Poland,POL,2024,5.66
+Portugal,PRT,2000,6.12
+Portugal,PRT,2001,7.06
+Portugal,PRT,2002,6.62
+Portugal,PRT,2003,7.43
+Portugal,PRT,2004,6.26
+Portugal,PRT,2005,8.21
+Portugal,PRT,2006,8.41
+Portugal,PRT,2007,7.78
+Portugal,PRT,2008,6.71
+Portugal,PRT,2009,4.15
+Portugal,PRT,2010,3.74
+Portugal,PRT,2011,3.79
+Portugal,PRT,2012,3.39
+Portugal,PRT,2013,2.69
+Portugal,PRT,2014,2.26
+Portugal,PRT,2015,2.42
+Portugal,PRT,2016,3.29
+Portugal,PRT,2017,3.19
+Portugal,PRT,2018,3.0
+Portugal,PRT,2019,3.0
+Portugal,PRT,2020,3.3
+Portugal,PRT,2021,3.08
+Portugal,PRT,2022,3.28
+Portugal,PRT,2023,3.36
+Portugal,PRT,2024,3.7
+Paraguay,PRY,2000,0.07
+Paraguay,PRY,2001,0.03
+Paraguay,PRY,2002,0.07
+Paraguay,PRY,2003,0.05
+Paraguay,PRY,2004,0.06
+Paraguay,PRY,2005,0.09
+Paraguay,PRY,2006,0.2
+Paraguay,PRY,2007,0.09
+Paraguay,PRY,2008,0.14
+Paraguay,PRY,2009,0.08
+Paraguay,PRY,2010,0.08
+Paraguay,PRY,2011,0.07
+Paraguay,PRY,2012,0.09
+Paraguay,PRY,2013,0.05
+Paraguay,PRY,2014,0.14
+Paraguay,PRY,2015,0.23
+Paraguay,PRY,2016,0.07
+Paraguay,PRY,2017,0.07
+Paraguay,PRY,2018,0.07
+Paraguay,PRY,2019,0.06
+Paraguay,PRY,2020,0.25
+Paraguay,PRY,2021,0.09
+Paraguay,PRY,2022,0.08
+Paraguay,PRY,2023,0.08
+Paraguay,PRY,2024,0.07
+Palestine,PSE,2007,0.55
+Palestine,PSE,2008,0.63
+Palestine,PSE,2009,0.89
+Palestine,PSE,2010,1.35
+Palestine,PSE,2011,0.97
+Palestine,PSE,2012,0.73
+Palestine,PSE,2013,0.58
+Palestine,PSE,2014,0.42
+Palestine,PSE,2015,0.35
+Palestine,PSE,2016,0.39
+Palestine,PSE,2017,0.31
+Palestine,PSE,2018,0.39
+Palestine,PSE,2019,0.46
+Palestine,PSE,2020,1.11
+Palestine,PSE,2021,0.73
+Palestine,PSE,2022,0.6
+Palestine,PSE,2023,0.87
+French Polynesia,PYF,2000,0.67
+French Polynesia,PYF,2001,0.5
+French Polynesia,PYF,2002,0.32
+French Polynesia,PYF,2003,0.46
+French Polynesia,PYF,2004,0.69
+French Polynesia,PYF,2005,0.24
+French Polynesia,PYF,2006,0.48
+French Polynesia,PYF,2007,0.45
+French Polynesia,PYF,2008,0.65
+French Polynesia,PYF,2009,0.87
+French Polynesia,PYF,2010,0.78
+French Polynesia,PYF,2011,0.52
+French Polynesia,PYF,2012,0.41
+French Polynesia,PYF,2013,0.52
+French Polynesia,PYF,2014,0.86
+French Polynesia,PYF,2015,0.8
+French Polynesia,PYF,2016,1.04
+French Polynesia,PYF,2017,0.93
+French Polynesia,PYF,2018,0.91
+French Polynesia,PYF,2019,0.76
+French Polynesia,PYF,2020,1.51
+French Polynesia,PYF,2021,1.14
+French Polynesia,PYF,2022,2.0
+French Polynesia,PYF,2023,0.15
+French Polynesia,PYF,2024,0.13
+Qatar,QAT,2000,0.11
+Qatar,QAT,2002,0.12
+Qatar,QAT,2003,0.08
+Qatar,QAT,2004,0.03
+Qatar,QAT,2005,0.03
+Qatar,QAT,2006,0.03
+Qatar,QAT,2007,0.04
+Qatar,QAT,2009,0.04
+Qatar,QAT,2014,0.0
+Qatar,QAT,2015,0.0
+Qatar,QAT,2016,0.0
+Qatar,QAT,2017,0.0
+Qatar,QAT,2018,0.0
+Qatar,QAT,2020,0.0
+Qatar,QAT,2021,0.0
+Qatar,QAT,2022,0.0
+Qatar,QAT,2023,0.0
+Romania,ROU,2000,4.99
+Romania,ROU,2001,4.13
+Romania,ROU,2002,3.96
+Romania,ROU,2003,3.27
+Romania,ROU,2004,2.8
+Romania,ROU,2005,2.12
+Romania,ROU,2006,2.42
+Romania,ROU,2007,2.31
+Romania,ROU,2008,4.47
+Romania,ROU,2009,7.21
+Romania,ROU,2010,8.37
+Romania,ROU,2011,7.73
+Romania,ROU,2012,4.82
+Romania,ROU,2013,3.97
+Romania,ROU,2014,3.83
+Romania,ROU,2015,3.66
+Romania,ROU,2016,3.37
+Romania,ROU,2017,2.98
+Romania,ROU,2018,2.92
+Romania,ROU,2019,3.19
+Romania,ROU,2020,3.34
+Romania,ROU,2021,3.03
+Romania,ROU,2022,2.83
+Romania,ROU,2023,3.15
+Romania,ROU,2024,3.08
+Russia,RUS,2000,0.38
+Russia,RUS,2001,0.26
+Russia,RUS,2002,0.27
+Russia,RUS,2003,0.23
+Russia,RUS,2004,0.24
+Russia,RUS,2005,0.17
+Russia,RUS,2006,0.25
+Russia,RUS,2007,0.21
+Russia,RUS,2008,0.16
+Russia,RUS,2009,0.27
+Russia,RUS,2010,0.22
+Russia,RUS,2011,0.23
+Russia,RUS,2012,0.31
+Russia,RUS,2013,0.41
+Russia,RUS,2014,0.79
+Russia,RUS,2015,0.79
+Russia,RUS,2016,0.58
+Russia,RUS,2017,0.61
+Russia,RUS,2018,0.46
+Russia,RUS,2019,0.52
+Russia,RUS,2020,0.48
+Russia,RUS,2021,0.5
+Rwanda,RWA,2001,0.04
+Rwanda,RWA,2002,0.52
+Rwanda,RWA,2003,2.54
+Rwanda,RWA,2004,0.74
+Rwanda,RWA,2005,1.2
+Rwanda,RWA,2006,0.4
+Rwanda,RWA,2007,0.69
+Rwanda,RWA,2008,0.44
+Rwanda,RWA,2009,0.89
+Rwanda,RWA,2010,0.45
+Rwanda,RWA,2011,0.48
+Rwanda,RWA,2012,0.24
+Rwanda,RWA,2013,0.41
+Rwanda,RWA,2014,1.11
+Rwanda,RWA,2015,0.73
+Rwanda,RWA,2016,0.55
+Rwanda,RWA,2017,0.21
+Rwanda,RWA,2018,0.35
+Rwanda,RWA,2019,0.85
+Rwanda,RWA,2020,0.56
+Rwanda,RWA,2021,0.8
+Rwanda,RWA,2022,0.87
+Saudi Arabia,SAU,2000,0.03
+Saudi Arabia,SAU,2001,0.04
+Saudi Arabia,SAU,2002,0.04
+Saudi Arabia,SAU,2003,0.03
+Saudi Arabia,SAU,2004,0.04
+Saudi Arabia,SAU,2005,0.07
+Saudi Arabia,SAU,2006,0.07
+Saudi Arabia,SAU,2007,0.08
+Saudi Arabia,SAU,2008,0.08
+Saudi Arabia,SAU,2009,0.18
+Saudi Arabia,SAU,2010,0.11
+Saudi Arabia,SAU,2011,0.11
+Saudi Arabia,SAU,2012,0.12
+Saudi Arabia,SAU,2013,0.22
+Saudi Arabia,SAU,2014,0.12
+Saudi Arabia,SAU,2015,0.16
+Saudi Arabia,SAU,2016,0.22
+Saudi Arabia,SAU,2017,0.15
+Saudi Arabia,SAU,2018,0.1
+Saudi Arabia,SAU,2019,0.19
+Saudi Arabia,SAU,2020,0.3
+Saudi Arabia,SAU,2021,0.42
+Saudi Arabia,SAU,2022,0.44
+Saudi Arabia,SAU,2023,0.99
+Saudi Arabia,SAU,2024,2.25
+Sudan,SDN,2012,0.01
+Sudan,SDN,2013,0.0
+Sudan,SDN,2014,0.01
+Sudan,SDN,2015,0.01
+Sudan,SDN,2016,0.01
+Sudan,SDN,2018,0.01
+Senegal,SEN,2000,0.19
+Senegal,SEN,2001,0.2
+Senegal,SEN,2002,0.23
+Senegal,SEN,2003,0.22
+Senegal,SEN,2004,0.42
+Senegal,SEN,2005,0.39
+Senegal,SEN,2006,1.55
+Senegal,SEN,2007,0.47
+Senegal,SEN,2008,0.47
+Senegal,SEN,2009,0.26
+Senegal,SEN,2010,0.39
+Senegal,SEN,2011,0.44
+Senegal,SEN,2012,0.3
+Senegal,SEN,2013,0.25
+Senegal,SEN,2014,0.36
+Senegal,SEN,2015,1.04
+Senegal,SEN,2016,0.52
+Senegal,SEN,2017,0.22
+Senegal,SEN,2018,0.26
+Senegal,SEN,2019,0.09
+Senegal,SEN,2020,0.11
+Senegal,SEN,2021,0.41
+Senegal,SEN,2022,0.09
+Senegal,SEN,2023,0.1
+Senegal,SEN,2024,0.24
+Singapore,SGP,2000,54.39
+Singapore,SGP,2001,51.63
+Singapore,SGP,2002,50.7
+Singapore,SGP,2003,47.14
+Singapore,SGP,2004,47.3
+Singapore,SGP,2005,15.4
+Singapore,SGP,2006,14.03
+Singapore,SGP,2007,33.73
+Singapore,SGP,2008,33.65
+Singapore,SGP,2009,32.97
+Singapore,SGP,2010,33.56
+Singapore,SGP,2011,27.73
+Singapore,SGP,2012,27.46
+Singapore,SGP,2013,28.76
+Singapore,SGP,2014,28.96
+Singapore,SGP,2015,31.6
+Singapore,SGP,2016,31.87
+Singapore,SGP,2017,31.31
+Singapore,SGP,2018,29.12
+Singapore,SGP,2019,28.86
+Singapore,SGP,2020,33.14
+Singapore,SGP,2021,34.15
+Singapore,SGP,2022,32.68
+Singapore,SGP,2023,31.74
+Singapore,SGP,2024,34.65
+Solomon Islands,SLB,2009,0.0
+Solomon Islands,SLB,2011,0.03
+Solomon Islands,SLB,2012,0.02
+Solomon Islands,SLB,2013,0.02
+Solomon Islands,SLB,2014,0.0
+Solomon Islands,SLB,2015,0.0
+Solomon Islands,SLB,2016,0.01
+Solomon Islands,SLB,2017,0.01
+Solomon Islands,SLB,2018,0.01
+Sierra Leone,SLE,2000,2.49
+Sierra Leone,SLE,2002,1.94
+Sierra Leone,SLE,2014,0.01
+Sierra Leone,SLE,2015,0.17
+Sierra Leone,SLE,2016,0.08
+Sierra Leone,SLE,2017,0.28
+Sierra Leone,SLE,2018,0.02
+El Salvador,SLV,2000,0.04
+El Salvador,SLV,2001,0.05
+El Salvador,SLV,2002,0.07
+El Salvador,SLV,2003,0.08
+El Salvador,SLV,2004,0.08
+El Salvador,SLV,2005,0.14
+El Salvador,SLV,2006,0.16
+El Salvador,SLV,2007,0.28
+El Salvador,SLV,2008,0.19
+El Salvador,SLV,2009,0.22
+El Salvador,SLV,2010,0.31
+El Salvador,SLV,2011,0.31
+El Salvador,SLV,2012,0.37
+El Salvador,SLV,2013,0.48
+El Salvador,SLV,2014,0.46
+El Salvador,SLV,2015,0.27
+El Salvador,SLV,2016,0.3
+El Salvador,SLV,2017,0.22
+El Salvador,SLV,2018,0.24
+El Salvador,SLV,2019,0.24
+El Salvador,SLV,2020,0.28
+El Salvador,SLV,2021,0.35
+El Salvador,SLV,2022,0.4
+El Salvador,SLV,2023,0.42
+El Salvador,SLV,2024,0.44
+Serbia,SRB,2008,2.04
+Serbia,SRB,2009,2.39
+Serbia,SRB,2010,1.62
+Serbia,SRB,2011,1.41
+Serbia,SRB,2012,2.13
+Serbia,SRB,2013,1.49
+Serbia,SRB,2014,1.37
+Serbia,SRB,2015,1.11
+Serbia,SRB,2016,1.18
+Serbia,SRB,2017,1.04
+Serbia,SRB,2018,0.96
+Serbia,SRB,2019,0.93
+Serbia,SRB,2020,1.4
+Serbia,SRB,2021,1.53
+Serbia,SRB,2022,1.43
+Serbia,SRB,2023,1.57
+Serbia,SRB,2024,1.85
+São Tomé and Principe,STP,2002,0.0
+São Tomé and Principe,STP,2004,0.0
+São Tomé and Principe,STP,2005,0.01
+São Tomé and Principe,STP,2006,0.01
+São Tomé and Principe,STP,2007,0.12
+São Tomé and Principe,STP,2008,0.01
+São Tomé and Principe,STP,2009,0.42
+São Tomé and Principe,STP,2010,0.74
+São Tomé and Principe,STP,2011,0.1
+São Tomé and Principe,STP,2012,0.2
+São Tomé and Principe,STP,2013,1.54
+São Tomé and Principe,STP,2014,0.11
+São Tomé and Principe,STP,2015,2.45
+São Tomé and Principe,STP,2016,7.09
+São Tomé and Principe,STP,2017,1.24
+São Tomé and Principe,STP,2018,0.38
+São Tomé and Principe,STP,2019,0.44
+São Tomé and Principe,STP,2020,0.05
+São Tomé and Principe,STP,2021,0.22
+São Tomé and Principe,STP,2022,0.06
+São Tomé and Principe,STP,2023,0.12
+Suriname,SUR,2000,0.2
+Suriname,SUR,2001,0.29
+Suriname,SUR,2002,0.28
+Suriname,SUR,2003,0.28
+Suriname,SUR,2004,0.32
+Suriname,SUR,2005,0.22
+Suriname,SUR,2006,0.19
+Suriname,SUR,2007,0.23
+Suriname,SUR,2008,0.21
+Suriname,SUR,2009,0.17
+Suriname,SUR,2010,0.08
+Suriname,SUR,2011,0.09
+Suriname,SUR,2012,0.06
+Suriname,SUR,2013,0.02
+Suriname,SUR,2014,0.05
+Suriname,SUR,2015,0.04
+Suriname,SUR,2016,0.08
+Suriname,SUR,2017,0.04
+Suriname,SUR,2018,0.0
+Suriname,SUR,2019,0.06
+Suriname,SUR,2020,0.03
+Suriname,SUR,2021,0.07
+Suriname,SUR,2022,0.07
+Suriname,SUR,2023,0.06
+Suriname,SUR,2024,0.09
+Slovakia,SVK,2000,3.28
+Slovakia,SVK,2001,3.86
+Slovakia,SVK,2002,3.39
+Slovakia,SVK,2003,3.88
+Slovakia,SVK,2004,6.09
+Slovakia,SVK,2005,9.39
+Slovakia,SVK,2006,12.63
+Slovakia,SVK,2007,14.56
+Slovakia,SVK,2008,16.84
+Slovakia,SVK,2009,20.82
+Slovakia,SVK,2010,18.9
+Slovakia,SVK,2011,16.05
+Slovakia,SVK,2012,16.62
+Slovakia,SVK,2013,17.43
+Slovakia,SVK,2014,17.6
+Slovakia,SVK,2015,16.6
+Slovakia,SVK,2016,16.51
+Slovakia,SVK,2017,16.53
+Slovakia,SVK,2018,14.29
+Slovakia,SVK,2019,13.25
+Slovakia,SVK,2020,12.9
+Slovakia,SVK,2021,11.99
+Slovakia,SVK,2022,10.52
+Slovakia,SVK,2023,9.85
+Slovakia,SVK,2024,10.22
+Slovenia,SVN,2000,1.93
+Slovenia,SVN,2001,2.2
+Slovenia,SVN,2002,2.12
+Slovenia,SVN,2003,1.96
+Slovenia,SVN,2004,1.72
+Slovenia,SVN,2005,1.27
+Slovenia,SVN,2006,1.38
+Slovenia,SVN,2007,1.39
+Slovenia,SVN,2008,2.01
+Slovenia,SVN,2009,2.19
+Slovenia,SVN,2010,2.03
+Slovenia,SVN,2011,1.69
+Slovenia,SVN,2012,1.6
+Slovenia,SVN,2013,1.55
+Slovenia,SVN,2014,1.75
+Slovenia,SVN,2015,1.85
+Slovenia,SVN,2016,1.62
+Slovenia,SVN,2017,1.68
+Slovenia,SVN,2018,1.5
+Slovenia,SVN,2019,1.63
+Slovenia,SVN,2020,1.54
+Slovenia,SVN,2021,2.42
+Slovenia,SVN,2022,2.17
+Slovenia,SVN,2023,2.21
+Slovenia,SVN,2024,2.18
+Sweden,SWE,2000,17.67
+Sweden,SWE,2001,11.06
+Sweden,SWE,2002,11.06
+Sweden,SWE,2003,9.84
+Sweden,SWE,2004,10.97
+Sweden,SWE,2005,11.1
+Sweden,SWE,2006,10.09
+Sweden,SWE,2007,8.41
+Sweden,SWE,2008,8.25
+Sweden,SWE,2009,8.58
+Sweden,SWE,2010,9.38
+Sweden,SWE,2011,9.05
+Sweden,SWE,2012,7.09
+Sweden,SWE,2013,6.65
+Sweden,SWE,2014,6.86
+Sweden,SWE,2015,6.87
+Sweden,SWE,2016,6.74
+Sweden,SWE,2017,6.03
+Sweden,SWE,2018,5.71
+Sweden,SWE,2019,6.08
+Sweden,SWE,2020,6.5
+Sweden,SWE,2021,5.87
+Sweden,SWE,2022,5.27
+Sweden,SWE,2023,5.03
+Sweden,SWE,2024,4.9
+Eswatini,SWZ,2000,0.34
+Eswatini,SWZ,2001,0.36
+Eswatini,SWZ,2002,0.36
+Eswatini,SWZ,2003,0.37
+Eswatini,SWZ,2004,0.15
+Eswatini,SWZ,2005,0.2
+Eswatini,SWZ,2006,0.13
+Eswatini,SWZ,2007,0.06
+Eswatini,SWZ,2008,0.08
+Eswatini,SWZ,2009,0.1
+Eswatini,SWZ,2010,0.08
+Eswatini,SWZ,2011,0.03
+Eswatini,SWZ,2012,0.02
+Eswatini,SWZ,2013,0.03
+Eswatini,SWZ,2014,0.03
+Eswatini,SWZ,2015,0.06
+Eswatini,SWZ,2016,0.06
+Eswatini,SWZ,2017,0.12
+Eswatini,SWZ,2018,0.63
+Eswatini,SWZ,2019,0.08
+Eswatini,SWZ,2020,0.07
+Eswatini,SWZ,2021,0.05
+Eswatini,SWZ,2022,0.06
+Eswatini,SWZ,2023,0.05
+Seychelles,SYC,2000,0.06
+Seychelles,SYC,2001,0.01
+Seychelles,SYC,2002,0.74
+Seychelles,SYC,2003,0.05
+Seychelles,SYC,2004,0.04
+Seychelles,SYC,2005,0.05
+Seychelles,SYC,2006,0.0
+Seychelles,SYC,2007,0.03
+Seychelles,SYC,2008,0.06
+Seychelles,SYC,2009,0.84
+Seychelles,SYC,2010,0.3
+Seychelles,SYC,2011,0.23
+Seychelles,SYC,2012,0.14
+Seychelles,SYC,2013,0.11
+Seychelles,SYC,2014,0.06
+Seychelles,SYC,2015,0.21
+Seychelles,SYC,2016,0.09
+Seychelles,SYC,2017,0.05
+Seychelles,SYC,2018,0.12
+Seychelles,SYC,2019,0.03
+Seychelles,SYC,2020,0.06
+Seychelles,SYC,2021,0.14
+Seychelles,SYC,2022,0.12
+Seychelles,SYC,2023,0.04
+Seychelles,SYC,2024,0.03
+Syria,SYR,2002,0.0
+Syria,SYR,2003,0.01
+Syria,SYR,2005,0.0
+Syria,SYR,2006,0.0
+Syria,SYR,2007,0.0
+Syria,SYR,2008,0.01
+Syria,SYR,2009,0.01
+Syria,SYR,2010,0.02
+Turks and Caicos Islands,TCA,2011,1.65
+Turks and Caicos Islands,TCA,2012,1.86
+Togo,TGO,2000,0.04
+Togo,TGO,2001,0.05
+Togo,TGO,2002,0.02
+Togo,TGO,2003,0.02
+Togo,TGO,2004,0.03
+Togo,TGO,2005,0.07
+Togo,TGO,2007,0.09
+Togo,TGO,2008,0.14
+Togo,TGO,2009,0.18
+Togo,TGO,2010,0.26
+Togo,TGO,2011,0.09
+Togo,TGO,2012,0.05
+Togo,TGO,2013,0.05
+Togo,TGO,2014,0.36
+Togo,TGO,2015,0.13
+Togo,TGO,2016,0.41
+Togo,TGO,2017,0.11
+Togo,TGO,2018,0.06
+Togo,TGO,2019,0.08
+Togo,TGO,2020,0.06
+Togo,TGO,2021,0.04
+Togo,TGO,2022,0.1
+Togo,TGO,2023,0.14
+Togo,TGO,2024,0.12
+Thailand,THA,2000,28.02
+Thailand,THA,2001,25.5
+Thailand,THA,2002,25.23
+Thailand,THA,2003,24.85
+Thailand,THA,2004,23.67
+Thailand,THA,2005,23.3
+Thailand,THA,2006,23.52
+Thailand,THA,2007,21.5
+Thailand,THA,2008,18.92
+Thailand,THA,2009,19.65
+Thailand,THA,2010,18.8
+Thailand,THA,2011,15.47
+Thailand,THA,2012,15.97
+Thailand,THA,2013,15.5
+Thailand,THA,2014,15.92
+Thailand,THA,2015,16.45
+Thailand,THA,2016,15.3
+Thailand,THA,2017,15.48
+Thailand,THA,2018,15.11
+Thailand,THA,2019,14.4
+Thailand,THA,2020,15.27
+Thailand,THA,2021,15.31
+Thailand,THA,2022,15.2
+Thailand,THA,2023,14.98
+Thailand,THA,2024,16.86
+Tajikistan,TJK,2016,0.18
+Tajikistan,TJK,2017,0.32
+Tajikistan,TJK,2018,0.02
+Tajikistan,TJK,2019,0.14
+Tajikistan,TJK,2020,0.08
+Tajikistan,TJK,2021,0.23
+Tajikistan,TJK,2022,0.15
+Tajikistan,TJK,2023,2.55
+Turkmenistan,TKM,2000,0.01
+Timor-Leste,TLS,2004,6.51
+Timor-Leste,TLS,2005,5.21
+Timor-Leste,TLS,2013,11.0
+Timor-Leste,TLS,2017,0.25
+Timor-Leste,TLS,2019,0.0
+Timor-Leste,TLS,2022,0.14
+Timor-Leste,TLS,2023,0.05
+Tonga,TON,2000,0.02
+Tonga,TON,2008,0.86
+Tonga,TON,2009,0.12
+Tonga,TON,2010,0.0
+Tonga,TON,2011,0.03
+Tonga,TON,2012,1.06
+Tonga,TON,2013,2.89
+Tonga,TON,2014,0.78
+Tonga,TON,2018,0.37
+Tonga,TON,2019,0.61
+Tonga,TON,2020,0.06
+Tonga,TON,2021,0.07
+Tonga,TON,2022,0.1
+Tonga,TON,2023,1.37
+Trinidad And Tobago,TTO,2000,0.05
+Trinidad And Tobago,TTO,2001,0.31
+Trinidad And Tobago,TTO,2002,0.17
+Trinidad And Tobago,TTO,2003,0.11
+Trinidad And Tobago,TTO,2004,0.1
+Trinidad And Tobago,TTO,2005,0.15
+Trinidad And Tobago,TTO,2006,0.11
+Trinidad And Tobago,TTO,2007,0.17
+Trinidad And Tobago,TTO,2008,0.06
+Trinidad And Tobago,TTO,2009,0.19
+Trinidad And Tobago,TTO,2010,0.05
+Trinidad And Tobago,TTO,2011,0.04
+Trinidad And Tobago,TTO,2012,0.04
+Trinidad And Tobago,TTO,2013,0.04
+Trinidad And Tobago,TTO,2014,0.04
+Trinidad And Tobago,TTO,2015,0.09
+Trinidad And Tobago,TTO,2016,0.09
+Trinidad And Tobago,TTO,2017,0.1
+Trinidad And Tobago,TTO,2018,0.08
+Trinidad And Tobago,TTO,2019,0.09
+Trinidad And Tobago,TTO,2020,0.1
+Trinidad And Tobago,TTO,2021,0.06
+Trinidad And Tobago,TTO,2022,0.0
+Trinidad And Tobago,TTO,2023,0.12
+Trinidad And Tobago,TTO,2024,0.08
+Tunisia,TUN,2000,1.4
+Tunisia,TUN,2001,1.32
+Tunisia,TUN,2002,1.25
+Tunisia,TUN,2003,1.4
+Tunisia,TUN,2004,1.56
+Tunisia,TUN,2005,1.98
+Tunisia,TUN,2006,3.42
+Tunisia,TUN,2007,3.12
+Tunisia,TUN,2008,3.79
+Tunisia,TUN,2009,4.58
+Tunisia,TUN,2010,6.42
+Tunisia,TUN,2011,7.26
+Tunisia,TUN,2012,6.58
+Tunisia,TUN,2013,5.79
+Tunisia,TUN,2014,5.73
+Tunisia,TUN,2015,5.4
+Tunisia,TUN,2016,6.32
+Tunisia,TUN,2017,5.94
+Tunisia,TUN,2018,4.13
+Tunisia,TUN,2019,4.22
+Tunisia,TUN,2020,4.53
+Tunisia,TUN,2021,4.21
+Tunisia,TUN,2022,4.46
+Tunisia,TUN,2023,4.18
+Turkey,TUR,2000,3.69
+Turkey,TUR,2001,3.37
+Turkey,TUR,2002,4.48
+Turkey,TUR,2003,4.21
+Turkey,TUR,2004,4.64
+Turkey,TUR,2005,4.39
+Turkey,TUR,2006,3.71
+Turkey,TUR,2007,2.69
+Turkey,TUR,2008,1.82
+Turkey,TUR,2009,1.98
+Turkey,TUR,2010,1.83
+Turkey,TUR,2011,1.65
+Turkey,TUR,2012,1.73
+Turkey,TUR,2013,1.69
+Turkey,TUR,2014,1.8
+Turkey,TUR,2015,1.71
+Turkey,TUR,2016,1.41
+Turkey,TUR,2017,1.3
+Turkey,TUR,2018,1.17
+Turkey,TUR,2019,1.05
+Turkey,TUR,2020,0.91
+Turkey,TUR,2021,0.82
+Turkey,TUR,2022,0.7
+Turkey,TUR,2023,0.77
+Turkey,TUR,2024,0.69
+Tuvalu,TUV,2002,19.04
+Tuvalu,TUV,2003,8.07
+Tuvalu,TUV,2004,4.96
+Tuvalu,TUV,2005,7.29
+Tanzania,TZA,2000,0.09
+Tanzania,TZA,2001,0.03
+Tanzania,TZA,2002,0.03
+Tanzania,TZA,2003,0.02
+Tanzania,TZA,2004,0.09
+Tanzania,TZA,2005,0.26
+Tanzania,TZA,2006,0.22
+Tanzania,TZA,2007,0.24
+Tanzania,TZA,2008,0.22
+Tanzania,TZA,2009,0.42
+Tanzania,TZA,2010,0.35
+Tanzania,TZA,2011,0.15
+Tanzania,TZA,2012,0.14
+Tanzania,TZA,2013,0.16
+Tanzania,TZA,2014,0.4
+Tanzania,TZA,2015,6.07
+Tanzania,TZA,2016,0.21
+Tanzania,TZA,2017,0.06
+Tanzania,TZA,2018,4.17
+Tanzania,TZA,2019,0.07
+Tanzania,TZA,2020,0.09
+Tanzania,TZA,2021,0.06
+Tanzania,TZA,2022,0.13
+Tanzania,TZA,2023,0.11
+Tanzania,TZA,2024,0.1
+Uganda,UGA,2000,0.12
+Uganda,UGA,2001,0.5
+Uganda,UGA,2002,0.48
+Uganda,UGA,2003,0.41
+Uganda,UGA,2004,0.99
+Uganda,UGA,2005,2.02
+Uganda,UGA,2006,5.74
+Uganda,UGA,2007,6.77
+Uganda,UGA,2008,4.47
+Uganda,UGA,2009,4.23
+Uganda,UGA,2010,5.62
+Uganda,UGA,2011,6.34
+Uganda,UGA,2012,6.54
+Uganda,UGA,2013,2.31
+Uganda,UGA,2014,0.65
+Uganda,UGA,2015,1.4
+Uganda,UGA,2016,0.99
+Uganda,UGA,2017,0.33
+Uganda,UGA,2018,0.26
+Uganda,UGA,2019,0.27
+Uganda,UGA,2020,0.14
+Uganda,UGA,2021,0.2
+Uganda,UGA,2022,0.22
+Uganda,UGA,2023,0.15
+Uganda,UGA,2024,0.07
+Ukraine,UKR,2000,1.52
+Ukraine,UKR,2001,0.68
+Ukraine,UKR,2002,0.44
+Ukraine,UKR,2003,1.33
+Ukraine,UKR,2004,1.17
+Ukraine,UKR,2005,0.47
+Ukraine,UKR,2006,0.64
+Ukraine,UKR,2007,1.14
+Ukraine,UKR,2008,0.92
+Ukraine,UKR,2009,1.06
+Ukraine,UKR,2010,1.03
+Ukraine,UKR,2011,0.87
+Ukraine,UKR,2012,1.08
+Ukraine,UKR,2013,0.91
+Ukraine,UKR,2014,0.94
+Ukraine,UKR,2015,0.8
+Ukraine,UKR,2016,0.92
+Ukraine,UKR,2017,0.91
+Ukraine,UKR,2018,0.97
+Ukraine,UKR,2019,0.81
+Ukraine,UKR,2020,0.72
+Ukraine,UKR,2021,0.67
+Ukraine,UKR,2022,0.89
+Ukraine,UKR,2023,0.64
+Ukraine,UKR,2024,0.7
+Uruguay,URY,2000,0.13
+Uruguay,URY,2001,0.1
+Uruguay,URY,2002,0.2
+Uruguay,URY,2003,0.11
+Uruguay,URY,2004,0.12
+Uruguay,URY,2005,0.13
+Uruguay,URY,2006,0.12
+Uruguay,URY,2007,0.1
+Uruguay,URY,2008,0.09
+Uruguay,URY,2009,0.09
+Uruguay,URY,2010,0.05
+Uruguay,URY,2011,0.06
+Uruguay,URY,2012,0.09
+Uruguay,URY,2013,0.08
+Uruguay,URY,2014,0.1
+Uruguay,URY,2015,0.15
+Uruguay,URY,2016,0.11
+Uruguay,URY,2017,0.13
+Uruguay,URY,2018,0.11
+Uruguay,URY,2019,0.12
+Uruguay,URY,2020,0.1
+Uruguay,URY,2021,0.05
+Uruguay,URY,2022,0.07
+Uruguay,URY,2023,0.13
+United States,USA,2000,19.8
+United States,USA,2001,17.37
+United States,USA,2002,15.88
+United States,USA,2003,15.64
+United States,USA,2004,15.02
+United States,USA,2005,14.08
+United States,USA,2006,13.3
+United States,USA,2007,11.42
+United States,USA,2008,10.33
+United States,USA,2009,10.41
+United States,USA,2010,10.22
+United States,USA,2011,9.25
+United States,USA,2012,8.83
+United States,USA,2013,8.69
+United States,USA,2014,8.76
+United States,USA,2015,9.2
+United States,USA,2016,9.41
+United States,USA,2017,9.25
+United States,USA,2018,8.68
+United States,USA,2019,8.54
+United States,USA,2020,9.44
+United States,USA,2021,8.85
+United States,USA,2022,7.85
+United States,USA,2023,7.81
+United States,USA,2024,9.05
+Uzbekistan,UZB,2017,0.1
+Uzbekistan,UZB,2018,0.11
+Uzbekistan,UZB,2019,0.12
+Uzbekistan,UZB,2020,0.16
+Uzbekistan,UZB,2021,0.16
+Uzbekistan,UZB,2022,0.53
+Uzbekistan,UZB,2023,0.85
+Uzbekistan,UZB,2024,0.35
+St. Vincent And The Grenadines,VCT,2000,0.26
+St. Vincent And The Grenadines,VCT,2001,0.8
+St. Vincent And The Grenadines,VCT,2002,0.84
+St. Vincent And The Grenadines,VCT,2003,0.76
+St. Vincent And The Grenadines,VCT,2004,1.28
+St. Vincent And The Grenadines,VCT,2005,1.39
+St. Vincent And The Grenadines,VCT,2006,0.87
+St. Vincent And The Grenadines,VCT,2007,14.09
+St. Vincent And The Grenadines,VCT,2008,0.56
+St. Vincent And The Grenadines,VCT,2009,10.29
+St. Vincent And The Grenadines,VCT,2010,1.35
+St. Vincent And The Grenadines,VCT,2011,0.67
+St. Vincent And The Grenadines,VCT,2012,2.48
+St. Vincent And The Grenadines,VCT,2013,0.95
+St. Vincent And The Grenadines,VCT,2014,2.32
+St. Vincent And The Grenadines,VCT,2015,1.36
+St. Vincent And The Grenadines,VCT,2016,1.78
+St. Vincent And The Grenadines,VCT,2017,0.45
+St. Vincent And The Grenadines,VCT,2018,0.33
+St. Vincent And The Grenadines,VCT,2019,1.31
+St. Vincent And The Grenadines,VCT,2020,0.35
+St. Vincent And The Grenadines,VCT,2021,0.41
+St. Vincent And The Grenadines,VCT,2022,0.21
+St. Vincent And The Grenadines,VCT,2023,0.59
+Venezuela,VEN,2000,0.02
+Venezuela,VEN,2001,0.03
+Venezuela,VEN,2002,0.08
+Venezuela,VEN,2003,0.06
+Venezuela,VEN,2004,0.04
+Venezuela,VEN,2005,0.02
+Venezuela,VEN,2006,0.01
+Venezuela,VEN,2008,0.02
+Venezuela,VEN,2009,0.01
+Venezuela,VEN,2010,0.02
+Venezuela,VEN,2011,0.01
+Venezuela,VEN,2012,0.0
+Venezuela,VEN,2013,0.0
+Vietnam,VNM,2000,5.42
+Vietnam,VNM,2001,4.14
+Vietnam,VNM,2002,3.37
+Vietnam,VNM,2003,3.96
+Vietnam,VNM,2004,2.6
+Vietnam,VNM,2005,2.7
+Vietnam,VNM,2006,3.18
+Vietnam,VNM,2007,4.84
+Vietnam,VNM,2008,4.66
+Vietnam,VNM,2009,5.72
+Vietnam,VNM,2010,7.81
+Vietnam,VNM,2011,11.56
+Vietnam,VNM,2012,18.1
+Vietnam,VNM,2013,24.41
+Vietnam,VNM,2014,23.89
+Vietnam,VNM,2015,29.01
+Vietnam,VNM,2016,30.31
+Vietnam,VNM,2017,32.35
+Vietnam,VNM,2018,32.92
+Vietnam,VNM,2019,33.68
+Vietnam,VNM,2020,37.17
+Vietnam,VNM,2021,36.57
+Vietnam,VNM,2022,35.95
+Vietnam,VNM,2023,35.9
+Vanuatu,VUT,2006,0.44
+Vanuatu,VUT,2007,0.15
+Vanuatu,VUT,2009,1.24
+Vanuatu,VUT,2010,0.38
+Vanuatu,VUT,2011,0.04
+Samoa,WSM,2001,0.3
+Samoa,WSM,2002,0.24
+Samoa,WSM,2003,0.11
+Samoa,WSM,2004,0.1
+Samoa,WSM,2005,0.13
+Samoa,WSM,2006,0.04
+Samoa,WSM,2007,0.49
+Samoa,WSM,2008,0.68
+Samoa,WSM,2009,0.02
+Samoa,WSM,2010,0.1
+Samoa,WSM,2011,0.51
+Samoa,WSM,2012,0.14
+Samoa,WSM,2013,0.06
+Samoa,WSM,2014,0.37
+Samoa,WSM,2015,0.2
+Samoa,WSM,2016,0.13
+Samoa,WSM,2017,0.14
+Samoa,WSM,2018,0.32
+Samoa,WSM,2019,0.21
+Samoa,WSM,2021,0.04
+Samoa,WSM,2022,0.02
+Samoa,WSM,2023,0.62
+Samoa,WSM,2024,3.43
+Yemen,YEM,2004,0.02
+Yemen,YEM,2005,0.02
+Yemen,YEM,2006,0.02
+Yemen,YEM,2007,0.05
+Yemen,YEM,2008,0.05
+Yemen,YEM,2009,0.05
+Yemen,YEM,2010,0.04
+Yemen,YEM,2011,0.01
+Yemen,YEM,2012,0.01
+Yemen,YEM,2013,0.01
+Yemen,YEM,2014,0.08
+Yemen,YEM,2015,0.08
+South Africa,ZAF,2000,1.56
+South Africa,ZAF,2001,1.66
+South Africa,ZAF,2002,1.61
+South Africa,ZAF,2003,1.36
+South Africa,ZAF,2004,1.29
+South Africa,ZAF,2005,1.06
+South Africa,ZAF,2006,1.23
+South Africa,ZAF,2007,1.14
+South Africa,ZAF,2008,0.85
+South Africa,ZAF,2009,1.0
+South Africa,ZAF,2010,0.99
+South Africa,ZAF,2011,0.9
+South Africa,ZAF,2012,1.16
+South Africa,ZAF,2013,1.21
+South Africa,ZAF,2014,1.48
+South Africa,ZAF,2015,1.32
+South Africa,ZAF,2016,1.23
+South Africa,ZAF,2017,1.01
+South Africa,ZAF,2018,0.95
+South Africa,ZAF,2019,0.89
+South Africa,ZAF,2020,0.89
+South Africa,ZAF,2021,0.65
+South Africa,ZAF,2022,0.71
+South Africa,ZAF,2023,0.86
+South Africa,ZAF,2024,0.89
+Zambia,ZMB,2000,0.02
+Zambia,ZMB,2001,0.1
+Zambia,ZMB,2002,0.76
+Zambia,ZMB,2003,0.03
+Zambia,ZMB,2004,0.02
+Zambia,ZMB,2005,0.04
+Zambia,ZMB,2006,0.06
+Zambia,ZMB,2007,0.15
+Zambia,ZMB,2008,0.1
+Zambia,ZMB,2009,0.09
+Zambia,ZMB,2010,0.04
+Zambia,ZMB,2011,0.04
+Zambia,ZMB,2012,0.12
+Zambia,ZMB,2013,0.23
+Zambia,ZMB,2014,0.1
+Zambia,ZMB,2015,0.49
+Zambia,ZMB,2016,3.9
+Zambia,ZMB,2017,0.4
+Zambia,ZMB,2018,0.12
+Zambia,ZMB,2019,0.09
+Zambia,ZMB,2020,0.04
+Zambia,ZMB,2021,0.03
+Zambia,ZMB,2022,0.03
+Zambia,ZMB,2023,0.05
+Zambia,ZMB,2024,0.06
+Zimbabwe,ZWE,2000,0.23
+Zimbabwe,ZWE,2001,0.05
+Zimbabwe,ZWE,2002,0.3
+Zimbabwe,ZWE,2003,0.34
+Zimbabwe,ZWE,2004,0.13
+Zimbabwe,ZWE,2005,0.1
+Zimbabwe,ZWE,2006,0.18
+Zimbabwe,ZWE,2007,0.12
+Zimbabwe,ZWE,2008,0.11
+Zimbabwe,ZWE,2009,0.34
+Zimbabwe,ZWE,2010,0.05
+Zimbabwe,ZWE,2011,0.04
+Zimbabwe,ZWE,2012,0.04
+Zimbabwe,ZWE,2013,0.04
+Zimbabwe,ZWE,2014,0.06
+Zimbabwe,ZWE,2015,0.09
+Zimbabwe,ZWE,2016,0.08
+Zimbabwe,ZWE,2017,0.04
+Zimbabwe,ZWE,2018,0.02
+Zimbabwe,ZWE,2019,0.03
+Zimbabwe,ZWE,2020,0.05
+Zimbabwe,ZWE,2021,0.01
+Zimbabwe,ZWE,2022,0.02
+Zimbabwe,ZWE,2023,0.02
+Zimbabwe,ZWE,2024,0.02

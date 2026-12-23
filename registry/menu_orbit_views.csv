@@ -1,0 +1,53 @@
+key,panel,item,lat,lon,dist,fov,lx,ly,sun_angle,sun_az,lights,roll
+O-01,topics-section,Frontier capability,38,-97,2.6,36,0.35,0.05,128,0,1.0,0
+O-02,topics-section,Research and innovation,50,12,2.5,36,-0.35,0.0,120,180,1.0,0
+O-03,topics-section,People and use,22,80,2.5,36,0.3,-0.05,132,20,1.0,0
+O-04,topics-section,Governance,48,5,1.9,36,0.0,0.1,140,200,1.0,0
+O-05,topics-section,Digital economy,33,125,2.4,36,-0.3,0.05,125,330,1.0,0
+O-06,topics-section,Composite indices,15,20,3.8,36,0.0,0.0,115,0,1.0,0
+O-07,topics-domain,models_benchmarks,37.5,-121,1.7,36,0.0,0.0,145,10,1.0,0
+O-08,topics-domain,compute_infrastructure,39,-77.5,1.75,36,0.1,0.0,142,340,1.0,0
+O-09,topics-domain,semiconductors_supply_chain,24,120.5,1.7,36,-0.05,0.0,140,190,1.0,0
+O-10,topics-domain,energy_environment,25,50,2.2,36,0.2,0.0,105,0,1.0,0
+O-11,topics-domain,research,42,-72,1.75,36,0.0,0.05,144,200,1.0,0
+O-12,topics-domain,patents,36,138,1.75,36,-0.1,0.0,138,20,1.0,0
+O-13,topics-domain,open_source_developers,55,12,1.9,36,0.05,0.0,130,160,1.0,0
+O-14,topics-domain,adoption,-20,-46,1.9,36,0.0,0.0,140,30,1.0,0
+O-15,topics-domain,investment,51.5,-1,1.65,36,0.0,0.0,146,220,1.0,0
+O-16,topics-domain,public_opinion,41,14,2.0,36,-0.1,0.0,120,0,1.0,0
+O-17,topics-domain,labour,21,-100,1.9,36,0.1,0.0,138,350,1.0,0
+O-18,topics-domain,talent_education,37,127.5,1.7,36,0.0,0.0,142,170,1.0,0
+O-19,topics-domain,inclusion,7,4,2.1,36,0.0,0.0,110,0,1.0,0
+O-20,topics-domain,policy_regulation,50.8,4.4,1.6,36,0.0,0.0,148,200,1.0,0
+O-21,topics-domain,responsible_ai,48,8,1.45,36,0.0,0.8,122,90,1.0,0
+O-22,topics-domain,data_governance,40,-4,1.8,36,0.0,0.0,136,190,1.0,0
+O-23,topics-domain,military_ai,20,78,1.45,36,0.0,0.82,122,90,1.0,0
+O-24,topics-domain,international_cooperation,30,-30,3.0,36,0.2,0.0,112,0,1.0,0
+O-25,topics-domain,public_sector_ai,2,104,1.75,36,0.0,0.0,140,20,1.0,0
+O-26,topics-domain,digital_foundations,20,78,1.8,36,0.05,0.0,142,340,1.0,0
+O-27,topics-domain,trade,30,32,1.9,36,-0.05,0.0,132,200,1.0,0
+O-28,topics-domain,composite_indices,0,0,4.2,36,0.4,0.0,118,180,1.0,0
+O-29,countries-region,East Asia & Pacific,25,118,2.3,36,0.0,0.0,138,20,1.0,0
+O-30,countries-region,Europe & Central Asia,50,30,2.3,36,0.0,0.0,134,200,1.0,0
+O-31,countries-region,Latin America & Caribbean,-12,-62,2.4,36,0.0,0.0,136,20,1.0,0
+O-32,countries-region,"Middle East, North Africa, Afghanistan & Pakistan",27,35,2.3,36,0.0,0.0,130,200,1.0,0
+O-33,countries-region,North America,42,-98,2.3,36,0.0,0.0,136,20,1.0,0
+O-34,countries-region,South Asia,22,79,2.2,36,0.0,0.0,140,200,1.0,0
+O-35,countries-region,Sub-Saharan Africa,-5,22,2.4,36,0.0,0.0,126,20,1.0,0
+O-36,countries-region,Other territories,-15,-150,2.8,36,0.0,0.0,120,200,1.0,0
+O-37,link,How indicators are selected,35,137,1.4,36,0.0,0.85,122,90,1.0,0
+O-38,link,Why the Observatory selects indicators,38,-85,1.4,36,0.0,0.85,122,90,1.0,0
+O-39,link,Stage 1: eligibility gates,32,115,1.42,36,0.0,0.84,122,90,1.0,0
+O-40,link,Stage 2: selection by question,28,31,1.4,36,0.0,0.85,122,90,1.0,0
+O-41,link,"Result for wave 2, version 1",52,-5,1.55,36,0.0,0.0,146,160,1.0,0
+O-42,link,What happens to the metrics that are not selected,-22,-46,1.42,36,0.0,0.84,122,90,1.0,0
+O-43,link,Reproducing the selection,37,127,1.42,36,0.0,0.84,122,90,1.0,0
+O-44,link,GAID codebook on Harvard Dataverse,42,-71,1.6,36,0.0,0.0,145,210,1.0,0
+O-45,link,Download the GAID dataset,52,-1,1.42,36,0.0,0.84,122,90,1.0,0
+O-46,link,API,31,121,1.6,36,0.0,0.0,146,20,1.0,0
+O-47,link,Sources,0,-20,3.2,36,0.3,0.0,122,0,1.0,0
+O-48,link,GAID wave 2 v1 on Harvard Dataverse,20,-100,1.42,36,0.0,0.84,122,90,1.0,0
+O-49,link,About the Observatory,13.7,100.5,1.65,36,0.0,0.0,144,20,1.0,0
+O-50,link,How to cite,8,6,1.42,36,0.0,0.84,122,90,1.0,0
+O-51,link,All pages,20,-20,3.5,36,-0.4,0.0,118,180,1.0,0
+O-52,link,AI in Society,-7,110,1.42,36,0.0,0.84,122,90,1.0,0

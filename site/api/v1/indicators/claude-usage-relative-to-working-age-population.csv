@@ -1,0 +1,125 @@
+# Hung, J. (2027). Claude usage relative to working-age population [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/claude-usage-relative-to-working-age-population
+# Data: Anthropic (2026), Anthropic Economic Index, release 2026-06-26 (Claude.ai, by country), processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY, version not stated (‘Data released under CC-BY’, release_2026_06_26/data_documentation.md and the dataset card)
+Entity,Code,Year,"Anthropic Economic Index (Claude.ai usage), May 2026: usage_per_capita_index","Anthropic Economic Index (Claude.ai usage), April 2026: usage_per_capita_index"
+Angola,AGO,2026,0.1,0.08
+Albania,ALB,2026,1.02,0.83
+United Arab Emirates,ARE,2026,2.84,2.73
+Argentina,ARG,2026,1.48,1.34
+Armenia,ARM,2026,0.95,0.93
+Australia,AUS,2026,6.4,5.83
+Austria,AUT,2026,2.61,2.65
+Azerbaijan,AZE,2026,0.43,0.37
+Belgium,BEL,2026,3.8,3.23
+Benin,BEN,2026,0.39,0.35
+Burkina Faso,BFA,2026,0.15,0.13
+Bangladesh,BGD,2026,0.11,0.11
+Bulgaria,BGR,2026,1.36,1.28
+Bahrain,BHR,2026,1.5,1.31
+Bosnia And Herzegovina,BIH,2026,0.61,0.65
+Bolivia,BOL,2026,0.56,0.49
+Brazil,BRA,2026,0.96,0.86
+Botswana,BWA,2026,0.52,
+Canada,CAN,2026,4.13,4.65
+Switzerland,CHE,2026,5.02,4.74
+Chile,CHL,2026,1.84,1.73
+Cote D'Ivoire,CIV,2026,0.3,0.28
+Cameroon,CMR,2026,0.38,0.3
+Congo Republic,COG,2026,0.24,
+Colombia,COL,2026,1.18,1.1
+Costa Rica,CRI,2026,1.57,1.56
+Cyprus,CYP,2026,3.08,2.91
+Czechia,CZE,2026,1.84,1.91
+Germany,DEU,2026,2.4,2.36
+Denmark,DNK,2026,3.57,3.37
+Dominican Republic,DOM,2026,0.67,0.66
+Algeria,DZA,2026,0.56,0.4
+Ecuador,ECU,2026,0.58,0.37
+Egypt,EGY,2026,0.36,0.31
+Spain,ESP,2026,2.69,2.43
+Estonia,EST,2026,3.21,3.35
+Finland,FIN,2026,2.19,2.4
+France,FRA,2026,3.97,3.87
+United Kingdom,GBR,2026,3.35,3.4
+Georgia,GEO,2026,1.8,1.72
+Ghana,GHA,2026,0.38,0.4
+Greece,GRC,2026,1.51,1.35
+Guatemala,GTM,2026,0.37,0.35
+Honduras,HND,2026,0.26,0.22
+Croatia,HRV,2026,1.8,1.73
+Haiti,HTI,2026,0.14,
+Hungary,HUN,2026,1.07,0.95
+Indonesia,IDN,2026,0.46,0.37
+India,IND,2026,0.3,0.31
+Ireland,IRL,2026,3.23,3.6
+Iraq,IRQ,2026,0.24,0.22
+Iceland,ISL,2026,4.02,4.34
+Israel,ISR,2026,3.05,3.03
+Italy,ITA,2026,1.7,1.56
+Jamaica,JAM,2026,0.66,0.81
+Jordan,JOR,2026,0.64,0.55
+Japan,JPN,2026,1.91,1.97
+Kazakhstan,KAZ,2026,0.71,0.7
+Kenya,KEN,2026,0.34,0.34
+Kyrgyzstan,KGZ,2026,0.35,0.31
+Cambodia,KHM,2026,0.21,0.18
+South Korea,KOR,2026,3.78,3.92
+Kuwait,KWT,2026,0.92,0.85
+Lebanon,LBN,2026,0.96,0.79
+Sri Lanka,LKA,2026,0.56,0.48
+Lithuania,LTU,2026,2.28,2.25
+Luxembourg,LUX,2026,4.85,4.8
+Latvia,LVA,2026,2.37,2.38
+Morocco,MAR,2026,0.9,0.86
+Moldova,MDA,2026,1.45,1.27
+Madagascar,MDG,2026,0.1,0.09
+Mexico,MEX,2026,0.63,0.6
+North Macedonia,MKD,2026,0.98,0.98
+Malta,MLT,2026,4.0,3.87
+Mongolia,MNG,2026,1.37,0.93
+Mozambique,MOZ,2026,0.08,
+Mauritius,MUS,2026,1.74,1.49
+Malaysia,MYS,2026,0.87,0.8
+Namibia,NAM,2026,0.44,
+Nigeria,NGA,2026,0.24,0.21
+Netherlands,NLD,2026,3.9,3.74
+Norway,NOR,2026,4.04,3.92
+Nepal,NPL,2026,0.41,0.37
+New Zealand,NZL,2026,4.84,4.37
+Oman,OMN,2026,0.73,0.62
+Pakistan,PAK,2026,0.31,0.29
+Panama,PAN,2026,1.28,1.19
+Peru,PER,2026,1.05,0.87
+Philippines,PHL,2026,0.44,0.41
+Poland,POL,2026,1.33,1.3
+Puerto Rico,PRI,2026,1.68,1.72
+Portugal,PRT,2026,3.32,3.06
+Paraguay,PRY,2026,0.59,0.55
+Palestine,PSE,2026,0.43,0.38
+Qatar,QAT,2026,1.66,1.66
+Romania,ROU,2026,1.37,1.18
+Rwanda,RWA,2026,0.2,0.18
+Saudi Arabia,SAU,2026,0.93,0.79
+Senegal,SEN,2026,0.41,0.38
+Singapore,SGP,2026,5.81,6.44
+El Salvador,SLV,2026,0.59,0.52
+Serbia,SRB,2026,1.31,1.29
+Slovakia,SVK,2026,1.43,1.5
+Slovenia,SVN,2026,2.13,1.89
+Sweden,SWE,2026,2.98,3.0
+Togo,TGO,2026,0.22,
+Thailand,THA,2026,0.73,0.59
+Trinidad And Tobago,TTO,2026,1.05,
+Tunisia,TUN,2026,1.4,1.23
+Turkey,TUR,2026,0.64,0.68
+Taiwan,TWN,2026,2.08,2.12
+Tanzania,TZA,2026,0.07,0.05
+Uganda,UGA,2026,0.11,0.1
+Ukraine,UKR,2026,0.78,0.69
+Uruguay,URY,2026,1.89,1.77
+United States,USA,2026,3.87,4.25
+Uzbekistan,UZB,2026,0.3,0.16
+Vietnam,VNM,2026,0.53,0.43
+South Africa,ZAF,2026,0.46,0.43
+Zambia,ZMB,2026,0.15,0.14
+Zimbabwe,ZWE,2026,0.2,0.19

@@ -1,0 +1,101 @@
+# Hung, J. (2027). Government use of AI for public surveillance [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/government-use-of-ai-for-public-surveillance
+# Data: Carnegie Endowment for International Peace (dataset on Mendeley Data) (2022), AI & Big Data Global Surveillance Index (2022 updated), version 4, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (http://creativecommons.org/licenses/by/4.0), stated in the Mendeley Data record and the DataCite record for doi:10.17632/gjhf5y4xjp.4
+Entity,Code,Year,AI Global Surveillance Index: documented AI and big data public surveillance capabilities,AI Global Surveillance Index: Chinese technology identified,AI Global Surveillance Index: US technology identified,AI Global Surveillance Index: public facial recognition system,AI Global Surveillance Index: smart city or safe city platform,AI Global Surveillance Index: smart policing,AI Global Surveillance Index: social media surveillance
+Angola,AGO,2022,1.0,1.0,,,1.0,,
+United Arab Emirates,ARE,2022,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Argentina,ARG,2022,1.0,1.0,1.0,1.0,,1.0,1.0
+Armenia,ARM,2022,1.0,1.0,,,1.0,,
+Australia,AUS,2022,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Austria,AUT,2022,1.0,,,1.0,,1.0,
+Belgium,BEL,2022,1.0,,1.0,1.0,,1.0,
+Bangladesh,BGD,2022,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Bahrain,BHR,2022,1.0,,1.0,1.0,,1.0,1.0
+Bosnia And Herzegovina,BIH,2022,1.0,1.0,,,1.0,,
+Belarus,BLR,2022,1.0,,,1.0,,1.0,
+Bolivia,BOL,2022,1.0,1.0,,1.0,1.0,1.0,
+Brazil,BRA,2022,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Botswana,BWA,2022,1.0,1.0,,,1.0,1.0,
+Canada,CAN,2022,1.0,,1.0,1.0,,1.0,1.0
+Switzerland,CHE,2022,1.0,,,1.0,1.0,,
+Chile,CHL,2022,1.0,1.0,,1.0,,1.0,
+China,CHN,2022,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Cote D'Ivoire,CIV,2022,1.0,1.0,,,1.0,,
+Cameroon,CMR,2022,1.0,1.0,,,1.0,,
+Colombia,COL,2022,1.0,,,1.0,1.0,1.0,
+Czechia,CZE,2022,1.0,,,1.0,,1.0,
+Germany,DEU,2022,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Denmark,DNK,2022,1.0,1.0,1.0,1.0,1.0,1.0,
+Dominican Republic,DOM,2022,1.0,1.0,,1.0,,,
+Algeria,DZA,2022,1.0,1.0,,,,1.0,
+Ecuador,ECU,2022,1.0,1.0,,1.0,1.0,1.0,
+Egypt,EGY,2022,1.0,1.0,1.0,1.0,,1.0,1.0
+Spain,ESP,2022,1.0,1.0,1.0,1.0,1.0,1.0,
+France,FRA,2022,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+United Kingdom,GBR,2022,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Georgia,GEO,2022,1.0,,,1.0,1.0,1.0,
+Ghana,GHA,2022,1.0,1.0,,,1.0,1.0,
+Greece,GRC,2022,1.0,,,1.0,,1.0,
+Hong Kong,HKG,2022,1.0,1.0,,1.0,,1.0,1.0
+Croatia,HRV,2022,1.0,,,1.0,,1.0,
+Hungary,HUN,2022,1.0,,,1.0,,,1.0
+Indonesia,IDN,2022,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+India,IND,2022,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Iran,IRN,2022,1.0,1.0,,1.0,1.0,1.0,1.0
+Iraq,IRQ,2022,1.0,1.0,,1.0,1.0,,
+Israel,ISR,2022,1.0,,1.0,1.0,1.0,1.0,1.0
+Italy,ITA,2022,1.0,1.0,,1.0,1.0,1.0,1.0
+Jamaica,JAM,2022,1.0,,,1.0,,1.0,
+Japan,JPN,2022,1.0,,,1.0,,1.0,
+Kazakhstan,KAZ,2022,1.0,1.0,,1.0,1.0,1.0,1.0
+Kenya,KEN,2022,1.0,1.0,,1.0,1.0,1.0,1.0
+Kyrgyzstan,KGZ,2022,1.0,1.0,,1.0,1.0,1.0,
+Cambodia,KHM,2022,1.0,,,,,,1.0
+South Korea,KOR,2022,1.0,,1.0,1.0,1.0,1.0,1.0
+Laos,LAO,2022,1.0,1.0,,,1.0,1.0,
+Lebanon,LBN,2022,1.0,,1.0,,1.0,1.0,
+Sri Lanka,LKA,2022,1.0,1.0,,1.0,,1.0,1.0
+Morocco,MAR,2022,1.0,1.0,,1.0,1.0,1.0,1.0
+Moldova,MDA,2022,1.0,1.0,,,1.0,,
+Madagascar,MDG,2022,1.0,1.0,,,1.0,,
+Mexico,MEX,2022,1.0,1.0,1.0,1.0,1.0,1.0,
+Malta,MLT,2022,1.0,1.0,,1.0,1.0,1.0,
+Myanmar,MMR,2022,1.0,1.0,,1.0,1.0,,
+Mongolia,MNG,2022,1.0,1.0,,1.0,,1.0,
+Mauritius,MUS,2022,1.0,1.0,,,1.0,1.0,
+Malaysia,MYS,2022,1.0,1.0,,1.0,1.0,1.0,1.0
+Namibia,NAM,2022,1.0,,,1.0,,1.0,
+Nigeria,NGA,2022,1.0,1.0,,,1.0,,1.0
+Netherlands,NLD,2022,1.0,1.0,,1.0,1.0,1.0,
+New Zealand,NZL,2022,1.0,1.0,1.0,1.0,,1.0,
+Pakistan,PAK,2022,1.0,1.0,,1.0,1.0,1.0,1.0
+Panama,PAN,2022,1.0,1.0,1.0,1.0,1.0,1.0,
+Peru,PER,2022,1.0,1.0,,1.0,,1.0,
+Philippines,PHL,2022,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Papua New Guinea,PNG,2022,1.0,1.0,,,1.0,,
+Poland,POL,2022,1.0,,,1.0,,,
+North Korea,PRK,2022,1.0,,,1.0,,,
+Paraguay,PRY,2022,1.0,,,1.0,,,
+Qatar,QAT,2022,1.0,,,1.0,1.0,1.0,
+Romania,ROU,2022,1.0,,,1.0,,1.0,
+Russia,RUS,2022,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Saudi Arabia,SAU,2022,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Singapore,SGP,2022,1.0,1.0,1.0,1.0,1.0,1.0,
+Serbia,SRB,2022,1.0,1.0,,1.0,1.0,1.0,
+Slovenia,SVN,2022,1.0,,,,,1.0,
+Sweden,SWE,2022,1.0,,1.0,1.0,,1.0,
+Thailand,THA,2022,1.0,1.0,,1.0,1.0,,1.0
+Tajikistan,TJK,2022,1.0,1.0,,1.0,1.0,,1.0
+Tunisia,TUN,2022,1.0,1.0,,,1.0,,
+Turkey,TUR,2022,1.0,1.0,,1.0,1.0,1.0,1.0
+Taiwan,TWN,2022,1.0,,,1.0,,,
+Uganda,UGA,2022,1.0,1.0,,1.0,1.0,,1.0
+Ukraine,UKR,2022,1.0,1.0,1.0,1.0,1.0,,
+Uruguay,URY,2022,1.0,1.0,1.0,1.0,1.0,1.0,
+United States,USA,2022,1.0,,1.0,1.0,1.0,1.0,1.0
+Uzbekistan,UZB,2022,1.0,1.0,,1.0,1.0,,
+Venezuela,VEN,2022,1.0,1.0,,1.0,,,
+Vietnam,VNM,2022,1.0,,,,,,1.0
+South Africa,ZAF,2022,1.0,1.0,,1.0,1.0,1.0,1.0
+Zambia,ZMB,2022,1.0,1.0,,1.0,1.0,,
+Zimbabwe,ZWE,2022,1.0,1.0,,1.0,,1.0,

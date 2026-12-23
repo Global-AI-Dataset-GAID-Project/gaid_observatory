@@ -1,0 +1,443 @@
+# Hung, J. (2027). Hyperscale cloud availability zones [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/hyperscale-cloud-availability-zones
+# Data: Digital Economic Security Lab (DIESL), Aalto University (2026), DIESL Data Repository v1.0: Cloud Availability Zone Expansion Data (cloud_availability_zones_2025.csv), processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), per the repository and dataset READMEs
+Entity,Code,Year,DIESL cloud census: availability zones of nine hyperscale cloud providers (end of year),DIESL cloud census: availability zones of AWS (end of year),DIESL cloud census: availability zones of Alibaba Cloud (end of year),DIESL cloud census: availability zones of Exoscale (end of year),DIESL cloud census: availability zones of Google Cloud (end of year),DIESL cloud census: availability zones of Hetzner (end of year),DIESL cloud census: availability zones of Huawei Cloud (end of year),DIESL cloud census: availability zones of Microsoft Azure (end of year),DIESL cloud census: availability zones of OVHcloud (end of year),DIESL cloud census: availability zones of Tencent Cloud (end of year)
+United Arab Emirates,ARE,2016,1.0,,1.0,,,,,,,
+United Arab Emirates,ARE,2017,1.0,,1.0,,,,,,,
+United Arab Emirates,ARE,2018,1.0,,1.0,,,,,,,
+United Arab Emirates,ARE,2019,5.0,,1.0,,,,,4.0,,
+United Arab Emirates,ARE,2020,5.0,,1.0,,,,,4.0,,
+United Arab Emirates,ARE,2021,6.0,,1.0,,,,1.0,4.0,,
+United Arab Emirates,ARE,2022,9.0,3.0,1.0,,,,1.0,4.0,,
+United Arab Emirates,ARE,2023,9.0,3.0,1.0,,,,1.0,4.0,,
+United Arab Emirates,ARE,2024,9.0,3.0,1.0,,,,1.0,4.0,,
+United Arab Emirates,ARE,2025,9.0,3.0,1.0,,,,1.0,4.0,,
+Argentina,ARG,2019,1.0,,,,,,1.0,,,
+Argentina,ARG,2020,1.0,,,,,,1.0,,,
+Argentina,ARG,2021,1.0,,,,,,1.0,,,
+Argentina,ARG,2022,1.0,,,,,,1.0,,,
+Argentina,ARG,2023,1.0,,,,,,1.0,,,
+Argentina,ARG,2024,1.0,,,,,,1.0,,,
+Argentina,ARG,2025,1.0,,,,,,1.0,,,
+Australia,AUS,2012,3.0,3.0,,,,,,,,
+Australia,AUS,2013,3.0,3.0,,,,,,,,
+Australia,AUS,2014,7.0,3.0,,,,,,4.0,,
+Australia,AUS,2015,7.0,3.0,,,,,,4.0,,
+Australia,AUS,2016,10.0,3.0,2.0,,,,,4.0,1.0,
+Australia,AUS,2017,13.0,3.0,2.0,,3.0,,,4.0,1.0,
+Australia,AUS,2018,14.0,3.0,2.0,,3.0,,,5.0,1.0,
+Australia,AUS,2019,14.0,3.0,2.0,,3.0,,,5.0,1.0,
+Australia,AUS,2020,14.0,3.0,2.0,,3.0,,,5.0,1.0,
+Australia,AUS,2021,17.0,3.0,2.0,,6.0,,,5.0,1.0,
+Australia,AUS,2022,17.0,3.0,2.0,,6.0,,,5.0,1.0,
+Australia,AUS,2023,20.0,6.0,2.0,,6.0,,,5.0,1.0,
+Australia,AUS,2024,18.0,6.0,0.0,,6.0,,,5.0,1.0,
+Australia,AUS,2025,18.0,6.0,0.0,,6.0,,,5.0,1.0,
+Austria,AUT,2017,1.0,,,1.0,,,,,,
+Austria,AUT,2018,1.0,,,1.0,,,,,,
+Austria,AUT,2019,1.0,,,1.0,,,,,,
+Austria,AUT,2020,1.0,,,1.0,,,,,,
+Austria,AUT,2021,1.0,,,1.0,,,,,,
+Austria,AUT,2022,1.0,,,1.0,,,,,,
+Austria,AUT,2023,1.0,,,1.0,,,,,,
+Austria,AUT,2024,1.0,,,1.0,,,,,,
+Austria,AUT,2025,4.0,,,1.0,,,,3.0,,
+Belgium,BEL,2010,2.0,,,,2.0,,,,,
+Belgium,BEL,2011,2.0,,,,2.0,,,,,
+Belgium,BEL,2012,2.0,,,,2.0,,,,,
+Belgium,BEL,2013,2.0,,,,2.0,,,,,
+Belgium,BEL,2014,2.0,,,,2.0,,,,,
+Belgium,BEL,2015,3.0,,,,3.0,,,,,
+Belgium,BEL,2016,3.0,,,,3.0,,,,,
+Belgium,BEL,2017,3.0,,,,3.0,,,,,
+Belgium,BEL,2018,3.0,,,,3.0,,,,,
+Belgium,BEL,2019,3.0,,,,3.0,,,,,
+Belgium,BEL,2020,3.0,,,,3.0,,,,,
+Belgium,BEL,2021,3.0,,,,3.0,,,,,
+Belgium,BEL,2022,3.0,,,,3.0,,,,,
+Belgium,BEL,2023,3.0,,,,3.0,,,,,
+Belgium,BEL,2024,3.0,,,,3.0,,,,,
+Belgium,BEL,2025,3.0,,,,3.0,,,,,
+Bulgaria,BGR,2019,1.0,,,1.0,,,,,,
+Bulgaria,BGR,2020,1.0,,,1.0,,,,,,
+Bulgaria,BGR,2021,1.0,,,1.0,,,,,,
+Bulgaria,BGR,2022,1.0,,,1.0,,,,,,
+Bulgaria,BGR,2023,1.0,,,1.0,,,,,,
+Bulgaria,BGR,2024,1.0,,,1.0,,,,,,
+Bulgaria,BGR,2025,1.0,,,1.0,,,,,,
+Bahrain,BHR,2019,3.0,3.0,,,,,,,,
+Bahrain,BHR,2020,3.0,3.0,,,,,,,,
+Bahrain,BHR,2021,3.0,3.0,,,,,,,,
+Bahrain,BHR,2022,3.0,3.0,,,,,,,,
+Bahrain,BHR,2023,3.0,3.0,,,,,,,,
+Bahrain,BHR,2024,3.0,3.0,,,,,,,,
+Bahrain,BHR,2025,3.0,3.0,,,,,,,,
+Brazil,BRA,2011,3.0,3.0,,,,,,,,
+Brazil,BRA,2012,3.0,3.0,,,,,,,,
+Brazil,BRA,2013,3.0,3.0,,,,,,,,
+Brazil,BRA,2014,6.0,3.0,,,,,,3.0,,
+Brazil,BRA,2015,6.0,3.0,,,,,,3.0,,
+Brazil,BRA,2016,6.0,3.0,,,,,,3.0,,
+Brazil,BRA,2017,9.0,3.0,,,3.0,,,3.0,,
+Brazil,BRA,2018,10.0,3.0,,,3.0,,1.0,3.0,,
+Brazil,BRA,2019,11.0,3.0,,,3.0,,2.0,3.0,,
+Brazil,BRA,2020,11.0,3.0,,,3.0,,2.0,3.0,,
+Brazil,BRA,2021,12.0,3.0,,,3.0,,2.0,3.0,,1.0
+Brazil,BRA,2022,12.0,3.0,,,3.0,,2.0,3.0,,1.0
+Brazil,BRA,2023,12.0,3.0,,,3.0,,2.0,3.0,,1.0
+Brazil,BRA,2024,12.0,3.0,,,3.0,,2.0,3.0,,1.0
+Brazil,BRA,2025,12.0,3.0,,,3.0,,2.0,3.0,,1.0
+Canada,CAN,2012,1.0,,,,,,,,1.0,
+Canada,CAN,2013,1.0,,,,,,,,1.0,
+Canada,CAN,2014,1.0,,,,,,,,1.0,
+Canada,CAN,2015,2.0,,,,,,,,1.0,1.0
+Canada,CAN,2016,8.0,2.0,,,,,,4.0,1.0,1.0
+Canada,CAN,2017,8.0,2.0,,,,,,4.0,1.0,1.0
+Canada,CAN,2018,11.0,2.0,,,3.0,,,4.0,1.0,1.0
+Canada,CAN,2019,11.0,2.0,,,3.0,,,4.0,1.0,1.0
+Canada,CAN,2020,12.0,3.0,,,3.0,,,4.0,1.0,1.0
+Canada,CAN,2021,15.0,3.0,,,6.0,,,4.0,1.0,1.0
+Canada,CAN,2022,15.0,3.0,,,6.0,,,4.0,1.0,1.0
+Canada,CAN,2023,18.0,6.0,,,6.0,,,4.0,1.0,1.0
+Canada,CAN,2024,19.0,6.0,,,6.0,,,4.0,2.0,1.0
+Canada,CAN,2025,19.0,6.0,,,6.0,,,4.0,2.0,1.0
+Switzerland,CHE,2013,1.0,,,1.0,,,,,,
+Switzerland,CHE,2014,1.0,,,1.0,,,,,,
+Switzerland,CHE,2015,1.0,,,1.0,,,,,,
+Switzerland,CHE,2016,2.0,,,2.0,,,,,,
+Switzerland,CHE,2017,2.0,,,2.0,,,,,,
+Switzerland,CHE,2018,2.0,,,2.0,,,,,,
+Switzerland,CHE,2019,11.0,,,2.0,3.0,,2.0,4.0,,
+Switzerland,CHE,2020,11.0,,,2.0,3.0,,2.0,4.0,,
+Switzerland,CHE,2021,11.0,,,2.0,3.0,,2.0,4.0,,
+Switzerland,CHE,2022,14.0,3.0,,2.0,3.0,,2.0,4.0,,
+Switzerland,CHE,2023,14.0,3.0,,2.0,3.0,,2.0,4.0,,
+Switzerland,CHE,2024,14.0,3.0,,2.0,3.0,,2.0,4.0,,
+Switzerland,CHE,2025,14.0,3.0,,2.0,3.0,,2.0,4.0,,
+Chile,CHL,2019,1.0,,,,,,1.0,,,
+Chile,CHL,2020,2.0,,,,,,2.0,,,
+Chile,CHL,2021,5.0,,,,3.0,,2.0,,,
+Chile,CHL,2022,5.0,,,,3.0,,2.0,,,
+Chile,CHL,2023,5.0,,,,3.0,,2.0,,,
+Chile,CHL,2024,5.0,,,,3.0,,2.0,,,
+Chile,CHL,2025,8.0,,,,3.0,,2.0,3.0,,
+China,CHN,2012,2.0,,2.0,,,,,,,
+China,CHN,2013,10.0,,10.0,,,,,,,
+China,CHN,2014,21.0,,18.0,,,,1.0,2.0,,
+China,CHN,2015,41.0,,29.0,,,,4.0,2.0,,6.0
+China,CHN,2016,55.0,2.0,29.0,,,,16.0,2.0,,6.0
+China,CHN,2017,62.0,5.0,31.0,,,,16.0,2.0,,8.0
+China,CHN,2018,73.0,5.0,31.0,,,,24.0,4.0,,9.0
+China,CHN,2019,81.0,5.0,31.0,,,,32.0,4.0,,9.0
+China,CHN,2020,92.0,5.0,41.0,,,,32.0,4.0,,10.0
+China,CHN,2021,105.0,8.0,51.0,,,,32.0,4.0,,10.0
+China,CHN,2022,129.0,8.0,52.0,,,,32.0,7.0,,30.0
+China,CHN,2023,130.0,8.0,53.0,,,,32.0,7.0,,30.0
+China,CHN,2024,136.0,8.0,53.0,,,,38.0,7.0,,30.0
+China,CHN,2025,136.0,8.0,53.0,,,,38.0,7.0,,30.0
+Germany,DEU,2009,2.0,,,,,2.0,,,,
+Germany,DEU,2010,2.0,,,,,2.0,,,,
+Germany,DEU,2011,2.0,,,,,2.0,,,,
+Germany,DEU,2012,2.0,,,,,2.0,,,,
+Germany,DEU,2013,2.0,,,,,2.0,,,,
+Germany,DEU,2014,4.0,2.0,,,,2.0,,,,
+Germany,DEU,2015,4.0,2.0,,,,2.0,,,,
+Germany,DEU,2016,8.0,2.0,1.0,,,2.0,2.0,,1.0,
+Germany,DEU,2017,14.0,3.0,1.0,1.0,3.0,2.0,2.0,,1.0,1.0
+Germany,DEU,2018,14.0,3.0,1.0,1.0,3.0,2.0,2.0,,1.0,1.0
+Germany,DEU,2019,20.0,3.0,2.0,2.0,3.0,2.0,2.0,4.0,1.0,1.0
+Germany,DEU,2020,20.0,3.0,2.0,2.0,3.0,2.0,2.0,4.0,1.0,1.0
+Germany,DEU,2021,21.0,3.0,2.0,2.0,3.0,2.0,2.0,4.0,1.0,2.0
+Germany,DEU,2022,22.0,3.0,3.0,2.0,3.0,2.0,2.0,4.0,1.0,2.0
+Germany,DEU,2023,25.0,3.0,3.0,2.0,6.0,2.0,2.0,4.0,1.0,2.0
+Germany,DEU,2024,25.0,3.0,3.0,2.0,6.0,2.0,2.0,4.0,1.0,2.0
+Germany,DEU,2025,25.0,3.0,3.0,2.0,6.0,2.0,2.0,4.0,1.0,2.0
+Egypt,EGY,2024,1.0,,,,,,1.0,,,
+Egypt,EGY,2025,1.0,,,,,,1.0,,,
+Spain,ESP,2022,6.0,3.0,,,3.0,,,,,
+Spain,ESP,2023,6.0,3.0,,,3.0,,,,,
+Spain,ESP,2024,9.0,3.0,,,3.0,,,3.0,,
+Spain,ESP,2025,9.0,3.0,,,3.0,,,3.0,,
+Finland,FIN,2018,4.0,,,,3.0,1.0,,,,
+Finland,FIN,2019,4.0,,,,3.0,1.0,,,,
+Finland,FIN,2020,4.0,,,,3.0,1.0,,,,
+Finland,FIN,2021,4.0,,,,3.0,1.0,,,,
+Finland,FIN,2022,4.0,,,,3.0,1.0,,,,
+Finland,FIN,2023,4.0,,,,3.0,1.0,,,,
+Finland,FIN,2024,4.0,,,,3.0,1.0,,,,
+Finland,FIN,2025,4.0,,,,3.0,1.0,,,,
+France,FRA,2006,1.0,,,,,,,,1.0,
+France,FRA,2007,1.0,,,,,,,,1.0,
+France,FRA,2008,1.0,,,,,,,,1.0,
+France,FRA,2009,1.0,,,,,,,,1.0,
+France,FRA,2010,1.0,,,,,,,,1.0,
+France,FRA,2011,1.0,,,,,,,,1.0,
+France,FRA,2012,2.0,,,,,,,,2.0,
+France,FRA,2013,3.0,,,,,,,,3.0,
+France,FRA,2014,3.0,,,,,,,,3.0,
+France,FRA,2015,3.0,,,,,,,,3.0,
+France,FRA,2016,3.0,,,,,,,,3.0,
+France,FRA,2017,8.0,3.0,,,,,2.0,,3.0,
+France,FRA,2018,11.0,3.0,,,,,2.0,3.0,3.0,
+France,FRA,2019,11.0,3.0,,,,,2.0,3.0,3.0,
+France,FRA,2020,11.0,3.0,,,,,2.0,3.0,3.0,
+France,FRA,2021,11.0,3.0,,,,,2.0,3.0,3.0,
+France,FRA,2022,14.0,3.0,,,3.0,,2.0,3.0,3.0,
+France,FRA,2023,18.0,3.0,,,3.0,,2.0,3.0,7.0,
+France,FRA,2024,21.0,3.0,,,3.0,,2.0,3.0,10.0,
+France,FRA,2025,21.0,3.0,,,3.0,,2.0,3.0,10.0,
+United Kingdom,GBR,2016,8.0,3.0,,,,,,4.0,1.0,
+United Kingdom,GBR,2017,11.0,3.0,,,3.0,,,4.0,1.0,
+United Kingdom,GBR,2018,13.0,3.0,2.0,,3.0,,,4.0,1.0,
+United Kingdom,GBR,2019,13.0,3.0,2.0,,3.0,,,4.0,1.0,
+United Kingdom,GBR,2020,13.0,3.0,2.0,,3.0,,,4.0,1.0,
+United Kingdom,GBR,2021,13.0,3.0,2.0,,3.0,,,4.0,1.0,
+United Kingdom,GBR,2022,13.0,3.0,2.0,,3.0,,,4.0,1.0,
+United Kingdom,GBR,2023,13.0,3.0,2.0,,3.0,,,4.0,1.0,
+United Kingdom,GBR,2024,13.0,3.0,2.0,,3.0,,,4.0,1.0,
+United Kingdom,GBR,2025,13.0,3.0,2.0,,3.0,,,4.0,1.0,
+Hong Kong,HKG,2010,3.0,,,,,,,3.0,,
+Hong Kong,HKG,2011,3.0,,,,,,,3.0,,
+Hong Kong,HKG,2012,3.0,,,,,,,3.0,,
+Hong Kong,HKG,2013,3.0,,,,,,,3.0,,
+Hong Kong,HKG,2014,5.0,,1.0,,,,,3.0,,1.0
+Hong Kong,HKG,2015,5.0,,1.0,,,,,3.0,,1.0
+Hong Kong,HKG,2016,5.0,,1.0,,,,,3.0,,1.0
+Hong Kong,HKG,2017,6.0,,2.0,,,,,3.0,,1.0
+Hong Kong,HKG,2018,13.0,,2.0,,3.0,,3.0,3.0,,2.0
+Hong Kong,HKG,2019,16.0,3.0,2.0,,3.0,,3.0,3.0,,2.0
+Hong Kong,HKG,2020,17.0,3.0,3.0,,3.0,,3.0,3.0,,2.0
+Hong Kong,HKG,2021,18.0,3.0,3.0,,3.0,,3.0,3.0,,3.0
+Hong Kong,HKG,2022,18.0,3.0,3.0,,3.0,,3.0,3.0,,3.0
+Hong Kong,HKG,2023,18.0,3.0,3.0,,3.0,,3.0,3.0,,3.0
+Hong Kong,HKG,2024,19.0,3.0,3.0,,3.0,,4.0,3.0,,3.0
+Hong Kong,HKG,2025,19.0,3.0,3.0,,3.0,,4.0,3.0,,3.0
+Croatia,HRV,2025,1.0,,,1.0,,,,,,
+Indonesia,IDN,2018,1.0,,1.0,,,,,,,
+Indonesia,IDN,2019,2.0,,2.0,,,,,,,
+Indonesia,IDN,2020,5.0,,2.0,,3.0,,,,,
+Indonesia,IDN,2021,11.0,3.0,3.0,,3.0,,,,,2.0
+Indonesia,IDN,2022,14.0,3.0,3.0,,3.0,,3.0,,,2.0
+Indonesia,IDN,2023,14.0,3.0,3.0,,3.0,,3.0,,,2.0
+Indonesia,IDN,2024,14.0,3.0,3.0,,3.0,,3.0,,,2.0
+Indonesia,IDN,2025,17.0,3.0,3.0,,3.0,,3.0,3.0,,2.0
+India,IND,2015,3.0,,,,,,,3.0,,
+India,IND,2016,6.0,3.0,,,,,,3.0,,
+India,IND,2017,9.0,3.0,,,3.0,,,3.0,,
+India,IND,2018,13.0,3.0,2.0,,3.0,,,3.0,,2.0
+India,IND,2019,13.0,3.0,2.0,,3.0,,,3.0,,2.0
+India,IND,2020,13.0,3.0,2.0,,3.0,,,3.0,,2.0
+India,IND,2021,16.0,3.0,2.0,,6.0,,,3.0,,2.0
+India,IND,2022,19.0,6.0,2.0,,6.0,,,3.0,,2.0
+India,IND,2023,20.0,6.0,2.0,,6.0,,,3.0,1.0,2.0
+India,IND,2024,18.0,6.0,0.0,,6.0,,,3.0,1.0,2.0
+India,IND,2025,18.0,6.0,0.0,,6.0,,,3.0,1.0,2.0
+Ireland,IRL,2007,3.0,3.0,,,,,,,,
+Ireland,IRL,2008,3.0,3.0,,,,,,,,
+Ireland,IRL,2009,6.0,3.0,,,,,,3.0,,
+Ireland,IRL,2010,6.0,3.0,,,,,,3.0,,
+Ireland,IRL,2011,6.0,3.0,,,,,,3.0,,
+Ireland,IRL,2012,6.0,3.0,,,,,,3.0,,
+Ireland,IRL,2013,6.0,3.0,,,,,,3.0,,
+Ireland,IRL,2014,6.0,3.0,,,,,,3.0,,
+Ireland,IRL,2015,6.0,3.0,,,,,,3.0,,
+Ireland,IRL,2016,6.0,3.0,,,,,,3.0,,
+Ireland,IRL,2017,6.0,3.0,,,,,,3.0,,
+Ireland,IRL,2018,6.0,3.0,,,,,,3.0,,
+Ireland,IRL,2019,6.0,3.0,,,,,,3.0,,
+Ireland,IRL,2020,6.0,3.0,,,,,,3.0,,
+Ireland,IRL,2021,6.0,3.0,,,,,,3.0,,
+Ireland,IRL,2022,8.0,3.0,,,,,2.0,3.0,,
+Ireland,IRL,2023,8.0,3.0,,,,,2.0,3.0,,
+Ireland,IRL,2024,8.0,3.0,,,,,2.0,3.0,,
+Ireland,IRL,2025,8.0,3.0,,,,,2.0,3.0,,
+Israel,ISR,2022,3.0,,,,3.0,,,,,
+Israel,ISR,2023,9.0,3.0,,,3.0,,,3.0,,
+Israel,ISR,2024,9.0,3.0,,,3.0,,,3.0,,
+Israel,ISR,2025,9.0,3.0,,,3.0,,,3.0,,
+Italy,ITA,2020,3.0,3.0,,,,,,,,
+Italy,ITA,2021,3.0,3.0,,,,,,,,
+Italy,ITA,2022,6.0,3.0,,,3.0,,,,,
+Italy,ITA,2023,12.0,3.0,,,6.0,,,3.0,,
+Italy,ITA,2024,12.0,3.0,,,6.0,,,3.0,,
+Italy,ITA,2025,12.0,3.0,,,6.0,,,3.0,,
+Japan,JPN,2011,2.0,2.0,,,,,,,,
+Japan,JPN,2012,3.0,3.0,,,,,,,,
+Japan,JPN,2013,3.0,3.0,,,,,,,,
+Japan,JPN,2014,9.0,3.0,,,,,,6.0,,
+Japan,JPN,2015,9.0,3.0,,,,,,6.0,,
+Japan,JPN,2016,13.0,3.0,1.0,,3.0,,,6.0,,
+Japan,JPN,2017,13.0,3.0,1.0,,3.0,,,6.0,,
+Japan,JPN,2018,15.0,5.0,1.0,,3.0,,,6.0,,
+Japan,JPN,2019,20.0,5.0,2.0,,6.0,,,6.0,,1.0
+Japan,JPN,2020,20.0,5.0,2.0,,6.0,,,6.0,,1.0
+Japan,JPN,2021,23.0,7.0,2.0,,6.0,,,6.0,,2.0
+Japan,JPN,2022,24.0,7.0,3.0,,6.0,,,6.0,,2.0
+Japan,JPN,2023,24.0,7.0,3.0,,6.0,,,6.0,,2.0
+Japan,JPN,2024,24.0,7.0,3.0,,6.0,,,6.0,,2.0
+Japan,JPN,2025,24.0,7.0,3.0,,6.0,,,6.0,,2.0
+South Korea,KOR,2016,2.0,2.0,,,,,,,,
+South Korea,KOR,2017,6.0,2.0,,,,,,3.0,,1.0
+South Korea,KOR,2018,6.0,2.0,,,,,,3.0,,1.0
+South Korea,KOR,2019,7.0,3.0,,,,,,3.0,,1.0
+South Korea,KOR,2020,12.0,4.0,,,3.0,,,3.0,,2.0
+South Korea,KOR,2021,12.0,4.0,,,3.0,,,3.0,,2.0
+South Korea,KOR,2022,13.0,4.0,1.0,,3.0,,,3.0,,2.0
+South Korea,KOR,2023,13.0,4.0,1.0,,3.0,,,3.0,,2.0
+South Korea,KOR,2024,13.0,4.0,1.0,,3.0,,,3.0,,2.0
+South Korea,KOR,2025,14.0,4.0,2.0,,3.0,,,3.0,,2.0
+Mexico,MEX,2019,3.0,,,,,,3.0,,,
+Mexico,MEX,2020,3.0,,,,,,3.0,,,
+Mexico,MEX,2021,5.0,,,,,,5.0,,,
+Mexico,MEX,2022,5.0,,,,,,5.0,,,
+Mexico,MEX,2023,5.0,,,,,,5.0,,,
+Mexico,MEX,2024,11.0,,,,3.0,,5.0,3.0,,
+Mexico,MEX,2025,14.0,3.0,,,3.0,,5.0,3.0,,
+Malaysia,MYS,2017,1.0,,1.0,,,,,,,
+Malaysia,MYS,2018,2.0,,2.0,,,,,,,
+Malaysia,MYS,2019,2.0,,2.0,,,,,,,
+Malaysia,MYS,2020,2.0,,2.0,,,,,,,
+Malaysia,MYS,2021,2.0,,2.0,,,,,,,
+Malaysia,MYS,2022,2.0,,2.0,,,,,,,
+Malaysia,MYS,2023,2.0,,2.0,,,,,,,
+Malaysia,MYS,2024,5.0,3.0,2.0,,,,,,,
+Malaysia,MYS,2025,9.0,3.0,3.0,,,,,3.0,,
+Netherlands,NLD,2010,3.0,,,,,,,3.0,,
+Netherlands,NLD,2011,3.0,,,,,,,3.0,,
+Netherlands,NLD,2012,3.0,,,,,,,3.0,,
+Netherlands,NLD,2013,3.0,,,,,,,3.0,,
+Netherlands,NLD,2014,3.0,,,,,,,3.0,,
+Netherlands,NLD,2015,3.0,,,,,,,3.0,,
+Netherlands,NLD,2016,3.0,,,,,,,3.0,,
+Netherlands,NLD,2017,3.0,,,,,,,3.0,,
+Netherlands,NLD,2018,6.0,,,,3.0,,,3.0,,
+Netherlands,NLD,2019,6.0,,,,3.0,,,3.0,,
+Netherlands,NLD,2020,6.0,,,,3.0,,,3.0,,
+Netherlands,NLD,2021,6.0,,,,3.0,,,3.0,,
+Netherlands,NLD,2022,6.0,,,,3.0,,,3.0,,
+Netherlands,NLD,2023,6.0,,,,3.0,,,3.0,,
+Netherlands,NLD,2024,6.0,,,,3.0,,,3.0,,
+Netherlands,NLD,2025,6.0,,,,3.0,,,3.0,,
+Norway,NOR,2019,3.0,,,,,,,3.0,,
+Norway,NOR,2020,3.0,,,,,,,3.0,,
+Norway,NOR,2021,3.0,,,,,,,3.0,,
+Norway,NOR,2022,3.0,,,,,,,3.0,,
+Norway,NOR,2023,3.0,,,,,,,3.0,,
+Norway,NOR,2024,3.0,,,,,,,3.0,,
+Norway,NOR,2025,3.0,,,,,,,3.0,,
+New Zealand,NZL,2024,3.0,,,,,,,3.0,,
+New Zealand,NZL,2025,3.0,,,,,,,3.0,,
+Peru,PER,2019,2.0,,,,,,2.0,,,
+Peru,PER,2020,2.0,,,,,,2.0,,,
+Peru,PER,2021,2.0,,,,,,2.0,,,
+Peru,PER,2022,2.0,,,,,,2.0,,,
+Peru,PER,2023,2.0,,,,,,2.0,,,
+Peru,PER,2024,2.0,,,,,,2.0,,,
+Peru,PER,2025,2.0,,,,,,2.0,,,
+Philippines,PHL,2021,1.0,,1.0,,,,,,,
+Philippines,PHL,2022,1.0,,1.0,,,,,,,
+Philippines,PHL,2023,1.0,,1.0,,,,,,,
+Philippines,PHL,2024,4.0,,1.0,,,,3.0,,,
+Philippines,PHL,2025,4.0,,1.0,,,,3.0,,,
+Poland,POL,2016,1.0,,,,,,,,1.0,
+Poland,POL,2017,1.0,,,,,,,,1.0,
+Poland,POL,2018,1.0,,,,,,,,1.0,
+Poland,POL,2019,1.0,,,,,,,,1.0,
+Poland,POL,2020,1.0,,,,,,,,1.0,
+Poland,POL,2021,4.0,,,,3.0,,,,1.0,
+Poland,POL,2022,4.0,,,,3.0,,,,1.0,
+Poland,POL,2023,7.0,,,,3.0,,,3.0,1.0,
+Poland,POL,2024,7.0,,,,3.0,,,3.0,1.0,
+Poland,POL,2025,7.0,,,,3.0,,,3.0,1.0,
+Qatar,QAT,2022,3.0,,,,,,,3.0,,
+Qatar,QAT,2023,6.0,,,,3.0,,,3.0,,
+Qatar,QAT,2024,6.0,,,,3.0,,,3.0,,
+Qatar,QAT,2025,6.0,,,,3.0,,,3.0,,
+Russia,RUS,2018,1.0,,,,,,1.0,,,
+Russia,RUS,2019,4.0,,,,,,4.0,,,
+Russia,RUS,2020,4.0,,,,,,4.0,,,
+Russia,RUS,2021,4.0,,,,,,4.0,,,
+Russia,RUS,2022,4.0,,,,,,4.0,,,
+Russia,RUS,2023,4.0,,,,,,4.0,,,
+Russia,RUS,2024,4.0,,,,,,4.0,,,
+Russia,RUS,2025,4.0,,,,,,4.0,,,
+Saudi Arabia,SAU,2022,2.0,,2.0,,,,,,,
+Saudi Arabia,SAU,2023,8.0,,2.0,,3.0,,3.0,,,
+Saudi Arabia,SAU,2024,8.0,,2.0,,3.0,,3.0,,,
+Saudi Arabia,SAU,2025,10.0,,2.0,,3.0,,3.0,,,2.0
+Singapore,SGP,2010,5.0,2.0,,,,,,3.0,,
+Singapore,SGP,2011,5.0,2.0,,,,,,3.0,,
+Singapore,SGP,2012,5.0,2.0,,,,,,3.0,,
+Singapore,SGP,2013,5.0,2.0,,,,,,3.0,,
+Singapore,SGP,2014,5.0,2.0,,,,,,3.0,,
+Singapore,SGP,2015,6.0,2.0,1.0,,,,,3.0,,
+Singapore,SGP,2016,10.0,2.0,2.0,,,,,3.0,1.0,2.0
+Singapore,SGP,2017,12.0,2.0,2.0,,2.0,,,3.0,1.0,2.0
+Singapore,SGP,2018,14.0,3.0,2.0,,3.0,,,3.0,1.0,2.0
+Singapore,SGP,2019,19.0,3.0,3.0,,3.0,,4.0,3.0,1.0,2.0
+Singapore,SGP,2020,19.0,3.0,3.0,,3.0,,4.0,3.0,1.0,2.0
+Singapore,SGP,2021,20.0,3.0,3.0,,3.0,,4.0,3.0,1.0,3.0
+Singapore,SGP,2022,20.0,3.0,3.0,,3.0,,4.0,3.0,1.0,3.0
+Singapore,SGP,2023,20.0,3.0,3.0,,3.0,,4.0,3.0,1.0,3.0
+Singapore,SGP,2024,21.0,3.0,3.0,,3.0,1.0,4.0,3.0,1.0,3.0
+Singapore,SGP,2025,21.0,3.0,3.0,,3.0,1.0,4.0,3.0,1.0,3.0
+Sweden,SWE,2018,3.0,3.0,,,,,,,,
+Sweden,SWE,2019,3.0,3.0,,,,,,,,
+Sweden,SWE,2020,3.0,3.0,,,,,,,,
+Sweden,SWE,2021,6.0,3.0,,,,,,3.0,,
+Sweden,SWE,2022,6.0,3.0,,,,,,3.0,,
+Sweden,SWE,2023,6.0,3.0,,,,,,3.0,,
+Sweden,SWE,2024,6.0,3.0,,,,,,3.0,,
+Sweden,SWE,2025,6.0,3.0,,,,,,3.0,,
+Thailand,THA,2018,2.0,,,,,,2.0,,,
+Thailand,THA,2019,3.0,,,,,,2.0,,,1.0
+Thailand,THA,2020,3.0,,,,,,2.0,,,1.0
+Thailand,THA,2021,4.0,,,,,,2.0,,,2.0
+Thailand,THA,2022,6.0,,1.0,,,,3.0,,,2.0
+Thailand,THA,2023,6.0,,1.0,,,,3.0,,,2.0
+Thailand,THA,2024,6.0,,1.0,,,,3.0,,,2.0
+Thailand,THA,2025,10.0,3.0,2.0,,,,3.0,,,2.0
+Turkey,TUR,2023,3.0,,,,,,3.0,,,
+Turkey,TUR,2024,3.0,,,,,,3.0,,,
+Turkey,TUR,2025,3.0,,,,,,3.0,,,
+Taiwan,TWN,2013,3.0,,,,3.0,,,,,
+Taiwan,TWN,2014,3.0,,,,3.0,,,,,
+Taiwan,TWN,2015,3.0,,,,3.0,,,,,
+Taiwan,TWN,2016,3.0,,,,3.0,,,,,
+Taiwan,TWN,2017,3.0,,,,3.0,,,,,
+Taiwan,TWN,2018,3.0,,,,3.0,,,,,
+Taiwan,TWN,2019,3.0,,,,3.0,,,,,
+Taiwan,TWN,2020,3.0,,,,3.0,,,,,
+Taiwan,TWN,2021,3.0,,,,3.0,,,,,
+Taiwan,TWN,2022,3.0,,,,3.0,,,,,
+Taiwan,TWN,2023,3.0,,,,3.0,,,,,
+Taiwan,TWN,2024,3.0,,,,3.0,,,,,
+Taiwan,TWN,2025,6.0,3.0,,,3.0,,,,,
+United States,USA,2006,6.0,6.0,,,,,,,,
+United States,USA,2007,9.0,6.0,,,,,,3.0,,
+United States,USA,2008,12.0,6.0,,,,,,6.0,,
+United States,USA,2009,20.0,9.0,,,4.0,,,7.0,,
+United States,USA,2010,20.0,9.0,,,4.0,,,7.0,,
+United States,USA,2011,27.0,16.0,,,4.0,,,7.0,,
+United States,USA,2012,31.0,16.0,,,4.0,,,11.0,,
+United States,USA,2013,31.0,16.0,,,4.0,,,11.0,,
+United States,USA,2014,37.0,16.0,,,4.0,,,17.0,,
+United States,USA,2015,44.0,16.0,4.0,,7.0,,,17.0,,
+United States,USA,2016,52.0,19.0,4.0,,9.0,,,19.0,1.0,
+United States,USA,2017,58.0,19.0,4.0,,13.0,,,19.0,2.0,1.0
+United States,USA,2018,67.0,22.0,4.0,,16.0,,,19.0,2.0,4.0
+United States,USA,2019,68.0,23.0,4.0,,16.0,,,19.0,2.0,4.0
+United States,USA,2020,78.0,27.0,4.0,,22.0,,,19.0,2.0,4.0
+United States,USA,2021,91.0,36.0,4.0,,22.0,1.0,,22.0,2.0,4.0
+United States,USA,2022,95.0,36.0,4.0,,25.0,2.0,,22.0,2.0,4.0
+United States,USA,2023,95.0,36.0,4.0,,25.0,2.0,,22.0,2.0,4.0
+United States,USA,2024,95.0,36.0,4.0,,25.0,2.0,,22.0,2.0,4.0
+United States,USA,2025,95.0,36.0,4.0,,25.0,2.0,,22.0,2.0,4.0
+South Africa,ZAF,2018,3.0,,,,,,3.0,,,
+South Africa,ZAF,2019,5.0,,,,,,1.0,4.0,,
+South Africa,ZAF,2020,8.0,3.0,,,,,1.0,4.0,,
+South Africa,ZAF,2021,8.0,3.0,,,,,1.0,4.0,,
+South Africa,ZAF,2022,8.0,3.0,,,,,1.0,4.0,,
+South Africa,ZAF,2023,8.0,3.0,,,,,1.0,4.0,,
+South Africa,ZAF,2024,11.0,3.0,,,3.0,,1.0,4.0,,
+South Africa,ZAF,2025,11.0,3.0,,,3.0,,1.0,4.0,,

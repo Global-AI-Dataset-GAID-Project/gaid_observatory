@@ -1,0 +1,13 @@
+# Hung, J. (2027). Members of the international network of AI safety institutes [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/members-of-the-international-network-of-ai-safety-institutes
+# Data: AI Security Institute (UK), blog post (2026), NAAIMES member institutes, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: Not stated on the page (aisi.gov.uk)
+Entity,Code,Year,"International Network for Advanced AI Measurement, Evaluation and Science (NAAIMES, formerly the International Network of AI Safety Institutes): member institute in the country"
+Australia,AUS,2026,1.0
+Canada,CAN,2026,1.0
+France,FRA,2026,1.0
+United Kingdom,GBR,2026,1.0
+Japan,JPN,2026,1.0
+Kenya,KEN,2026,1.0
+South Korea,KOR,2026,1.0
+Singapore,SGP,2026,1.0
+United States,USA,2026,1.0

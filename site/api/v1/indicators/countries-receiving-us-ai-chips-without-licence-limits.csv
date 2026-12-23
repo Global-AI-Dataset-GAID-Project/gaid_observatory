@@ -1,0 +1,23 @@
+# Hung, J. (2027). Countries receiving US AI chips without licence limits [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/countries-receiving-us-ai-chips-without-licence-limits
+# Data: US Department of Commerce, Bureau of Industry and Security (BIS) (2025), Framework for Artificial Intelligence Diffusion (interim final rule), processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: Work of the US Government, not subject to copyright in the US (17 U.S.C. 105); no site terms read, because federalregister.gov redirected the terms page to its bot-unblock page on 2026-12-03
+Entity,Code,Year,US AI Diffusion Framework: listed in paragraph (a) of Supplement No. 5 to Part 740 (AI authorisation countries)
+Australia,AUS,2025,1.0
+Belgium,BEL,2025,1.0
+Canada,CAN,2025,1.0
+Germany,DEU,2025,1.0
+Denmark,DNK,2025,1.0
+Spain,ESP,2025,1.0
+Finland,FIN,2025,1.0
+France,FRA,2025,1.0
+United Kingdom,GBR,2025,1.0
+Ireland,IRL,2025,1.0
+Italy,ITA,2025,1.0
+Japan,JPN,2025,1.0
+South Korea,KOR,2025,1.0
+Netherlands,NLD,2025,1.0
+Norway,NOR,2025,1.0
+New Zealand,NZL,2025,1.0
+Sweden,SWE,2025,1.0
+Taiwan,TWN,2025,1.0
+United States,USA,2025,1.0

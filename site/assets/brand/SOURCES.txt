@@ -1,0 +1,10 @@
+ais-logo-*.png            favicon_2.png of AI in Society, downloaded 21 December 2026 from
+                          https://aiinsocietyhub.com/wp-content/uploads/2025/12/favicon_2.png (512 x 512),
+                          the file named by Jason Hung (his Mac copy was not reachable from Cloud Shell).
+ais-footer-banner.svg     Vector redrawing of the footer banner of the GAID Dataverse collection
+ais-wordmark-white.svg    (https://dataverse.harvard.edu/dataverse/gaidproject, theme image "GAID Thumbnail.png",
+ais-footer-banner-3760x480.png   940 x 120). Traced with potrace from the larger copy of the same mark in
+                          "GAID Logo.png" (500 x 500): letters and dots smoothed, constellation lines traced
+                          separately; placed exactly as in the Dataverse banner. At the original size the
+                          redrawing differs from the Dataverse file by 1.7 grey levels out of 255 on average.
+source-dataverse-*.png    The two Dataverse theme images, kept for reference.

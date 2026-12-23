@@ -1,0 +1,4604 @@
+# Hung, J. (2027). AI patent applications [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-patent-applications
+# Data: OECD - Patents by technology (2026), OECD patents in selected technologies: AI, ICT and total, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: Not confirmed: the OECD terms of use (https://www.oecd.org/en/about/terms-conditions.html) could not be read when the data were compiled
+Entity,Code,Year,"Patent applications (European Patent Office, Application date, Applicant, Technologies related to artificial intelligence)","Patent applications (European Patent Office, Application date, Inventor, Technologies related to artificial intelligence)","Patent applications (World Intellectual Property Organization, Application date, Applicant, Technologies related to artificial intelligence)","Patent applications (World Intellectual Property Organization, Application date, Inventor, Technologies related to artificial intelligence)"
+Andorra,AND,1978,0.0,0.0,0.0,0.0
+Andorra,AND,1979,0.0,0.0,0.0,0.0
+Andorra,AND,1980,0.0,0.0,0.0,0.0
+Andorra,AND,1981,0.0,0.0,0.0,0.0
+Andorra,AND,1982,0.0,0.0,0.0,0.0
+Andorra,AND,1983,0.0,0.0,0.0,0.0
+Andorra,AND,1984,0.0,0.0,0.0,0.0
+Andorra,AND,1985,0.0,0.0,0.0,0.0
+Andorra,AND,1986,0.0,0.0,0.0,0.0
+Andorra,AND,1987,0.0,0.0,0.0,0.0
+Andorra,AND,1988,0.0,0.0,0.0,0.0
+Andorra,AND,1989,0.0,0.0,0.0,0.0
+Andorra,AND,1990,0.0,0.0,0.0,0.0
+Andorra,AND,1991,0.0,0.0,0.0,0.0
+Andorra,AND,1992,0.0,0.0,0.0,0.0
+Andorra,AND,1993,0.0,0.0,0.0,0.0
+Andorra,AND,1994,0.0,0.0,0.0,0.0
+Andorra,AND,1995,0.0,0.0,0.0,0.0
+Andorra,AND,1996,0.0,0.0,0.0,0.0
+Andorra,AND,1997,0.0,0.0,0.0,0.0
+Andorra,AND,1998,0.0,0.0,0.0,0.0
+Andorra,AND,1999,0.0,0.0,0.0,0.0
+Andorra,AND,2000,0.0,0.0,0.0,0.0
+Andorra,AND,2001,0.0,0.0,0.0,0.0
+Andorra,AND,2002,0.0,0.0,0.0,0.0
+Andorra,AND,2003,0.0,0.0,0.0,0.0
+Andorra,AND,2004,0.0,0.0,0.0,0.0
+Andorra,AND,2005,0.0,0.0,0.0,0.0
+Andorra,AND,2006,0.0,0.0,0.0,0.0
+Andorra,AND,2007,0.0,0.0,0.0,0.0
+Andorra,AND,2008,0.0,0.0,0.0,0.0
+Andorra,AND,2009,0.0,0.0,0.0,0.0
+Andorra,AND,2010,0.0,0.0,0.0,0.0
+Andorra,AND,2011,0.0,0.0,0.0,0.0
+Andorra,AND,2012,0.0,0.0,0.0,0.0
+Andorra,AND,2013,0.0,0.0,1.5,1.5
+Andorra,AND,2014,0.0,0.0,0.0,0.0
+Andorra,AND,2015,0.0,0.0,0.0,0.0
+Andorra,AND,2016,0.0,0.0,0.0,0.0
+Andorra,AND,2017,0.0,0.0,0.0,0.0
+Andorra,AND,2018,0.0,0.0,0.0,0.0
+Andorra,AND,2019,0.0,1.0,0.0,1.3333
+Andorra,AND,2020,0.0,0.0,0.0,0.0
+Andorra,AND,2021,0.0,0.0,0.0,0.0
+Andorra,AND,2022,0.0,0.0,0.0,0.5
+Andorra,AND,2023,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,1978,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,1979,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,1980,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,1981,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,1982,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,1983,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,1984,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,1985,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,1986,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,1987,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,1988,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,1989,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,1990,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,1991,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,1992,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,1993,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,1994,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,1995,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,1996,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,1997,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,1998,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,1999,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,2000,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,2001,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,2002,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,2003,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,2004,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,2005,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,2006,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,2007,0.0,0.0,1.0,1.0
+United Arab Emirates,ARE,2008,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,2009,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,2010,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,2011,0.0,0.0,1.0,0.0
+United Arab Emirates,ARE,2012,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,2013,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,2014,0.0,0.5,0.0,0.33329999
+United Arab Emirates,ARE,2015,1.0,1.3333,3.0,3.0
+United Arab Emirates,ARE,2016,0.0,0.0,3.0,3.6666999
+United Arab Emirates,ARE,2017,0.0,0.0,0.0,0.0
+United Arab Emirates,ARE,2018,2.0,5.0,3.0,4.1429
+United Arab Emirates,ARE,2019,4.6666999,7.0,12.6667,13.5
+United Arab Emirates,ARE,2020,7.0,2.6666999,3.0,3.0999999
+United Arab Emirates,ARE,2021,8.0,8.3167,9.0,10.9
+United Arab Emirates,ARE,2022,7.0,9.75,10.75,13.25
+United Arab Emirates,ARE,2023,3.0,7.5332999,10.0,13.0833
+Argentina,ARG,1978,0.0,0.0,0.0,0.0
+Argentina,ARG,1979,0.0,0.0,0.0,0.0
+Argentina,ARG,1980,0.0,0.0,0.0,0.0
+Argentina,ARG,1981,0.0,0.0,0.0,0.0
+Argentina,ARG,1982,0.0,0.0,0.0,0.0
+Argentina,ARG,1983,0.0,0.0,0.0,0.0
+Argentina,ARG,1984,0.0,0.0,0.0,0.0
+Argentina,ARG,1985,0.0,0.0,0.0,0.0
+Argentina,ARG,1986,0.0,0.0,0.0,0.0
+Argentina,ARG,1987,0.0,0.0,0.0,0.0
+Argentina,ARG,1988,0.0,0.0,0.0,0.0
+Argentina,ARG,1989,0.0,0.0,0.0,0.0
+Argentina,ARG,1990,0.0,0.0,0.0,0.0
+Argentina,ARG,1991,0.0,0.0,0.0,0.0
+Argentina,ARG,1992,0.0,0.0,0.0,0.0
+Argentina,ARG,1993,0.0,0.0,0.0,0.0
+Argentina,ARG,1994,0.0,0.0,0.0,0.0
+Argentina,ARG,1995,0.0,0.0,0.0,0.0
+Argentina,ARG,1996,0.0,0.0,0.0,0.0
+Argentina,ARG,1997,0.0,0.0,0.0,0.0
+Argentina,ARG,1998,0.0,0.0,0.0,0.0
+Argentina,ARG,1999,0.0,0.0,0.0,0.0
+Argentina,ARG,2000,0.0,0.0,0.0,0.0
+Argentina,ARG,2001,0.0,0.0,0.0,0.0
+Argentina,ARG,2002,0.0,0.0,0.0,0.0
+Argentina,ARG,2003,0.0,0.0,0.0,0.0
+Argentina,ARG,2004,0.0,0.0,0.0,0.0
+Argentina,ARG,2005,0.0,0.0,0.0,0.0
+Argentina,ARG,2006,0.0,0.0,0.0,0.0
+Argentina,ARG,2007,0.0,0.0,0.0,0.0
+Argentina,ARG,2008,0.0,0.0,0.0,0.0
+Argentina,ARG,2009,0.0,0.0,0.0,0.0
+Argentina,ARG,2010,0.0,0.83329999,0.0,0.0
+Argentina,ARG,2011,0.0,2.0,0.0,2.0
+Argentina,ARG,2012,0.0,0.0,0.0,0.0
+Argentina,ARG,2013,0.0,0.0,0.0,0.0
+Argentina,ARG,2014,0.0,0.0,0.0,0.0
+Argentina,ARG,2015,0.0,0.0,0.0,0.0
+Argentina,ARG,2016,0.0,0.0,0.0,0.0
+Argentina,ARG,2017,0.0,1.5,0.0,1.5
+Argentina,ARG,2018,0.0,3.4667001,0.0,2.2
+Argentina,ARG,2019,1.0,2.5095,0.0,1.1762
+Argentina,ARG,2020,0.5,3.5,0.5,3.1666999
+Argentina,ARG,2021,0.5,1.0,0.0,0.33329999
+Argentina,ARG,2022,0.0,0.28330001,0.0,0.20829999
+Argentina,ARG,2023,0.0,1.0,1.0,2.2
+Armenia,ARM,1978,0.0,0.0,0.0,0.0
+Armenia,ARM,1979,0.0,0.0,0.0,0.0
+Armenia,ARM,1980,0.0,0.0,0.0,0.0
+Armenia,ARM,1981,0.0,0.0,0.0,0.0
+Armenia,ARM,1982,0.0,0.0,0.0,0.0
+Armenia,ARM,1983,0.0,0.0,0.0,0.0
+Armenia,ARM,1984,0.0,0.0,0.0,0.0
+Armenia,ARM,1985,0.0,0.0,0.0,0.0
+Armenia,ARM,1986,0.0,0.0,0.0,0.0
+Armenia,ARM,1987,0.0,0.0,0.0,0.0
+Armenia,ARM,1988,0.0,0.0,0.0,0.0
+Armenia,ARM,1989,0.0,0.0,0.0,0.0
+Armenia,ARM,1990,0.0,0.0,0.0,0.0
+Armenia,ARM,1991,0.0,0.0,0.0,0.0
+Armenia,ARM,1992,0.0,0.0,0.0,0.0
+Armenia,ARM,1993,0.0,0.0,0.0,0.0
+Armenia,ARM,1994,0.0,0.0,0.0,0.0
+Armenia,ARM,1995,0.0,0.0,0.0,0.0
+Armenia,ARM,1996,0.0,0.0,0.0,0.0
+Armenia,ARM,1997,0.0,0.0,0.0,0.0
+Armenia,ARM,1998,0.0,0.0,0.0,0.0
+Armenia,ARM,1999,0.0,0.0,0.0,0.0
+Armenia,ARM,2000,0.0,0.0,0.0,0.0
+Armenia,ARM,2001,0.0,0.0,0.0,0.0
+Armenia,ARM,2002,0.0,0.0,0.0,0.0
+Armenia,ARM,2003,0.0,0.0,0.0,0.0
+Armenia,ARM,2004,0.0,0.0,0.0,0.0
+Armenia,ARM,2005,0.0,0.0,0.0,0.0
+Armenia,ARM,2006,0.0,0.0,0.0,0.0
+Armenia,ARM,2007,0.0,0.0,0.0,0.0
+Armenia,ARM,2008,0.0,0.0,0.0,0.0
+Armenia,ARM,2009,0.0,0.0,0.0,0.0
+Armenia,ARM,2010,0.0,0.0,0.0,0.0
+Armenia,ARM,2011,0.0,0.0,0.0,0.0
+Armenia,ARM,2012,0.0,0.0,0.0,0.0
+Armenia,ARM,2013,0.0,0.0,0.0,0.0
+Armenia,ARM,2014,0.0,0.0,0.0,0.0
+Armenia,ARM,2015,0.0,0.0,0.0,0.0
+Armenia,ARM,2016,0.0,0.0,0.0,0.0
+Armenia,ARM,2017,0.0,0.0,0.0,0.16670001
+Armenia,ARM,2018,0.0,0.0,0.0,0.0
+Armenia,ARM,2019,0.0,0.0,0.0,0.0
+Armenia,ARM,2020,4.0,0.25,0.0,0.25
+Armenia,ARM,2021,1.0,0.0,0.0,0.0
+Armenia,ARM,2022,5.0,0.33329999,0.0,0.33329999
+Armenia,ARM,2023,0.0,0.46149999,0.0,0.60439998
+Australia,AUS,1978,0.0,0.0,0.0,0.0
+Australia,AUS,1979,0.0,0.0,0.0,0.0
+Australia,AUS,1980,0.0,0.0,0.0,0.0
+Australia,AUS,1981,0.0,0.0,0.0,0.0
+Australia,AUS,1982,1.0,1.0,1.0,1.0
+Australia,AUS,1983,0.0,0.0,0.0,0.0
+Australia,AUS,1984,0.0,0.0,0.0,0.0
+Australia,AUS,1985,0.0,0.0,0.0,0.0
+Australia,AUS,1986,0.0,0.0,0.0,0.0
+Australia,AUS,1987,0.0,0.0,1.0,1.0
+Australia,AUS,1988,1.0,1.0,1.0,1.0
+Australia,AUS,1989,0.0,0.0,0.0,0.0
+Australia,AUS,1990,0.0,0.2483,1.0,1.0
+Australia,AUS,1991,0.5,1.0,0.5,0.0
+Australia,AUS,1992,1.0,1.0,1.0,1.0
+Australia,AUS,1993,1.0,1.25,2.0,2.0
+Australia,AUS,1994,0.0,0.0,0.0,0.0
+Australia,AUS,1995,0.0,0.0,2.0,2.0
+Australia,AUS,1996,0.0,0.0,1.0,1.0
+Australia,AUS,1997,1.0,1.0,3.0,2.6666999
+Australia,AUS,1998,2.0,3.1111,3.5,3.6111
+Australia,AUS,1999,0.0,2.0,0.0,2.5
+Australia,AUS,2000,5.0,6.0,7.0,8.0
+Australia,AUS,2001,5.0,6.3333001,13.0,15.3333
+Australia,AUS,2002,6.0,6.5,10.0,10.5
+Australia,AUS,2003,4.0,5.5,7.0,8.0
+Australia,AUS,2004,1.0,3.0,8.0,9.0
+Australia,AUS,2005,8.0,8.3332996,14.0,13.3333
+Australia,AUS,2006,2.0,2.8333001,8.0,8.8332996
+Australia,AUS,2007,6.0,7.3125,19.0,22.3125
+Australia,AUS,2008,4.0,1.8333,7.0,6.3333001
+Australia,AUS,2009,4.0,5.8000002,14.0,14.1333
+Australia,AUS,2010,2.0,2.0,12.0,13.25
+Australia,AUS,2011,12.0,12.5,18.0,17.8333
+Australia,AUS,2012,9.0,8.25,14.0,14.05
+Australia,AUS,2013,2.0,3.2618999,10.0,10.6095
+Australia,AUS,2014,8.0,8.3332996,16.0,17.3333
+Australia,AUS,2015,13.0,16.4583,21.0,24.9583
+Australia,AUS,2016,16.0,15.7333,30.0,30.3333
+Australia,AUS,2017,10.0,18.0333,24.0,29.5667
+Australia,AUS,2018,25.0,26.875,46.5,49.233299
+Australia,AUS,2019,35.5,39.475601,67.5,70.9786
+Australia,AUS,2020,43.5,48.788399,65.833298,76.375
+Australia,AUS,2021,46.5,49.742401,91.5,95.033302
+Australia,AUS,2022,39.25,44.444,85.5,95.235703
+Australia,AUS,2023,25.4881,29.7131,77.238098,90.349098
+Austria,AUT,1978,0.0,0.0,0.0,0.0
+Austria,AUT,1979,0.0,0.0,0.0,0.0
+Austria,AUT,1980,0.0,0.0,0.0,0.0
+Austria,AUT,1981,0.0,0.0,0.0,0.0
+Austria,AUT,1982,0.0,0.0,0.0,0.0
+Austria,AUT,1983,0.0,0.0,0.0,0.0
+Austria,AUT,1984,0.0,0.0,0.0,0.0
+Austria,AUT,1985,0.0,0.0,0.0,0.0
+Austria,AUT,1986,1.0,1.0,1.0,1.0
+Austria,AUT,1987,0.5,0.5,0.0,0.0
+Austria,AUT,1988,0.0,0.0,0.5,0.5
+Austria,AUT,1989,0.0,0.0,0.0,0.0
+Austria,AUT,1990,1.0,1.0,1.0,1.0
+Austria,AUT,1991,0.0,0.0,0.0,0.0
+Austria,AUT,1992,0.0,0.0,0.0,0.0
+Austria,AUT,1993,0.0,0.0,0.0,0.0
+Austria,AUT,1994,0.0,0.0,0.0,0.0
+Austria,AUT,1995,2.0,2.0,1.0,1.0
+Austria,AUT,1996,0.0,0.0,1.0,1.0
+Austria,AUT,1997,1.0,1.0,1.0,1.0
+Austria,AUT,1998,0.0,0.0,0.0,0.0
+Austria,AUT,1999,1.0,1.5,1.0,1.5
+Austria,AUT,2000,5.0,1.0,3.0,1.0
+Austria,AUT,2001,2.0,4.1666999,2.0,2.6666999
+Austria,AUT,2002,0.0,0.47620001,1.0,1.4762
+Austria,AUT,2003,3.0,2.0,2.0,2.0
+Austria,AUT,2004,1.0,1.0,2.0,1.25
+Austria,AUT,2005,2.0,1.5,1.0,1.5
+Austria,AUT,2006,2.0,1.0,2.0,1.0
+Austria,AUT,2007,1.0,3.6666999,2.0,5.3333001
+Austria,AUT,2008,4.3333001,5.4499998,3.3333001,3.45
+Austria,AUT,2009,5.0,5.2476001,3.0,2.9143
+Austria,AUT,2010,1.0,2.5,0.0,1.0
+Austria,AUT,2011,4.0,7.5,0.0,2.0
+Austria,AUT,2012,3.6666999,6.5,2.0,4.8000002
+Austria,AUT,2013,6.0,5.4499998,5.0833001,3.7909
+Austria,AUT,2014,10.0,11.6111,10.0,11.6111
+Austria,AUT,2015,3.0,4.6444001,2.0,3.5778
+Austria,AUT,2016,12.0,16.0333,8.0,8.3999996
+Austria,AUT,2017,15.0,17.3643,7.0,10.2234
+Austria,AUT,2018,16.3333,21.6667,9.5,12.7667
+Austria,AUT,2019,32.0,38.783298,21.8333,24.9
+Austria,AUT,2020,17.8333,23.518999,12.0,13.7917
+Austria,AUT,2021,26.3333,35.442902,24.8333,27.8524
+Austria,AUT,2022,30.0,41.9548,30.5,37.916698
+Austria,AUT,2023,14.5,35.9286,20.5,24.4881
+Belgium,BEL,1978,0.0,0.0,0.0,0.0
+Belgium,BEL,1979,0.0,0.0,0.0,0.0
+Belgium,BEL,1980,0.0,0.0,0.0,0.0
+Belgium,BEL,1981,0.0,0.0,0.0,0.0
+Belgium,BEL,1982,0.0,0.0,0.0,0.0
+Belgium,BEL,1983,0.0,0.0,0.0,0.0
+Belgium,BEL,1984,0.0,0.0,0.0,0.0
+Belgium,BEL,1985,0.0,0.0,0.0,0.0
+Belgium,BEL,1986,0.0,0.0,0.0,0.0
+Belgium,BEL,1987,0.0,0.0,0.0,0.0
+Belgium,BEL,1988,1.0,1.0,0.0,0.0
+Belgium,BEL,1989,0.0,0.0,0.0,0.0
+Belgium,BEL,1990,0.0,0.0,0.0,0.0
+Belgium,BEL,1991,1.0,0.5,1.0,0.5
+Belgium,BEL,1992,2.0,2.0,0.0,0.0
+Belgium,BEL,1993,2.0,2.0,0.0,0.0
+Belgium,BEL,1994,0.0,0.5,0.0,0.0
+Belgium,BEL,1995,0.0,0.0,0.0,0.0
+Belgium,BEL,1996,3.0,2.0,1.0,0.0
+Belgium,BEL,1997,0.0,0.0,0.0,0.0
+Belgium,BEL,1998,3.0,2.0,3.0,2.0
+Belgium,BEL,1999,2.0,2.0,0.0,0.0
+Belgium,BEL,2000,1.0,1.5,2.0,2.0
+Belgium,BEL,2001,3.0,2.0,6.0,3.5
+Belgium,BEL,2002,3.0,2.6666999,2.0,1.7083
+Belgium,BEL,2003,3.0,2.75,1.0,0.75
+Belgium,BEL,2004,0.0,1.0,0.25,1.0
+Belgium,BEL,2005,5.0,6.0,2.0,3.0
+Belgium,BEL,2006,1.0,1.5,0.0,0.5
+Belgium,BEL,2007,2.0,2.6666999,0.0,0.33329999
+Belgium,BEL,2008,5.0,6.0,4.0,4.0
+Belgium,BEL,2009,4.0,4.9524002,1.0,1.9524
+Belgium,BEL,2010,4.5,3.3762,5.5,4.5429001
+Belgium,BEL,2011,3.5,6.0,4.0,4.5
+Belgium,BEL,2012,5.8333001,9.4666996,5.0,7.0857
+Belgium,BEL,2013,8.0,10.0357,4.25,6.5356998
+Belgium,BEL,2014,16.0,18.75,13.0,15.7917
+Belgium,BEL,2015,16.5,18.8167,12.0,11.55
+Belgium,BEL,2016,7.5,17.450001,14.0,18.2167
+Belgium,BEL,2017,21.25,22.266701,11.25,12.8833
+Belgium,BEL,2018,41.833302,43.477798,24.8333,20.361099
+Belgium,BEL,2019,36.0,40.521999,32.5,35.9095
+Belgium,BEL,2020,45.416698,50.740101,33.833302,29.950001
+Belgium,BEL,2021,34.200001,42.839699,22.618999,24.4154
+Belgium,BEL,2022,44.25,47.391701,30.950001,26.725
+Belgium,BEL,2023,33.200001,41.806702,26.9221,27.134501
+Bulgaria,BGR,1978,0.0,0.0,0.0,0.0
+Bulgaria,BGR,1979,0.0,0.0,0.0,0.0
+Bulgaria,BGR,1980,0.0,0.0,0.0,0.0
+Bulgaria,BGR,1981,0.0,0.0,0.0,0.0
+Bulgaria,BGR,1982,0.0,0.0,0.0,0.0
+Bulgaria,BGR,1983,0.0,0.0,0.0,0.0
+Bulgaria,BGR,1984,0.0,0.0,0.0,0.0
+Bulgaria,BGR,1985,0.0,0.0,0.0,0.0
+Bulgaria,BGR,1986,0.0,0.0,0.0,0.0
+Bulgaria,BGR,1987,0.0,0.0,0.0,0.0
+Bulgaria,BGR,1988,0.0,0.0,0.0,0.0
+Bulgaria,BGR,1989,0.0,0.0,0.0,0.0
+Bulgaria,BGR,1990,0.0,0.0,0.0,0.0
+Bulgaria,BGR,1991,0.0,0.0,0.0,0.0
+Bulgaria,BGR,1992,0.0,0.0,0.0,0.0
+Bulgaria,BGR,1993,0.0,0.0,0.0,0.0
+Bulgaria,BGR,1994,0.0,0.0,0.0,0.0
+Bulgaria,BGR,1995,0.0,0.0,0.0,0.0
+Bulgaria,BGR,1996,0.0,0.0,0.0,0.0
+Bulgaria,BGR,1997,0.0,0.0,0.0,0.0
+Bulgaria,BGR,1998,0.0,0.5,0.0,0.5
+Bulgaria,BGR,1999,0.0,0.0,0.0,0.0
+Bulgaria,BGR,2000,0.0,0.0,0.0,0.0
+Bulgaria,BGR,2001,0.0,0.0,0.0,0.0
+Bulgaria,BGR,2002,0.0,0.5,0.0,0.5
+Bulgaria,BGR,2003,0.0,0.0,0.0,0.0
+Bulgaria,BGR,2004,0.0,0.0,0.0,0.0
+Bulgaria,BGR,2005,0.0,0.0,0.0,0.0
+Bulgaria,BGR,2006,0.0,0.0,0.0,0.0
+Bulgaria,BGR,2007,0.0,0.0,0.0,0.0
+Bulgaria,BGR,2008,1.0,1.0,1.0,1.0
+Bulgaria,BGR,2009,0.0,0.0,0.0,0.0
+Bulgaria,BGR,2010,0.0,0.0,0.0,0.0
+Bulgaria,BGR,2011,0.0,0.0,0.0,0.0
+Bulgaria,BGR,2012,1.0,1.0,2.0,3.0
+Bulgaria,BGR,2013,0.0,0.0,0.0,1.0
+Bulgaria,BGR,2014,0.0,0.0,0.0,1.0
+Bulgaria,BGR,2015,0.0,0.0,0.0,1.0
+Bulgaria,BGR,2016,0.0,0.0,0.0,0.0
+Bulgaria,BGR,2017,0.0,0.0,0.0,0.0
+Bulgaria,BGR,2018,0.0,0.0,0.0,0.0
+Bulgaria,BGR,2019,1.0,1.0,1.0,1.0
+Bulgaria,BGR,2020,1.0,1.4,0.0,0.0
+Bulgaria,BGR,2021,2.0,2.75,0.0,0.75
+Bulgaria,BGR,2022,0.0,0.0,1.0,1.0
+Bulgaria,BGR,2023,0.0,0.0,0.0,0.5
+Bosnia And Herzegovina,BIH,1978,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,1979,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,1980,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,1981,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,1982,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,1983,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,1984,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,1985,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,1986,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,1987,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,1988,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,1989,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,1990,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,1991,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,1992,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,1993,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,1994,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,1995,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,1996,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,1997,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,1998,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,1999,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,2000,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,2001,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,2002,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,2003,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,2004,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,2005,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,2006,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,2007,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,2008,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,2009,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,2010,0.0,0.0,0.0,0.5
+Bosnia And Herzegovina,BIH,2011,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,2012,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,2013,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,2014,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,2015,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,2016,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,2017,0.25,0.33329999,0.25,0.33329999
+Bosnia And Herzegovina,BIH,2018,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,2019,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,2020,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,2021,0.0,0.0,0.0,0.0
+Bosnia And Herzegovina,BIH,2022,0.0,0.2,0.0,0.33329999
+Bosnia And Herzegovina,BIH,2023,0.0,0.1,0.0,0.0
+Belarus,BLR,1978,0.0,0.0,0.0,0.0
+Belarus,BLR,1979,0.0,0.0,0.0,0.0
+Belarus,BLR,1980,0.0,0.0,0.0,0.0
+Belarus,BLR,1981,0.0,0.0,0.0,0.0
+Belarus,BLR,1982,0.0,0.0,0.0,0.0
+Belarus,BLR,1983,0.0,0.0,0.0,0.0
+Belarus,BLR,1984,0.0,0.0,0.0,0.0
+Belarus,BLR,1985,0.0,0.0,0.0,0.0
+Belarus,BLR,1986,0.0,0.0,0.0,0.0
+Belarus,BLR,1987,0.0,0.0,0.0,0.0
+Belarus,BLR,1988,0.0,0.0,0.0,0.0
+Belarus,BLR,1989,0.0,0.0,0.0,0.0
+Belarus,BLR,1990,0.0,0.0,0.0,0.0
+Belarus,BLR,1991,0.0,0.0,0.0,0.0
+Belarus,BLR,1992,0.0,0.0,0.0,0.0
+Belarus,BLR,1993,0.0,0.0,0.0,0.0
+Belarus,BLR,1994,0.0,0.0,0.0,0.0
+Belarus,BLR,1995,0.0,0.0,0.0,1.0
+Belarus,BLR,1996,0.0,0.0,0.0,0.0
+Belarus,BLR,1997,0.0,0.0,0.0,0.0
+Belarus,BLR,1998,0.0,0.0,0.0,0.0
+Belarus,BLR,1999,0.0,0.33329999,0.0,0.33329999
+Belarus,BLR,2000,0.0,0.33329999,0.0,0.33329999
+Belarus,BLR,2001,0.0,0.0,0.0,0.75
+Belarus,BLR,2002,0.0,0.0,0.0,0.33329999
+Belarus,BLR,2003,0.0,1.0,0.0,0.0
+Belarus,BLR,2004,0.0,0.0,0.0,0.0
+Belarus,BLR,2005,0.0,0.0,0.0,0.0
+Belarus,BLR,2006,0.0,0.0,0.0,0.0
+Belarus,BLR,2007,0.0,0.0,0.0,0.0
+Belarus,BLR,2008,0.0,0.0,0.0,0.0
+Belarus,BLR,2009,0.0,0.0,0.0,0.0
+Belarus,BLR,2010,0.0,1.3333,0.0,1.3333
+Belarus,BLR,2011,0.0,0.0,0.0,0.0
+Belarus,BLR,2012,0.0,0.0,0.0,0.0
+Belarus,BLR,2013,0.0,0.0,0.0,0.0
+Belarus,BLR,2014,0.0,0.0,1.0,1.0
+Belarus,BLR,2015,0.0,0.0,0.0,0.0
+Belarus,BLR,2016,0.0,0.0,0.0,0.0
+Belarus,BLR,2017,0.0,1.1667,0.0,1.1667
+Belarus,BLR,2018,0.0,0.0,0.83329999,2.25
+Belarus,BLR,2019,0.0,0.61669999,0.0,0.61669999
+Belarus,BLR,2020,0.0,7.5,0.0,0.0
+Belarus,BLR,2021,0.0,1.5,0.0,2.2667
+Belarus,BLR,2022,0.0,2.3333001,0.0,0.0
+Belarus,BLR,2023,0.0,0.0,0.0,0.0
+Bermuda,BMU,1978,0.0,0.0,0.0,0.0
+Bermuda,BMU,1979,0.0,0.0,0.0,0.0
+Bermuda,BMU,1980,0.0,0.0,0.0,0.0
+Bermuda,BMU,1981,0.0,0.0,0.0,0.0
+Bermuda,BMU,1982,0.0,0.0,0.0,0.0
+Bermuda,BMU,1983,0.0,0.0,0.0,0.0
+Bermuda,BMU,1984,0.0,0.0,0.0,0.0
+Bermuda,BMU,1985,0.0,0.0,0.0,0.0
+Bermuda,BMU,1986,0.0,0.0,0.0,0.0
+Bermuda,BMU,1987,0.0,0.0,0.0,0.0
+Bermuda,BMU,1988,0.0,0.0,0.0,0.0
+Bermuda,BMU,1989,0.0,0.0,0.0,0.0
+Bermuda,BMU,1990,0.0,0.0,0.0,0.0
+Bermuda,BMU,1991,0.0,0.0,0.0,0.0
+Bermuda,BMU,1992,0.0,0.0,0.0,0.0
+Bermuda,BMU,1993,0.0,0.0,0.0,0.0
+Bermuda,BMU,1994,0.0,0.0,0.0,0.0
+Bermuda,BMU,1995,0.0,0.0,0.0,0.0
+Bermuda,BMU,1996,0.0,0.0,0.0,0.0
+Bermuda,BMU,1997,0.0,0.0,0.0,0.0
+Bermuda,BMU,1998,0.0,0.0,0.0,0.0
+Bermuda,BMU,1999,0.0,0.0,0.0,0.0
+Bermuda,BMU,2000,0.0,0.0,0.0,0.0
+Bermuda,BMU,2001,0.0,0.0,0.0,0.0
+Bermuda,BMU,2002,0.0,0.0,0.0,0.0
+Bermuda,BMU,2003,0.0,0.0,0.0,0.0
+Bermuda,BMU,2004,0.0,0.0,0.0,0.0
+Bermuda,BMU,2005,1.0,0.0,0.0,0.0
+Bermuda,BMU,2006,3.0,0.0,3.0,0.0
+Bermuda,BMU,2007,3.0,0.0,2.0,0.0
+Bermuda,BMU,2008,1.0,0.0,2.0,0.0
+Bermuda,BMU,2009,1.0,0.25,0.0,0.25
+Bermuda,BMU,2010,0.0,0.0,0.0,0.0
+Bermuda,BMU,2011,0.0,0.0,0.0,0.0
+Bermuda,BMU,2012,0.0,0.0,0.0,0.0
+Bermuda,BMU,2013,0.0,0.0,0.0,0.0
+Bermuda,BMU,2014,0.0,0.0,1.0,0.0
+Bermuda,BMU,2015,0.0,0.0,0.0,0.0
+Bermuda,BMU,2016,0.0,0.0,0.0,0.0
+Bermuda,BMU,2017,0.0,0.0,0.0,0.0
+Bermuda,BMU,2018,0.0,0.0,0.0,0.0
+Bermuda,BMU,2019,0.0,0.0,0.0,0.0
+Bermuda,BMU,2020,0.0,0.0,0.0,0.0
+Bermuda,BMU,2021,4.0,0.0,1.0,0.0
+Bermuda,BMU,2022,0.0,0.0,0.0,0.0
+Bermuda,BMU,2023,0.0,0.0,1.0,0.25
+Brazil,BRA,1978,0.0,0.0,0.0,0.0
+Brazil,BRA,1979,0.0,0.0,0.0,0.0
+Brazil,BRA,1980,0.0,0.0,0.0,0.0
+Brazil,BRA,1981,0.0,0.0,0.0,0.0
+Brazil,BRA,1982,0.0,0.0,0.0,0.0
+Brazil,BRA,1983,0.0,0.0,0.0,0.0
+Brazil,BRA,1984,0.0,0.0,0.0,0.0
+Brazil,BRA,1985,0.0,0.0,0.0,0.0
+Brazil,BRA,1986,0.0,0.0,0.0,0.0
+Brazil,BRA,1987,0.0,0.0,0.0,0.0
+Brazil,BRA,1988,0.0,0.0,0.0,0.0
+Brazil,BRA,1989,0.0,0.0,0.0,0.0
+Brazil,BRA,1990,0.0,0.0,0.0,0.0
+Brazil,BRA,1991,0.0,0.0,0.0,0.0
+Brazil,BRA,1992,0.0,0.0,0.0,0.0
+Brazil,BRA,1993,0.0,0.0,0.0,0.0
+Brazil,BRA,1994,0.0,0.0,0.0,0.0
+Brazil,BRA,1995,0.0,0.0,0.0,0.0
+Brazil,BRA,1996,0.0,0.0,0.0,0.0
+Brazil,BRA,1997,0.0,0.0,0.0,0.0
+Brazil,BRA,1998,0.0,0.0,0.0,0.0
+Brazil,BRA,1999,0.0,0.0,0.0,0.0
+Brazil,BRA,2000,0.0,0.0,0.0,0.0
+Brazil,BRA,2001,0.0,0.0,0.0,0.0
+Brazil,BRA,2002,0.0,0.0,0.0,0.0
+Brazil,BRA,2003,0.0,0.40000001,0.0,0.40000001
+Brazil,BRA,2004,0.0,0.0,0.0,0.0
+Brazil,BRA,2005,0.0,0.5,1.0,1.9
+Brazil,BRA,2006,1.0,1.0,2.0,2.0
+Brazil,BRA,2007,0.0,0.0,0.0,0.0
+Brazil,BRA,2008,0.0,0.64289999,0.0,0.64289999
+Brazil,BRA,2009,0.0,0.0,1.0,1.0
+Brazil,BRA,2010,0.0,0.25,1.0,1.75
+Brazil,BRA,2011,1.0,1.0,1.0,1.0
+Brazil,BRA,2012,0.0,0.0,2.0,3.0
+Brazil,BRA,2013,1.0,2.3333001,4.0,5.9166999
+Brazil,BRA,2014,0.0,0.83329999,1.0,2.1666999
+Brazil,BRA,2015,1.0,2.6666999,5.0,9.0
+Brazil,BRA,2016,2.0,4.8333001,7.0,11.9833
+Brazil,BRA,2017,2.0,5.5,6.0,12.0
+Brazil,BRA,2018,0.83329999,6.4250002,4.8333001,16.325001
+Brazil,BRA,2019,4.5,10.0571,13.0,24.5214
+Brazil,BRA,2020,5.5,17.003201,11.0,31.746799
+Brazil,BRA,2021,5.5,14.2393,11.0,29.5238
+Brazil,BRA,2022,4.8333001,8.7143002,8.8332996,16.0333
+Brazil,BRA,2023,0.5,2.9166999,6.5,10.75
+Canada,CAN,1978,0.0,0.0,0.0,0.0
+Canada,CAN,1979,1.0,1.0,0.0,0.0
+Canada,CAN,1980,0.0,0.0,0.0,0.0
+Canada,CAN,1981,0.0,0.0,0.0,0.0
+Canada,CAN,1982,0.0,1.0,0.0,1.0
+Canada,CAN,1983,0.0,0.0,0.0,0.0
+Canada,CAN,1984,0.0,0.0,0.0,0.0
+Canada,CAN,1985,0.0,0.0,0.0,0.0
+Canada,CAN,1986,0.0,0.0,0.0,0.0
+Canada,CAN,1987,1.0,1.0,0.0,0.0
+Canada,CAN,1988,0.0,1.0,0.0,0.0
+Canada,CAN,1989,2.0,1.25,0.0,0.0
+Canada,CAN,1990,2.0,0.16670001,0.0,0.0
+Canada,CAN,1991,3.0,4.5,1.0,1.0
+Canada,CAN,1992,1.0,4.0,1.0,1.0
+Canada,CAN,1993,0.0,2.0,1.0,3.0
+Canada,CAN,1994,1.0,2.0,1.0,0.0
+Canada,CAN,1995,1.0,0.0,1.0,0.0
+Canada,CAN,1996,3.0,4.3333001,3.0,4.0
+Canada,CAN,1997,2.5,3.0,5.5,6.0
+Canada,CAN,1998,1.0,1.75,4.0,3.3333001
+Canada,CAN,1999,4.0,3.8333001,4.0,5.0332999
+Canada,CAN,2000,1.0,7.0,3.8,7.5999999
+Canada,CAN,2001,2.5,3.6666999,8.5,8.8332996
+Canada,CAN,2002,5.0,10.5833,7.0,10.9167
+Canada,CAN,2003,6.0,7.6666999,9.3332996,10.25
+Canada,CAN,2004,9.0,12.9286,11.25,15.7286
+Canada,CAN,2005,14.0,16.5667,11.0,15.9833
+Canada,CAN,2006,11.5,15.3571,10.0,14.9583
+Canada,CAN,2007,14.0,20.1583,19.0,23.725
+Canada,CAN,2008,11.0,16.8333,20.049999,21.4238
+Canada,CAN,2009,15.5,16.6929,21.5,21.3929
+Canada,CAN,2010,15.0,12.3667,25.0,22.700001
+Canada,CAN,2011,4.0,5.375,19.0,19.241699
+Canada,CAN,2012,17.0,23.319,26.1667,34.442902
+Canada,CAN,2013,20.9167,25.131001,32.666698,39.938099
+Canada,CAN,2014,21.3333,28.4167,22.6667,26.15
+Canada,CAN,2015,16.3333,29.7167,32.333302,47.366699
+Canada,CAN,2016,35.833302,44.266701,48.833302,63.6936
+Canada,CAN,2017,57.0,71.566704,90.333298,112.169
+Canada,CAN,2018,63.5,78.5905,99.5,123.5659
+Canada,CAN,2019,91.199997,132.53169,161.2,216.9921
+Canada,CAN,2020,82.942902,120.4111,128.1429,214.28889
+Canada,CAN,2021,130.0,213.00281,196.59171,339.48999
+Canada,CAN,2022,109.0,177.36031,181.1667,296.34891
+Canada,CAN,2023,90.833298,127.0001,133.02049,227.3378
+Switzerland,CHE,1978,0.0,0.0,0.0,0.0
+Switzerland,CHE,1979,0.0,0.0,0.0,0.0
+Switzerland,CHE,1980,0.0,0.0,0.0,0.0
+Switzerland,CHE,1981,0.0,0.0,0.0,0.0
+Switzerland,CHE,1982,0.0,0.0,0.0,0.0
+Switzerland,CHE,1983,0.0,0.0,0.0,0.0
+Switzerland,CHE,1984,0.0,0.0,0.0,0.0
+Switzerland,CHE,1985,0.0,0.0,0.0,0.0
+Switzerland,CHE,1986,0.0,0.0,0.0,0.0
+Switzerland,CHE,1987,0.0,0.0,0.0,0.0
+Switzerland,CHE,1988,1.0,0.0,0.0,0.0
+Switzerland,CHE,1989,1.0,1.0,0.0,0.0
+Switzerland,CHE,1990,0.0,1.3333,0.0,0.0
+Switzerland,CHE,1991,0.0,1.0,0.0,1.0
+Switzerland,CHE,1992,0.0,0.0,0.0,0.0
+Switzerland,CHE,1993,1.0,4.0,0.0,1.0
+Switzerland,CHE,1994,2.0,4.0,0.0,1.0
+Switzerland,CHE,1995,3.0,3.0,2.0,2.0
+Switzerland,CHE,1996,1.0,3.0,0.0,2.0
+Switzerland,CHE,1997,2.0,2.0,2.0,2.0
+Switzerland,CHE,1998,2.0,2.2,1.0,1.3333
+Switzerland,CHE,1999,6.0,6.7618999,3.0,3.4286001
+Switzerland,CHE,2000,6.5,4.0,3.5,2.5
+Switzerland,CHE,2001,3.0,2.6666999,2.5,1.5
+Switzerland,CHE,2002,8.0,2.9000001,6.5,3.5
+Switzerland,CHE,2003,8.0,7.0999999,10.0,9.7333002
+Switzerland,CHE,2004,4.0,3.25,8.0,4.0
+Switzerland,CHE,2005,14.0,4.1999998,6.0,2.2
+Switzerland,CHE,2006,9.5,0.86669999,7.0,0.86669999
+Switzerland,CHE,2007,2.0,1.6667,3.0,0.66670001
+Switzerland,CHE,2008,6.0,2.9444001,8.5,2.6666999
+Switzerland,CHE,2009,6.5,2.1429,6.0,2.4762001
+Switzerland,CHE,2010,12.5,6.5,8.5,2.5
+Switzerland,CHE,2011,17.5,7.8333001,10.5,3.1666999
+Switzerland,CHE,2012,28.0,15.9,17.5,12.3
+Switzerland,CHE,2013,18.0,16.700001,17.5,13.9833
+Switzerland,CHE,2014,26.6,19.271601,22.6,13.7716
+Switzerland,CHE,2015,31.5,28.125401,39.5,22.820601
+Switzerland,CHE,2016,42.5,42.133301,39.700001,36.799999
+Switzerland,CHE,2017,70.0,39.5345,45.5,37.426201
+Switzerland,CHE,2018,72.333298,53.799999,46.0,44.2929
+Switzerland,CHE,2019,134.0833,100.6418,75.25,74.880302
+Switzerland,CHE,2020,229.3333,109.5358,151.48331,100.6084
+Switzerland,CHE,2021,204.5,93.588501,141.3333,100.9808
+Switzerland,CHE,2022,227.00771,118.2849,132.67439,80.379303
+Switzerland,CHE,2023,188.0,89.618301,138.8333,86.404404
+Chile,CHL,1978,0.0,0.0,0.0,0.0
+Chile,CHL,1979,0.0,0.0,0.0,0.0
+Chile,CHL,1980,0.0,0.0,0.0,0.0
+Chile,CHL,1981,0.0,0.0,0.0,0.0
+Chile,CHL,1982,0.0,0.0,0.0,0.0
+Chile,CHL,1983,0.0,0.0,0.0,0.0
+Chile,CHL,1984,0.0,0.0,0.0,0.0
+Chile,CHL,1985,0.0,0.0,0.0,0.0
+Chile,CHL,1986,0.0,0.0,0.0,0.0
+Chile,CHL,1987,0.0,0.0,0.0,0.0
+Chile,CHL,1988,0.0,0.0,0.0,0.0
+Chile,CHL,1989,0.0,0.0,0.0,0.0
+Chile,CHL,1990,0.0,0.0,0.0,0.0
+Chile,CHL,1991,0.0,0.0,0.0,0.0
+Chile,CHL,1992,0.0,0.0,0.0,0.0
+Chile,CHL,1993,0.0,0.0,0.0,0.0
+Chile,CHL,1994,0.0,0.0,0.0,0.0
+Chile,CHL,1995,0.0,0.0,0.0,0.0
+Chile,CHL,1996,0.0,0.0,0.0,0.0
+Chile,CHL,1997,0.0,0.0,0.0,0.0
+Chile,CHL,1998,0.0,0.0,0.0,0.0
+Chile,CHL,1999,0.0,0.0,0.0,0.0
+Chile,CHL,2000,0.0,0.0,0.0,0.0
+Chile,CHL,2001,0.0,0.0,0.0,0.0
+Chile,CHL,2002,0.0,0.0,0.0,0.0
+Chile,CHL,2003,0.0,0.0,0.0,0.0
+Chile,CHL,2004,0.0,0.0,0.0,0.0
+Chile,CHL,2005,0.0,0.0,0.0,0.0
+Chile,CHL,2006,0.0,0.0,0.0,0.0
+Chile,CHL,2007,0.0,0.0,0.0,0.0
+Chile,CHL,2008,0.0,0.0,0.0,0.0
+Chile,CHL,2009,0.0,0.0,1.0,1.0
+Chile,CHL,2010,0.0,0.0,0.0,0.0
+Chile,CHL,2011,0.0,0.0,0.0,0.0
+Chile,CHL,2012,0.0,0.0,0.0,0.0
+Chile,CHL,2013,0.0,0.0,0.0,0.1429
+Chile,CHL,2014,0.0,0.0,0.0,0.0
+Chile,CHL,2015,1.0,1.0,3.0,3.0
+Chile,CHL,2016,0.0,1.0,0.0,1.0
+Chile,CHL,2017,0.0,0.0,0.0,0.0
+Chile,CHL,2018,0.0,0.33329999,0.0,0.33329999
+Chile,CHL,2019,0.0,0.75,1.0,1.75
+Chile,CHL,2020,4.0,4.1666999,7.0,7.1666999
+Chile,CHL,2021,3.0,3.0,6.0,6.75
+Chile,CHL,2022,5.0,4.9166999,6.0,5.9166999
+Chile,CHL,2023,0.0,0.0,4.0,4.7666998
+China,CHN,1978,0.0,0.0,0.0,0.0
+China,CHN,1979,0.0,0.0,0.0,0.0
+China,CHN,1980,0.0,0.0,0.0,0.0
+China,CHN,1981,0.0,0.0,0.0,0.0
+China,CHN,1982,0.0,0.0,0.0,0.0
+China,CHN,1983,0.0,0.0,0.0,0.0
+China,CHN,1984,0.0,0.0,0.0,0.0
+China,CHN,1985,0.0,0.0,0.0,0.0
+China,CHN,1986,0.0,0.0,0.0,0.0
+China,CHN,1987,0.0,0.0,0.0,0.0
+China,CHN,1988,0.0,0.0,0.0,0.0
+China,CHN,1989,0.0,0.0,0.0,0.0
+China,CHN,1990,0.0,0.0,0.0,0.0
+China,CHN,1991,0.0,0.0,0.0,0.0
+China,CHN,1992,0.0,0.0,0.0,0.0
+China,CHN,1993,0.0,0.0,0.0,0.0
+China,CHN,1994,0.0,0.0,0.0,0.0
+China,CHN,1995,0.0,0.0,0.0,0.0
+China,CHN,1996,0.0,0.0,0.0,0.0
+China,CHN,1997,0.0,0.0,0.0,0.0
+China,CHN,1998,1.0,1.0,1.0,1.0
+China,CHN,1999,0.0,0.0,1.0,1.0
+China,CHN,2000,0.0,0.0,1.5,6.9285998
+China,CHN,2001,0.0,2.8333001,1.5,4.1666999
+China,CHN,2002,0.0,2.0,1.0,1.3333
+China,CHN,2003,0.0,0.66670001,0.0,0.66670001
+China,CHN,2004,0.5,6.5,2.0,8.3000002
+China,CHN,2005,0.0,0.75,0.0,3.5
+China,CHN,2006,4.0,9.25,4.0,9.6667004
+China,CHN,2007,1.0,5.75,7.0,13.0833
+China,CHN,2008,3.5,8.0667,17.0,22.7167
+China,CHN,2009,15.0,22.5833,21.5,35.2048
+China,CHN,2010,14.5,35.233299,35.5,69.900002
+China,CHN,2011,13.0,31.775,31.0,63.229801
+China,CHN,2012,13.5,36.266701,53.0,86.7024
+China,CHN,2013,58.0,78.532097,157.0,184.45599
+China,CHN,2014,108.5,138.1833,281.5,308.28329
+China,CHN,2015,157.5,169.37379,412.83331,441.5976
+China,CHN,2016,247.0,277.57501,890.16669,984.04718
+China,CHN,2017,343.41669,380.0527,1469.4167,1549.4326
+China,CHN,2018,574.24048,681.02692,2315.7405,2467.4067
+China,CHN,2019,724.08331,802.03387,3063.0833,3237.3638
+China,CHN,2020,968.5,965.0332,4402.6665,4408.0142
+China,CHN,2021,1342.0,1358.5514,4481.6665,4417.502
+China,CHN,2022,1046.8333,1057.1687,4065.5,4102.02
+China,CHN,2023,608.5,642.64398,3215.5,3264.0518
+Colombia,COL,1978,0.0,0.0,0.0,0.0
+Colombia,COL,1979,0.0,0.0,0.0,0.0
+Colombia,COL,1980,0.0,0.0,0.0,0.0
+Colombia,COL,1981,0.0,0.0,0.0,0.0
+Colombia,COL,1982,0.0,0.0,0.0,0.0
+Colombia,COL,1983,0.0,0.0,0.0,0.0
+Colombia,COL,1984,0.0,0.0,0.0,0.0
+Colombia,COL,1985,0.0,0.0,0.0,0.0
+Colombia,COL,1986,0.0,0.0,0.0,0.0
+Colombia,COL,1987,0.0,0.0,0.0,0.0
+Colombia,COL,1988,0.0,0.0,0.0,0.0
+Colombia,COL,1989,0.0,0.0,0.0,0.0
+Colombia,COL,1990,0.0,0.0,0.0,0.0
+Colombia,COL,1991,0.0,0.0,0.0,0.0
+Colombia,COL,1992,0.0,0.0,0.0,0.0
+Colombia,COL,1993,0.0,0.0,0.0,0.0
+Colombia,COL,1994,0.0,0.0,0.0,0.0
+Colombia,COL,1995,0.0,0.0,0.0,0.0
+Colombia,COL,1996,0.0,0.0,0.0,0.0
+Colombia,COL,1997,0.0,0.0,0.0,0.0
+Colombia,COL,1998,0.0,0.0,0.0,0.0
+Colombia,COL,1999,0.0,0.0,0.0,0.0
+Colombia,COL,2000,0.0,0.0,0.0,0.0
+Colombia,COL,2001,0.0,0.0,0.0,0.0
+Colombia,COL,2002,0.0,0.0,0.0,0.0
+Colombia,COL,2003,0.0,0.0,0.0,0.0
+Colombia,COL,2004,0.0,0.0,0.0,0.0
+Colombia,COL,2005,0.0,0.0,0.0,0.0
+Colombia,COL,2006,0.0,0.0,0.0,0.0
+Colombia,COL,2007,0.0,0.0,0.0,0.0
+Colombia,COL,2008,0.0,0.0,0.0,0.0
+Colombia,COL,2009,0.0,0.0,0.0,0.0
+Colombia,COL,2010,0.0,0.0,0.0,0.0
+Colombia,COL,2011,0.0,0.0,0.0,0.0
+Colombia,COL,2012,0.0,0.0,0.0,0.0
+Colombia,COL,2013,0.0,0.25,0.0,0.0
+Colombia,COL,2014,1.0,1.5,1.0,1.25
+Colombia,COL,2015,0.0,0.0,1.0,1.5
+Colombia,COL,2016,1.0,1.0,1.0,1.25
+Colombia,COL,2017,0.0,0.0,0.0,1.0
+Colombia,COL,2018,0.0,1.0,2.0,3.0
+Colombia,COL,2019,0.0,0.5,2.0,3.1666999
+Colombia,COL,2020,0.0,0.0,2.0,3.0833001
+Colombia,COL,2021,0.0,0.25,1.0,1.75
+Colombia,COL,2022,0.0,0.66670001,2.5,4.0
+Colombia,COL,2023,0.0,0.0,6.4000001,7.0500002
+Costa Rica,CRI,1978,0.0,0.0,0.0,0.0
+Costa Rica,CRI,1979,0.0,0.0,0.0,0.0
+Costa Rica,CRI,1980,0.0,0.0,0.0,0.0
+Costa Rica,CRI,1981,0.0,0.0,0.0,0.0
+Costa Rica,CRI,1982,0.0,0.0,0.0,0.0
+Costa Rica,CRI,1983,0.0,0.0,0.0,0.0
+Costa Rica,CRI,1984,0.0,0.0,0.0,0.0
+Costa Rica,CRI,1985,0.0,0.0,0.0,0.0
+Costa Rica,CRI,1986,0.0,0.0,0.0,0.0
+Costa Rica,CRI,1987,0.0,0.0,0.0,0.0
+Costa Rica,CRI,1988,0.0,0.0,0.0,0.0
+Costa Rica,CRI,1989,0.0,0.0,0.0,0.0
+Costa Rica,CRI,1990,0.0,0.0,0.0,0.0
+Costa Rica,CRI,1991,0.0,0.0,0.0,0.0
+Costa Rica,CRI,1992,0.0,0.0,0.0,0.0
+Costa Rica,CRI,1993,0.0,0.0,0.0,0.0
+Costa Rica,CRI,1994,0.0,0.0,0.0,0.0
+Costa Rica,CRI,1995,0.0,0.0,0.0,0.0
+Costa Rica,CRI,1996,0.0,0.0,0.0,0.0
+Costa Rica,CRI,1997,0.0,0.0,0.0,0.0
+Costa Rica,CRI,1998,0.0,0.0,0.0,0.0
+Costa Rica,CRI,1999,0.0,0.0,0.0,0.0
+Costa Rica,CRI,2000,0.0,0.0,0.0,0.0
+Costa Rica,CRI,2001,0.0,0.0,0.0,0.0
+Costa Rica,CRI,2002,0.0,0.0,0.0,0.0
+Costa Rica,CRI,2003,0.0,0.0,0.0,0.0
+Costa Rica,CRI,2004,0.0,0.0,0.0,0.0
+Costa Rica,CRI,2005,0.0,0.0,0.0,0.0
+Costa Rica,CRI,2006,0.0,0.0,0.0,0.0
+Costa Rica,CRI,2007,0.0,0.0,0.0,0.0
+Costa Rica,CRI,2008,0.0,0.0,0.0,0.0
+Costa Rica,CRI,2009,0.0,0.0,0.0,0.0
+Costa Rica,CRI,2010,0.0,0.0,0.0,0.0
+Costa Rica,CRI,2011,0.0,0.0,0.0,0.0
+Costa Rica,CRI,2012,0.0,0.0,0.0,0.0
+Costa Rica,CRI,2013,0.0,0.0,0.0,0.0
+Costa Rica,CRI,2014,0.0,0.0,0.0,0.0
+Costa Rica,CRI,2015,0.0,0.0,0.0,0.0
+Costa Rica,CRI,2016,0.0,0.0,0.0,0.0
+Costa Rica,CRI,2017,0.0,0.0,0.0,0.0
+Costa Rica,CRI,2018,0.0,0.41670001,0.0,1.0
+Costa Rica,CRI,2019,1.0,1.3333,1.0,0.66670001
+Costa Rica,CRI,2020,0.0,0.0,0.0,0.5
+Costa Rica,CRI,2021,0.0,2.4166999,0.0,1.75
+Costa Rica,CRI,2022,0.0,0.0,0.0,0.090899996
+Costa Rica,CRI,2023,0.0,0.2,0.0,0.2
+Cuba,CUB,1978,0.0,0.0,0.0,0.0
+Cuba,CUB,1979,0.0,0.0,0.0,0.0
+Cuba,CUB,1980,0.0,0.0,0.0,0.0
+Cuba,CUB,1981,0.0,0.0,0.0,0.0
+Cuba,CUB,1982,0.0,0.0,0.0,0.0
+Cuba,CUB,1983,0.0,0.0,0.0,0.0
+Cuba,CUB,1984,0.0,0.0,0.0,0.0
+Cuba,CUB,1985,0.0,0.0,0.0,0.0
+Cuba,CUB,1986,0.0,0.0,0.0,0.0
+Cuba,CUB,1987,0.0,0.0,0.0,0.0
+Cuba,CUB,1988,0.0,0.0,0.0,0.0
+Cuba,CUB,1989,0.0,0.0,0.0,0.0
+Cuba,CUB,1990,0.0,0.0,0.0,0.0
+Cuba,CUB,1991,0.0,0.0,0.0,0.0
+Cuba,CUB,1992,0.0,0.0,0.0,0.0
+Cuba,CUB,1993,0.0,0.0,0.0,0.0
+Cuba,CUB,1994,0.0,0.0,0.0,0.0
+Cuba,CUB,1995,0.0,0.0,0.0,0.0
+Cuba,CUB,1996,0.0,0.0,0.0,0.0
+Cuba,CUB,1997,0.0,0.0,0.0,0.0
+Cuba,CUB,1998,0.0,0.0,0.0,0.0
+Cuba,CUB,1999,0.0,0.0,0.0,0.0
+Cuba,CUB,2000,0.0,0.0,0.0,0.0
+Cuba,CUB,2001,0.0,0.0,0.0,0.0
+Cuba,CUB,2002,0.0,0.0,0.0,0.0
+Cuba,CUB,2003,0.0,0.0,0.0,0.0
+Cuba,CUB,2004,0.0,0.0,0.0,0.0
+Cuba,CUB,2005,0.0,0.0,0.0,0.0
+Cuba,CUB,2006,0.0,0.0,0.0,0.0
+Cuba,CUB,2007,0.0,0.0,0.0,0.0
+Cuba,CUB,2008,0.0,0.0,0.0,0.0
+Cuba,CUB,2009,0.0,0.0,0.0,0.0
+Cuba,CUB,2010,0.0,0.0,0.0,0.0
+Cuba,CUB,2011,0.0,0.0,0.0,0.0
+Cuba,CUB,2012,0.0,0.0,0.0,0.0
+Cuba,CUB,2013,0.0,0.0,0.0,0.0
+Cuba,CUB,2014,0.0,0.0,0.0,0.0
+Cuba,CUB,2015,0.0,0.0,0.0,0.0
+Cuba,CUB,2016,0.0,0.0,0.0,0.0
+Cuba,CUB,2017,0.0,0.0,0.0,0.0
+Cuba,CUB,2018,0.0,0.0,0.0,0.0
+Cuba,CUB,2019,0.0,0.0,0.0,0.0
+Cuba,CUB,2020,0.0,0.0,0.0,0.0
+Cuba,CUB,2021,0.0,0.0,0.0,0.0
+Cuba,CUB,2022,0.0,0.0,0.0,0.0
+Cuba,CUB,2023,0.0,0.0,0.0,0.0
+Cayman Islands,CYM,1978,0.0,0.0,0.0,0.0
+Cayman Islands,CYM,1979,0.0,0.0,0.0,0.0
+Cayman Islands,CYM,1980,0.0,0.0,0.0,0.0
+Cayman Islands,CYM,1981,0.0,0.0,0.0,0.0
+Cayman Islands,CYM,1982,0.0,0.0,0.0,0.0
+Cayman Islands,CYM,1983,0.0,0.0,0.0,0.0
+Cayman Islands,CYM,1984,0.0,0.0,0.0,0.0
+Cayman Islands,CYM,1985,0.0,0.0,0.0,0.0
+Cayman Islands,CYM,1986,0.0,0.0,0.0,0.0
+Cayman Islands,CYM,1987,0.0,0.0,0.0,0.0
+Cayman Islands,CYM,1988,0.0,0.0,0.0,0.0
+Cayman Islands,CYM,1989,0.0,0.0,0.0,0.0
+Cayman Islands,CYM,1990,0.0,0.0,0.0,0.0
+Cayman Islands,CYM,1991,0.0,0.0,0.0,0.0
+Cayman Islands,CYM,1992,0.0,0.0,0.0,0.0
+Cayman Islands,CYM,1993,0.0,0.0,0.0,0.0
+Cayman Islands,CYM,1994,0.0,0.0,0.0,0.0
+Cayman Islands,CYM,1995,0.0,0.0,0.0,0.0
+Cayman Islands,CYM,1996,0.0,0.0,0.0,0.0
+Cayman Islands,CYM,1997,0.0,0.0,0.0,0.0
+Cayman Islands,CYM,1998,1.0,0.0,1.0,0.0
+Cayman Islands,CYM,1999,0.0,0.0,0.0,0.0
+Cayman Islands,CYM,2000,0.0,0.0,0.0,0.0
+Cayman Islands,CYM,2001,0.0,0.0,0.0,0.0
+Cayman Islands,CYM,2002,1.0,0.0,1.0,0.0
+Cayman Islands,CYM,2003,3.0,0.0,3.0,0.0
+Cayman Islands,CYM,2004,1.0,0.0,1.0,0.0
+Cayman Islands,CYM,2005,1.0,0.0,1.0,0.0
+Cayman Islands,CYM,2006,0.0,0.0,0.0,0.0
+Cayman Islands,CYM,2007,1.0,0.0,1.0,0.0
+Cayman Islands,CYM,2008,3.0,0.0,3.0,0.0
+Cayman Islands,CYM,2009,1.0,0.0,0.0,0.0
+Cayman Islands,CYM,2010,6.0,0.0,7.0,0.0
+Cayman Islands,CYM,2011,4.0,0.0,4.0,0.0
+Cayman Islands,CYM,2012,6.0,0.0,5.0,0.0
+Cayman Islands,CYM,2013,3.0,0.0,4.0,0.0
+Cayman Islands,CYM,2014,8.0,0.0,7.0,0.0
+Cayman Islands,CYM,2015,3.0,0.0,10.0,0.0
+Cayman Islands,CYM,2016,22.0,0.33329999,45.0,0.0
+Cayman Islands,CYM,2017,23.6667,0.5,69.666702,0.5
+Cayman Islands,CYM,2018,75.0,1.0,136.0,0.0
+Cayman Islands,CYM,2019,73.083298,2.5,184.5833,2.5
+Cayman Islands,CYM,2020,7.0,0.0,109.0,0.0
+Cayman Islands,CYM,2021,18.5,0.0,30.0,2.0
+Cayman Islands,CYM,2022,9.5,0.0,63.0,1.0
+Cayman Islands,CYM,2023,10.5,0.0,36.0,0.0
+Cyprus,CYP,1978,0.0,0.0,0.0,0.0
+Cyprus,CYP,1979,0.0,0.0,0.0,0.0
+Cyprus,CYP,1980,0.0,0.0,0.0,0.0
+Cyprus,CYP,1981,0.0,0.0,0.0,0.0
+Cyprus,CYP,1982,0.0,0.0,0.0,0.0
+Cyprus,CYP,1983,0.0,0.0,0.0,0.0
+Cyprus,CYP,1984,0.0,0.0,0.0,0.0
+Cyprus,CYP,1985,0.0,0.0,0.0,0.0
+Cyprus,CYP,1986,0.0,0.0,0.0,0.0
+Cyprus,CYP,1987,0.0,0.0,0.0,0.0
+Cyprus,CYP,1988,0.0,0.0,0.0,0.0
+Cyprus,CYP,1989,0.0,0.0,0.0,0.0
+Cyprus,CYP,1990,0.0,0.0,0.0,0.0
+Cyprus,CYP,1991,0.0,0.0,0.0,0.0
+Cyprus,CYP,1992,0.0,0.0,0.0,0.0
+Cyprus,CYP,1993,0.0,0.0,0.0,0.0
+Cyprus,CYP,1994,0.0,0.0,0.0,0.0
+Cyprus,CYP,1995,0.0,0.0,0.0,0.0
+Cyprus,CYP,1996,0.0,0.0,0.0,0.0
+Cyprus,CYP,1997,0.0,0.0,0.0,0.0
+Cyprus,CYP,1998,0.0,0.0,0.0,0.0
+Cyprus,CYP,1999,0.0,0.0,0.0,0.0
+Cyprus,CYP,2000,0.0,0.25,0.0,0.25
+Cyprus,CYP,2001,0.0,0.0,0.0,0.0
+Cyprus,CYP,2002,0.0,0.0,0.0,0.0
+Cyprus,CYP,2003,0.0,0.0,0.0,0.0
+Cyprus,CYP,2004,0.0,0.0,0.0,0.0
+Cyprus,CYP,2005,1.0,0.0,1.0,0.0
+Cyprus,CYP,2006,0.0,0.0,0.0,0.0
+Cyprus,CYP,2007,0.0,0.0,1.0,0.0
+Cyprus,CYP,2008,0.0,0.0,0.0,0.0
+Cyprus,CYP,2009,0.0,0.0,0.0,0.0
+Cyprus,CYP,2010,0.0,0.0,0.0,0.0
+Cyprus,CYP,2011,0.0,0.0,0.0,0.0
+Cyprus,CYP,2012,1.0,0.0,1.0,0.0
+Cyprus,CYP,2013,0.0,0.0,0.0,0.0
+Cyprus,CYP,2014,0.0,0.0,0.0,0.0
+Cyprus,CYP,2015,0.0,0.0,0.0,0.0
+Cyprus,CYP,2016,3.0,1.0,3.0,0.0
+Cyprus,CYP,2017,1.0,1.1667,1.0,1.0
+Cyprus,CYP,2018,0.0,0.25,2.0,0.66670001
+Cyprus,CYP,2019,5.0,1.0,6.0,1.5
+Cyprus,CYP,2020,4.0,0.16670001,4.0,0.16670001
+Cyprus,CYP,2021,1.5,0.16670001,3.5,0.30950001
+Cyprus,CYP,2022,3.0,1.0,4.0,1.0
+Cyprus,CYP,2023,1.0,0.2,5.5,0.2
+Czechia,CZE,1978,0.0,0.0,0.0,0.0
+Czechia,CZE,1979,0.0,0.0,0.0,0.0
+Czechia,CZE,1980,0.0,0.0,0.0,0.0
+Czechia,CZE,1981,0.0,0.0,0.0,0.0
+Czechia,CZE,1982,0.0,0.0,0.0,0.0
+Czechia,CZE,1983,0.0,0.0,0.0,0.0
+Czechia,CZE,1984,0.0,0.0,0.0,0.0
+Czechia,CZE,1985,0.0,0.0,0.0,0.0
+Czechia,CZE,1986,0.0,0.0,0.0,0.0
+Czechia,CZE,1987,0.0,0.0,0.0,0.0
+Czechia,CZE,1988,0.0,0.0,0.0,0.0
+Czechia,CZE,1989,0.0,0.0,0.0,0.0
+Czechia,CZE,1990,0.0,0.0,0.0,0.0
+Czechia,CZE,1991,0.0,0.0,0.0,0.0
+Czechia,CZE,1992,0.0,0.0,0.0,0.0
+Czechia,CZE,1993,0.0,0.0,0.0,0.0
+Czechia,CZE,1994,0.0,0.0,0.0,0.0
+Czechia,CZE,1995,0.0,0.0,0.0,0.0
+Czechia,CZE,1996,0.0,0.0,0.0,0.0
+Czechia,CZE,1997,0.0,0.0,0.0,0.0
+Czechia,CZE,1998,0.0,0.0,0.0,0.0
+Czechia,CZE,1999,0.0,0.0,0.0,0.0
+Czechia,CZE,2000,0.0,0.0,0.0,0.0
+Czechia,CZE,2001,0.0,0.0,0.0,0.0
+Czechia,CZE,2002,0.0,0.0,0.0,0.0
+Czechia,CZE,2003,0.0,0.0,0.0,0.0
+Czechia,CZE,2004,0.0,0.0,0.0,0.0
+Czechia,CZE,2005,1.0,1.8333,1.0,1.0
+Czechia,CZE,2006,0.5,0.66670001,0.5,0.66670001
+Czechia,CZE,2007,0.0,0.0,0.0,1.0
+Czechia,CZE,2008,0.0,0.5,0.0,0.0
+Czechia,CZE,2009,0.0,1.0,0.0,1.5
+Czechia,CZE,2010,0.0,1.0,0.0,1.0
+Czechia,CZE,2011,0.0,0.0,0.0,0.0
+Czechia,CZE,2012,0.83329999,0.39289999,0.83329999,0.39289999
+Czechia,CZE,2013,0.0,1.1332999,1.0,2.1333001
+Czechia,CZE,2014,1.0,2.0,1.0,2.0
+Czechia,CZE,2015,1.0,4.3333001,0.0,2.3333001
+Czechia,CZE,2016,1.0,1.8119,0.0,2.0118999
+Czechia,CZE,2017,0.0,2.3333001,0.0,1.0833
+Czechia,CZE,2018,1.0,2.0476,3.5999999,4.131
+Czechia,CZE,2019,2.0,3.5,4.5,5.5500002
+Czechia,CZE,2020,4.5,6.2193999,0.0,3.8278
+Czechia,CZE,2021,1.5,2.1187,0.5,2.2623999
+Czechia,CZE,2022,3.0,4.8832998,3.0,5.1332998
+Czechia,CZE,2023,1.5,3.4444001,3.4242001,3.6111
+Germany,DEU,1978,1.0,0.0,0.0,0.0
+Germany,DEU,1979,0.0,0.0,0.0,0.0
+Germany,DEU,1980,0.0,0.0,0.0,0.0
+Germany,DEU,1981,0.0,0.0,0.0,0.0
+Germany,DEU,1982,2.0,1.5,0.0,0.0
+Germany,DEU,1983,0.0,0.0,0.0,0.0
+Germany,DEU,1984,1.0,1.0,0.0,0.0
+Germany,DEU,1985,1.0,0.0,0.0,0.0
+Germany,DEU,1986,4.0,4.0,0.0,0.0
+Germany,DEU,1987,2.0,2.7,1.0,1.0
+Germany,DEU,1988,5.0,5.25,0.5,0.5
+Germany,DEU,1989,6.0,6.0,2.0,2.0
+Germany,DEU,1990,6.0,7.0,2.0,1.0
+Germany,DEU,1991,16.0,15.0,5.0,4.0
+Germany,DEU,1992,10.0,10.0,6.0,6.0
+Germany,DEU,1993,12.0,17.5,7.0,7.0
+Germany,DEU,1994,18.0,19.0,12.0,12.0
+Germany,DEU,1995,28.0,29.0,23.0,24.0
+Germany,DEU,1996,22.3333,23.0,16.0,17.0
+Germany,DEU,1997,33.0,34.666698,21.5,21.0
+Germany,DEU,1998,29.0,30.3556,21.0,21.055599
+Germany,DEU,1999,22.5,24.938101,16.5,17.2381
+Germany,DEU,2000,41.166698,44.5,23.1667,22.2381
+Germany,DEU,2001,33.0,33.700001,23.0,22.200001
+Germany,DEU,2002,59.0,65.501602,31.5,33.319401
+Germany,DEU,2003,49.0,46.733299,39.5,39.400002
+Germany,DEU,2004,35.5,43.942902,31.0,37.942902
+Germany,DEU,2005,37.5,42.8167,34.5,34.400002
+Germany,DEU,2006,44.5,48.366699,32.0,35.966702
+Germany,DEU,2007,67.5,63.583302,43.75,42.533298
+Germany,DEU,2008,53.833302,43.583302,42.833302,38.666698
+Germany,DEU,2009,62.333302,52.349998,43.5,40.502399
+Germany,DEU,2010,75.5,69.969002,48.5,46.766701
+Germany,DEU,2011,72.0,67.741699,56.833302,53.743999
+Germany,DEU,2012,101.0,91.088898,79.333298,68.177803
+Germany,DEU,2013,93.533302,88.516701,92.616699,90.356102
+Germany,DEU,2014,89.833298,103.7119,73.833298,78.030998
+Germany,DEU,2015,108.5,105.0401,102.5,93.934097
+Germany,DEU,2016,147.0,138.44231,100.0,98.638901
+Germany,DEU,2017,263.33331,260.2652,174.8333,169.6051
+Germany,DEU,2018,432.92621,377.06061,272.5929,236.627
+Germany,DEU,2019,671.83331,666.26581,423.3667,414.1817
+Germany,DEU,2020,701.66669,756.52039,457.66669,507.28409
+Germany,DEU,2021,709.33331,780.86359,527.83331,587.91901
+Germany,DEU,2022,629.11902,666.53412,454.95239,475.54099
+Germany,DEU,2023,606.0,573.28259,503.41031,475.51669
+Djibouti,DJI,1978,0.0,0.0,0.0,0.0
+Djibouti,DJI,1979,0.0,0.0,0.0,0.0
+Djibouti,DJI,1980,0.0,0.0,0.0,0.0
+Djibouti,DJI,1981,0.0,0.0,0.0,0.0
+Djibouti,DJI,1982,0.0,0.0,0.0,0.0
+Djibouti,DJI,1983,0.0,0.0,0.0,0.0
+Djibouti,DJI,1984,0.0,0.0,0.0,0.0
+Djibouti,DJI,1985,0.0,0.0,0.0,0.0
+Djibouti,DJI,1986,0.0,0.0,0.0,0.0
+Djibouti,DJI,1987,0.0,0.0,0.0,0.0
+Djibouti,DJI,1988,0.0,0.0,0.0,0.0
+Djibouti,DJI,1989,0.0,0.0,0.0,0.0
+Djibouti,DJI,1990,0.0,0.0,0.0,0.0
+Djibouti,DJI,1991,0.0,0.0,0.0,0.0
+Djibouti,DJI,1992,0.0,0.0,0.0,0.0
+Djibouti,DJI,1993,0.0,0.0,0.0,0.0
+Djibouti,DJI,1994,0.0,0.0,0.0,0.0
+Djibouti,DJI,1995,0.0,0.0,0.0,0.0
+Djibouti,DJI,1996,0.0,0.0,0.0,0.0
+Djibouti,DJI,1997,0.0,0.0,0.0,0.0
+Djibouti,DJI,1998,0.0,0.0,0.0,0.0
+Djibouti,DJI,1999,0.0,0.0,0.0,0.0
+Djibouti,DJI,2000,0.0,0.0,0.0,0.0
+Djibouti,DJI,2001,0.0,0.0,0.0,0.0
+Djibouti,DJI,2002,0.0,0.0,0.0,0.0
+Djibouti,DJI,2003,0.0,0.0,0.0,0.0
+Djibouti,DJI,2004,0.0,0.0,0.0,0.0
+Djibouti,DJI,2005,0.0,0.0,0.0,0.0
+Djibouti,DJI,2006,0.0,0.0,0.0,0.0
+Djibouti,DJI,2007,0.0,0.0,0.0,0.0
+Djibouti,DJI,2008,0.0,0.0,0.0,0.0
+Djibouti,DJI,2009,0.0,0.0,0.0,0.0
+Djibouti,DJI,2010,0.0,0.0,0.0,0.0
+Djibouti,DJI,2011,0.0,0.0,0.0,0.0
+Djibouti,DJI,2012,0.0,0.0,0.0,0.0
+Djibouti,DJI,2013,0.0,0.0,0.0,0.0
+Djibouti,DJI,2014,0.0,0.0,0.0,0.0
+Djibouti,DJI,2015,0.0,0.0,0.0,0.0
+Djibouti,DJI,2016,0.0,0.0,0.0,0.0
+Djibouti,DJI,2017,0.0,0.0,0.0,0.0
+Djibouti,DJI,2018,0.0,0.0,0.0,0.0
+Djibouti,DJI,2019,0.0,0.0,0.0,0.0
+Djibouti,DJI,2020,0.0,0.0,0.0,0.0
+Djibouti,DJI,2021,0.0,0.0,0.0,0.0
+Djibouti,DJI,2022,0.0,0.0,0.0,0.0
+Djibouti,DJI,2023,0.0,0.0,0.0,0.0
+Denmark,DNK,1978,0.0,0.0,0.0,0.0
+Denmark,DNK,1979,0.0,0.0,0.0,0.0
+Denmark,DNK,1980,0.0,0.0,0.0,0.0
+Denmark,DNK,1981,0.0,0.0,0.0,0.0
+Denmark,DNK,1982,0.0,0.0,0.0,0.0
+Denmark,DNK,1983,0.0,0.0,0.0,0.0
+Denmark,DNK,1984,0.0,0.0,0.0,0.0
+Denmark,DNK,1985,0.0,0.0,0.0,0.0
+Denmark,DNK,1986,0.0,0.0,0.0,0.0
+Denmark,DNK,1987,0.0,0.0,0.0,0.0
+Denmark,DNK,1988,0.0,0.0,0.0,0.0
+Denmark,DNK,1989,0.0,0.0,0.0,0.0
+Denmark,DNK,1990,1.0,1.0,1.0,1.0
+Denmark,DNK,1991,0.0,0.0,0.0,0.40000001
+Denmark,DNK,1992,0.0,0.0,0.0,0.0
+Denmark,DNK,1993,0.0,0.0,0.0,0.0
+Denmark,DNK,1994,0.0,0.0,0.0,0.0
+Denmark,DNK,1995,1.5,1.5,0.5,0.5
+Denmark,DNK,1996,0.0,0.0,0.0,0.0
+Denmark,DNK,1997,4.0,4.0,4.0,4.0
+Denmark,DNK,1998,1.0,5.0,0.0,4.0
+Denmark,DNK,1999,4.0,4.0,5.0,5.0
+Denmark,DNK,2000,1.0,1.0,1.0,1.0
+Denmark,DNK,2001,1.0,1.0,3.0,3.0
+Denmark,DNK,2002,0.0,0.5,0.0,0.5
+Denmark,DNK,2003,4.0,3.0,5.0,4.0
+Denmark,DNK,2004,1.0,1.0,3.0,3.0
+Denmark,DNK,2005,3.0,2.0,1.0,1.0
+Denmark,DNK,2006,0.0,0.0,2.0,3.0
+Denmark,DNK,2007,1.0,3.0,0.0,3.0
+Denmark,DNK,2008,0.0,0.0,2.0,2.0
+Denmark,DNK,2009,3.0,2.0,3.0,3.5
+Denmark,DNK,2010,0.0,0.5,1.0,1.5
+Denmark,DNK,2011,3.0,4.25,2.0,2.0
+Denmark,DNK,2012,5.0,2.4667001,3.0,2.5167
+Denmark,DNK,2013,2.0,3.0,3.0,4.0
+Denmark,DNK,2014,3.0,2.8571,0.5,0.0
+Denmark,DNK,2015,8.0,6.8000002,7.0,6.4667001
+Denmark,DNK,2016,2.0,3.8333001,3.0,4.8333001
+Denmark,DNK,2017,8.0,9.4524002,9.0,11.5
+Denmark,DNK,2018,14.5,10.9524,16.0,9.9524002
+Denmark,DNK,2019,32.0,26.075001,16.6667,11.3429
+Denmark,DNK,2020,37.0,30.223801,22.5,18.3571
+Denmark,DNK,2021,40.0,44.644402,20.0,20.0611
+Denmark,DNK,2022,29.0,31.0881,19.0,22.663099
+Denmark,DNK,2023,31.3333,36.4576,16.8333,19.133801
+Algeria,DZA,1978,0.0,0.0,0.0,0.0
+Algeria,DZA,1979,0.0,0.0,0.0,0.0
+Algeria,DZA,1980,0.0,0.0,0.0,0.0
+Algeria,DZA,1981,0.0,0.0,0.0,0.0
+Algeria,DZA,1982,0.0,0.0,0.0,0.0
+Algeria,DZA,1983,0.0,0.0,0.0,0.0
+Algeria,DZA,1984,0.0,0.0,0.0,0.0
+Algeria,DZA,1985,0.0,0.0,0.0,0.0
+Algeria,DZA,1986,0.0,0.0,0.0,0.0
+Algeria,DZA,1987,0.0,0.0,0.0,0.0
+Algeria,DZA,1988,0.0,0.0,0.0,0.0
+Algeria,DZA,1989,0.0,0.0,0.0,0.0
+Algeria,DZA,1990,0.0,0.0,0.0,0.0
+Algeria,DZA,1991,0.0,0.0,0.0,0.0
+Algeria,DZA,1992,0.0,0.0,0.0,0.0
+Algeria,DZA,1993,0.0,0.0,0.0,0.0
+Algeria,DZA,1994,0.0,0.0,0.0,0.0
+Algeria,DZA,1995,0.0,0.0,0.0,0.0
+Algeria,DZA,1996,0.0,0.0,0.0,0.0
+Algeria,DZA,1997,0.0,0.0,0.0,0.0
+Algeria,DZA,1998,0.0,0.0,0.0,0.0
+Algeria,DZA,1999,0.0,0.0,0.0,0.0
+Algeria,DZA,2000,0.0,0.0,0.0,0.0
+Algeria,DZA,2001,0.0,0.0,0.0,0.0
+Algeria,DZA,2002,0.0,0.0,0.0,0.0
+Algeria,DZA,2003,0.0,0.0,0.0,0.0
+Algeria,DZA,2004,0.0,0.0,0.0,0.0
+Algeria,DZA,2005,0.0,0.0,0.0,0.0
+Algeria,DZA,2006,0.0,0.0,0.0,0.0
+Algeria,DZA,2007,0.0,0.0,0.0,0.0
+Algeria,DZA,2008,0.0,0.0,0.0,0.0
+Algeria,DZA,2009,0.0,0.0,0.0,0.0
+Algeria,DZA,2010,0.0,0.0,0.0,0.0
+Algeria,DZA,2011,0.0,0.0,0.0,0.0
+Algeria,DZA,2012,0.0,0.0,0.0,0.0
+Algeria,DZA,2013,0.0,0.0,0.0,0.0
+Algeria,DZA,2014,0.0,0.0,0.0,0.0
+Algeria,DZA,2015,0.0,0.0,0.0,0.0
+Algeria,DZA,2016,0.0,0.0,0.0,0.0
+Algeria,DZA,2017,0.0,0.0,0.0,0.0
+Algeria,DZA,2018,0.0,0.0,0.0,0.0
+Algeria,DZA,2019,0.0,0.0,0.0,0.0
+Algeria,DZA,2020,0.0,0.0,0.0,0.0
+Algeria,DZA,2021,0.0,0.0,0.0,0.0
+Algeria,DZA,2022,0.0,0.0,0.0,0.0
+Algeria,DZA,2023,0.0,0.0,0.0,0.66670001
+Ecuador,ECU,1978,0.0,0.0,0.0,0.0
+Ecuador,ECU,1979,0.0,0.0,0.0,0.0
+Ecuador,ECU,1980,0.0,0.0,0.0,0.0
+Ecuador,ECU,1981,0.0,0.0,0.0,0.0
+Ecuador,ECU,1982,0.0,0.0,0.0,0.0
+Ecuador,ECU,1983,0.0,0.0,0.0,0.0
+Ecuador,ECU,1984,0.0,0.0,0.0,0.0
+Ecuador,ECU,1985,0.0,0.0,0.0,0.0
+Ecuador,ECU,1986,0.0,0.0,0.0,0.0
+Ecuador,ECU,1987,0.0,0.0,0.0,0.0
+Ecuador,ECU,1988,0.0,0.0,0.0,0.0
+Ecuador,ECU,1989,0.0,0.0,0.0,0.0
+Ecuador,ECU,1990,0.0,0.0,0.0,0.0
+Ecuador,ECU,1991,0.0,0.0,0.0,0.0
+Ecuador,ECU,1992,0.0,0.0,0.0,0.0
+Ecuador,ECU,1993,0.0,0.0,0.0,0.0
+Ecuador,ECU,1994,0.0,0.0,0.0,0.0
+Ecuador,ECU,1995,0.0,0.0,0.0,0.0
+Ecuador,ECU,1996,0.0,0.0,0.0,0.0
+Ecuador,ECU,1997,0.0,0.0,0.0,0.0
+Ecuador,ECU,1998,0.0,0.0,0.0,0.0
+Ecuador,ECU,1999,0.0,0.0,0.0,0.0
+Ecuador,ECU,2000,0.0,0.0,0.0,0.0
+Ecuador,ECU,2001,0.0,0.0,0.0,0.0
+Ecuador,ECU,2002,0.0,0.0,0.0,0.0
+Ecuador,ECU,2003,0.0,0.0,0.0,0.0
+Ecuador,ECU,2004,0.0,0.0,0.0,0.0
+Ecuador,ECU,2005,0.0,0.0,0.0,0.0
+Ecuador,ECU,2006,0.0,0.0,0.0,0.0
+Ecuador,ECU,2007,0.0,0.0,0.0,0.0
+Ecuador,ECU,2008,0.0,0.0,0.0,0.0
+Ecuador,ECU,2009,0.0,0.0,0.0,0.0
+Ecuador,ECU,2010,0.0,0.0,0.0,0.0
+Ecuador,ECU,2011,0.0,0.0,0.0,0.0
+Ecuador,ECU,2012,0.0,0.0,0.0,0.0
+Ecuador,ECU,2013,0.0,0.0,0.0,0.2
+Ecuador,ECU,2014,0.0,0.0,0.0,0.0
+Ecuador,ECU,2015,0.0,0.5,0.0,0.5
+Ecuador,ECU,2016,0.0,0.0,0.0,0.0
+Ecuador,ECU,2017,0.0,0.0,0.0,0.0
+Ecuador,ECU,2018,0.0,0.0,0.0,0.25
+Ecuador,ECU,2019,0.0,0.0,0.0,0.25
+Ecuador,ECU,2020,0.0,0.0,0.0,0.0
+Ecuador,ECU,2021,0.0,0.0,1.0,1.0
+Ecuador,ECU,2022,1.0,0.0,0.0,0.0
+Ecuador,ECU,2023,0.0,0.0,2.0,1.0
+Egypt,EGY,1978,0.0,0.0,0.0,0.0
+Egypt,EGY,1979,0.0,0.0,0.0,0.0
+Egypt,EGY,1980,0.0,0.0,0.0,0.0
+Egypt,EGY,1981,0.0,0.0,0.0,0.0
+Egypt,EGY,1982,0.0,0.0,0.0,0.0
+Egypt,EGY,1983,0.0,0.0,0.0,0.0
+Egypt,EGY,1984,0.0,0.0,0.0,0.0
+Egypt,EGY,1985,0.0,0.0,0.0,0.0
+Egypt,EGY,1986,0.0,0.0,0.0,0.0
+Egypt,EGY,1987,0.0,0.0,0.0,0.0
+Egypt,EGY,1988,0.0,0.0,0.0,0.0
+Egypt,EGY,1989,0.0,0.0,0.0,0.0
+Egypt,EGY,1990,0.0,0.0,0.0,0.0
+Egypt,EGY,1991,0.0,0.0,0.0,0.0
+Egypt,EGY,1992,0.0,0.0,0.0,0.0
+Egypt,EGY,1993,0.0,0.0,0.0,0.0
+Egypt,EGY,1994,0.0,0.0,0.0,0.0
+Egypt,EGY,1995,0.0,0.0,0.0,0.0
+Egypt,EGY,1996,0.0,0.0,0.0,0.0
+Egypt,EGY,1997,0.0,0.0,0.0,0.0
+Egypt,EGY,1998,0.0,0.0,0.0,0.0
+Egypt,EGY,1999,0.0,0.5,0.0,0.0
+Egypt,EGY,2000,0.0,0.0,0.0,0.0
+Egypt,EGY,2001,0.0,0.0,0.0,0.0
+Egypt,EGY,2002,0.0,0.0,0.0,0.0
+Egypt,EGY,2003,0.0,0.0,0.0,0.0
+Egypt,EGY,2004,0.0,0.0,0.0,0.0
+Egypt,EGY,2005,0.0,0.5,0.0,0.0
+Egypt,EGY,2006,0.0,1.0,0.0,1.0
+Egypt,EGY,2007,0.0,0.0,1.0,1.0
+Egypt,EGY,2008,0.0,0.0,0.0,0.0
+Egypt,EGY,2009,0.0,0.0,0.0,0.0
+Egypt,EGY,2010,0.0,0.0,0.0,0.0
+Egypt,EGY,2011,0.0,0.25,1.0,1.25
+Egypt,EGY,2012,0.0,0.5,0.0,0.5
+Egypt,EGY,2013,0.0,0.0,0.0,0.0
+Egypt,EGY,2014,0.0,0.0,1.0,1.0
+Egypt,EGY,2015,0.0,0.0,0.0,0.0
+Egypt,EGY,2016,0.0,0.0,0.0,0.0
+Egypt,EGY,2017,0.0,0.33329999,0.0,0.33329999
+Egypt,EGY,2018,0.0,1.3333,1.5,1.5
+Egypt,EGY,2019,0.0,0.071400002,0.0,0.57139999
+Egypt,EGY,2020,0.0,4.5,0.0,0.0
+Egypt,EGY,2021,0.0,0.25,1.0,1.25
+Egypt,EGY,2022,0.0,0.83329999,1.0,2.3571
+Egypt,EGY,2023,1.0,1.0,0.0,5.1666999
+Spain,ESP,1978,0.0,0.0,0.0,0.0
+Spain,ESP,1979,0.0,0.0,0.0,0.0
+Spain,ESP,1980,0.0,0.0,0.0,0.0
+Spain,ESP,1981,0.0,0.0,0.0,0.0
+Spain,ESP,1982,0.0,0.0,0.0,0.0
+Spain,ESP,1983,0.0,0.0,0.0,0.0
+Spain,ESP,1984,0.0,0.0,0.0,0.0
+Spain,ESP,1985,0.0,0.0,0.0,0.0
+Spain,ESP,1986,1.0,1.0,0.0,0.0
+Spain,ESP,1987,0.0,0.0,0.0,0.0
+Spain,ESP,1988,0.0,0.0,0.0,0.0
+Spain,ESP,1989,0.0,0.0,0.0,0.0
+Spain,ESP,1990,0.0,0.0,0.0,0.0
+Spain,ESP,1991,0.0,0.0,0.0,0.0
+Spain,ESP,1992,0.0,0.0,0.0,0.0
+Spain,ESP,1993,0.0,0.0,0.0,0.0
+Spain,ESP,1994,0.0,0.33329999,0.0,0.0
+Spain,ESP,1995,0.0,0.0,0.0,0.0
+Spain,ESP,1996,0.0,0.33329999,0.0,0.33329999
+Spain,ESP,1997,0.0,0.0,0.0,0.0
+Spain,ESP,1998,0.0,0.5,0.0,0.0
+Spain,ESP,1999,0.0,0.0,0.0,1.0
+Spain,ESP,2000,0.5,0.5,1.5,1.5
+Spain,ESP,2001,1.0,1.0,1.0,1.0
+Spain,ESP,2002,0.0,2.4000001,1.0,3.8499999
+Spain,ESP,2003,1.0,3.3333001,1.0,3.3333001
+Spain,ESP,2004,0.0,0.5,2.0,2.5
+Spain,ESP,2005,1.0,1.5,2.0,3.5
+Spain,ESP,2006,0.0,1.1667,0.0,1.7917
+Spain,ESP,2007,1.5,2.8333001,3.0,4.8333001
+Spain,ESP,2008,3.0,3.8333001,6.0,7.0
+Spain,ESP,2009,7.0,7.6332998,10.5,11.3333
+Spain,ESP,2010,9.5,10.5,9.0,9.0
+Spain,ESP,2011,8.5,8.8332996,8.1667004,9.6943998
+Spain,ESP,2012,4.8333001,9.4643002,9.8332996,11.1786
+Spain,ESP,2013,7.5,10.3556,13.0,17.9111
+Spain,ESP,2014,4.8333001,15.0,8.3332996,10.6667
+Spain,ESP,2015,12.25,19.0833,9.75,16.368999
+Spain,ESP,2016,11.0,18.8333,12.0,16.0
+Spain,ESP,2017,16.0,27.1833,8.0,10.5167
+Spain,ESP,2018,20.5,32.820599,19.4,29.616699
+Spain,ESP,2019,25.0,39.621899,16.5,31.056
+Spain,ESP,2020,32.0,48.590099,23.0,35.097301
+Spain,ESP,2021,61.0,78.780899,26.0,48.354698
+Spain,ESP,2022,36.5,51.9333,16.0,31.3234
+Spain,ESP,2023,41.166698,46.694,30.243601,45.8116
+Estonia,EST,1978,0.0,0.0,0.0,0.0
+Estonia,EST,1979,0.0,0.0,0.0,0.0
+Estonia,EST,1980,0.0,0.0,0.0,0.0
+Estonia,EST,1981,0.0,0.0,0.0,0.0
+Estonia,EST,1982,0.0,0.0,0.0,0.0
+Estonia,EST,1983,0.0,0.0,0.0,0.0
+Estonia,EST,1984,0.0,0.0,0.0,0.0
+Estonia,EST,1985,0.0,0.0,0.0,0.0
+Estonia,EST,1986,0.0,0.0,0.0,0.0
+Estonia,EST,1987,0.0,0.0,0.0,0.0
+Estonia,EST,1988,0.0,0.0,0.0,0.0
+Estonia,EST,1989,0.0,0.0,0.0,0.0
+Estonia,EST,1990,0.0,0.0,0.0,0.0
+Estonia,EST,1991,0.0,0.0,0.0,0.0
+Estonia,EST,1992,0.0,0.0,0.0,0.0
+Estonia,EST,1993,0.0,0.0,0.0,0.0
+Estonia,EST,1994,0.0,0.0,0.0,0.0
+Estonia,EST,1995,0.0,0.0,0.0,0.0
+Estonia,EST,1996,0.0,0.0,0.0,0.0
+Estonia,EST,1997,0.0,0.0,0.0,0.0
+Estonia,EST,1998,0.0,0.0,0.0,0.0
+Estonia,EST,1999,0.0,0.0,0.0,0.0
+Estonia,EST,2000,0.0,0.0,0.0,0.28569999
+Estonia,EST,2001,0.0,0.0,0.0,0.0
+Estonia,EST,2002,0.0,0.0,0.0,0.0
+Estonia,EST,2003,0.0,0.0,0.0,0.0
+Estonia,EST,2004,0.0,0.0,0.0,0.0
+Estonia,EST,2005,0.0,0.0,0.0,0.0
+Estonia,EST,2006,0.0,0.0,0.0,0.0
+Estonia,EST,2007,0.0,1.0,0.0,0.0
+Estonia,EST,2008,0.0,0.0,0.0,1.0
+Estonia,EST,2009,0.0,0.0,0.0,0.0
+Estonia,EST,2010,0.0,0.0,0.0,0.0
+Estonia,EST,2011,0.0,0.0,0.0,0.0
+Estonia,EST,2012,0.0,0.0,0.0,0.0
+Estonia,EST,2013,0.0,0.0,1.0,1.0
+Estonia,EST,2014,0.0,0.0,0.0,0.0
+Estonia,EST,2015,0.0,0.0,0.0,0.0
+Estonia,EST,2016,3.0,1.25,2.25,0.66670001
+Estonia,EST,2017,2.0,1.8333,4.0,2.8333001
+Estonia,EST,2018,4.0,4.0,3.0,3.0
+Estonia,EST,2019,6.0,6.6666999,6.0,5.6666999
+Estonia,EST,2020,7.0,6.1999998,6.0,5.0
+Estonia,EST,2021,3.5,4.1666999,1.8333,2.1666999
+Estonia,EST,2022,1.0,0.5,1.0,0.5
+Estonia,EST,2023,0.0,0.0,1.0,1.0
+Finland,FIN,1978,0.0,0.0,0.0,0.0
+Finland,FIN,1979,0.0,0.0,0.0,0.0
+Finland,FIN,1980,0.0,0.0,0.0,0.0
+Finland,FIN,1981,0.0,0.0,0.0,0.0
+Finland,FIN,1982,0.0,0.0,0.0,0.0
+Finland,FIN,1983,0.0,0.0,0.0,0.0
+Finland,FIN,1984,0.0,0.0,0.0,0.0
+Finland,FIN,1985,0.0,0.0,0.0,0.0
+Finland,FIN,1986,0.0,0.0,0.0,0.0
+Finland,FIN,1987,0.0,0.0,0.0,0.0
+Finland,FIN,1988,0.0,0.0,0.0,0.0
+Finland,FIN,1989,0.0,0.0,0.0,0.0
+Finland,FIN,1990,0.0,0.0,0.0,0.0
+Finland,FIN,1991,0.0,0.0,0.0,0.0
+Finland,FIN,1992,0.0,0.0,0.0,0.0
+Finland,FIN,1993,1.0,1.0,1.0,1.0
+Finland,FIN,1994,0.0,0.0,0.0,0.0
+Finland,FIN,1995,1.0,1.0,2.0,2.0
+Finland,FIN,1996,0.0,0.0,0.0,0.0
+Finland,FIN,1997,1.0,1.0,2.0,2.0
+Finland,FIN,1998,3.0,3.0,3.0,3.0
+Finland,FIN,1999,0.0,0.0,0.0,0.0
+Finland,FIN,2000,5.0,4.0,3.0,4.0
+Finland,FIN,2001,8.0,8.0,9.0,9.0
+Finland,FIN,2002,11.0,8.2222004,11.0,7.2221999
+Finland,FIN,2003,2.0,2.0,3.0,3.0
+Finland,FIN,2004,5.0,5.0,7.0,7.0
+Finland,FIN,2005,8.0,7.0,8.0,6.0
+Finland,FIN,2006,5.0,7.3333001,10.0,10.6667
+Finland,FIN,2007,6.0,5.0,7.0,7.0
+Finland,FIN,2008,5.5,3.3333001,11.5,6.8333001
+Finland,FIN,2009,7.0,1.3333,8.0,3.3333001
+Finland,FIN,2010,12.0,8.0,16.0,11.0
+Finland,FIN,2011,13.0,5.25,24.5,13.0833
+Finland,FIN,2012,20.5,10.9286,37.5,17.1786
+Finland,FIN,2013,9.0,5.25,13.0,5.9499998
+Finland,FIN,2014,19.0,14.4167,18.0,8.75
+Finland,FIN,2015,24.0,16.8452,21.0,15.8452
+Finland,FIN,2016,18.0,8.8036003,25.0,10.2619
+Finland,FIN,2017,44.0,19.4667,39.5,23.049999
+Finland,FIN,2018,73.0,40.450001,67.5,37.833302
+Finland,FIN,2019,82.0,51.883301,83.0,62.2286
+Finland,FIN,2020,78.5,58.366699,65.5,42.950001
+Finland,FIN,2021,106.0,58.8722,96.5,64.538902
+Finland,FIN,2022,98.5,56.366699,100.5,68.2286
+Finland,FIN,2023,96.5,53.875999,98.0,78.041901
+France,FRA,1978,0.0,0.0,0.0,0.0
+France,FRA,1979,0.0,0.66670001,0.0,0.0
+France,FRA,1980,0.0,0.0,0.0,0.0
+France,FRA,1981,0.0,0.0,0.0,0.0
+France,FRA,1982,0.0,0.0,0.0,0.0
+France,FRA,1983,1.5,1.0,0.0,0.0
+France,FRA,1984,1.0,1.0,0.0,0.0
+France,FRA,1985,0.0,0.0,0.0,0.0
+France,FRA,1986,3.0,3.0,0.0,0.0
+France,FRA,1987,2.5,2.0,0.0,0.0
+France,FRA,1988,3.0,4.0,0.0,0.0
+France,FRA,1989,4.0,6.0,1.0,1.0
+France,FRA,1990,11.5,13.5,1.0,1.0
+France,FRA,1991,13.0,15.3333,3.0,3.3333001
+France,FRA,1992,17.0,19.0,3.0,2.5
+France,FRA,1993,13.5,18.0,3.0,3.0
+France,FRA,1994,15.0,20.8333,4.0,4.8333001
+France,FRA,1995,5.0,10.0,2.0,4.5
+France,FRA,1996,4.3333001,8.6667004,1.0,1.6667
+France,FRA,1997,6.0,8.0,3.0,4.5
+France,FRA,1998,10.6667,18.3333,5.1666999,6.3333001
+France,FRA,1999,7.0,12.5,4.0,4.5
+France,FRA,2000,12.0,16.75,9.0,6.2143002
+France,FRA,2001,13.0,21.25,14.0,16.4
+France,FRA,2002,29.1667,36.049999,24.0,23.5667
+France,FRA,2003,18.5,27.85,12.5,20.6833
+France,FRA,2004,22.0,32.5,10.75,20.0
+France,FRA,2005,22.0,25.3333,24.0,24.0
+France,FRA,2006,26.0,31.0,22.5,23.6667
+France,FRA,2007,33.083302,30.0833,25.6667,19.3333
+France,FRA,2008,28.5,34.866699,28.8333,29.983299
+France,FRA,2009,35.25,33.3214,35.0,31.0833
+France,FRA,2010,49.5,41.059502,49.5,34.1786
+France,FRA,2011,56.75,56.450001,40.25,37.883301
+France,FRA,2012,48.5,51.299999,54.25,44.233299
+France,FRA,2013,65.75,53.1833,54.75,34.116699
+France,FRA,2014,84.0,73.768997,57.333302,49.769001
+France,FRA,2015,119.4167,107.3,73.583298,64.873802
+France,FRA,2016,99.833298,103.25,73.833298,70.583298
+France,FRA,2017,108.6667,121.1436,73.666702,72.066704
+France,FRA,2018,164.5,184.4893,102.1667,107.7226
+France,FRA,2019,225.3,251.4241,149.3,174.8941
+France,FRA,2020,301.66669,293.4603,197.8333,182.4516
+France,FRA,2021,358.29999,353.99539,264.58331,261.29861
+France,FRA,2022,294.41901,291.9158,213.6357,209.7011
+France,FRA,2023,276.8833,281.5679,229.75,222.07001
+United Kingdom,GBR,1978,0.0,0.0,0.0,0.0
+United Kingdom,GBR,1979,1.5,2.0,0.5,1.0
+United Kingdom,GBR,1980,0.0,0.0,0.0,0.0
+United Kingdom,GBR,1981,1.0,2.0,1.0,2.0
+United Kingdom,GBR,1982,1.5,2.0,0.0,0.0
+United Kingdom,GBR,1983,0.0,1.0,0.0,1.0
+United Kingdom,GBR,1984,3.0,3.0,0.0,0.0
+United Kingdom,GBR,1985,4.0,4.0,1.0,1.0
+United Kingdom,GBR,1986,5.0,5.6666999,1.0,1.0
+United Kingdom,GBR,1987,4.0,5.0,3.0,4.0
+United Kingdom,GBR,1988,8.0,9.8332996,4.0,4.0
+United Kingdom,GBR,1989,5.0,7.4762001,3.0,4.0
+United Kingdom,GBR,1990,9.0,11.9567,7.0,7.0
+United Kingdom,GBR,1991,10.0,14.0,7.0,8.0
+United Kingdom,GBR,1992,14.0,18.0,12.0,14.5
+United Kingdom,GBR,1993,8.5,24.0,6.0,7.0
+United Kingdom,GBR,1994,10.0,22.743999,6.5,7.0
+United Kingdom,GBR,1995,7.5,8.0,4.0,3.0
+United Kingdom,GBR,1996,17.3333,25.0,7.0,12.5
+United Kingdom,GBR,1997,5.5,7.75,5.5,4.5
+United Kingdom,GBR,1998,24.0,30.6667,21.3333,22.0
+United Kingdom,GBR,1999,10.5,26.5,8.5,14.8333
+United Kingdom,GBR,2000,21.0,38.133301,26.0,31.883301
+United Kingdom,GBR,2001,35.5,40.900002,30.1667,34.866699
+United Kingdom,GBR,2002,32.833302,33.926201,36.333302,37.626202
+United Kingdom,GBR,2003,33.0,37.666698,33.0,36.5
+United Kingdom,GBR,2004,25.5,26.8095,24.5,26.5595
+United Kingdom,GBR,2005,30.0,36.758301,33.0,39.4179
+United Kingdom,GBR,2006,29.5,35.666698,35.0,40.733299
+United Kingdom,GBR,2007,24.0,27.520201,35.333302,38.2085
+United Kingdom,GBR,2008,29.5,32.461102,23.1667,23.1278
+United Kingdom,GBR,2009,35.0,41.7262,36.5,42.549999
+United Kingdom,GBR,2010,39.0,49.733299,33.5,40.733299
+United Kingdom,GBR,2011,33.5,41.733299,28.5,35.076199
+United Kingdom,GBR,2012,31.0,35.6143,33.0,34.2976
+United Kingdom,GBR,2013,44.75,57.033298,41.25,52.392899
+United Kingdom,GBR,2014,55.25,76.086899,58.25,73.783302
+United Kingdom,GBR,2015,36.0,49.9366,38.5,46.038101
+United Kingdom,GBR,2016,104.5,126.1103,89.333298,106.975
+United Kingdom,GBR,2017,137.0,185.86549,121.0,142.29581
+United Kingdom,GBR,2018,221.5,261.07321,177.53329,207.9673
+United Kingdom,GBR,2019,267.08331,306.96771,256.08331,282.93381
+United Kingdom,GBR,2020,247.0,302.6604,267.08331,299.15021
+United Kingdom,GBR,2021,253.5,305.2735,260.61899,308.48709
+United Kingdom,GBR,2022,265.92859,346.6463,278.92859,327.9534
+United Kingdom,GBR,2023,244.0,282.64221,273.64221,309.7265
+Georgia,GEO,1978,0.0,0.0,0.0,0.0
+Georgia,GEO,1979,0.0,0.0,0.0,0.0
+Georgia,GEO,1980,0.0,0.0,0.0,0.0
+Georgia,GEO,1981,0.0,0.0,0.0,0.0
+Georgia,GEO,1982,0.0,0.0,0.0,0.0
+Georgia,GEO,1983,0.0,0.0,0.0,0.0
+Georgia,GEO,1984,0.0,0.0,0.0,0.0
+Georgia,GEO,1985,0.0,0.0,0.0,0.0
+Georgia,GEO,1986,0.0,0.0,0.0,0.0
+Georgia,GEO,1987,0.0,0.0,0.0,0.0
+Georgia,GEO,1988,0.0,0.0,0.0,0.0
+Georgia,GEO,1989,0.0,0.0,0.0,0.0
+Georgia,GEO,1990,0.0,0.0,0.0,0.0
+Georgia,GEO,1991,0.0,0.0,0.0,0.0
+Georgia,GEO,1992,0.0,0.0,0.0,0.0
+Georgia,GEO,1993,0.0,0.0,0.0,0.0
+Georgia,GEO,1994,0.0,0.0,0.0,0.0
+Georgia,GEO,1995,0.0,0.0,0.0,0.0
+Georgia,GEO,1996,0.0,0.0,0.0,0.0
+Georgia,GEO,1997,0.0,0.0,0.0,0.0
+Georgia,GEO,1998,0.0,0.0,0.0,0.0
+Georgia,GEO,1999,0.0,0.0,0.0,0.0
+Georgia,GEO,2000,0.0,0.0,0.0,0.0
+Georgia,GEO,2001,0.0,0.0,0.0,0.0
+Georgia,GEO,2002,0.0,0.0,0.0,0.0
+Georgia,GEO,2003,0.0,0.0,0.0,0.0
+Georgia,GEO,2004,0.0,0.0,0.0,0.0
+Georgia,GEO,2005,0.0,0.0,0.0,0.0
+Georgia,GEO,2006,0.0,0.0,0.0,0.0
+Georgia,GEO,2007,0.0,0.0,0.0,0.0
+Georgia,GEO,2008,0.0,0.0,0.0,0.0
+Georgia,GEO,2009,0.0,0.0,0.0,0.0
+Georgia,GEO,2010,0.0,0.0,0.0,0.0
+Georgia,GEO,2011,0.0,0.0,0.0,0.0
+Georgia,GEO,2012,0.0,0.0,0.0,0.5
+Georgia,GEO,2013,0.0,0.0,0.0,0.0
+Georgia,GEO,2014,0.0,0.0,0.0,0.0
+Georgia,GEO,2015,0.0,0.0,0.0,0.0
+Georgia,GEO,2016,0.0,0.0,0.0,0.0
+Georgia,GEO,2017,0.0,0.0,0.0,0.0
+Georgia,GEO,2018,0.0,0.0,0.0,0.0
+Georgia,GEO,2019,0.0,0.0,0.0,0.0
+Georgia,GEO,2020,0.0,0.0,0.0,0.0
+Georgia,GEO,2021,0.0,0.16670001,1.0,1.0
+Georgia,GEO,2022,0.0,0.0,0.0,0.0
+Georgia,GEO,2023,0.0,0.0,0.0,0.5
+Greece,GRC,1978,0.0,0.0,0.0,0.0
+Greece,GRC,1979,0.0,0.0,0.0,0.0
+Greece,GRC,1980,0.0,0.0,0.0,0.0
+Greece,GRC,1981,0.0,0.0,0.0,0.0
+Greece,GRC,1982,0.0,0.0,0.0,0.0
+Greece,GRC,1983,0.0,0.0,0.0,0.0
+Greece,GRC,1984,0.0,0.0,0.0,0.0
+Greece,GRC,1985,0.0,0.0,0.0,0.0
+Greece,GRC,1986,0.0,0.0,0.0,0.0
+Greece,GRC,1987,0.0,0.0,0.0,0.0
+Greece,GRC,1988,0.0,0.0,0.0,0.0
+Greece,GRC,1989,0.0,0.0,0.0,0.0
+Greece,GRC,1990,0.0,0.0,0.0,0.0
+Greece,GRC,1991,0.0,0.0,0.0,0.0
+Greece,GRC,1992,0.0,0.0,0.0,0.0
+Greece,GRC,1993,0.0,0.0,0.0,0.0
+Greece,GRC,1994,0.0,0.0,0.0,0.0
+Greece,GRC,1995,0.0,0.0,0.0,0.0
+Greece,GRC,1996,0.0,0.0,0.0,0.0
+Greece,GRC,1997,0.0,0.0,0.0,0.0
+Greece,GRC,1998,0.0,0.0,0.0,0.0
+Greece,GRC,1999,0.0,0.0,0.0,0.0
+Greece,GRC,2000,0.0,0.0,0.0,0.0
+Greece,GRC,2001,0.0,0.0,0.0,0.91670001
+Greece,GRC,2002,0.0,0.5,0.0,0.5
+Greece,GRC,2003,0.0,0.0,0.0,0.0
+Greece,GRC,2004,0.0,0.0,0.0,0.0
+Greece,GRC,2005,0.0,0.0,0.0,0.0
+Greece,GRC,2006,1.0,1.0,1.0,1.0
+Greece,GRC,2007,0.0,0.16670001,0.0,0.16670001
+Greece,GRC,2008,0.0,0.0,0.0,0.33329999
+Greece,GRC,2009,0.0,0.0,0.0,0.2
+Greece,GRC,2010,0.0,0.0,1.0,1.0
+Greece,GRC,2011,0.0,0.0,0.0,0.0
+Greece,GRC,2012,0.0,1.0,1.0,2.0
+Greece,GRC,2013,0.0,0.2,1.0,1.2
+Greece,GRC,2014,1.0,1.0,0.0,1.0
+Greece,GRC,2015,1.0,1.25,2.0,2.0
+Greece,GRC,2016,0.0,0.0,0.0,0.25
+Greece,GRC,2017,1.0,1.0,2.0,1.8
+Greece,GRC,2018,0.0,1.25,1.0,2.0
+Greece,GRC,2019,2.0,2.8333001,2.0,4.5833001
+Greece,GRC,2020,4.0,7.0500002,0.0,3.95
+Greece,GRC,2021,7.0,10.5333,5.0,8.8832998
+Greece,GRC,2022,6.0,8.5667,11.0,10.1667
+Greece,GRC,2023,3.0,6.1111002,7.0,7.7778001
+Guatemala,GTM,1978,0.0,0.0,0.0,0.0
+Guatemala,GTM,1979,0.0,0.0,0.0,0.0
+Guatemala,GTM,1980,0.0,0.0,0.0,0.0
+Guatemala,GTM,1981,0.0,0.0,0.0,0.0
+Guatemala,GTM,1982,0.0,0.0,0.0,0.0
+Guatemala,GTM,1983,0.0,0.0,0.0,0.0
+Guatemala,GTM,1984,0.0,0.0,0.0,0.0
+Guatemala,GTM,1985,0.0,0.0,0.0,0.0
+Guatemala,GTM,1986,0.0,0.0,0.0,0.0
+Guatemala,GTM,1987,0.0,0.0,0.0,0.0
+Guatemala,GTM,1988,0.0,0.0,0.0,0.0
+Guatemala,GTM,1989,0.0,0.0,0.0,0.0
+Guatemala,GTM,1990,0.0,0.0,0.0,0.0
+Guatemala,GTM,1991,0.0,0.0,0.0,0.0
+Guatemala,GTM,1992,0.0,0.0,0.0,0.0
+Guatemala,GTM,1993,0.0,0.0,0.0,0.0
+Guatemala,GTM,1994,0.0,0.0,0.0,0.0
+Guatemala,GTM,1995,0.0,0.0,0.0,0.0
+Guatemala,GTM,1996,0.0,0.0,0.0,0.0
+Guatemala,GTM,1997,0.0,0.0,0.0,0.0
+Guatemala,GTM,1998,0.0,0.0,0.0,0.0
+Guatemala,GTM,1999,0.0,0.0,0.0,0.0
+Guatemala,GTM,2000,0.0,0.0,0.0,0.0
+Guatemala,GTM,2001,0.0,0.0,0.0,0.0
+Guatemala,GTM,2002,0.0,0.0,0.0,0.0
+Guatemala,GTM,2003,0.0,0.0,0.0,0.0
+Guatemala,GTM,2004,0.0,0.0,0.0,0.0
+Guatemala,GTM,2005,0.0,0.0,0.0,0.0
+Guatemala,GTM,2006,0.0,0.0,0.0,0.0
+Guatemala,GTM,2007,0.0,0.0,0.0,0.0
+Guatemala,GTM,2008,0.0,0.0,0.0,0.0
+Guatemala,GTM,2009,0.0,0.0,0.0,0.0
+Guatemala,GTM,2010,0.0,0.0,0.0,0.0
+Guatemala,GTM,2011,0.0,0.0,0.0,0.0
+Guatemala,GTM,2012,0.0,0.0,0.0,0.0
+Guatemala,GTM,2013,0.0,0.0,0.0,0.0
+Guatemala,GTM,2014,0.0,0.0,0.0,0.0
+Guatemala,GTM,2015,0.0,0.0,0.0,0.0
+Guatemala,GTM,2016,0.0,0.0,0.0,0.0
+Guatemala,GTM,2017,0.0,0.0,0.0,0.0
+Guatemala,GTM,2018,0.0,0.0,0.0,0.0
+Guatemala,GTM,2019,0.0,0.0,0.0,0.0
+Guatemala,GTM,2020,0.0,0.0,0.0,0.0
+Guatemala,GTM,2021,0.0,0.0,0.0,0.0
+Guatemala,GTM,2022,0.0,0.0,0.0,0.0
+Guatemala,GTM,2023,0.0,0.0,0.0,0.0
+Hong Kong,HKG,1978,0.0,0.0,0.0,0.0
+Hong Kong,HKG,1979,0.0,0.0,0.0,0.0
+Hong Kong,HKG,1980,0.0,0.0,0.0,0.0
+Hong Kong,HKG,1981,0.0,0.0,0.0,0.0
+Hong Kong,HKG,1982,0.0,0.0,0.0,0.0
+Hong Kong,HKG,1983,0.0,0.0,0.0,0.0
+Hong Kong,HKG,1984,0.0,0.0,0.0,0.0
+Hong Kong,HKG,1985,0.0,0.0,0.0,0.0
+Hong Kong,HKG,1986,0.0,0.0,0.0,0.0
+Hong Kong,HKG,1987,0.0,0.0,0.0,0.0
+Hong Kong,HKG,1988,0.0,0.0,0.0,0.0
+Hong Kong,HKG,1989,0.0,0.0,0.0,0.0
+Hong Kong,HKG,1990,0.0,0.0,0.0,0.0
+Hong Kong,HKG,1991,0.0,0.0,0.0,0.0
+Hong Kong,HKG,1992,0.0,0.0,0.0,0.0
+Hong Kong,HKG,1993,0.0,0.0,0.0,0.0
+Hong Kong,HKG,1994,0.0,0.0,0.0,0.0
+Hong Kong,HKG,1995,0.0,0.0,0.0,0.0
+Hong Kong,HKG,1996,0.0,0.0,0.0,0.0
+Hong Kong,HKG,1997,0.0,0.0,0.0,0.0
+Hong Kong,HKG,1998,0.0,0.0,0.0,0.0
+Hong Kong,HKG,1999,1.0,0.0,1.0,0.0
+Hong Kong,HKG,2000,0.0,0.2,0.0,0.50950003
+Hong Kong,HKG,2001,0.0,0.16670001,1.0,0.16670001
+Hong Kong,HKG,2002,0.0,0.0,0.0,0.0
+Hong Kong,HKG,2003,1.0,1.0,0.0,0.5
+Hong Kong,HKG,2004,1.0,0.0,2.0,1.0
+Hong Kong,HKG,2005,0.0,0.0,0.0,0.0
+Hong Kong,HKG,2006,0.0,0.0,0.0,0.0
+Hong Kong,HKG,2007,0.0,0.0,1.5,2.0
+Hong Kong,HKG,2008,1.0,1.75,3.0,4.5
+Hong Kong,HKG,2009,0.0,0.0,3.0,2.6429
+Hong Kong,HKG,2010,2.0,2.0,2.0,2.0
+Hong Kong,HKG,2011,3.0,2.0,2.0,2.0
+Hong Kong,HKG,2012,0.0,0.60000002,2.0,1.0
+Hong Kong,HKG,2013,1.0,2.4166999,2.3333001,4.4667001
+Hong Kong,HKG,2014,1.0,3.0332999,5.0,13.9333
+Hong Kong,HKG,2015,4.5,3.25,12.8333,20.9
+Hong Kong,HKG,2016,10.0,7.5,18.0,24.1
+Hong Kong,HKG,2017,9.0,4.1666999,17.0,13.0667
+Hong Kong,HKG,2018,9.0,10.8,29.5,26.6
+Hong Kong,HKG,2019,15.0,11.1667,37.0,30.4333
+Hong Kong,HKG,2020,15.0,13.6333,45.0,38.133301
+Hong Kong,HKG,2021,28.5,13.1976,57.5,41.014301
+Hong Kong,HKG,2022,20.5,8.6643,47.333302,34.770199
+Hong Kong,HKG,2023,11.0,7.0,41.642899,31.874201
+Croatia,HRV,1978,0.0,0.0,0.0,0.0
+Croatia,HRV,1979,0.0,0.0,0.0,0.0
+Croatia,HRV,1980,0.0,0.0,0.0,0.0
+Croatia,HRV,1981,0.0,0.0,0.0,0.0
+Croatia,HRV,1982,0.0,0.0,0.0,0.0
+Croatia,HRV,1983,0.0,0.0,0.0,0.0
+Croatia,HRV,1984,0.0,0.0,0.0,0.0
+Croatia,HRV,1985,0.0,0.0,0.0,0.0
+Croatia,HRV,1986,0.0,0.0,0.0,0.0
+Croatia,HRV,1987,0.0,0.0,0.0,0.0
+Croatia,HRV,1988,0.0,0.0,0.0,0.0
+Croatia,HRV,1989,0.0,0.0,0.0,0.0
+Croatia,HRV,1990,0.0,0.0,0.0,0.0
+Croatia,HRV,1991,0.0,0.0,0.0,0.0
+Croatia,HRV,1992,0.0,0.0,0.0,0.0
+Croatia,HRV,1993,0.0,0.0,0.0,0.0
+Croatia,HRV,1994,0.0,0.0,0.0,0.0
+Croatia,HRV,1995,0.0,0.0,0.0,0.0
+Croatia,HRV,1996,0.0,0.0,0.0,0.0
+Croatia,HRV,1997,0.0,0.0,0.0,0.0
+Croatia,HRV,1998,0.0,0.0,0.0,0.0
+Croatia,HRV,1999,0.0,0.0,0.0,0.0
+Croatia,HRV,2000,0.0,0.0,0.0,0.0
+Croatia,HRV,2001,0.0,0.0,0.0,0.0
+Croatia,HRV,2002,0.0,0.0,0.0,0.0
+Croatia,HRV,2003,0.0,0.0,0.0,0.0
+Croatia,HRV,2004,0.0,0.0,0.0,0.0
+Croatia,HRV,2005,0.0,0.0,0.0,0.0
+Croatia,HRV,2006,0.0,0.0,0.0,0.0
+Croatia,HRV,2007,1.0,1.0,2.0,2.0
+Croatia,HRV,2008,1.0,1.0,2.0,2.0
+Croatia,HRV,2009,1.0,1.0,1.0,1.0
+Croatia,HRV,2010,0.0,0.0,0.0,0.0
+Croatia,HRV,2011,0.0,0.0,1.0,1.0
+Croatia,HRV,2012,0.0,0.0,0.0,0.0
+Croatia,HRV,2013,0.0,0.0,0.0,0.0
+Croatia,HRV,2014,0.0,0.0,0.0,0.0
+Croatia,HRV,2015,1.0,1.6,0.0,0.2
+Croatia,HRV,2016,2.0,2.0,1.0,1.0
+Croatia,HRV,2017,1.0,1.0,1.0,1.4762
+Croatia,HRV,2018,0.0,0.0,0.0,0.0
+Croatia,HRV,2019,0.0,0.25,0.0,0.125
+Croatia,HRV,2020,2.0,2.5,0.0,0.61110002
+Croatia,HRV,2021,1.0,2.2,3.0,3.0
+Croatia,HRV,2022,1.0,2.0,1.0,1.6667
+Croatia,HRV,2023,0.33329999,1.3333,2.3333001,3.3333001
+Hungary,HUN,1978,0.0,0.0,0.0,0.0
+Hungary,HUN,1979,0.0,0.0,0.0,0.0
+Hungary,HUN,1980,0.0,0.0,0.0,0.0
+Hungary,HUN,1981,0.0,0.0,0.0,0.0
+Hungary,HUN,1982,0.0,0.0,0.0,0.0
+Hungary,HUN,1983,0.0,0.0,0.0,0.0
+Hungary,HUN,1984,0.0,0.0,0.0,0.0
+Hungary,HUN,1985,0.0,0.0,0.0,0.0
+Hungary,HUN,1986,0.0,0.0,0.0,0.0
+Hungary,HUN,1987,0.0,0.0,0.0,0.0
+Hungary,HUN,1988,0.0,0.0,0.0,0.0
+Hungary,HUN,1989,0.0,0.0,0.0,0.0
+Hungary,HUN,1990,0.0,0.0,0.0,0.0
+Hungary,HUN,1991,0.0,0.0,0.0,0.0
+Hungary,HUN,1992,0.0,0.0,0.0,0.0
+Hungary,HUN,1993,0.0,0.5,0.0,0.5
+Hungary,HUN,1994,0.0,1.3333,0.0,0.33329999
+Hungary,HUN,1995,0.0,0.0,0.0,0.0
+Hungary,HUN,1996,0.0,0.0,0.0,0.0
+Hungary,HUN,1997,0.0,0.0,0.0,0.0
+Hungary,HUN,1998,0.0,0.0,1.0,1.0
+Hungary,HUN,1999,0.0,0.5,0.0,0.5
+Hungary,HUN,2000,0.0,0.0,0.0,0.0
+Hungary,HUN,2001,0.0,0.0,0.0,0.0
+Hungary,HUN,2002,0.0,0.0,0.0,0.0
+Hungary,HUN,2003,0.0,0.0,0.0,0.0
+Hungary,HUN,2004,0.0,0.0,1.0,1.0
+Hungary,HUN,2005,0.0,1.0,0.0,1.0
+Hungary,HUN,2006,1.0,1.0,2.0,2.0
+Hungary,HUN,2007,1.0,1.0,0.0,0.0
+Hungary,HUN,2008,1.0,1.0,1.0,1.0
+Hungary,HUN,2009,0.0,1.0,0.0,1.0
+Hungary,HUN,2010,0.0,0.0,0.0,0.0
+Hungary,HUN,2011,0.0,1.0,1.0,2.3333001
+Hungary,HUN,2012,1.0,2.25,1.0,1.8
+Hungary,HUN,2013,1.0,1.0,2.0,3.0
+Hungary,HUN,2014,1.5,3.25,1.0,3.6666999
+Hungary,HUN,2015,0.0,1.4,0.0,0.89999998
+Hungary,HUN,2016,1.0,2.0,1.5,2.8
+Hungary,HUN,2017,2.0,13.9,1.0,11.2
+Hungary,HUN,2018,5.0,8.8094997,4.0,8.8094997
+Hungary,HUN,2019,4.0,12.1667,6.0,10.1667
+Hungary,HUN,2020,4.0,18.040501,5.0,13.4929
+Hungary,HUN,2021,2.0,5.7111001,3.0,14.2183
+Hungary,HUN,2022,6.0,14.7569,4.0,17.026199
+Hungary,HUN,2023,7.0,17.548201,7.0,20.5247
+Indonesia,IDN,1978,0.0,0.0,0.0,0.0
+Indonesia,IDN,1979,0.0,0.0,0.0,0.0
+Indonesia,IDN,1980,0.0,0.0,0.0,0.0
+Indonesia,IDN,1981,0.0,0.0,0.0,0.0
+Indonesia,IDN,1982,0.0,0.0,0.0,0.0
+Indonesia,IDN,1983,0.0,0.0,0.0,0.0
+Indonesia,IDN,1984,0.0,0.0,0.0,0.0
+Indonesia,IDN,1985,0.0,0.0,0.0,0.0
+Indonesia,IDN,1986,0.0,0.0,0.0,0.0
+Indonesia,IDN,1987,0.0,0.0,0.0,0.0
+Indonesia,IDN,1988,0.0,0.0,0.0,0.0
+Indonesia,IDN,1989,0.0,0.0,0.0,0.0
+Indonesia,IDN,1990,0.0,0.0,0.0,0.0
+Indonesia,IDN,1991,0.0,0.0,0.0,0.0
+Indonesia,IDN,1992,0.0,0.0,0.0,0.0
+Indonesia,IDN,1993,0.0,0.0,0.0,0.0
+Indonesia,IDN,1994,0.0,0.0,0.0,0.0
+Indonesia,IDN,1995,0.0,0.0,0.0,0.0
+Indonesia,IDN,1996,0.0,0.0,0.0,0.0
+Indonesia,IDN,1997,0.0,0.0,0.0,0.0
+Indonesia,IDN,1998,0.0,0.0,0.0,0.0
+Indonesia,IDN,1999,0.0,0.0,0.0,0.0
+Indonesia,IDN,2000,0.0,0.0,0.0,0.0
+Indonesia,IDN,2001,0.0,0.0,0.0,0.0
+Indonesia,IDN,2002,0.0,0.0,0.0,0.0
+Indonesia,IDN,2003,0.0,0.0,0.0,0.0
+Indonesia,IDN,2004,0.0,0.0,0.0,0.0
+Indonesia,IDN,2005,0.0,0.0,0.0,0.0
+Indonesia,IDN,2006,0.0,0.0,0.0,0.0
+Indonesia,IDN,2007,0.0,0.0,0.0,0.0
+Indonesia,IDN,2008,0.0,0.0,0.0,0.0
+Indonesia,IDN,2009,0.0,0.0,0.0,0.0
+Indonesia,IDN,2010,0.0,0.0,0.0,0.0
+Indonesia,IDN,2011,0.0,0.0,0.0,0.0
+Indonesia,IDN,2012,0.0,0.33329999,0.0,0.33329999
+Indonesia,IDN,2013,0.0,0.0,0.33329999,0.0
+Indonesia,IDN,2014,0.0,0.0,1.0,1.0
+Indonesia,IDN,2015,0.0,0.0,0.0,0.0
+Indonesia,IDN,2016,0.0,0.25,0.0,0.58329999
+Indonesia,IDN,2017,0.0,0.0,0.0,0.75
+Indonesia,IDN,2018,0.0,0.0,0.0,0.0
+Indonesia,IDN,2019,0.0,0.0,0.0,1.5
+Indonesia,IDN,2020,0.0,0.0,1.0,2.0
+Indonesia,IDN,2021,0.0,0.1429,0.0,1.1429
+Indonesia,IDN,2022,0.0,0.83329999,0.0,2.1666999
+Indonesia,IDN,2023,0.0,0.0,1.0,1.0667
+India,IND,1978,0.0,0.0,0.0,0.0
+India,IND,1979,0.0,0.0,0.0,0.0
+India,IND,1980,0.0,0.0,0.0,0.0
+India,IND,1981,0.0,0.0,0.0,0.0
+India,IND,1982,0.0,0.0,0.0,0.0
+India,IND,1983,0.0,0.0,0.0,0.0
+India,IND,1984,0.0,0.0,0.0,0.0
+India,IND,1985,0.0,0.0,0.0,0.0
+India,IND,1986,0.0,0.0,0.0,0.0
+India,IND,1987,0.0,0.0,0.0,0.0
+India,IND,1988,0.0,0.0,0.0,0.0
+India,IND,1989,0.0,0.0,0.0,0.0
+India,IND,1990,0.0,0.0,0.0,0.0
+India,IND,1991,0.0,0.0,0.0,0.0
+India,IND,1992,0.0,0.0,0.0,0.0
+India,IND,1993,0.0,0.0,0.0,0.0
+India,IND,1994,0.0,0.0,0.0,0.0
+India,IND,1995,0.0,0.0,0.0,0.0
+India,IND,1996,0.0,0.0,0.0,0.0
+India,IND,1997,0.0,0.0,0.0,0.0
+India,IND,1998,0.0,0.0,0.0,0.0
+India,IND,1999,0.0,0.0,0.0,0.0
+India,IND,2000,0.0,0.75,0.0,0.75
+India,IND,2001,0.0,0.0,3.0,3.0
+India,IND,2002,1.0,2.8,1.0,3.3
+India,IND,2003,2.0,2.0,2.0,1.0
+India,IND,2004,3.0,4.6666999,7.0,9.0
+India,IND,2005,1.0,1.0,2.0,2.0
+India,IND,2006,1.0,2.75,0.0,2.2083001
+India,IND,2007,0.0,2.5055001,4.0,8.0046997
+India,IND,2008,2.0,3.75,5.0,8.1786003
+India,IND,2009,0.0,0.53329998,2.0,2.5332999
+India,IND,2010,3.75,8.9167004,9.25,12.8333
+India,IND,2011,4.0,11.8917,7.0,18.8417
+India,IND,2012,5.0,12.5373,11.0,29.603201
+India,IND,2013,13.75,19.366699,17.9167,28.5333
+India,IND,2014,15.0,28.131001,13.0,28.2167
+India,IND,2015,14.0,24.805201,13.0,27.057501
+India,IND,2016,49.0,67.7556,21.6667,38.264301
+India,IND,2017,56.0,85.983299,33.0,73.085701
+India,IND,2018,72.0,139.3412,66.0,126.9604
+India,IND,2019,92.333298,178.1317,73.333298,171.6714
+India,IND,2020,97.5,217.327,75.166702,206.44991
+India,IND,2021,131.5,250.7547,97.708298,281.50351
+India,IND,2022,133.0,276.55661,117.1667,302.513
+India,IND,2023,110.5,226.644,88.136398,248.35249
+Ireland,IRL,1978,0.0,0.0,0.0,0.0
+Ireland,IRL,1979,0.0,0.0,0.0,0.0
+Ireland,IRL,1980,0.0,0.0,0.0,0.0
+Ireland,IRL,1981,0.0,0.0,0.0,0.0
+Ireland,IRL,1982,0.0,0.0,0.0,0.0
+Ireland,IRL,1983,0.0,0.0,0.0,0.0
+Ireland,IRL,1984,0.0,0.0,0.0,0.0
+Ireland,IRL,1985,0.0,0.0,0.0,0.0
+Ireland,IRL,1986,0.0,0.0,0.0,0.0
+Ireland,IRL,1987,0.0,0.0,0.0,0.0
+Ireland,IRL,1988,0.0,0.33329999,0.0,0.33329999
+Ireland,IRL,1989,1.0,1.0,0.0,0.0
+Ireland,IRL,1990,0.0,0.0,0.0,0.0
+Ireland,IRL,1991,0.0,0.0,0.0,0.0
+Ireland,IRL,1992,0.0,0.0,0.0,0.0
+Ireland,IRL,1993,0.0,2.5,0.0,0.0
+Ireland,IRL,1994,0.0,2.1666999,0.0,0.0
+Ireland,IRL,1995,0.5,4.0,0.0,0.0
+Ireland,IRL,1996,0.0,1.25,0.0,0.25
+Ireland,IRL,1997,0.0,0.0,0.0,0.0
+Ireland,IRL,1998,1.0,1.0,0.0,0.25
+Ireland,IRL,1999,1.0,0.0,1.0,0.0
+Ireland,IRL,2000,1.0,1.0,1.0,1.0
+Ireland,IRL,2001,0.0,0.0,0.0,0.0
+Ireland,IRL,2002,5.0,2.3333001,5.0,2.0
+Ireland,IRL,2003,0.0,0.16670001,2.0,1.8
+Ireland,IRL,2004,1.0,1.0,2.0,2.0
+Ireland,IRL,2005,3.0,2.0,4.0,3.0
+Ireland,IRL,2006,6.0,4.5,6.0,5.0286002
+Ireland,IRL,2007,13.5,4.0524001,7.0,2.5524001
+Ireland,IRL,2008,13.0,6.6666999,9.0,4.5166998
+Ireland,IRL,2009,1.0,1.5,3.0,2.6429
+Ireland,IRL,2010,14.0,5.6666999,8.0,5.5
+Ireland,IRL,2011,15.0,6.2083001,8.0,7.8417001
+Ireland,IRL,2012,6.5,1.9167,3.0,2.881
+Ireland,IRL,2013,13.0,2.4000001,7.0,4.4000001
+Ireland,IRL,2014,15.0,5.3333001,7.0,3.8333001
+Ireland,IRL,2015,18.0,8.5785999,14.0,9.7785997
+Ireland,IRL,2016,34.0,7.6500001,16.0,6.3667002
+Ireland,IRL,2017,38.5,26.7262,17.5,22.9345
+Ireland,IRL,2018,58.5,21.0667,19.700001,18.9317
+Ireland,IRL,2019,71.0,41.314301,20.0417,29.075001
+Ireland,IRL,2020,78.0,36.708302,28.0,25.483299
+Ireland,IRL,2021,84.0,29.721201,54.0,39.492599
+Ireland,IRL,2022,73.0,40.930199,34.5,37.985699
+Ireland,IRL,2023,28.0,29.8377,31.5,26.705999
+Iran,IRN,1978,0.0,0.0,0.0,0.0
+Iran,IRN,1979,0.0,0.0,0.0,0.0
+Iran,IRN,1980,0.0,0.0,0.0,0.0
+Iran,IRN,1981,0.0,0.0,0.0,0.0
+Iran,IRN,1982,0.0,0.0,0.0,0.0
+Iran,IRN,1983,0.0,0.0,0.0,0.0
+Iran,IRN,1984,0.0,0.0,0.0,0.0
+Iran,IRN,1985,0.0,0.0,0.0,0.0
+Iran,IRN,1986,0.0,0.0,0.0,0.0
+Iran,IRN,1987,0.0,0.0,0.0,0.0
+Iran,IRN,1988,0.0,0.0,0.0,0.0
+Iran,IRN,1989,0.0,0.0,0.0,0.0
+Iran,IRN,1990,0.0,0.0,0.0,0.0
+Iran,IRN,1991,0.0,0.0,0.0,0.0
+Iran,IRN,1992,0.0,0.0,0.0,0.0
+Iran,IRN,1993,0.0,0.25,0.0,0.0
+Iran,IRN,1994,0.0,0.0,0.0,0.0
+Iran,IRN,1995,0.0,0.0,0.0,0.0
+Iran,IRN,1996,0.0,0.0,0.0,0.0
+Iran,IRN,1997,0.0,0.0,0.0,0.0
+Iran,IRN,1998,0.0,0.0,0.0,0.0
+Iran,IRN,1999,0.0,0.0,0.0,0.0
+Iran,IRN,2000,0.0,0.0,0.0,0.0
+Iran,IRN,2001,0.0,0.0,0.0,0.0
+Iran,IRN,2002,0.0,0.0,0.0,0.0
+Iran,IRN,2003,0.0,0.0,0.0,0.0
+Iran,IRN,2004,0.0,0.0,0.0,0.0
+Iran,IRN,2005,0.0,0.0,0.0,0.0
+Iran,IRN,2006,0.0,0.0,0.0,0.0
+Iran,IRN,2007,0.0,0.0,0.0,0.0
+Iran,IRN,2008,0.0,0.0,0.0,0.0
+Iran,IRN,2009,0.0,0.0,0.0,0.0
+Iran,IRN,2010,1.0,1.0,0.0,0.0
+Iran,IRN,2011,0.0,0.0,0.0,0.0
+Iran,IRN,2012,0.0,0.0,0.0,0.0
+Iran,IRN,2013,0.0,0.0,0.0,0.0
+Iran,IRN,2014,0.0,0.0,0.0,0.0
+Iran,IRN,2015,0.0,0.0,1.0,1.0
+Iran,IRN,2016,0.0,0.5,0.0,0.5
+Iran,IRN,2017,0.0,0.0,1.0,1.3333
+Iran,IRN,2018,0.0,0.0,2.0,2.0
+Iran,IRN,2019,0.0,0.0,3.0,3.0
+Iran,IRN,2020,0.0,0.5,13.0,13.0
+Iran,IRN,2021,0.0,0.0,21.0,21.1667
+Iran,IRN,2022,0.0,0.0,9.5,9.6667004
+Iran,IRN,2023,0.0,0.0,9.0,9.0
+Iceland,ISL,1978,0.0,0.0,0.0,0.0
+Iceland,ISL,1979,0.0,0.0,0.0,0.0
+Iceland,ISL,1980,0.0,0.0,0.0,0.0
+Iceland,ISL,1981,0.0,0.0,0.0,0.0
+Iceland,ISL,1982,0.0,0.0,0.0,0.0
+Iceland,ISL,1983,0.0,0.0,0.0,0.0
+Iceland,ISL,1984,0.0,0.0,0.0,0.0
+Iceland,ISL,1985,0.0,0.0,0.0,0.0
+Iceland,ISL,1986,0.0,0.0,0.0,0.0
+Iceland,ISL,1987,0.0,0.0,0.0,0.0
+Iceland,ISL,1988,0.0,0.0,0.0,0.0
+Iceland,ISL,1989,0.0,0.0,0.0,0.0
+Iceland,ISL,1990,0.0,0.0,0.0,0.0
+Iceland,ISL,1991,0.0,0.0,0.0,0.0
+Iceland,ISL,1992,0.0,0.0,0.0,0.0
+Iceland,ISL,1993,0.0,0.0,0.0,0.0
+Iceland,ISL,1994,0.0,0.0,0.0,0.0
+Iceland,ISL,1995,0.0,0.0,0.0,0.0
+Iceland,ISL,1996,0.0,0.0,0.0,0.0
+Iceland,ISL,1997,0.0,0.0,0.0,0.0
+Iceland,ISL,1998,0.0,0.0,0.0,0.0
+Iceland,ISL,1999,0.0,0.0,0.0,0.0
+Iceland,ISL,2000,0.0,0.0,0.0,0.0
+Iceland,ISL,2001,0.0,0.0,0.0,0.0
+Iceland,ISL,2002,0.0,0.0,0.0,0.0
+Iceland,ISL,2003,0.0,0.0,1.0,1.0
+Iceland,ISL,2004,0.0,0.0,0.0,0.0
+Iceland,ISL,2005,0.0,0.0,0.0,0.0
+Iceland,ISL,2006,0.0,0.0,0.0,0.0
+Iceland,ISL,2007,0.0,0.0,0.0,0.0
+Iceland,ISL,2008,0.0,0.0,0.0,0.0
+Iceland,ISL,2009,0.0,0.0,0.0,0.0
+Iceland,ISL,2010,0.0,0.0,0.0,0.0
+Iceland,ISL,2011,0.0,0.0,0.0,0.0
+Iceland,ISL,2012,0.0,0.0,0.0,0.0
+Iceland,ISL,2013,0.0,0.0,0.0,0.0
+Iceland,ISL,2014,0.0,0.0,0.0,0.0
+Iceland,ISL,2015,0.0,0.0,0.0,0.0
+Iceland,ISL,2016,0.0,0.5,0.0,0.25
+Iceland,ISL,2017,1.0,1.0,1.0,1.0
+Iceland,ISL,2018,0.0,0.0,0.0,0.0
+Iceland,ISL,2019,0.0,0.0,0.0,0.0
+Iceland,ISL,2020,0.0,0.0,1.0,0.75
+Iceland,ISL,2021,1.0,1.0,1.0,1.0
+Iceland,ISL,2022,2.0,2.0,2.0,2.0
+Iceland,ISL,2023,1.0,1.0,2.0,2.0
+Israel,ISR,1978,0.0,0.0,0.0,0.0
+Israel,ISR,1979,0.0,0.0,0.0,0.0
+Israel,ISR,1980,0.0,0.0,0.0,0.0
+Israel,ISR,1981,0.0,0.0,0.0,0.0
+Israel,ISR,1982,0.0,0.0,0.0,0.0
+Israel,ISR,1983,0.0,0.0,0.0,0.0
+Israel,ISR,1984,0.0,0.0,0.0,0.0
+Israel,ISR,1985,0.0,0.0,0.0,0.0
+Israel,ISR,1986,0.0,0.0,0.0,0.0
+Israel,ISR,1987,0.0,0.5,0.0,0.0
+Israel,ISR,1988,0.0,0.0,0.0,0.0
+Israel,ISR,1989,0.0,0.0,0.0,0.0
+Israel,ISR,1990,1.0,1.0,1.0,1.0
+Israel,ISR,1991,0.0,0.0,0.0,0.0
+Israel,ISR,1992,0.0,0.0,0.0,0.66670001
+Israel,ISR,1993,1.0,4.0,0.0,0.0
+Israel,ISR,1994,4.0,5.0,0.0,1.0
+Israel,ISR,1995,0.0,3.0,0.0,4.0
+Israel,ISR,1996,2.0,2.5,1.0,1.0
+Israel,ISR,1997,1.0,1.0,3.0,2.0
+Israel,ISR,1998,5.0,6.0,6.0,6.0
+Israel,ISR,1999,1.0,1.0,1.0,1.8333
+Israel,ISR,2000,3.0,7.0,9.0,12.0
+Israel,ISR,2001,7.6666999,12.5,22.6667,30.1667
+Israel,ISR,2002,8.0,8.0,15.0,19.0
+Israel,ISR,2003,8.0,9.0,7.0,8.0
+Israel,ISR,2004,4.0,4.8333001,4.5,7.3333001
+Israel,ISR,2005,7.0,9.0,17.0,19.0
+Israel,ISR,2006,13.6,15.85,18.6,22.85
+Israel,ISR,2007,12.0,18.25,16.3333,19.25
+Israel,ISR,2008,8.0,14.0,17.299999,21.5
+Israel,ISR,2009,11.0,24.75,14.1111,20.516701
+Israel,ISR,2010,7.0,8.75,11.0,13.0
+Israel,ISR,2011,9.5,18.0,17.5,25.8333
+Israel,ISR,2012,10.0,13.4167,15.0,17.0333
+Israel,ISR,2013,14.8,22.4667,21.9667,33.716702
+Israel,ISR,2014,13.3333,19.3333,36.833302,54.916698
+Israel,ISR,2015,19.0,30.1905,31.5,59.400002
+Israel,ISR,2016,45.5,56.738098,52.0,75.6381
+Israel,ISR,2017,63.0,72.6353,84.5,112.6179
+Israel,ISR,2018,75.5,98.2929,91.0,114.3381
+Israel,ISR,2019,101.3,126.9447,132.32381,156.8149
+Israel,ISR,2020,104.3857,135.0101,131.0524,153.91251
+Israel,ISR,2021,131.0,159.20911,142.75,174.1694
+Israel,ISR,2022,106.0,128.15601,150.1667,171.3821
+Israel,ISR,2023,79.166702,95.802002,136.6667,155.38451
+Italy,ITA,1978,0.0,0.0,0.0,0.0
+Italy,ITA,1979,0.0,0.0,0.0,0.0
+Italy,ITA,1980,0.0,0.0,0.0,0.0
+Italy,ITA,1981,0.0,0.0,0.0,0.0
+Italy,ITA,1982,0.0,0.0,0.0,0.0
+Italy,ITA,1983,0.0,0.0,0.0,0.0
+Italy,ITA,1984,0.0,0.0,0.0,0.0
+Italy,ITA,1985,0.0,0.0,0.0,0.0
+Italy,ITA,1986,1.0,1.0,0.0,0.0
+Italy,ITA,1987,0.0,0.0,0.0,0.0
+Italy,ITA,1988,1.0,1.0,0.0,0.0
+Italy,ITA,1989,0.0,0.0,0.0,0.0
+Italy,ITA,1990,3.5,3.5,0.0,0.0
+Italy,ITA,1991,0.0,0.0,0.0,0.0
+Italy,ITA,1992,2.0,2.0,0.0,0.0
+Italy,ITA,1993,5.0,4.75,0.0,0.0
+Italy,ITA,1994,9.0,9.0,0.0,0.0
+Italy,ITA,1995,7.0,7.0,0.0,0.0
+Italy,ITA,1996,10.0,9.5,0.0,0.0
+Italy,ITA,1997,3.0,3.0,0.0,0.0
+Italy,ITA,1998,3.0,3.0,0.0,0.0
+Italy,ITA,1999,3.0,4.8333001,1.0,1.0
+Italy,ITA,2000,9.0,9.0,1.0,1.0
+Italy,ITA,2001,4.0,4.0,1.0,1.0
+Italy,ITA,2002,8.6667004,8.3667002,2.6666999,2.3666999
+Italy,ITA,2003,14.5,15.4167,4.0,4.6666999
+Italy,ITA,2004,9.0,10.75,5.0,6.25
+Italy,ITA,2005,14.0,14.0,9.0,10.25
+Italy,ITA,2006,13.0,11.8333,6.0,4.8333001
+Italy,ITA,2007,5.0,7.0,8.0,9.0
+Italy,ITA,2008,5.0,7.3333001,4.0,5.0
+Italy,ITA,2009,4.0,3.1666999,3.0,2.1666999
+Italy,ITA,2010,1.0,3.0,2.0,3.0
+Italy,ITA,2011,6.0,9.0,4.0,5.4285998
+Italy,ITA,2012,10.3333,13.5,10.8333,12.2714
+Italy,ITA,2013,7.5,9.7475996,4.5,6.5475998
+Italy,ITA,2014,7.6666999,8.4807997,6.1666999,6.9808002
+Italy,ITA,2015,14.0,17.5452,13.0,16.0119
+Italy,ITA,2016,13.5,19.116699,16.0,18.616699
+Italy,ITA,2017,21.5,25.9464,11.5,14.5388
+Italy,ITA,2018,20.0,32.116699,18.0,26.5595
+Italy,ITA,2019,33.0,47.804798,24.0,35.6833
+Italy,ITA,2020,37.5476,49.854801,32.0476,43.533298
+Italy,ITA,2021,66.5,81.716698,43.5,60.131001
+Italy,ITA,2022,58.0,68.322601,38.5,47.815498
+Italy,ITA,2023,45.5,56.674999,37.785702,44.684502
+Jamaica,JAM,1978,0.0,0.0,0.0,0.0
+Jamaica,JAM,1979,0.0,0.0,0.0,0.0
+Jamaica,JAM,1980,0.0,0.0,0.0,0.0
+Jamaica,JAM,1981,0.0,0.0,0.0,0.0
+Jamaica,JAM,1982,0.0,0.0,0.0,0.0
+Jamaica,JAM,1983,0.0,0.0,0.0,0.0
+Jamaica,JAM,1984,0.0,0.0,0.0,0.0
+Jamaica,JAM,1985,0.0,0.0,0.0,0.0
+Jamaica,JAM,1986,0.0,0.0,0.0,0.0
+Jamaica,JAM,1987,0.0,0.0,0.0,0.0
+Jamaica,JAM,1988,0.0,0.0,0.0,0.0
+Jamaica,JAM,1989,0.0,0.0,0.0,0.0
+Jamaica,JAM,1990,0.0,0.0,0.0,0.0
+Jamaica,JAM,1991,0.0,0.0,0.0,0.0
+Jamaica,JAM,1992,0.0,0.0,0.0,0.0
+Jamaica,JAM,1993,0.0,0.0,0.0,0.0
+Jamaica,JAM,1994,0.0,0.0,0.0,0.0
+Jamaica,JAM,1995,0.0,0.0,0.0,0.0
+Jamaica,JAM,1996,0.0,0.0,0.0,0.0
+Jamaica,JAM,1997,0.0,0.0,0.0,0.0
+Jamaica,JAM,1998,0.0,0.0,0.0,0.0
+Jamaica,JAM,1999,0.0,0.0,0.0,0.0
+Jamaica,JAM,2000,0.0,0.0,0.0,0.0
+Jamaica,JAM,2001,0.0,0.0,0.0,0.0
+Jamaica,JAM,2002,0.0,0.0,0.0,0.0
+Jamaica,JAM,2003,0.0,0.0,0.0,0.0
+Jamaica,JAM,2004,0.0,0.0,0.0,0.0
+Jamaica,JAM,2005,0.0,0.0,0.0,0.0
+Jamaica,JAM,2006,0.0,0.0,0.0,0.0
+Jamaica,JAM,2007,0.0,0.0,0.0,0.0
+Jamaica,JAM,2008,0.0,0.0,0.0,0.0
+Jamaica,JAM,2009,0.0,0.0,0.0,0.0
+Jamaica,JAM,2010,0.0,0.0,0.0,0.0
+Jamaica,JAM,2011,0.0,0.0,0.0,0.0
+Jamaica,JAM,2012,0.0,0.0,0.0,0.0
+Jamaica,JAM,2013,0.0,0.0,0.0,0.0
+Jamaica,JAM,2014,0.0,0.0,0.0,0.0
+Jamaica,JAM,2015,0.0,0.0,0.0,0.0
+Jamaica,JAM,2016,0.0,0.0,0.0,0.0
+Jamaica,JAM,2017,0.0,0.0,0.0,0.0
+Jamaica,JAM,2018,0.0,0.0,0.0,0.0
+Jamaica,JAM,2019,0.0,0.0,0.0,0.0
+Jamaica,JAM,2020,0.0,0.0,0.0,0.0
+Jamaica,JAM,2021,0.0,0.0,2.0,0.0
+Jamaica,JAM,2022,0.0,0.0,0.0,0.0
+Jamaica,JAM,2023,0.0,0.0,0.0,0.0
+Jordan,JOR,1978,0.0,0.0,0.0,0.0
+Jordan,JOR,1979,0.0,0.0,0.0,0.0
+Jordan,JOR,1980,0.0,0.0,0.0,0.0
+Jordan,JOR,1981,0.0,0.0,0.0,0.0
+Jordan,JOR,1982,0.0,0.0,0.0,0.0
+Jordan,JOR,1983,0.0,0.0,0.0,0.0
+Jordan,JOR,1984,0.0,0.0,0.0,0.0
+Jordan,JOR,1985,0.0,0.0,0.0,0.0
+Jordan,JOR,1986,0.0,0.0,0.0,0.0
+Jordan,JOR,1987,0.0,0.0,0.0,0.0
+Jordan,JOR,1988,0.0,0.0,0.0,0.0
+Jordan,JOR,1989,0.0,0.0,0.0,0.0
+Jordan,JOR,1990,0.0,0.0,0.0,0.0
+Jordan,JOR,1991,0.0,0.0,0.0,0.0
+Jordan,JOR,1992,0.0,0.0,0.0,0.0
+Jordan,JOR,1993,0.0,0.0,0.0,0.0
+Jordan,JOR,1994,0.0,0.0,0.0,0.0
+Jordan,JOR,1995,0.0,0.0,0.0,0.0
+Jordan,JOR,1996,0.0,0.0,0.0,0.0
+Jordan,JOR,1997,0.0,0.0,0.0,0.0
+Jordan,JOR,1998,0.0,0.0,0.0,0.0
+Jordan,JOR,1999,0.0,0.0,0.0,0.0
+Jordan,JOR,2000,0.0,0.0,0.0,0.0
+Jordan,JOR,2001,0.0,0.0,0.0,0.0
+Jordan,JOR,2002,0.0,0.0,0.0,0.0
+Jordan,JOR,2003,0.0,0.0,0.0,0.0
+Jordan,JOR,2004,0.0,0.0,0.0,0.0
+Jordan,JOR,2005,0.0,0.0,0.0,0.0
+Jordan,JOR,2006,0.0,0.0,0.0,0.0
+Jordan,JOR,2007,0.0,0.0,0.0,0.0
+Jordan,JOR,2008,0.0,0.0,0.0,0.0
+Jordan,JOR,2009,0.0,0.0,0.0,0.0
+Jordan,JOR,2010,0.0,0.0,0.0,0.0
+Jordan,JOR,2011,0.0,0.0,0.0,0.0
+Jordan,JOR,2012,0.0,0.0,0.0,0.0
+Jordan,JOR,2013,0.0,0.0,0.0,0.0
+Jordan,JOR,2014,0.0,0.0,0.0,0.0
+Jordan,JOR,2015,0.0,0.0,0.0,0.0
+Jordan,JOR,2016,0.0,0.0,0.0,0.0
+Jordan,JOR,2017,0.0,0.0,0.0,0.0
+Jordan,JOR,2018,0.0,0.0,1.0,1.0
+Jordan,JOR,2019,0.0,0.0,1.0,1.0
+Jordan,JOR,2020,0.0,0.0,0.0,1.0
+Jordan,JOR,2021,1.0,1.0,1.0,2.0
+Jordan,JOR,2022,0.0,0.0,0.0,0.0
+Jordan,JOR,2023,0.0,0.0,0.0,0.0
+Japan,JPN,1978,0.0,0.0,0.0,0.0
+Japan,JPN,1979,1.0,2.0,1.0,1.0
+Japan,JPN,1980,0.0,0.0,0.0,0.0
+Japan,JPN,1981,2.0,2.0,0.0,0.0
+Japan,JPN,1982,5.0,5.0,0.0,0.0
+Japan,JPN,1983,9.0,9.0,0.0,0.0
+Japan,JPN,1984,10.0,11.0,1.0,1.0
+Japan,JPN,1985,27.0,28.0,1.0,1.0
+Japan,JPN,1986,24.0,26.0,4.0,4.0
+Japan,JPN,1987,26.0,27.0,4.0,4.0
+Japan,JPN,1988,30.0,28.9167,2.0,2.0
+Japan,JPN,1989,86.5,87.333298,8.0,8.0
+Japan,JPN,1990,96.0,98.790001,10.0,10.0
+Japan,JPN,1991,97.0,95.300003,10.0,10.0
+Japan,JPN,1992,97.0,96.166702,11.0,11.0
+Japan,JPN,1993,103.0,80.666702,9.0,7.0
+Japan,JPN,1994,77.0,65.535698,15.0,15.5
+Japan,JPN,1995,73.0,64.0,7.0,6.0
+Japan,JPN,1996,90.0,85.0,23.0,23.0
+Japan,JPN,1997,56.5,61.333302,14.5,18.3333
+Japan,JPN,1998,100.0,95.183296,26.0,26.7833
+Japan,JPN,1999,142.0,129.8333,39.0,38.833302
+Japan,JPN,2000,155.8333,139.0,56.833302,51.333302
+Japan,JPN,2001,127.0,126.7583,62.0,62.799999
+Japan,JPN,2002,159.5,154.0,80.0,78.916702
+Japan,JPN,2003,146.5,142.1667,89.5,83.333298
+Japan,JPN,2004,186.5,176.9167,132.0,110.9167
+Japan,JPN,2005,208.5,198.6667,185.0,150.1667
+Japan,JPN,2006,231.0,224.3333,228.5,206.5833
+Japan,JPN,2007,231.0,224.25,221.5,193.98331
+Japan,JPN,2008,221.5,204.71671,226.8333,228.4167
+Japan,JPN,2009,224.0,220.2381,262.5,261.5
+Japan,JPN,2010,251.5,247.4167,320.5,309.41669
+Japan,JPN,2011,279.16669,278.78571,377.66669,381.50241
+Japan,JPN,2012,329.16669,313.53891,515.66669,511.23019
+Japan,JPN,2013,354.0,342.15948,669.0,661.04291
+Japan,JPN,2014,371.66669,347.95761,546.33331,526.67419
+Japan,JPN,2015,410.0,377.00479,709.0,682.45477
+Japan,JPN,2016,502.5,463.68811,824.5,784.9881
+Japan,JPN,2017,577.0,514.45001,1102.5,1055.4083
+Japan,JPN,2018,686.5,644.95001,1457.6667,1419.3417
+Japan,JPN,2019,841.5,768.29291,2186.1667,2075.1763
+Japan,JPN,2020,891.83331,774.1944,2112.3333,2012.4631
+Japan,JPN,2021,878.33331,767.82617,1964.0,1826.3512
+Japan,JPN,2022,854.83331,705.14642,1734.3333,1599.9226
+Japan,JPN,2023,570.25,460.96191,1592.0,1400.6342
+Kazakhstan,KAZ,1978,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,1979,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,1980,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,1981,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,1982,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,1983,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,1984,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,1985,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,1986,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,1987,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,1988,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,1989,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,1990,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,1991,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,1992,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,1993,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,1994,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,1995,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,1996,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,1997,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,1998,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,1999,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,2000,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,2001,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,2002,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,2003,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,2004,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,2005,0.0,0.0,2.0,2.0
+Kazakhstan,KAZ,2006,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,2007,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,2008,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,2009,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,2010,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,2011,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,2012,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,2013,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,2014,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,2015,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,2016,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,2017,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,2018,0.0,0.0,0.0,0.33329999
+Kazakhstan,KAZ,2019,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,2020,0.0,0.0,0.0,0.25
+Kazakhstan,KAZ,2021,0.0,0.0,0.0,0.2
+Kazakhstan,KAZ,2022,0.0,0.0,0.0,0.0
+Kazakhstan,KAZ,2023,0.0,0.0,1.0,1.0
+Kenya,KEN,1978,0.0,0.0,0.0,0.0
+Kenya,KEN,1979,0.0,0.0,0.0,0.0
+Kenya,KEN,1980,0.0,0.0,0.0,0.0
+Kenya,KEN,1981,0.0,0.0,0.0,0.0
+Kenya,KEN,1982,0.0,0.0,0.0,0.0
+Kenya,KEN,1983,0.0,0.0,0.0,0.0
+Kenya,KEN,1984,0.0,0.0,0.0,0.0
+Kenya,KEN,1985,0.0,0.0,0.0,0.0
+Kenya,KEN,1986,0.0,0.0,0.0,0.0
+Kenya,KEN,1987,0.0,0.0,0.0,0.0
+Kenya,KEN,1988,0.0,0.0,0.0,0.0
+Kenya,KEN,1989,0.0,0.0,0.0,0.0
+Kenya,KEN,1990,0.0,0.0,0.0,0.0
+Kenya,KEN,1991,0.0,0.0,0.0,0.0
+Kenya,KEN,1992,0.0,0.0,0.0,0.0
+Kenya,KEN,1993,0.0,0.0,0.0,0.0
+Kenya,KEN,1994,0.0,0.0,0.0,0.0
+Kenya,KEN,1995,0.0,0.0,0.0,0.0
+Kenya,KEN,1996,0.0,0.0,0.0,0.0
+Kenya,KEN,1997,0.0,0.0,0.0,0.0
+Kenya,KEN,1998,0.0,0.0,0.0,0.0
+Kenya,KEN,1999,0.0,0.0,0.0,0.0
+Kenya,KEN,2000,0.0,0.0,0.0,0.0
+Kenya,KEN,2001,0.0,0.0,0.0,0.0
+Kenya,KEN,2002,0.0,0.0,0.0,0.0
+Kenya,KEN,2003,0.0,0.0,0.0,0.0
+Kenya,KEN,2004,0.0,0.0,0.0,0.0
+Kenya,KEN,2005,0.0,0.0,0.0,0.0
+Kenya,KEN,2006,0.0,0.0,0.0,0.0
+Kenya,KEN,2007,0.0,0.0,0.0,0.0
+Kenya,KEN,2008,0.0,0.0,0.0,0.0
+Kenya,KEN,2009,0.0,0.0,0.0,0.0
+Kenya,KEN,2010,0.0,0.0,0.0,0.0
+Kenya,KEN,2011,0.0,0.0,0.0,0.0
+Kenya,KEN,2012,0.0,0.0,0.0,0.0
+Kenya,KEN,2013,0.0,0.0,0.0,0.0
+Kenya,KEN,2014,0.0,0.0,0.0,0.0
+Kenya,KEN,2015,0.0,0.0,0.0,0.0
+Kenya,KEN,2016,0.0,0.0,0.0,0.0
+Kenya,KEN,2017,0.0,0.0,0.0,0.25
+Kenya,KEN,2018,0.0,0.0,0.0,0.0
+Kenya,KEN,2019,0.0,0.28569999,0.0,0.28569999
+Kenya,KEN,2020,0.0,0.0,0.0,0.25
+Kenya,KEN,2021,0.0,0.0,0.0,0.25
+Kenya,KEN,2022,0.0,0.25,0.0,0.41670001
+Kenya,KEN,2023,0.0,0.0,0.0,0.0
+South Korea,KOR,1978,0.0,0.0,0.0,0.0
+South Korea,KOR,1979,0.0,0.0,0.0,0.0
+South Korea,KOR,1980,0.0,0.0,0.0,0.0
+South Korea,KOR,1981,0.0,0.0,0.0,0.0
+South Korea,KOR,1982,0.0,0.0,0.0,0.0
+South Korea,KOR,1983,0.0,0.0,0.0,0.0
+South Korea,KOR,1984,0.0,0.0,0.0,0.0
+South Korea,KOR,1985,0.0,0.0,0.0,0.0
+South Korea,KOR,1986,0.0,0.0,0.0,0.0
+South Korea,KOR,1987,0.0,0.0,0.0,0.0
+South Korea,KOR,1988,0.0,0.0,0.0,0.0
+South Korea,KOR,1989,0.0,0.0,0.0,0.0
+South Korea,KOR,1990,1.0,1.4567,0.0,0.0
+South Korea,KOR,1991,1.0,1.0,0.0,0.0
+South Korea,KOR,1992,0.0,0.0,0.0,0.0
+South Korea,KOR,1993,2.0,2.0,0.0,0.0
+South Korea,KOR,1994,0.0,0.0,0.0,0.0
+South Korea,KOR,1995,1.0,0.0,0.0,0.0
+South Korea,KOR,1996,0.0,0.0,0.0,0.0
+South Korea,KOR,1997,0.0,0.5,0.0,0.0
+South Korea,KOR,1998,1.0,1.0,0.0,0.0
+South Korea,KOR,1999,1.5,1.0,2.5,1.0
+South Korea,KOR,2000,12.6667,12.8333,9.1667004,9.3332996
+South Korea,KOR,2001,5.0,1.5,10.0,10.0
+South Korea,KOR,2002,7.0,7.0,13.75,13.75
+South Korea,KOR,2003,8.5,8.6667004,10.0,11.0
+South Korea,KOR,2004,8.0,7.0,13.0,12.0
+South Korea,KOR,2005,13.0,10.25,13.0,12.0
+South Korea,KOR,2006,11.0,9.0,10.0,9.0
+South Korea,KOR,2007,14.0,13.0,20.6667,21.6667
+South Korea,KOR,2008,27.5,27.1667,29.200001,29.950001
+South Korea,KOR,2009,25.0,24.0,23.0,23.0
+South Korea,KOR,2010,33.0,33.5,44.0,46.666698
+South Korea,KOR,2011,40.0,41.0,59.0,57.6786
+South Korea,KOR,2012,52.0,57.0,71.0,75.0
+South Korea,KOR,2013,60.5,62.25,79.0,77.0
+South Korea,KOR,2014,85.5,79.949997,113.0,112.1167
+South Korea,KOR,2015,101.5,91.324997,113.0,108.6964
+South Korea,KOR,2016,104.5,92.142899,181.0,172.1429
+South Korea,KOR,2017,206.75,190.64999,343.64999,324.7048
+South Korea,KOR,2018,287.5,251.4778,521.0,486.0972
+South Korea,KOR,2019,475.5,422.43329,996.75,922.95001
+South Korea,KOR,2020,576.5,516.84882,1176.0,1070.9063
+South Korea,KOR,2021,439.0,399.88101,1368.6667,1238.0966
+South Korea,KOR,2022,612.0,544.6994,1552.0,1443.8191
+South Korea,KOR,2023,554.5,483.80121,1700.3333,1581.3353
+Kuwait,KWT,1978,0.0,0.0,0.0,0.0
+Kuwait,KWT,1979,0.0,0.0,0.0,0.0
+Kuwait,KWT,1980,0.0,0.0,0.0,0.0
+Kuwait,KWT,1981,0.0,0.0,0.0,0.0
+Kuwait,KWT,1982,0.0,0.0,0.0,0.0
+Kuwait,KWT,1983,0.0,0.0,0.0,0.0
+Kuwait,KWT,1984,0.0,0.0,0.0,0.0
+Kuwait,KWT,1985,0.0,0.0,0.0,0.0
+Kuwait,KWT,1986,0.0,0.0,0.0,0.0
+Kuwait,KWT,1987,0.0,0.0,0.0,0.0
+Kuwait,KWT,1988,0.0,0.0,0.0,0.0
+Kuwait,KWT,1989,0.0,0.0,0.0,0.0
+Kuwait,KWT,1990,0.0,0.0,0.0,0.0
+Kuwait,KWT,1991,0.0,0.0,0.0,0.0
+Kuwait,KWT,1992,0.0,0.0,0.0,0.0
+Kuwait,KWT,1993,0.0,0.0,0.0,0.0
+Kuwait,KWT,1994,0.0,0.0,0.0,0.0
+Kuwait,KWT,1995,0.0,0.0,0.0,0.0
+Kuwait,KWT,1996,0.0,0.0,0.0,0.0
+Kuwait,KWT,1997,0.0,0.0,0.0,0.0
+Kuwait,KWT,1998,0.0,0.0,0.0,0.0
+Kuwait,KWT,1999,0.0,0.0,0.0,0.0
+Kuwait,KWT,2000,0.0,0.0,0.0,0.0
+Kuwait,KWT,2001,0.0,0.0,0.0,0.0
+Kuwait,KWT,2002,0.0,0.0,0.0,0.0
+Kuwait,KWT,2003,0.0,0.0,0.0,0.0
+Kuwait,KWT,2004,0.0,0.0,0.0,0.0
+Kuwait,KWT,2005,0.0,0.0,0.0,0.0
+Kuwait,KWT,2006,0.0,0.0,0.0,0.0
+Kuwait,KWT,2007,0.0,0.0,0.0,0.0
+Kuwait,KWT,2008,0.0,0.0,0.0,0.0
+Kuwait,KWT,2009,0.0,0.0,0.0,0.0
+Kuwait,KWT,2010,0.0,0.0,0.0,0.0
+Kuwait,KWT,2011,0.0,0.0,0.0,0.0
+Kuwait,KWT,2012,0.0,0.0,0.0,0.0
+Kuwait,KWT,2013,0.0,0.1429,0.0,0.1429
+Kuwait,KWT,2014,0.0,0.0,0.0,0.0
+Kuwait,KWT,2015,0.0,0.0,0.0,0.0
+Kuwait,KWT,2016,0.0,0.0,0.0,0.0
+Kuwait,KWT,2017,0.0,0.0,0.0,0.0
+Kuwait,KWT,2018,0.0,0.0,0.0,0.0
+Kuwait,KWT,2019,0.0,0.0,0.0,0.0
+Kuwait,KWT,2020,0.0,0.0,0.0,0.0
+Kuwait,KWT,2021,0.0,0.0,0.0,0.0
+Kuwait,KWT,2022,0.0,0.1111,0.0,0.1111
+Kuwait,KWT,2023,0.0,0.0,0.0,0.0
+Lebanon,LBN,1978,0.0,0.0,0.0,0.0
+Lebanon,LBN,1979,0.0,0.0,0.0,0.0
+Lebanon,LBN,1980,0.0,0.0,0.0,0.0
+Lebanon,LBN,1981,0.0,0.0,0.0,0.0
+Lebanon,LBN,1982,0.0,0.0,0.0,0.0
+Lebanon,LBN,1983,0.0,0.0,0.0,0.0
+Lebanon,LBN,1984,0.0,0.0,0.0,0.0
+Lebanon,LBN,1985,0.0,0.0,0.0,0.0
+Lebanon,LBN,1986,0.0,0.0,0.0,0.0
+Lebanon,LBN,1987,0.0,0.0,0.0,0.0
+Lebanon,LBN,1988,0.0,0.0,0.0,0.0
+Lebanon,LBN,1989,0.0,0.0,0.0,0.0
+Lebanon,LBN,1990,0.0,0.0,0.0,0.0
+Lebanon,LBN,1991,0.0,0.0,0.0,0.0
+Lebanon,LBN,1992,0.0,0.0,0.0,0.0
+Lebanon,LBN,1993,0.0,0.0,0.0,0.0
+Lebanon,LBN,1994,0.0,0.0,0.0,0.0
+Lebanon,LBN,1995,0.0,0.0,0.0,0.0
+Lebanon,LBN,1996,0.0,0.0,0.0,0.0
+Lebanon,LBN,1997,0.0,0.0,0.0,0.0
+Lebanon,LBN,1998,0.0,0.0,0.0,0.0
+Lebanon,LBN,1999,0.0,0.0,0.0,0.0
+Lebanon,LBN,2000,0.0,0.0,0.0,0.0
+Lebanon,LBN,2001,0.0,0.0,0.0,0.0
+Lebanon,LBN,2002,0.0,0.0,0.0,0.0
+Lebanon,LBN,2003,0.0,0.0,0.0,0.0
+Lebanon,LBN,2004,0.0,0.0,0.0,0.0
+Lebanon,LBN,2005,0.0,0.0,0.0,0.0
+Lebanon,LBN,2006,0.0,0.0,0.0,0.0
+Lebanon,LBN,2007,0.0,0.0,0.0,0.0
+Lebanon,LBN,2008,0.0,0.0,0.0,0.2
+Lebanon,LBN,2009,0.0,0.0,0.0,0.0
+Lebanon,LBN,2010,0.0,0.0,0.0,0.0
+Lebanon,LBN,2011,0.0,0.0,0.0,0.0
+Lebanon,LBN,2012,0.0,0.0,0.5,0.5
+Lebanon,LBN,2013,0.0,0.0,0.0,0.0
+Lebanon,LBN,2014,0.0,0.0,0.0,0.0
+Lebanon,LBN,2015,0.0,0.0,0.0,0.0
+Lebanon,LBN,2016,0.0,0.0,0.0,0.0
+Lebanon,LBN,2017,0.0,1.0,0.0,1.0
+Lebanon,LBN,2018,0.0,0.0,1.0,0.80000001
+Lebanon,LBN,2019,0.0,0.0,0.0,0.0
+Lebanon,LBN,2020,0.2,0.16670001,0.2,0.16670001
+Lebanon,LBN,2021,0.0,0.5,0.0,0.5
+Lebanon,LBN,2022,0.0,0.5,0.0,0.5
+Lebanon,LBN,2023,0.0,0.0,0.0,1.3333
+Liechtenstein,LIE,1978,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,1979,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,1980,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,1981,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,1982,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,1983,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,1984,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,1985,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,1986,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,1987,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,1988,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,1989,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,1990,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,1991,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,1992,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,1993,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,1994,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,1995,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,1996,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,1997,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,1998,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,1999,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,2000,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,2001,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,2002,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,2003,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,2004,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,2005,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,2006,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,2007,1.0,0.0,1.0,0.0
+Liechtenstein,LIE,2008,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,2009,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,2010,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,2011,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,2012,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,2013,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,2014,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,2015,0.0,0.1111,0.0,0.1111
+Liechtenstein,LIE,2016,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,2017,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,2018,1.0,0.0,0.0,0.0
+Liechtenstein,LIE,2019,0.0,0.0,0.0,0.0
+Liechtenstein,LIE,2020,2.0,0.33329999,0.0,0.0
+Liechtenstein,LIE,2021,4.0,1.3333,1.0,0.33329999
+Liechtenstein,LIE,2022,4.0,1.0,2.0,0.0
+Liechtenstein,LIE,2023,1.0,0.80000001,1.0,0.0
+Sri Lanka,LKA,1978,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,1979,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,1980,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,1981,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,1982,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,1983,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,1984,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,1985,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,1986,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,1987,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,1988,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,1989,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,1990,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,1991,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,1992,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,1993,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,1994,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,1995,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,1996,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,1997,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,1998,0.0,0.33329999,0.0,0.33329999
+Sri Lanka,LKA,1999,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,2000,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,2001,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,2002,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,2003,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,2004,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,2005,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,2006,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,2007,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,2008,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,2009,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,2010,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,2011,0.0,0.0,1.0,1.0
+Sri Lanka,LKA,2012,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,2013,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,2014,0.0,0.0,1.0,1.0
+Sri Lanka,LKA,2015,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,2016,1.0,1.0,1.0,1.0
+Sri Lanka,LKA,2017,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,2018,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,2019,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,2020,0.0,0.0,0.0,0.0
+Sri Lanka,LKA,2021,0.0,0.0,1.0,1.0
+Sri Lanka,LKA,2022,0.0,0.0,2.0,4.0
+Sri Lanka,LKA,2023,0.0,0.0,0.0,0.0
+Lithuania,LTU,1978,0.0,0.0,0.0,0.0
+Lithuania,LTU,1979,0.0,0.0,0.0,0.0
+Lithuania,LTU,1980,0.0,0.0,0.0,0.0
+Lithuania,LTU,1981,0.0,0.0,0.0,0.0
+Lithuania,LTU,1982,0.0,0.0,0.0,0.0
+Lithuania,LTU,1983,0.0,0.0,0.0,0.0
+Lithuania,LTU,1984,0.0,0.0,0.0,0.0
+Lithuania,LTU,1985,0.0,0.0,0.0,0.0
+Lithuania,LTU,1986,0.0,0.0,0.0,0.0
+Lithuania,LTU,1987,0.0,0.0,0.0,0.0
+Lithuania,LTU,1988,0.0,0.0,0.0,0.0
+Lithuania,LTU,1989,0.0,0.0,0.0,0.0
+Lithuania,LTU,1990,0.0,0.0,0.0,0.0
+Lithuania,LTU,1991,0.0,0.0,0.0,0.0
+Lithuania,LTU,1992,0.0,0.0,0.0,0.0
+Lithuania,LTU,1993,0.0,0.0,0.0,0.0
+Lithuania,LTU,1994,0.0,0.0,0.0,0.0
+Lithuania,LTU,1995,0.0,0.0,0.0,0.0
+Lithuania,LTU,1996,0.0,0.0,0.0,0.0
+Lithuania,LTU,1997,0.0,0.25,0.0,0.0
+Lithuania,LTU,1998,0.0,0.0,0.0,0.0
+Lithuania,LTU,1999,0.0,0.0,0.0,0.0
+Lithuania,LTU,2000,0.0,0.0,0.0,0.0
+Lithuania,LTU,2001,0.0,0.0,0.0,0.0
+Lithuania,LTU,2002,0.0,0.0,0.0,0.0
+Lithuania,LTU,2003,0.0,0.0,0.0,0.0
+Lithuania,LTU,2004,0.0,0.0,0.0,0.0
+Lithuania,LTU,2005,0.0,0.0,0.0,0.0
+Lithuania,LTU,2006,0.0,0.0,0.0,0.0
+Lithuania,LTU,2007,0.0,0.0,0.0,0.0
+Lithuania,LTU,2008,0.0,0.0,0.0,0.0
+Lithuania,LTU,2009,0.0,0.0,0.0,0.0
+Lithuania,LTU,2010,0.0,0.0,0.0,0.0
+Lithuania,LTU,2011,0.0,0.0,0.0,0.0
+Lithuania,LTU,2012,0.0,0.0,0.0,0.0
+Lithuania,LTU,2013,0.0,0.0,0.0,0.0
+Lithuania,LTU,2014,0.0,0.0,0.0,0.0
+Lithuania,LTU,2015,0.0,0.0,1.0,1.0
+Lithuania,LTU,2016,0.0,0.0,0.0,0.0
+Lithuania,LTU,2017,0.0,0.0,1.0,1.0
+Lithuania,LTU,2018,2.0,2.0,2.8333001,2.8333001
+Lithuania,LTU,2019,1.0,1.0,2.0,1.0
+Lithuania,LTU,2020,1.0,1.0,1.0,1.0
+Lithuania,LTU,2021,3.0,5.0,3.0,4.0
+Lithuania,LTU,2022,2.0,3.5,4.0,4.6999998
+Lithuania,LTU,2023,5.0,5.0,4.0,3.0
+Luxembourg,LUX,1978,0.0,0.0,0.0,0.0
+Luxembourg,LUX,1979,0.0,0.0,0.0,0.0
+Luxembourg,LUX,1980,0.0,0.0,0.0,0.0
+Luxembourg,LUX,1981,0.0,0.0,0.0,0.0
+Luxembourg,LUX,1982,0.0,0.0,0.0,0.0
+Luxembourg,LUX,1983,0.0,0.0,0.0,0.0
+Luxembourg,LUX,1984,0.0,0.0,0.0,0.0
+Luxembourg,LUX,1985,0.0,0.0,0.0,0.0
+Luxembourg,LUX,1986,0.0,0.0,0.0,0.0
+Luxembourg,LUX,1987,0.0,0.0,0.0,0.0
+Luxembourg,LUX,1988,0.0,0.0,0.0,0.0
+Luxembourg,LUX,1989,0.0,0.0,0.0,0.0
+Luxembourg,LUX,1990,0.0,0.0,0.0,0.0
+Luxembourg,LUX,1991,0.0,0.0,0.0,0.0
+Luxembourg,LUX,1992,0.0,0.0,0.0,0.0
+Luxembourg,LUX,1993,0.0,0.0,0.0,0.0
+Luxembourg,LUX,1994,0.0,0.0,0.0,0.0
+Luxembourg,LUX,1995,0.0,0.0,0.0,0.0
+Luxembourg,LUX,1996,0.0,0.0,0.0,0.0
+Luxembourg,LUX,1997,0.0,0.0,0.0,0.0
+Luxembourg,LUX,1998,1.0,1.0,1.0,1.0
+Luxembourg,LUX,1999,1.0,0.0,1.0,0.0
+Luxembourg,LUX,2000,4.0,0.0,2.0,0.0
+Luxembourg,LUX,2001,0.0,0.0,0.0,0.0
+Luxembourg,LUX,2002,1.0,0.0,1.0,0.0
+Luxembourg,LUX,2003,1.0,0.16670001,1.0,0.16670001
+Luxembourg,LUX,2004,0.0,0.0,0.0,0.0
+Luxembourg,LUX,2005,0.0,0.0,0.0,0.0
+Luxembourg,LUX,2006,7.0,0.5,4.0,0.0
+Luxembourg,LUX,2007,4.0,0.5,5.0,1.5
+Luxembourg,LUX,2008,0.0,0.0,0.0,0.0
+Luxembourg,LUX,2009,0.0,0.0,1.0,0.0
+Luxembourg,LUX,2010,0.0,0.0,0.0,0.0
+Luxembourg,LUX,2011,1.0,0.0,0.0,0.0
+Luxembourg,LUX,2012,1.0,0.0,1.0,0.0
+Luxembourg,LUX,2013,2.0,0.0,0.0,0.0
+Luxembourg,LUX,2014,2.0,0.0,3.0,0.0
+Luxembourg,LUX,2015,4.0,2.0,2.0,1.5
+Luxembourg,LUX,2016,1.0,0.25,2.0,0.0
+Luxembourg,LUX,2017,4.0,2.9333,3.0,1.2
+Luxembourg,LUX,2018,1.0,1.25,2.0,0.0
+Luxembourg,LUX,2019,4.0,1.1429,6.0,1.3333
+Luxembourg,LUX,2020,13.25,3.1111,5.0,0.58329999
+Luxembourg,LUX,2021,8.0,7.1332998,8.0,6.8000002
+Luxembourg,LUX,2022,4.0,2.3333001,4.0,2.6666999
+Luxembourg,LUX,2023,7.5,2.3666999,6.5,3.1666999
+Latvia,LVA,1978,0.0,0.0,0.0,0.0
+Latvia,LVA,1979,0.0,0.0,0.0,0.0
+Latvia,LVA,1980,0.0,0.0,0.0,0.0
+Latvia,LVA,1981,0.0,0.0,0.0,0.0
+Latvia,LVA,1982,0.0,0.0,0.0,0.0
+Latvia,LVA,1983,0.0,0.0,0.0,0.0
+Latvia,LVA,1984,0.0,0.0,0.0,0.0
+Latvia,LVA,1985,0.0,0.0,0.0,0.0
+Latvia,LVA,1986,0.0,0.0,0.0,0.0
+Latvia,LVA,1987,0.0,0.0,0.0,0.0
+Latvia,LVA,1988,0.0,0.0,0.0,0.0
+Latvia,LVA,1989,0.0,0.0,0.0,0.0
+Latvia,LVA,1990,0.0,0.0,0.0,0.0
+Latvia,LVA,1991,0.0,0.0,0.0,0.0
+Latvia,LVA,1992,0.0,0.0,0.0,0.0
+Latvia,LVA,1993,0.0,0.0,0.0,0.0
+Latvia,LVA,1994,0.0,0.0,0.0,0.0
+Latvia,LVA,1995,0.0,0.0,0.0,0.0
+Latvia,LVA,1996,0.0,0.0,0.0,0.0
+Latvia,LVA,1997,0.0,0.0,0.0,0.0
+Latvia,LVA,1998,0.0,0.0,0.0,0.0
+Latvia,LVA,1999,0.0,0.0,0.0,0.0
+Latvia,LVA,2000,0.0,0.0,0.0,0.0
+Latvia,LVA,2001,0.0,0.0,0.0,0.0
+Latvia,LVA,2002,0.0,0.0,0.0,0.0
+Latvia,LVA,2003,0.0,0.0,0.0,0.0
+Latvia,LVA,2004,1.0,0.0,1.0,0.0
+Latvia,LVA,2005,0.0,0.0,0.0,0.0
+Latvia,LVA,2006,0.0,0.0,0.0,0.0
+Latvia,LVA,2007,0.0,0.0,0.0,0.0
+Latvia,LVA,2008,0.0,0.0,0.0,0.0
+Latvia,LVA,2009,0.0,0.0,0.0,0.0
+Latvia,LVA,2010,0.0,0.0,0.0,0.0
+Latvia,LVA,2011,0.0,0.0,0.0,0.0
+Latvia,LVA,2012,1.0,1.0,1.0,1.0
+Latvia,LVA,2013,0.0,0.0,0.0,0.0
+Latvia,LVA,2014,0.0,0.0,0.0,0.0
+Latvia,LVA,2015,1.0,1.0,0.0,0.0
+Latvia,LVA,2016,0.0,0.0,0.0,0.0
+Latvia,LVA,2017,0.0,0.66670001,0.0,0.66670001
+Latvia,LVA,2018,0.0,0.0,1.0,1.0
+Latvia,LVA,2019,0.0,0.0,0.0,0.0
+Latvia,LVA,2020,0.0,1.0,2.0,2.0
+Latvia,LVA,2021,2.0,2.0,2.0,2.0
+Latvia,LVA,2022,0.0,0.0,0.0,1.0
+Latvia,LVA,2023,0.0,0.0,0.0,0.0
+Morocco,MAR,1978,0.0,0.0,0.0,0.0
+Morocco,MAR,1979,0.0,0.0,0.0,0.0
+Morocco,MAR,1980,0.0,0.0,0.0,0.0
+Morocco,MAR,1981,0.0,0.0,0.0,0.0
+Morocco,MAR,1982,0.0,0.0,0.0,0.0
+Morocco,MAR,1983,0.0,0.0,0.0,0.0
+Morocco,MAR,1984,0.0,0.0,0.0,0.0
+Morocco,MAR,1985,0.0,0.0,0.0,0.0
+Morocco,MAR,1986,0.0,0.0,0.0,0.0
+Morocco,MAR,1987,0.0,0.0,0.0,0.0
+Morocco,MAR,1988,0.0,0.0,0.0,0.0
+Morocco,MAR,1989,0.0,0.0,0.0,0.0
+Morocco,MAR,1990,0.0,0.0,0.0,0.0
+Morocco,MAR,1991,0.0,0.0,0.0,0.0
+Morocco,MAR,1992,0.0,0.0,0.0,0.0
+Morocco,MAR,1993,0.0,0.0,0.0,0.0
+Morocco,MAR,1994,0.0,0.0,0.0,0.0
+Morocco,MAR,1995,0.0,0.0,0.0,0.0
+Morocco,MAR,1996,0.0,0.0,0.0,0.0
+Morocco,MAR,1997,0.0,0.0,0.0,0.0
+Morocco,MAR,1998,0.0,0.0,0.0,0.0
+Morocco,MAR,1999,0.0,0.0,0.0,0.0
+Morocco,MAR,2000,0.0,0.0,0.0,0.0
+Morocco,MAR,2001,0.0,0.0,0.0,0.0
+Morocco,MAR,2002,0.0,0.0,0.0,0.0
+Morocco,MAR,2003,0.0,0.0,0.0,0.0
+Morocco,MAR,2004,0.0,0.0,0.0,0.0
+Morocco,MAR,2005,0.0,0.0,0.0,0.0
+Morocco,MAR,2006,0.0,0.0,0.0,0.0
+Morocco,MAR,2007,0.0,0.0,0.0,0.0
+Morocco,MAR,2008,0.0,0.0,0.0,0.0
+Morocco,MAR,2009,0.0,0.0,0.0,0.0
+Morocco,MAR,2010,0.0,0.0,0.0,0.0
+Morocco,MAR,2011,0.0,0.0,0.0,0.0
+Morocco,MAR,2012,0.0,0.0,0.0,0.0
+Morocco,MAR,2013,0.0,0.0,0.0,0.0
+Morocco,MAR,2014,0.0,0.0,1.0,1.25
+Morocco,MAR,2015,0.0,0.0,0.0,0.0
+Morocco,MAR,2016,0.0,0.0,1.0,1.0
+Morocco,MAR,2017,0.0,0.0,0.0,0.0
+Morocco,MAR,2018,0.0,0.0,0.0,0.0
+Morocco,MAR,2019,0.0,0.0,0.0,0.0
+Morocco,MAR,2020,0.0,0.0,2.0,2.0
+Morocco,MAR,2021,0.0,3.9166999,2.6666999,6.4881001
+Morocco,MAR,2022,0.0,2.4000001,1.0,2.4000001
+Morocco,MAR,2023,0.0,2.0,0.0,3.1666999
+Monaco,MCO,1978,0.0,0.0,0.0,0.0
+Monaco,MCO,1979,0.0,0.0,0.0,0.0
+Monaco,MCO,1980,0.0,0.0,0.0,0.0
+Monaco,MCO,1981,0.0,0.0,0.0,0.0
+Monaco,MCO,1982,0.0,0.0,0.0,0.0
+Monaco,MCO,1983,0.0,0.0,0.0,0.0
+Monaco,MCO,1984,0.0,0.0,0.0,0.0
+Monaco,MCO,1985,0.0,0.0,0.0,0.0
+Monaco,MCO,1986,0.0,0.0,0.0,0.0
+Monaco,MCO,1987,0.0,0.0,0.0,0.0
+Monaco,MCO,1988,0.0,0.0,0.0,0.0
+Monaco,MCO,1989,0.0,0.0,0.0,0.0
+Monaco,MCO,1990,0.0,0.0,0.0,0.0
+Monaco,MCO,1991,0.0,0.0,0.0,0.0
+Monaco,MCO,1992,0.0,0.0,0.0,0.0
+Monaco,MCO,1993,0.0,0.0,0.0,0.0
+Monaco,MCO,1994,0.0,0.0,0.0,0.0
+Monaco,MCO,1995,0.0,0.0,0.0,0.0
+Monaco,MCO,1996,0.0,0.0,0.0,0.0
+Monaco,MCO,1997,0.0,0.0,0.0,0.0
+Monaco,MCO,1998,0.0,0.0,0.0,0.0
+Monaco,MCO,1999,0.0,0.0,0.0,0.0
+Monaco,MCO,2000,0.0,1.0,0.0,0.0
+Monaco,MCO,2001,0.0,0.0,0.0,0.0
+Monaco,MCO,2002,0.0,0.0,0.0,0.0
+Monaco,MCO,2003,0.0,1.0,0.0,1.0
+Monaco,MCO,2004,0.0,0.0,0.0,0.0
+Monaco,MCO,2005,0.0,0.0,0.0,0.0
+Monaco,MCO,2006,0.0,0.0,0.0,0.0
+Monaco,MCO,2007,0.0,0.0,0.0,0.0
+Monaco,MCO,2008,0.0,0.0,0.0,0.0
+Monaco,MCO,2009,0.0,0.0,0.0,0.0
+Monaco,MCO,2010,0.0,0.0,0.0,0.0
+Monaco,MCO,2011,0.0,0.0,0.0,0.0
+Monaco,MCO,2012,0.0,0.0,0.0,0.0
+Monaco,MCO,2013,0.0,0.0,0.0,0.0
+Monaco,MCO,2014,0.0,0.0,0.0,0.0
+Monaco,MCO,2015,0.0,0.0,0.0,0.0
+Monaco,MCO,2016,0.0,0.0,0.0,0.25
+Monaco,MCO,2017,0.0,0.0,0.0,0.0
+Monaco,MCO,2018,0.0,0.0,0.0,0.0
+Monaco,MCO,2019,0.0,1.0,0.0,0.0
+Monaco,MCO,2020,1.0,6.0,1.0,4.0
+Monaco,MCO,2021,0.0,1.0,0.0,1.0
+Monaco,MCO,2022,0.0,0.2,0.0,0.0
+Monaco,MCO,2023,0.0,0.0,0.0,0.0
+Moldova,MDA,1978,0.0,0.0,0.0,0.0
+Moldova,MDA,1979,0.0,0.0,0.0,0.0
+Moldova,MDA,1980,0.0,0.0,0.0,0.0
+Moldova,MDA,1981,0.0,0.0,0.0,0.0
+Moldova,MDA,1982,0.0,0.0,0.0,0.0
+Moldova,MDA,1983,0.0,0.0,0.0,0.0
+Moldova,MDA,1984,0.0,0.0,0.0,0.0
+Moldova,MDA,1985,0.0,0.0,0.0,0.0
+Moldova,MDA,1986,0.0,0.0,0.0,0.0
+Moldova,MDA,1987,0.0,0.0,0.0,0.0
+Moldova,MDA,1988,0.0,0.0,0.0,0.0
+Moldova,MDA,1989,0.0,0.0,0.0,0.0
+Moldova,MDA,1990,0.0,0.0,0.0,0.0
+Moldova,MDA,1991,0.0,0.0,0.0,0.0
+Moldova,MDA,1992,0.0,0.0,0.0,0.0
+Moldova,MDA,1993,0.0,0.0,0.0,0.0
+Moldova,MDA,1994,0.0,0.0,0.0,0.0
+Moldova,MDA,1995,0.0,0.0,0.0,0.0
+Moldova,MDA,1996,0.0,0.0,0.0,0.0
+Moldova,MDA,1997,0.0,0.0,0.0,0.0
+Moldova,MDA,1998,0.0,0.0,0.0,0.0
+Moldova,MDA,1999,0.0,0.0,0.0,0.0
+Moldova,MDA,2000,0.0,0.0,0.0,0.0
+Moldova,MDA,2001,0.0,0.0,0.0,0.0
+Moldova,MDA,2002,0.0,0.0,0.0,0.0
+Moldova,MDA,2003,0.0,0.0,0.0,0.0
+Moldova,MDA,2004,0.0,0.0,0.0,0.0
+Moldova,MDA,2005,0.0,0.0,0.0,0.0
+Moldova,MDA,2006,0.0,0.25,0.0,0.25
+Moldova,MDA,2007,0.0,0.0,0.0,0.0
+Moldova,MDA,2008,0.0,0.0,0.0,0.0
+Moldova,MDA,2009,0.0,0.0,0.0,0.0
+Moldova,MDA,2010,0.0,0.0,0.0,0.0
+Moldova,MDA,2011,0.0,0.0,0.0,0.0
+Moldova,MDA,2012,0.0,0.0,0.0,0.0
+Moldova,MDA,2013,0.0,0.0,0.0,0.0
+Moldova,MDA,2014,0.0,0.0,0.0,0.0
+Moldova,MDA,2015,0.0,0.0,0.0,0.0
+Moldova,MDA,2016,0.0,0.0,0.0,0.0
+Moldova,MDA,2017,0.0,0.0,1.0,1.0
+Moldova,MDA,2018,0.0,0.0,0.0,0.0
+Moldova,MDA,2019,0.0,0.0,0.0,0.0
+Moldova,MDA,2020,0.0,0.0,0.0,0.0
+Moldova,MDA,2021,0.0,0.0,0.0,0.0
+Moldova,MDA,2022,0.0,0.0,0.0,0.0
+Moldova,MDA,2023,0.0,0.0,0.0,0.0
+Mexico,MEX,1978,0.0,0.0,0.0,0.0
+Mexico,MEX,1979,0.0,0.0,0.0,0.0
+Mexico,MEX,1980,0.0,0.0,0.0,0.0
+Mexico,MEX,1981,0.0,0.0,0.0,0.0
+Mexico,MEX,1982,0.0,0.0,0.0,0.0
+Mexico,MEX,1983,0.0,0.0,0.0,0.0
+Mexico,MEX,1984,0.0,0.0,0.0,0.0
+Mexico,MEX,1985,0.0,0.0,0.0,0.0
+Mexico,MEX,1986,0.0,0.0,0.0,0.0
+Mexico,MEX,1987,0.0,0.0,0.0,0.0
+Mexico,MEX,1988,0.0,0.0,0.0,0.0
+Mexico,MEX,1989,0.0,0.0,0.0,0.0
+Mexico,MEX,1990,0.0,0.0,0.0,0.0
+Mexico,MEX,1991,0.0,0.0,0.0,0.0
+Mexico,MEX,1992,0.0,0.0,0.0,0.0
+Mexico,MEX,1993,0.0,0.0,0.0,0.0
+Mexico,MEX,1994,0.0,0.0,0.0,0.0
+Mexico,MEX,1995,0.0,0.0,0.0,0.0
+Mexico,MEX,1996,0.0,0.0,0.0,0.0
+Mexico,MEX,1997,0.0,0.0,0.0,0.0
+Mexico,MEX,1998,0.0,0.0,0.0,0.0
+Mexico,MEX,1999,0.0,0.0,0.0,0.0
+Mexico,MEX,2000,0.5,0.25,0.0,0.0
+Mexico,MEX,2001,0.0,0.0,1.0,1.0
+Mexico,MEX,2002,0.0,0.0,0.0,0.0
+Mexico,MEX,2003,0.0,0.0,0.0,0.0
+Mexico,MEX,2004,0.0,0.0,0.0,0.0
+Mexico,MEX,2005,0.0,0.0,0.0,0.0
+Mexico,MEX,2006,0.0,0.0,0.0,0.0
+Mexico,MEX,2007,1.0,1.0,2.0,2.0
+Mexico,MEX,2008,0.0,0.0,0.0,0.0
+Mexico,MEX,2009,0.0,0.0,0.0,0.0
+Mexico,MEX,2010,0.0,0.0,0.0,0.0
+Mexico,MEX,2011,0.0,0.0,1.0,1.0
+Mexico,MEX,2012,0.0,0.0,1.0,1.0
+Mexico,MEX,2013,0.0,0.0,0.0,0.0
+Mexico,MEX,2014,0.33329999,1.75,2.3333001,3.5
+Mexico,MEX,2015,0.0,0.0,6.0,6.5
+Mexico,MEX,2016,0.0,0.0,2.0,5.0
+Mexico,MEX,2017,0.0,0.2,3.0,6.0500002
+Mexico,MEX,2018,0.0,0.25,2.0,4.2066998
+Mexico,MEX,2019,0.0,1.6667,1.2083,3.6833
+Mexico,MEX,2020,1.0,5.9001002,2.0,5.6012998
+Mexico,MEX,2021,0.0,1.5353,2.0,4.3471999
+Mexico,MEX,2022,0.0,0.2,4.0,4.1666999
+Mexico,MEX,2023,2.0,2.6500001,3.0,4.4583001
+North Macedonia,MKD,1978,0.0,0.0,0.0,0.0
+North Macedonia,MKD,1979,0.0,0.0,0.0,0.0
+North Macedonia,MKD,1980,0.0,0.0,0.0,0.0
+North Macedonia,MKD,1981,0.0,0.0,0.0,0.0
+North Macedonia,MKD,1982,0.0,0.0,0.0,0.0
+North Macedonia,MKD,1983,0.0,0.0,0.0,0.0
+North Macedonia,MKD,1984,0.0,0.0,0.0,0.0
+North Macedonia,MKD,1985,0.0,0.0,0.0,0.0
+North Macedonia,MKD,1986,0.0,0.0,0.0,0.0
+North Macedonia,MKD,1987,0.0,0.0,0.0,0.0
+North Macedonia,MKD,1988,0.0,0.0,0.0,0.0
+North Macedonia,MKD,1989,0.0,0.0,0.0,0.0
+North Macedonia,MKD,1990,0.0,0.0,0.0,0.0
+North Macedonia,MKD,1991,0.0,0.0,0.0,0.0
+North Macedonia,MKD,1992,0.0,0.0,0.0,0.0
+North Macedonia,MKD,1993,0.0,0.0,0.0,0.0
+North Macedonia,MKD,1994,0.0,0.0,0.0,0.0
+North Macedonia,MKD,1995,0.0,0.0,0.0,0.0
+North Macedonia,MKD,1996,0.0,0.0,0.0,0.0
+North Macedonia,MKD,1997,0.0,0.0,0.0,0.0
+North Macedonia,MKD,1998,0.0,0.0,0.0,0.0
+North Macedonia,MKD,1999,0.0,0.0,0.0,0.0
+North Macedonia,MKD,2000,0.0,0.0,0.0,0.0
+North Macedonia,MKD,2001,0.0,0.0,0.0,0.0
+North Macedonia,MKD,2002,0.0,0.0,0.0,0.0
+North Macedonia,MKD,2003,0.0,0.0,0.0,0.0
+North Macedonia,MKD,2004,0.0,0.0,0.0,0.0
+North Macedonia,MKD,2005,0.0,0.0,0.0,0.0
+North Macedonia,MKD,2006,0.0,0.0,0.0,0.0
+North Macedonia,MKD,2007,0.0,0.0,0.0,0.0
+North Macedonia,MKD,2008,0.0,0.0,0.0,0.0
+North Macedonia,MKD,2009,0.0,0.0,0.0,0.0
+North Macedonia,MKD,2010,0.0,0.0,0.0,0.0
+North Macedonia,MKD,2011,0.0,0.0,0.0,0.0
+North Macedonia,MKD,2012,0.0,0.0,0.0,0.0
+North Macedonia,MKD,2013,0.0,0.0,0.0,0.0
+North Macedonia,MKD,2014,0.0,0.0,0.0,0.0
+North Macedonia,MKD,2015,0.0,0.0,0.0,0.0
+North Macedonia,MKD,2016,0.0,0.0,0.0,0.0
+North Macedonia,MKD,2017,0.0,0.0,0.0,0.0
+North Macedonia,MKD,2018,0.0,0.0,0.0,0.0
+North Macedonia,MKD,2019,0.0,0.0,0.0,0.0
+North Macedonia,MKD,2020,0.0,0.0,0.0,0.0
+North Macedonia,MKD,2021,0.0,0.0,0.0,0.0
+North Macedonia,MKD,2022,0.0,0.0,0.0,0.0
+North Macedonia,MKD,2023,0.0,0.0,0.0,0.0
+Malta,MLT,1978,0.0,0.0,0.0,0.0
+Malta,MLT,1979,0.0,0.0,0.0,0.0
+Malta,MLT,1980,0.0,0.0,0.0,0.0
+Malta,MLT,1981,0.0,0.0,0.0,0.0
+Malta,MLT,1982,0.0,0.0,0.0,0.0
+Malta,MLT,1983,0.0,0.0,0.0,0.0
+Malta,MLT,1984,0.0,0.0,0.0,0.0
+Malta,MLT,1985,0.0,0.0,0.0,0.0
+Malta,MLT,1986,0.0,0.0,0.0,0.0
+Malta,MLT,1987,0.0,0.0,0.0,0.0
+Malta,MLT,1988,0.0,0.0,0.0,0.0
+Malta,MLT,1989,0.0,0.0,0.0,0.0
+Malta,MLT,1990,0.0,0.0,0.0,0.0
+Malta,MLT,1991,0.0,0.0,0.0,0.0
+Malta,MLT,1992,0.0,0.0,0.0,0.0
+Malta,MLT,1993,0.0,0.0,0.0,0.0
+Malta,MLT,1994,0.0,0.0,0.0,0.0
+Malta,MLT,1995,0.0,0.0,0.0,0.0
+Malta,MLT,1996,0.0,0.0,0.0,0.0
+Malta,MLT,1997,0.0,0.0,0.0,0.0
+Malta,MLT,1998,0.0,0.0,0.0,0.0
+Malta,MLT,1999,0.0,0.0,0.0,0.0
+Malta,MLT,2000,0.0,0.0,0.0,0.0
+Malta,MLT,2001,0.0,0.0,0.0,0.0
+Malta,MLT,2002,0.0,0.0,0.0,0.0
+Malta,MLT,2003,0.0,0.0,0.0,0.0
+Malta,MLT,2004,0.0,0.0,0.0,0.0
+Malta,MLT,2005,0.0,0.0,0.0,0.0
+Malta,MLT,2006,0.0,0.0,0.0,0.0
+Malta,MLT,2007,0.0,0.0,0.0,0.0
+Malta,MLT,2008,0.0,0.0,0.0,0.0
+Malta,MLT,2009,0.0,0.0,0.0,0.0
+Malta,MLT,2010,0.0,0.0,0.0,0.0
+Malta,MLT,2011,0.0,0.0,0.0,0.0
+Malta,MLT,2012,0.0,0.0,0.0,0.0
+Malta,MLT,2013,1.0,0.0,1.0,0.0
+Malta,MLT,2014,0.0,0.0,0.0,0.0
+Malta,MLT,2015,0.0,0.0,0.0,0.0
+Malta,MLT,2016,0.0,0.0,0.0,0.0
+Malta,MLT,2017,2.0,0.33329999,3.0,0.33329999
+Malta,MLT,2018,0.0,0.0,2.0,0.0
+Malta,MLT,2019,2.0,0.0,2.0,0.0
+Malta,MLT,2020,3.5,3.1429,6.5,6.1429
+Malta,MLT,2021,14.0,13.0,15.0,13.0
+Malta,MLT,2022,1.0,1.0,1.0,1.0
+Malta,MLT,2023,0.0,0.0,0.0,0.0
+Mongolia,MNG,1978,0.0,0.0,0.0,0.0
+Mongolia,MNG,1979,0.0,0.0,0.0,0.0
+Mongolia,MNG,1980,0.0,0.0,0.0,0.0
+Mongolia,MNG,1981,0.0,0.0,0.0,0.0
+Mongolia,MNG,1982,0.0,0.0,0.0,0.0
+Mongolia,MNG,1983,0.0,0.0,0.0,0.0
+Mongolia,MNG,1984,0.0,0.0,0.0,0.0
+Mongolia,MNG,1985,0.0,0.0,0.0,0.0
+Mongolia,MNG,1986,0.0,0.0,0.0,0.0
+Mongolia,MNG,1987,0.0,0.0,0.0,0.0
+Mongolia,MNG,1988,0.0,0.0,0.0,0.0
+Mongolia,MNG,1989,0.0,0.0,0.0,0.0
+Mongolia,MNG,1990,0.0,0.0,0.0,0.0
+Mongolia,MNG,1991,0.0,0.0,0.0,0.0
+Mongolia,MNG,1992,0.0,0.0,0.0,0.0
+Mongolia,MNG,1993,0.0,0.0,0.0,0.0
+Mongolia,MNG,1994,0.0,0.0,0.0,0.0
+Mongolia,MNG,1995,0.0,0.0,0.0,0.0
+Mongolia,MNG,1996,0.0,0.0,0.0,0.0
+Mongolia,MNG,1997,0.0,0.0,0.0,0.0
+Mongolia,MNG,1998,0.0,0.0,0.0,0.0
+Mongolia,MNG,1999,0.0,0.0,0.0,0.0
+Mongolia,MNG,2000,0.0,0.0,0.0,0.0
+Mongolia,MNG,2001,0.0,0.0,0.0,0.0
+Mongolia,MNG,2002,0.0,0.0,0.0,0.0
+Mongolia,MNG,2003,0.0,0.0,0.0,0.0
+Mongolia,MNG,2004,0.0,0.0,0.0,0.0
+Mongolia,MNG,2005,0.0,0.0,0.0,0.0
+Mongolia,MNG,2006,0.0,0.0,0.0,0.0
+Mongolia,MNG,2007,0.0,0.0,0.0,0.0
+Mongolia,MNG,2008,0.0,0.0,0.0,0.0
+Mongolia,MNG,2009,0.0,0.0,0.0,0.0
+Mongolia,MNG,2010,0.0,0.0,0.0,0.0
+Mongolia,MNG,2011,0.0,0.0,0.0,0.0
+Mongolia,MNG,2012,0.0,0.0,0.0,0.0
+Mongolia,MNG,2013,0.0,0.0,0.0,0.0
+Mongolia,MNG,2014,0.0,0.0,0.0,0.0
+Mongolia,MNG,2015,0.0,0.0,0.0,0.0
+Mongolia,MNG,2016,0.0,0.0,0.0,0.0
+Mongolia,MNG,2017,0.0,0.0,0.0,0.25
+Mongolia,MNG,2018,0.0,0.0,0.0,0.0
+Mongolia,MNG,2019,0.0,0.0,0.0,0.0
+Mongolia,MNG,2020,0.0,0.0,0.0,0.0
+Mongolia,MNG,2021,0.0,0.0,0.0,0.0
+Mongolia,MNG,2022,0.0,0.0,0.0,0.0
+Mongolia,MNG,2023,0.0,0.0,0.0,0.0
+Malaysia,MYS,1978,0.0,0.0,0.0,0.0
+Malaysia,MYS,1979,0.0,0.0,0.0,0.0
+Malaysia,MYS,1980,0.0,0.0,0.0,0.0
+Malaysia,MYS,1981,0.0,0.0,0.0,0.0
+Malaysia,MYS,1982,0.0,0.0,0.0,0.0
+Malaysia,MYS,1983,0.0,0.0,0.0,0.0
+Malaysia,MYS,1984,0.0,0.0,0.0,0.0
+Malaysia,MYS,1985,0.0,0.0,0.0,0.0
+Malaysia,MYS,1986,0.0,0.0,0.0,0.0
+Malaysia,MYS,1987,0.0,0.0,0.0,0.0
+Malaysia,MYS,1988,0.0,0.0,0.0,0.0
+Malaysia,MYS,1989,0.0,0.0,0.0,0.0
+Malaysia,MYS,1990,0.0,0.0,0.0,0.0
+Malaysia,MYS,1991,0.0,0.0,0.0,0.0
+Malaysia,MYS,1992,0.0,0.0,0.0,0.0
+Malaysia,MYS,1993,0.0,0.0,0.0,0.0
+Malaysia,MYS,1994,0.0,0.0,0.0,0.0
+Malaysia,MYS,1995,0.0,0.0,0.0,0.0
+Malaysia,MYS,1996,0.0,0.0,0.0,0.0
+Malaysia,MYS,1997,0.0,0.0,0.0,0.0
+Malaysia,MYS,1998,0.0,0.0,0.0,0.0
+Malaysia,MYS,1999,0.0,0.0,0.0,0.0
+Malaysia,MYS,2000,0.0,0.0,0.0,0.0
+Malaysia,MYS,2001,0.0,0.0,0.5,0.5
+Malaysia,MYS,2002,0.0,0.0,0.0,0.0
+Malaysia,MYS,2003,0.0,0.0,0.0,0.0
+Malaysia,MYS,2004,6.0,6.0,1.0,1.0
+Malaysia,MYS,2005,0.0,0.0,1.0,1.0
+Malaysia,MYS,2006,0.0,0.0,0.0,0.0
+Malaysia,MYS,2007,0.0,0.0,0.0,0.0
+Malaysia,MYS,2008,0.0,0.0,5.0,5.0
+Malaysia,MYS,2009,0.0,0.0,0.0,0.0
+Malaysia,MYS,2010,1.0,1.0,11.0,11.0
+Malaysia,MYS,2011,0.0,0.0,7.0,7.0
+Malaysia,MYS,2012,0.0,0.0,3.0,3.0
+Malaysia,MYS,2013,0.0,0.0,8.0,8.0
+Malaysia,MYS,2014,0.0,0.33329999,11.0,11.0
+Malaysia,MYS,2015,0.0,0.0,7.0,7.0
+Malaysia,MYS,2016,0.0,0.0,3.3333001,2.3333001
+Malaysia,MYS,2017,0.0,0.0,1.0,2.0
+Malaysia,MYS,2018,1.0,0.79170001,5.0,5.7449999
+Malaysia,MYS,2019,0.0,2.7,4.0,5.5
+Malaysia,MYS,2020,2.0,2.3333001,26.0,21.5333
+Malaysia,MYS,2021,1.0,1.1111,13.0,12.6825
+Malaysia,MYS,2022,0.0,3.3333001,5.0,8.8332996
+Malaysia,MYS,2023,0.0,0.58329999,5.0,5.75
+Nigeria,NGA,1978,0.0,0.0,0.0,0.0
+Nigeria,NGA,1979,0.0,0.0,0.0,0.0
+Nigeria,NGA,1980,0.0,0.0,0.0,0.0
+Nigeria,NGA,1981,0.0,0.0,0.0,0.0
+Nigeria,NGA,1982,0.0,0.0,0.0,0.0
+Nigeria,NGA,1983,0.0,0.0,0.0,0.0
+Nigeria,NGA,1984,0.0,0.0,0.0,0.0
+Nigeria,NGA,1985,0.0,0.0,0.0,0.0
+Nigeria,NGA,1986,0.0,0.0,0.0,0.0
+Nigeria,NGA,1987,0.0,0.0,0.0,0.0
+Nigeria,NGA,1988,0.0,0.0,0.0,0.0
+Nigeria,NGA,1989,0.0,0.0,0.0,0.0
+Nigeria,NGA,1990,0.0,0.0,0.0,0.0
+Nigeria,NGA,1991,0.0,0.0,0.0,0.0
+Nigeria,NGA,1992,0.0,0.0,0.0,0.0
+Nigeria,NGA,1993,0.0,0.0,0.0,0.0
+Nigeria,NGA,1994,0.0,0.0,0.0,0.0
+Nigeria,NGA,1995,0.0,0.0,0.0,0.0
+Nigeria,NGA,1996,0.0,0.0,0.0,0.0
+Nigeria,NGA,1997,0.0,0.0,0.0,0.0
+Nigeria,NGA,1998,0.0,0.0,0.0,0.0
+Nigeria,NGA,1999,0.0,0.0,0.0,0.0
+Nigeria,NGA,2000,0.0,0.0,0.0,0.0
+Nigeria,NGA,2001,0.0,0.0,0.0,0.0
+Nigeria,NGA,2002,0.0,0.0,0.0,0.0
+Nigeria,NGA,2003,0.0,0.0,0.0,0.0
+Nigeria,NGA,2004,0.0,0.0,0.0,0.0
+Nigeria,NGA,2005,0.0,0.0,0.0,0.0
+Nigeria,NGA,2006,0.0,0.0,0.0,0.0
+Nigeria,NGA,2007,0.0,0.0,0.0,0.0
+Nigeria,NGA,2008,0.0,0.0,0.0,0.0
+Nigeria,NGA,2009,0.0,0.0,0.0,0.0
+Nigeria,NGA,2010,0.0,0.0,0.0,0.0
+Nigeria,NGA,2011,0.0,0.0,0.0,0.0
+Nigeria,NGA,2012,0.0,0.0,0.0,0.0
+Nigeria,NGA,2013,0.0,0.0,0.0,0.0
+Nigeria,NGA,2014,0.0,0.0,0.0,0.0
+Nigeria,NGA,2015,0.0,0.0,0.0,0.0
+Nigeria,NGA,2016,0.0,0.0,0.0,0.0
+Nigeria,NGA,2017,0.0,0.0,0.0,0.0
+Nigeria,NGA,2018,0.0,0.0,0.0,0.5
+Nigeria,NGA,2019,0.0,0.0,0.0,0.0
+Nigeria,NGA,2020,0.0,0.0,0.0,0.0
+Nigeria,NGA,2021,0.0,0.0,0.0,0.0
+Nigeria,NGA,2022,0.0,0.0,0.0,0.0
+Nigeria,NGA,2023,0.0,0.0,0.0,0.33329999
+Netherlands,NLD,1978,0.0,0.0,0.0,0.0
+Netherlands,NLD,1979,0.0,0.0,0.0,0.0
+Netherlands,NLD,1980,0.0,0.0,0.0,0.0
+Netherlands,NLD,1981,0.0,0.0,0.0,0.0
+Netherlands,NLD,1982,0.0,0.0,0.0,0.0
+Netherlands,NLD,1983,0.0,0.0,0.0,0.0
+Netherlands,NLD,1984,0.0,0.0,0.0,0.0
+Netherlands,NLD,1985,2.0,3.0,0.0,0.0
+Netherlands,NLD,1986,0.0,0.0,0.0,0.0
+Netherlands,NLD,1987,1.0,0.0,0.0,0.0
+Netherlands,NLD,1988,2.0,1.0,0.0,0.0
+Netherlands,NLD,1989,4.5,2.0,0.0,0.0
+Netherlands,NLD,1990,8.0,5.0,1.0,1.0
+Netherlands,NLD,1991,3.5,1.0,0.0,0.0
+Netherlands,NLD,1992,4.0,2.0,1.0,1.0
+Netherlands,NLD,1993,7.0,2.5,1.0,1.0
+Netherlands,NLD,1994,13.0,6.0,1.0,0.5
+Netherlands,NLD,1995,8.0,2.0,5.0,2.4000001
+Netherlands,NLD,1996,11.5,1.0,7.5,1.0
+Netherlands,NLD,1997,10.5,8.25,8.0,8.125
+Netherlands,NLD,1998,21.8333,12.0,13.8333,12.0
+Netherlands,NLD,1999,18.0,18.6667,15.5,17.0
+Netherlands,NLD,2000,35.5,38.666698,32.5,32.5
+Netherlands,NLD,2001,45.0,38.0,41.5,37.0
+Netherlands,NLD,2002,55.666698,54.233299,60.0,64.833298
+Netherlands,NLD,2003,49.0,25.5,47.833302,23.0
+Netherlands,NLD,2004,40.5,24.9167,38.75,21.9167
+Netherlands,NLD,2005,45.0,30.0333,51.0,36.033298
+Netherlands,NLD,2006,29.0,26.25,41.0,33.0
+Netherlands,NLD,2007,33.583302,21.25,36.166698,25.5833
+Netherlands,NLD,2008,18.0,21.200001,21.3333,22.200001
+Netherlands,NLD,2009,22.75,28.1,31.5,27.6429
+Netherlands,NLD,2010,24.0,24.0,22.0,19.6667
+Netherlands,NLD,2011,30.25,26.0,23.75,20.4667
+Netherlands,NLD,2012,43.0,53.599998,35.5,43.533298
+Netherlands,NLD,2013,27.25,31.883301,37.083302,41.383301
+Netherlands,NLD,2014,43.5,35.25,42.833302,39.583302
+Netherlands,NLD,2015,50.666698,45.866699,53.333302,46.581001
+Netherlands,NLD,2016,80.0,70.319,81.25,72.319
+Netherlands,NLD,2017,126.5,115.6667,94.0,83.226196
+Netherlands,NLD,2018,212.0,203.7607,159.3333,141.8036
+Netherlands,NLD,2019,271.5,228.65829,220.5,183.64169
+Netherlands,NLD,2020,227.8333,213.2643,172.0,156.9214
+Netherlands,NLD,2021,269.0,238.33611,204.0833,168.0992
+Netherlands,NLD,2022,268.83331,240.3269,177.3333,146.16051
+Netherlands,NLD,2023,237.619,221.6969,213.369,178.4845
+Norway,NOR,1978,0.0,0.0,0.0,0.0
+Norway,NOR,1979,0.0,0.0,0.0,0.0
+Norway,NOR,1980,0.0,0.0,0.0,0.0
+Norway,NOR,1981,0.0,0.0,0.0,0.0
+Norway,NOR,1982,0.0,0.0,0.0,0.0
+Norway,NOR,1983,0.0,0.0,0.0,0.0
+Norway,NOR,1984,0.0,0.0,0.0,0.0
+Norway,NOR,1985,0.0,0.0,0.0,0.0
+Norway,NOR,1986,0.0,0.0,0.0,0.0
+Norway,NOR,1987,0.0,0.0,0.0,0.0
+Norway,NOR,1988,0.0,0.0,0.0,0.0
+Norway,NOR,1989,0.0,0.0,0.0,0.0
+Norway,NOR,1990,0.0,0.0,0.0,0.0
+Norway,NOR,1991,0.0,0.0,0.0,0.0
+Norway,NOR,1992,1.0,1.0,1.0,1.0
+Norway,NOR,1993,0.0,0.0,0.0,0.0
+Norway,NOR,1994,0.0,0.0,0.0,0.0
+Norway,NOR,1995,0.0,0.0,0.0,0.0
+Norway,NOR,1996,0.0,0.0,0.0,0.0
+Norway,NOR,1997,0.0,0.0,0.0,0.0
+Norway,NOR,1998,1.0,1.0,1.0,1.0
+Norway,NOR,1999,0.0,0.0,0.0,0.0
+Norway,NOR,2000,0.0,0.0,0.0,0.0
+Norway,NOR,2001,0.0,0.33329999,0.0,0.0
+Norway,NOR,2002,0.0,0.25,0.0,0.0
+Norway,NOR,2003,1.0,1.0,1.0,1.0
+Norway,NOR,2004,0.0,0.0,0.0,0.0
+Norway,NOR,2005,0.0,0.0,1.0,1.0
+Norway,NOR,2006,2.0,1.0,3.0,1.75
+Norway,NOR,2007,2.0,2.0,2.0,2.0
+Norway,NOR,2008,6.0,5.5,6.0,6.3333001
+Norway,NOR,2009,3.0,3.0,4.0,3.5
+Norway,NOR,2010,1.0,3.0,1.0,1.0
+Norway,NOR,2011,2.0,2.0,0.0,0.0
+Norway,NOR,2012,1.0,1.0,2.0,2.0
+Norway,NOR,2013,3.0,3.0,3.0,3.0
+Norway,NOR,2014,2.0,3.25,0.0,1.25
+Norway,NOR,2015,6.0,4.3333001,4.0,3.0
+Norway,NOR,2016,7.0,8.0,8.0,8.3332996
+Norway,NOR,2017,6.0,5.0,7.0,8.0
+Norway,NOR,2018,8.5,10.9667,12.5,13.2167
+Norway,NOR,2019,3.0,4.8167,6.5,7.9000001
+Norway,NOR,2020,13.5,18.7262,15.0,23.9762
+Norway,NOR,2021,10.0,7.6429,7.5,8.8094997
+Norway,NOR,2022,12.0,10.6429,16.0,15.7095
+Norway,NOR,2023,10.0,12.2,9.0,12.8667
+New Zealand,NZL,1978,0.0,0.0,0.0,0.0
+New Zealand,NZL,1979,0.0,0.0,0.0,0.0
+New Zealand,NZL,1980,0.0,0.0,0.0,0.0
+New Zealand,NZL,1981,0.0,0.0,0.0,0.0
+New Zealand,NZL,1982,1.0,1.0,0.0,0.0
+New Zealand,NZL,1983,0.0,0.0,0.0,0.0
+New Zealand,NZL,1984,1.0,1.0,0.0,0.0
+New Zealand,NZL,1985,0.0,0.0,0.0,0.0
+New Zealand,NZL,1986,0.0,0.0,0.0,0.0
+New Zealand,NZL,1987,0.0,1.0,0.0,0.0
+New Zealand,NZL,1988,0.0,0.0,0.0,0.0
+New Zealand,NZL,1989,0.0,0.0,0.0,0.0
+New Zealand,NZL,1990,0.0,0.0,0.0,0.0
+New Zealand,NZL,1991,0.0,0.0,0.0,0.0
+New Zealand,NZL,1992,0.0,0.0,0.0,0.0
+New Zealand,NZL,1993,0.0,0.0,0.0,0.0
+New Zealand,NZL,1994,0.0,0.0,0.0,0.0
+New Zealand,NZL,1995,0.0,0.0,0.0,0.0
+New Zealand,NZL,1996,0.0,0.0,0.0,0.0
+New Zealand,NZL,1997,0.0,0.0,0.0,0.0
+New Zealand,NZL,1998,0.0,0.0,0.0,0.0
+New Zealand,NZL,1999,1.0,1.0,1.0,1.0
+New Zealand,NZL,2000,1.0,1.0,1.0,1.0
+New Zealand,NZL,2001,1.0,1.0,2.5,2.5
+New Zealand,NZL,2002,0.0,0.0,1.0,2.0
+New Zealand,NZL,2003,0.0,0.0,2.0,2.0
+New Zealand,NZL,2004,0.0,0.0,1.0,2.0
+New Zealand,NZL,2005,1.0,1.0,1.0,1.0
+New Zealand,NZL,2006,0.0,0.0,1.0,1.0
+New Zealand,NZL,2007,0.0,0.0,2.0,2.0
+New Zealand,NZL,2008,1.0,1.0,1.0,1.0
+New Zealand,NZL,2009,1.0,2.5,1.0,3.0
+New Zealand,NZL,2010,0.0,0.0,1.0,1.5
+New Zealand,NZL,2011,1.0,0.5,2.0,4.75
+New Zealand,NZL,2012,0.0,0.0,0.0,0.0
+New Zealand,NZL,2013,0.0,0.0,0.0,0.25
+New Zealand,NZL,2014,2.0,3.25,3.0,3.9166999
+New Zealand,NZL,2015,0.0,0.0,0.0,0.0
+New Zealand,NZL,2016,3.0,3.3333001,3.0,3.3333001
+New Zealand,NZL,2017,1.25,4.1999998,1.75,3.3666999
+New Zealand,NZL,2018,0.0,0.25,4.0,4.9166999
+New Zealand,NZL,2019,3.0,3.0,4.3333001,4.6666999
+New Zealand,NZL,2020,8.0,11.75,24.3333,25.3929
+New Zealand,NZL,2021,15.0,14.2667,33.0,31.766701
+New Zealand,NZL,2022,9.0,8.6667004,16.0,15.8333
+New Zealand,NZL,2023,3.0,3.6111,11.0,12.0
+Pakistan,PAK,1978,0.0,0.0,0.0,0.0
+Pakistan,PAK,1979,0.0,0.0,0.0,0.0
+Pakistan,PAK,1980,0.0,0.0,0.0,0.0
+Pakistan,PAK,1981,0.0,0.0,0.0,0.0
+Pakistan,PAK,1982,0.0,0.0,0.0,0.0
+Pakistan,PAK,1983,0.0,0.0,0.0,0.0
+Pakistan,PAK,1984,0.0,0.0,0.0,0.0
+Pakistan,PAK,1985,0.0,0.0,0.0,0.0
+Pakistan,PAK,1986,0.0,0.0,0.0,0.0
+Pakistan,PAK,1987,0.0,0.0,0.0,0.0
+Pakistan,PAK,1988,0.0,0.0,0.0,0.0
+Pakistan,PAK,1989,0.0,0.0,0.0,0.0
+Pakistan,PAK,1990,0.0,0.0,0.0,0.0
+Pakistan,PAK,1991,0.0,0.0,0.0,0.0
+Pakistan,PAK,1992,0.0,0.0,0.0,0.0
+Pakistan,PAK,1993,0.0,0.0,0.0,0.0
+Pakistan,PAK,1994,0.0,0.0,0.0,0.0
+Pakistan,PAK,1995,0.0,0.0,0.0,0.0
+Pakistan,PAK,1996,0.0,0.0,0.0,0.0
+Pakistan,PAK,1997,0.0,0.0,0.0,0.0
+Pakistan,PAK,1998,0.0,0.0,0.0,0.0
+Pakistan,PAK,1999,0.0,0.0,0.0,0.0
+Pakistan,PAK,2000,0.0,0.0,0.0,0.0
+Pakistan,PAK,2001,0.0,0.0,0.0,0.0
+Pakistan,PAK,2002,0.0,0.5,0.0,0.0
+Pakistan,PAK,2003,0.0,0.0,0.0,0.0
+Pakistan,PAK,2004,0.0,0.0,0.0,0.0
+Pakistan,PAK,2005,0.0,0.0,0.0,0.0
+Pakistan,PAK,2006,0.0,0.0,0.0,0.0
+Pakistan,PAK,2007,0.0,0.0,0.25,0.25
+Pakistan,PAK,2008,0.0,0.0,0.0,0.0
+Pakistan,PAK,2009,0.0,0.0,0.0,0.0
+Pakistan,PAK,2010,0.0,0.0,0.0,0.0
+Pakistan,PAK,2011,0.0,0.0,0.0,0.0
+Pakistan,PAK,2012,0.0,0.0,0.0,0.0
+Pakistan,PAK,2013,0.0,0.0,0.0,0.0
+Pakistan,PAK,2014,0.0,0.0,0.0,0.0
+Pakistan,PAK,2015,0.0,0.0,0.33329999,0.5
+Pakistan,PAK,2016,0.0,0.0,0.0,0.0
+Pakistan,PAK,2017,0.0,0.0,0.0,0.0
+Pakistan,PAK,2018,0.0,0.0,0.0,0.0
+Pakistan,PAK,2019,0.0,0.0,0.0,0.0
+Pakistan,PAK,2020,0.0,0.0,0.0,1.5
+Pakistan,PAK,2021,0.0,0.0,0.0,0.80000001
+Pakistan,PAK,2022,0.0,0.5,0.33329999,1.0
+Pakistan,PAK,2023,0.0,0.0,0.0,0.0
+Panama,PAN,1978,0.0,0.0,0.0,0.0
+Panama,PAN,1979,0.0,0.0,0.0,0.0
+Panama,PAN,1980,0.0,0.0,0.0,0.0
+Panama,PAN,1981,0.0,0.0,0.0,0.0
+Panama,PAN,1982,0.0,0.0,0.0,0.0
+Panama,PAN,1983,0.0,0.0,0.0,0.0
+Panama,PAN,1984,0.0,0.0,0.0,0.0
+Panama,PAN,1985,0.0,0.0,0.0,0.0
+Panama,PAN,1986,0.0,0.0,0.0,0.0
+Panama,PAN,1987,0.0,0.0,0.0,0.0
+Panama,PAN,1988,0.0,0.0,0.0,0.0
+Panama,PAN,1989,0.0,0.0,0.0,0.0
+Panama,PAN,1990,0.0,0.0,0.0,0.0
+Panama,PAN,1991,0.0,0.0,0.0,0.0
+Panama,PAN,1992,0.0,0.0,0.0,0.0
+Panama,PAN,1993,0.0,0.0,0.0,0.0
+Panama,PAN,1994,0.0,0.0,0.0,0.0
+Panama,PAN,1995,0.0,0.0,0.0,0.0
+Panama,PAN,1996,0.0,0.0,0.0,0.0
+Panama,PAN,1997,0.0,0.0,0.0,0.0
+Panama,PAN,1998,0.0,0.0,0.0,0.0
+Panama,PAN,1999,0.0,0.0,0.0,0.0
+Panama,PAN,2000,0.0,0.0,0.0,0.0
+Panama,PAN,2001,0.0,0.0,0.0,0.0
+Panama,PAN,2002,0.0,0.0,0.0,0.0
+Panama,PAN,2003,0.0,0.0,0.33329999,0.0
+Panama,PAN,2004,0.0,0.0,0.0,0.0
+Panama,PAN,2005,0.0,0.0,0.0,0.0
+Panama,PAN,2006,0.0,0.0,0.0,0.0
+Panama,PAN,2007,0.0,0.0,0.0,0.0
+Panama,PAN,2008,0.0,0.0,0.0,0.0
+Panama,PAN,2009,0.0,0.0,0.0,0.0
+Panama,PAN,2010,0.0,0.0,0.0,0.0
+Panama,PAN,2011,0.0,0.0,0.0,0.0
+Panama,PAN,2012,0.0,0.0,0.0,0.0
+Panama,PAN,2013,0.0,0.0,0.0,0.0
+Panama,PAN,2014,0.0,0.0,0.0,0.0
+Panama,PAN,2015,0.0,0.0,0.0,0.0
+Panama,PAN,2016,0.0,0.0,1.0,1.0
+Panama,PAN,2017,0.0,0.0,0.0,0.0
+Panama,PAN,2018,0.0,0.0,0.0,0.0
+Panama,PAN,2019,1.0,0.0,0.0,0.0
+Panama,PAN,2020,4.0,0.0,2.0,0.0
+Panama,PAN,2021,1.0,0.0,1.0,0.0
+Panama,PAN,2022,0.0,0.0,0.0,0.090899996
+Panama,PAN,2023,0.0,0.0,0.0,0.5
+Peru,PER,1978,0.0,0.0,0.0,0.0
+Peru,PER,1979,0.0,0.0,0.0,0.0
+Peru,PER,1980,0.0,0.0,0.0,0.0
+Peru,PER,1981,0.0,0.0,0.0,0.0
+Peru,PER,1982,0.0,0.0,0.0,0.0
+Peru,PER,1983,0.0,0.0,0.0,0.0
+Peru,PER,1984,0.0,0.0,0.0,0.0
+Peru,PER,1985,0.0,0.0,0.0,0.0
+Peru,PER,1986,0.0,0.0,0.0,0.0
+Peru,PER,1987,0.0,0.0,0.0,0.0
+Peru,PER,1988,0.0,0.0,0.0,0.0
+Peru,PER,1989,0.0,0.0,0.0,0.0
+Peru,PER,1990,0.0,0.0,0.0,0.0
+Peru,PER,1991,0.0,0.0,0.0,0.0
+Peru,PER,1992,0.0,0.0,0.0,0.0
+Peru,PER,1993,0.0,0.0,0.0,0.0
+Peru,PER,1994,0.0,0.0,0.0,0.0
+Peru,PER,1995,0.0,0.0,0.0,0.0
+Peru,PER,1996,0.0,0.0,0.0,0.0
+Peru,PER,1997,0.0,0.0,0.0,0.0
+Peru,PER,1998,0.0,0.0,0.0,0.0
+Peru,PER,1999,0.0,0.0,0.0,0.0
+Peru,PER,2000,0.0,0.0,0.0,0.0
+Peru,PER,2001,0.0,0.0,0.0,0.0
+Peru,PER,2002,0.0,0.0,0.0,0.0
+Peru,PER,2003,0.0,0.0,0.0,0.0
+Peru,PER,2004,0.0,0.0,0.0,0.0
+Peru,PER,2005,0.0,0.0,0.0,0.0
+Peru,PER,2006,0.0,0.0,0.0,0.0
+Peru,PER,2007,0.0,0.0,0.0,0.0
+Peru,PER,2008,0.0,0.0,0.0,0.0
+Peru,PER,2009,0.0,0.0,0.0,0.0
+Peru,PER,2010,0.0,0.0,0.0,0.0
+Peru,PER,2011,0.0,0.0,0.0,0.0
+Peru,PER,2012,0.0,0.0,0.0,0.0
+Peru,PER,2013,0.0,0.0,0.0,0.0
+Peru,PER,2014,0.0,0.0,0.0,0.0
+Peru,PER,2015,0.0,0.0,0.0,0.0
+Peru,PER,2016,0.0,0.0,0.0,0.0
+Peru,PER,2017,0.0,0.0,0.0,0.0
+Peru,PER,2018,0.0,0.0,0.0,0.0
+Peru,PER,2019,0.0,0.0,0.0,0.0
+Peru,PER,2020,0.0,0.0,0.0,0.0
+Peru,PER,2021,0.0,0.0,0.0,0.0
+Peru,PER,2022,1.0,1.0,1.0,1.0
+Peru,PER,2023,0.0,0.0,0.0,0.0
+Philippines,PHL,1978,0.0,0.0,0.0,0.0
+Philippines,PHL,1979,0.0,0.0,0.0,0.0
+Philippines,PHL,1980,0.0,0.0,0.0,0.0
+Philippines,PHL,1981,0.0,0.0,0.0,0.0
+Philippines,PHL,1982,0.0,0.0,0.0,0.0
+Philippines,PHL,1983,0.0,0.0,0.0,0.0
+Philippines,PHL,1984,0.0,0.0,0.0,0.0
+Philippines,PHL,1985,0.0,0.0,0.0,0.0
+Philippines,PHL,1986,0.0,0.0,0.0,0.0
+Philippines,PHL,1987,0.0,0.0,0.0,0.0
+Philippines,PHL,1988,0.0,0.0,0.0,0.0
+Philippines,PHL,1989,0.0,0.0,0.0,0.0
+Philippines,PHL,1990,0.0,0.0,0.0,0.0
+Philippines,PHL,1991,0.0,0.0,0.0,0.0
+Philippines,PHL,1992,0.0,0.0,0.0,0.0
+Philippines,PHL,1993,0.0,0.0,0.0,0.0
+Philippines,PHL,1994,0.0,0.0,0.0,0.0
+Philippines,PHL,1995,0.0,0.0,0.0,0.0
+Philippines,PHL,1996,0.0,0.0,0.0,0.0
+Philippines,PHL,1997,0.0,0.0,0.0,0.0
+Philippines,PHL,1998,0.0,0.0,0.0,0.0
+Philippines,PHL,1999,0.0,0.0,0.0,0.0
+Philippines,PHL,2000,0.0,0.0,0.0,0.0
+Philippines,PHL,2001,0.0,0.0,1.0,1.0
+Philippines,PHL,2002,0.0,0.0,0.0,0.0
+Philippines,PHL,2003,0.0,0.0,0.0,0.0
+Philippines,PHL,2004,0.0,0.0,0.0,0.0
+Philippines,PHL,2005,0.0,0.98570001,0.0,1.7286
+Philippines,PHL,2006,0.0,0.0,0.0,0.0
+Philippines,PHL,2007,0.0,0.0,0.0,0.0
+Philippines,PHL,2008,0.0,0.0,0.0,0.0
+Philippines,PHL,2009,0.0,0.0,0.0,0.0
+Philippines,PHL,2010,0.0,0.0,0.0,0.0
+Philippines,PHL,2011,0.0,0.0,0.0,0.0
+Philippines,PHL,2012,0.0,0.0,0.0,1.0
+Philippines,PHL,2013,0.0,0.0,0.0,0.0
+Philippines,PHL,2014,0.0,0.0,0.0,0.0
+Philippines,PHL,2015,0.0,0.0,0.0,0.0
+Philippines,PHL,2016,0.0,0.0,0.0,0.0
+Philippines,PHL,2017,0.0,0.0,1.0,1.0
+Philippines,PHL,2018,0.0,0.0,0.0,0.0
+Philippines,PHL,2019,0.0,0.28569999,0.0,0.0
+Philippines,PHL,2020,0.0,1.5,1.0,2.5
+Philippines,PHL,2021,0.0,0.090899996,3.4000001,4.9000001
+Philippines,PHL,2022,0.0,0.69999999,0.40000001,0.66670001
+Philippines,PHL,2023,0.0,0.0,0.0,2.5
+Poland,POL,1978,0.0,0.0,0.0,0.0
+Poland,POL,1979,0.0,0.0,0.0,0.0
+Poland,POL,1980,0.0,0.0,0.0,0.0
+Poland,POL,1981,0.0,0.0,0.0,0.0
+Poland,POL,1982,0.0,0.0,0.0,0.0
+Poland,POL,1983,0.0,0.0,0.0,0.0
+Poland,POL,1984,0.0,0.0,0.0,0.0
+Poland,POL,1985,0.0,0.0,0.0,0.0
+Poland,POL,1986,0.0,0.0,0.0,0.0
+Poland,POL,1987,0.0,0.0,0.0,0.0
+Poland,POL,1988,0.0,0.0,0.0,0.0
+Poland,POL,1989,0.0,0.0,0.0,0.0
+Poland,POL,1990,0.0,0.0,0.0,0.0
+Poland,POL,1991,0.0,0.0,0.0,0.0
+Poland,POL,1992,0.0,0.0,0.0,0.0
+Poland,POL,1993,0.0,0.0,0.0,0.0
+Poland,POL,1994,0.0,0.0,0.0,0.0
+Poland,POL,1995,0.0,0.0,0.0,0.0
+Poland,POL,1996,0.0,0.0,0.0,0.0
+Poland,POL,1997,0.0,0.0,0.0,0.0
+Poland,POL,1998,0.0,1.0,0.0,0.0
+Poland,POL,1999,0.0,0.0,0.0,0.0
+Poland,POL,2000,0.0,0.33329999,0.0,0.42860001
+Poland,POL,2001,0.0,0.0,1.0,1.0
+Poland,POL,2002,0.0,0.5,0.0,0.076899998
+Poland,POL,2003,0.0,0.0,1.0,1.0
+Poland,POL,2004,0.0,0.0,0.0,0.33329999
+Poland,POL,2005,0.0,1.5,1.0,1.5
+Poland,POL,2006,1.0,1.0,1.0,1.0
+Poland,POL,2007,1.0,4.0,1.0,3.0
+Poland,POL,2008,0.0,0.0,1.0,1.0
+Poland,POL,2009,0.0,1.0,0.0,1.0
+Poland,POL,2010,0.0,0.0,0.0,0.0
+Poland,POL,2011,1.0,1.0,1.0,1.0
+Poland,POL,2012,1.0,1.0,0.0,0.0
+Poland,POL,2013,1.0,2.5,1.0,2.25
+Poland,POL,2014,6.0,8.1667004,2.0,3.6666999
+Poland,POL,2015,12.0,14.6333,4.0,5.6332998
+Poland,POL,2016,2.0,4.0,0.0,2.0
+Poland,POL,2017,4.0,8.0,2.0,3.8333001
+Poland,POL,2018,4.0,12.6444,0.0,8.25
+Poland,POL,2019,3.0,9.6667004,2.0,9.0
+Poland,POL,2020,4.0,25.2195,3.0,10.4242
+Poland,POL,2021,8.5,26.571199,2.0,15.46
+Poland,POL,2022,18.5,36.775002,12.5,31.097601
+Poland,POL,2023,16.0,28.3536,5.0,17.644899
+Puerto Rico,PRI,1978,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,1979,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,1980,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,1981,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,1982,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,1983,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,1984,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,1985,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,1986,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,1987,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,1988,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,1989,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,1990,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,1991,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,1992,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,1993,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,1994,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,1995,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,1996,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,1997,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,1998,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,1999,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,2000,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,2001,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,2002,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,2003,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,2004,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,2005,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,2006,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,2007,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,2008,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,2009,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,2010,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,2011,0.0,0.5,0.0,0.5
+Puerto Rico,PRI,2012,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,2013,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,2014,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,2015,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,2016,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,2017,0.0,0.0,0.0,0.0
+Puerto Rico,PRI,2018,3.0,1.0,1.0,1.0
+Puerto Rico,PRI,2019,0.0,0.0,0.0,0.5
+Puerto Rico,PRI,2020,0.0,0.0,1.0,1.0
+Puerto Rico,PRI,2021,0.0,1.5,1.0,1.0
+Puerto Rico,PRI,2022,0.0,1.0,0.0,1.0
+Puerto Rico,PRI,2023,1.0,1.0,2.0,3.575
+North Korea,PRK,1978,0.0,0.0,0.0,0.0
+North Korea,PRK,1979,0.0,0.0,0.0,0.0
+North Korea,PRK,1980,0.0,0.0,0.0,0.0
+North Korea,PRK,1981,0.0,0.0,0.0,0.0
+North Korea,PRK,1982,0.0,0.0,0.0,0.0
+North Korea,PRK,1983,0.0,0.0,0.0,0.0
+North Korea,PRK,1984,0.0,0.0,0.0,0.0
+North Korea,PRK,1985,0.0,1.0,0.0,0.0
+North Korea,PRK,1986,0.0,0.0,0.0,0.0
+North Korea,PRK,1987,0.0,0.0,0.0,0.0
+North Korea,PRK,1988,0.0,0.0,0.0,0.0
+North Korea,PRK,1989,0.0,0.0,0.0,0.0
+North Korea,PRK,1990,0.0,0.0,0.0,0.0
+North Korea,PRK,1991,0.0,0.0,0.0,0.0
+North Korea,PRK,1992,0.0,0.0,0.0,0.0
+North Korea,PRK,1993,0.0,0.0,0.0,0.0
+North Korea,PRK,1994,0.0,0.0,0.0,0.0
+North Korea,PRK,1995,0.0,0.0,0.0,0.0
+North Korea,PRK,1996,0.0,0.0,0.0,0.0
+North Korea,PRK,1997,0.0,0.0,0.0,0.0
+North Korea,PRK,1998,0.0,0.0,0.0,0.0
+North Korea,PRK,1999,0.0,0.0,0.0,0.0
+North Korea,PRK,2000,0.0,0.33329999,0.0,0.0
+North Korea,PRK,2001,0.0,0.66670001,0.0,0.0
+North Korea,PRK,2002,0.0,0.0,0.0,0.0
+North Korea,PRK,2003,0.0,0.0,0.0,0.0
+North Korea,PRK,2004,0.0,0.0,0.0,0.0
+North Korea,PRK,2005,0.0,0.0,0.0,0.0
+North Korea,PRK,2006,0.0,0.0,0.0,0.0
+North Korea,PRK,2007,0.0,0.0,0.0,0.0
+North Korea,PRK,2008,0.0,0.0,0.0,0.0
+North Korea,PRK,2009,0.0,0.0,0.0,0.0
+North Korea,PRK,2010,0.0,0.0,0.0,0.0
+North Korea,PRK,2011,0.0,0.0,0.0,0.0
+North Korea,PRK,2012,0.0,0.0,0.0,0.0
+North Korea,PRK,2013,0.0,0.0,0.0,0.0
+North Korea,PRK,2014,0.0,0.0,0.0,0.0
+North Korea,PRK,2015,0.0,0.0,0.0,0.0
+North Korea,PRK,2016,0.0,0.0,0.0,0.0
+North Korea,PRK,2017,0.0,0.0,0.0,0.0
+North Korea,PRK,2018,0.0,0.0,0.0,0.0
+North Korea,PRK,2019,0.0,0.0,0.0,0.0
+North Korea,PRK,2020,0.0,0.0,0.0,0.0
+North Korea,PRK,2021,0.0,0.0,0.0,0.0
+North Korea,PRK,2022,0.0,0.0,0.0,0.0
+North Korea,PRK,2023,0.0,0.16670001,0.0,0.16670001
+Portugal,PRT,1978,0.0,0.0,0.0,0.0
+Portugal,PRT,1979,0.0,0.0,0.0,0.0
+Portugal,PRT,1980,0.0,0.0,0.0,0.0
+Portugal,PRT,1981,0.0,0.0,0.0,0.0
+Portugal,PRT,1982,0.0,0.0,0.0,0.0
+Portugal,PRT,1983,0.0,0.0,0.0,0.0
+Portugal,PRT,1984,0.0,0.0,0.0,0.0
+Portugal,PRT,1985,0.0,0.0,0.0,0.0
+Portugal,PRT,1986,0.0,0.0,0.0,0.0
+Portugal,PRT,1987,0.0,0.0,0.0,0.0
+Portugal,PRT,1988,0.0,0.0,0.0,0.0
+Portugal,PRT,1989,0.0,0.0,0.0,0.0
+Portugal,PRT,1990,0.0,0.0,0.0,0.0
+Portugal,PRT,1991,0.0,0.0,0.0,0.0
+Portugal,PRT,1992,0.0,0.0,0.0,0.0
+Portugal,PRT,1993,0.0,0.0,0.0,0.0
+Portugal,PRT,1994,0.0,0.0,0.0,0.0
+Portugal,PRT,1995,0.0,0.0,0.0,0.0
+Portugal,PRT,1996,0.0,0.0,0.0,0.0
+Portugal,PRT,1997,0.0,0.0,0.0,0.0
+Portugal,PRT,1998,0.0,0.0,0.0,0.0
+Portugal,PRT,1999,0.0,0.0,0.0,0.0
+Portugal,PRT,2000,0.0,0.0,0.0,0.0
+Portugal,PRT,2001,0.0,0.0,0.0,0.40000001
+Portugal,PRT,2002,0.0,0.0,0.0,0.0
+Portugal,PRT,2003,0.0,0.0,0.0,0.0
+Portugal,PRT,2004,1.0,0.0,1.0,0.0
+Portugal,PRT,2005,0.0,0.0,0.0,0.25
+Portugal,PRT,2006,1.0,0.0,1.0,0.0
+Portugal,PRT,2007,0.0,0.0,0.0,0.0
+Portugal,PRT,2008,0.33329999,0.30000001,0.33329999,0.30000001
+Portugal,PRT,2009,0.0,1.0,0.0,0.0
+Portugal,PRT,2010,0.0,0.0,0.0,0.0
+Portugal,PRT,2011,2.0,0.0,1.0,0.0
+Portugal,PRT,2012,0.0,0.0,0.0,0.0
+Portugal,PRT,2013,0.0,0.0,1.0,1.0
+Portugal,PRT,2014,1.0,1.6825,1.0,1.2778
+Portugal,PRT,2015,3.0833001,3.1905,2.0833001,2.4762001
+Portugal,PRT,2016,5.3333001,6.0,5.3333001,5.3333001
+Portugal,PRT,2017,4.0,4.3333001,4.0,4.3333001
+Portugal,PRT,2018,5.0,5.0,6.5,7.25
+Portugal,PRT,2019,5.5,7.5166998,2.0,3.4166999
+Portugal,PRT,2020,14.0,14.6405,13.5,13.9405
+Portugal,PRT,2021,17.0,18.4,18.0,17.616699
+Portugal,PRT,2022,23.0,23.5774,15.5,15.4583
+Portugal,PRT,2023,12.6667,15.3333,8.9575996,8.1000004
+Romania,ROU,1978,0.0,0.0,0.0,0.0
+Romania,ROU,1979,0.0,0.0,0.0,0.0
+Romania,ROU,1980,0.0,0.0,0.0,0.0
+Romania,ROU,1981,0.0,0.0,0.0,0.0
+Romania,ROU,1982,0.0,0.0,0.0,0.0
+Romania,ROU,1983,0.0,0.0,0.0,0.0
+Romania,ROU,1984,0.0,0.0,0.0,0.0
+Romania,ROU,1985,0.0,0.0,0.0,0.0
+Romania,ROU,1986,0.0,0.0,0.0,0.0
+Romania,ROU,1987,0.0,0.0,0.0,0.0
+Romania,ROU,1988,0.0,0.0,0.0,0.0
+Romania,ROU,1989,0.0,0.0,0.0,0.0
+Romania,ROU,1990,0.0,0.0,0.0,0.0
+Romania,ROU,1991,0.0,0.0,0.0,0.0
+Romania,ROU,1992,0.0,0.0,0.0,0.0
+Romania,ROU,1993,0.0,0.0,0.0,0.0
+Romania,ROU,1994,0.0,0.0,0.0,0.0
+Romania,ROU,1995,0.0,0.0,0.0,0.0
+Romania,ROU,1996,0.0,0.0,0.0,0.0
+Romania,ROU,1997,0.0,0.0,0.0,0.0
+Romania,ROU,1998,0.0,0.0,0.0,0.0
+Romania,ROU,1999,0.0,0.0,0.0,0.0
+Romania,ROU,2000,0.0,0.0,0.0,0.0
+Romania,ROU,2001,0.0,0.0,0.0,0.0
+Romania,ROU,2002,0.0,0.85710001,0.0,0.85710001
+Romania,ROU,2003,0.0,0.0,0.0,0.0
+Romania,ROU,2004,0.0,0.0,0.0,0.0
+Romania,ROU,2005,0.0,0.0,0.0,0.0
+Romania,ROU,2006,1.0,1.4643,1.0,1.1786
+Romania,ROU,2007,0.0,0.77139997,0.0,0.77139997
+Romania,ROU,2008,0.0,1.8333,0.0,1.2833
+Romania,ROU,2009,0.0,0.82859999,0.0,1.4
+Romania,ROU,2010,1.0,1.0,1.0,2.0
+Romania,ROU,2011,0.0,0.75,0.0,0.94999999
+Romania,ROU,2012,0.0,0.0,0.0,0.0
+Romania,ROU,2013,0.0,0.0,0.0,0.0
+Romania,ROU,2014,0.0,1.0,0.0,0.5
+Romania,ROU,2015,0.0,3.8540001,0.0,2.4361
+Romania,ROU,2016,0.0,9.6332998,0.0,6.1332998
+Romania,ROU,2017,0.0,0.75,0.0,1.25
+Romania,ROU,2018,2.0,8.3500004,0.0,1.9167
+Romania,ROU,2019,1.0,16.9167,0.0,6.4166999
+Romania,ROU,2020,1.0,8.0832996,0.0,6.8333001
+Romania,ROU,2021,1.0,6.119,1.0,7.8713999
+Romania,ROU,2022,3.0,13.3083,1.0,8.3167
+Romania,ROU,2023,3.0,8.8857002,3.0,7.4499998
+Russia,RUS,1978,0.0,0.0,0.0,0.0
+Russia,RUS,1979,0.0,0.0,0.0,0.0
+Russia,RUS,1980,0.0,0.0,0.0,0.0
+Russia,RUS,1981,0.0,0.0,0.0,0.0
+Russia,RUS,1982,0.0,0.0,0.0,0.0
+Russia,RUS,1983,0.0,0.0,0.0,0.0
+Russia,RUS,1984,0.0,0.0,0.0,0.0
+Russia,RUS,1985,0.0,0.0,0.0,0.0
+Russia,RUS,1986,0.0,0.0,0.0,0.0
+Russia,RUS,1987,0.0,0.0,0.0,0.0
+Russia,RUS,1988,0.0,0.0,0.0,0.0
+Russia,RUS,1989,0.0,0.0,0.0,0.0
+Russia,RUS,1990,0.0,0.0,0.0,0.0
+Russia,RUS,1991,0.0,0.0,0.0,0.0
+Russia,RUS,1992,0.0,0.0,0.0,0.0
+Russia,RUS,1993,0.0,0.0,0.0,0.0
+Russia,RUS,1994,1.0,1.0,1.0,1.0
+Russia,RUS,1995,0.0,0.0,0.0,0.0
+Russia,RUS,1996,0.0,1.0,0.0,1.0
+Russia,RUS,1997,0.0,0.0,0.0,0.0
+Russia,RUS,1998,1.0,1.0,1.0,1.0
+Russia,RUS,1999,1.0,1.0,1.0,1.0
+Russia,RUS,2000,0.0,0.5,3.0,4.0
+Russia,RUS,2001,0.0,0.5,3.0,3.95
+Russia,RUS,2002,1.0,1.0,2.0,2.0
+Russia,RUS,2003,0.0,1.1,0.0,1.1
+Russia,RUS,2004,0.0,0.2,0.0,0.2
+Russia,RUS,2005,0.0,1.5,0.0,4.1666999
+Russia,RUS,2006,0.0,2.3452001,1.0,3.0952001
+Russia,RUS,2007,1.0,1.3333,1.0,2.3333001
+Russia,RUS,2008,0.0,2.1333001,1.0,3.6333001
+Russia,RUS,2009,0.0,1.0,1.0,3.0
+Russia,RUS,2010,3.0,3.25,4.0,4.25
+Russia,RUS,2011,2.0,2.6666999,6.0,9.6667004
+Russia,RUS,2012,2.0,2.0,3.0,4.3000002
+Russia,RUS,2013,3.0,3.0,10.0,20.200001
+Russia,RUS,2014,1.0,6.0,2.0,17.5
+Russia,RUS,2015,0.0,3.9463999,7.4000001,20.1964
+Russia,RUS,2016,11.0,14.2238,14.0,20.3571
+Russia,RUS,2017,2.0,10.0,8.0,13.5333
+Russia,RUS,2018,9.3332996,15.5333,18.799999,30.485701
+Russia,RUS,2019,15.0,26.1667,47.599998,64.650002
+Russia,RUS,2020,16.0,34.208302,31.9048,58.983299
+Russia,RUS,2021,7.0,19.366699,33.892899,64.573799
+Russia,RUS,2022,7.0,20.9056,31.3333,48.565899
+Russia,RUS,2023,2.0,5.6346002,33.0,48.556
+Saudi Arabia,SAU,1978,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,1979,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,1980,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,1981,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,1982,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,1983,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,1984,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,1985,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,1986,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,1987,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,1988,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,1989,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,1990,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,1991,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,1992,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,1993,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,1994,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,1995,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,1996,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,1997,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,1998,0.0,0.33329999,0.0,0.0
+Saudi Arabia,SAU,1999,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,2000,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,2001,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,2002,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,2003,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,2004,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,2005,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,2006,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,2007,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,2008,1.0,1.0,1.0,1.0
+Saudi Arabia,SAU,2009,0.0,0.0,0.0,0.0
+Saudi Arabia,SAU,2010,2.0,2.0,0.0,0.0
+Saudi Arabia,SAU,2011,1.0,1.25,0.0,0.25
+Saudi Arabia,SAU,2012,1.0,1.0,1.0,1.0
+Saudi Arabia,SAU,2013,5.0,3.0,2.0,0.0
+Saudi Arabia,SAU,2014,0.5,1.0,2.5,2.6666999
+Saudi Arabia,SAU,2015,4.0,4.0,9.0,9.0
+Saudi Arabia,SAU,2016,1.5,1.5,3.5,3.5
+Saudi Arabia,SAU,2017,4.0,4.0,4.0,4.0
+Saudi Arabia,SAU,2018,15.0,13.6667,18.0,17.9167
+Saudi Arabia,SAU,2019,16.5,15.0556,23.0,21.055599
+Saudi Arabia,SAU,2020,4.0,4.0,49.0,48.549999
+Saudi Arabia,SAU,2021,14.5,11.9,65.791702,61.632099
+Saudi Arabia,SAU,2022,3.5,4.9166999,28.8333,28.1667
+Saudi Arabia,SAU,2023,2.5,2.6666999,26.0,21.4484
+Singapore,SGP,1978,0.0,0.0,0.0,0.0
+Singapore,SGP,1979,0.0,0.0,0.0,0.0
+Singapore,SGP,1980,0.0,0.0,0.0,0.0
+Singapore,SGP,1981,0.0,0.0,0.0,0.0
+Singapore,SGP,1982,0.0,0.0,0.0,0.0
+Singapore,SGP,1983,0.0,0.0,0.0,0.0
+Singapore,SGP,1984,0.0,0.0,0.0,0.0
+Singapore,SGP,1985,0.0,0.5,0.0,0.0
+Singapore,SGP,1986,0.0,0.0,0.0,0.0
+Singapore,SGP,1987,0.0,0.0,0.0,0.0
+Singapore,SGP,1988,0.0,0.0,0.0,0.0
+Singapore,SGP,1989,0.0,0.75,0.0,0.0
+Singapore,SGP,1990,0.0,0.0,0.0,0.0
+Singapore,SGP,1991,0.0,0.0,0.0,0.0
+Singapore,SGP,1992,0.0,0.0,0.0,0.0
+Singapore,SGP,1993,0.0,0.0,0.0,0.0
+Singapore,SGP,1994,0.0,0.0,0.0,0.0
+Singapore,SGP,1995,0.0,0.0,0.0,0.0
+Singapore,SGP,1996,0.0,0.0,0.0,0.0
+Singapore,SGP,1997,0.0,0.0,0.5,0.83329999
+Singapore,SGP,1998,1.0,1.0,1.0,1.5
+Singapore,SGP,1999,1.0,1.0,4.0,4.0
+Singapore,SGP,2000,1.0,1.0,2.0,2.9667001
+Singapore,SGP,2001,0.0,1.0,3.5,2.25
+Singapore,SGP,2002,3.0,3.0,5.5,5.6666999
+Singapore,SGP,2003,0.0,0.0,5.0,4.75
+Singapore,SGP,2004,3.0,4.0,8.0,8.0
+Singapore,SGP,2005,1.0,3.0,7.0,9.75
+Singapore,SGP,2006,2.0,2.6666999,6.0,5.5
+Singapore,SGP,2007,1.5,2.6666999,9.0,10.0
+Singapore,SGP,2008,3.0,3.0,9.0,9.0
+Singapore,SGP,2009,2.0,2.1429,7.0,7.1999998
+Singapore,SGP,2010,0.0,0.1429,6.0,5.3929
+Singapore,SGP,2011,4.0,3.75,9.0,8.0
+Singapore,SGP,2012,1.0,2.25,5.0,6.25
+Singapore,SGP,2013,2.0,2.0,12.3333,12.25
+Singapore,SGP,2014,1.0,1.1,12.0,10.3333
+Singapore,SGP,2015,9.0,9.6667004,23.0,25.5833
+Singapore,SGP,2016,16.0,15.3333,22.75,19.5833
+Singapore,SGP,2017,12.0,12.4167,27.0,28.75
+Singapore,SGP,2018,16.1667,18.7833,42.166698,47.2952
+Singapore,SGP,2019,36.833302,20.366699,73.809502,63.928501
+Singapore,SGP,2020,44.333302,28.538099,123.0,100.4418
+Singapore,SGP,2021,43.333302,29.592899,154.3333,126.1246
+Singapore,SGP,2022,50.0,35.538101,112.8333,94.894402
+Singapore,SGP,2023,40.0,37.210701,140.9167,122.8901
+El Salvador,SLV,1978,0.0,0.0,0.0,0.0
+El Salvador,SLV,1979,0.0,0.0,0.0,0.0
+El Salvador,SLV,1980,0.0,0.0,0.0,0.0
+El Salvador,SLV,1981,0.0,0.0,0.0,0.0
+El Salvador,SLV,1982,0.0,0.0,0.0,0.0
+El Salvador,SLV,1983,0.0,0.0,0.0,0.0
+El Salvador,SLV,1984,0.0,0.0,0.0,0.0
+El Salvador,SLV,1985,0.0,0.0,0.0,0.0
+El Salvador,SLV,1986,0.0,0.0,0.0,0.0
+El Salvador,SLV,1987,0.0,0.0,0.0,0.0
+El Salvador,SLV,1988,0.0,0.0,0.0,0.0
+El Salvador,SLV,1989,0.0,0.0,0.0,0.0
+El Salvador,SLV,1990,0.0,0.0,0.0,0.0
+El Salvador,SLV,1991,0.0,0.0,0.0,0.0
+El Salvador,SLV,1992,0.0,0.0,0.0,0.0
+El Salvador,SLV,1993,0.0,0.0,0.0,0.0
+El Salvador,SLV,1994,0.0,0.0,0.0,0.0
+El Salvador,SLV,1995,0.0,0.0,0.0,0.0
+El Salvador,SLV,1996,0.0,0.0,0.0,0.0
+El Salvador,SLV,1997,0.0,0.0,0.0,0.0
+El Salvador,SLV,1998,0.0,0.0,0.0,0.0
+El Salvador,SLV,1999,0.0,0.0,0.0,0.0
+El Salvador,SLV,2000,0.0,0.0,0.0,0.0
+El Salvador,SLV,2001,0.0,0.0,0.0,0.0
+El Salvador,SLV,2002,0.0,0.0,0.0,0.0
+El Salvador,SLV,2003,0.0,0.0,0.0,0.0
+El Salvador,SLV,2004,0.0,0.0,0.0,0.0
+El Salvador,SLV,2005,0.0,0.0,0.0,0.0
+El Salvador,SLV,2006,0.0,0.0,0.0,0.0
+El Salvador,SLV,2007,0.0,0.0,0.0,0.0
+El Salvador,SLV,2008,0.0,0.0,0.0,0.0
+El Salvador,SLV,2009,0.0,0.0,0.0,0.0
+El Salvador,SLV,2010,0.0,0.0,0.0,0.0
+El Salvador,SLV,2011,0.0,0.0,0.0,0.0
+El Salvador,SLV,2012,0.0,0.0,0.0,0.0
+El Salvador,SLV,2013,0.0,0.0,0.0,0.0
+El Salvador,SLV,2014,0.0,0.0,0.0,0.0
+El Salvador,SLV,2015,0.0,0.0,0.0,0.0
+El Salvador,SLV,2016,0.0,0.0,0.0,0.0
+El Salvador,SLV,2017,0.0,0.0,0.0,0.0
+El Salvador,SLV,2018,0.0,0.0,0.0,0.0
+El Salvador,SLV,2019,0.0,0.0,0.0,0.0
+El Salvador,SLV,2020,0.0,0.0,0.0,0.0
+El Salvador,SLV,2021,0.0,0.0,0.0,0.0
+El Salvador,SLV,2022,0.0,0.0,0.0,0.0
+El Salvador,SLV,2023,0.0,0.0,0.0,0.0
+Slovakia,SVK,1978,0.0,0.0,0.0,0.0
+Slovakia,SVK,1979,0.0,0.0,0.0,0.0
+Slovakia,SVK,1980,0.0,0.0,0.0,0.0
+Slovakia,SVK,1981,0.0,0.0,0.0,0.0
+Slovakia,SVK,1982,0.0,0.0,0.0,0.0
+Slovakia,SVK,1983,0.0,0.0,0.0,0.0
+Slovakia,SVK,1984,0.0,0.0,0.0,0.0
+Slovakia,SVK,1985,0.0,0.0,0.0,0.0
+Slovakia,SVK,1986,0.0,0.0,0.0,0.0
+Slovakia,SVK,1987,0.0,0.0,0.0,0.0
+Slovakia,SVK,1988,0.0,0.0,0.0,0.0
+Slovakia,SVK,1989,0.0,0.0,0.0,0.0
+Slovakia,SVK,1990,0.0,0.0,0.0,0.0
+Slovakia,SVK,1991,0.0,0.0,0.0,0.0
+Slovakia,SVK,1992,0.0,0.0,0.0,0.0
+Slovakia,SVK,1993,0.0,0.0,0.0,0.0
+Slovakia,SVK,1994,0.0,0.0,0.0,0.0
+Slovakia,SVK,1995,0.0,0.0,0.0,0.0
+Slovakia,SVK,1996,0.0,0.0,0.0,0.0
+Slovakia,SVK,1997,0.0,0.0,0.0,0.0
+Slovakia,SVK,1998,0.0,0.0,0.0,0.0
+Slovakia,SVK,1999,0.0,0.0,0.0,0.0
+Slovakia,SVK,2000,0.0,0.0,0.0,0.0
+Slovakia,SVK,2001,0.0,0.0,0.0,0.0
+Slovakia,SVK,2002,0.0,0.0,0.0,0.0
+Slovakia,SVK,2003,0.0,0.0,0.0,0.0
+Slovakia,SVK,2004,0.0,0.0,0.0,0.0
+Slovakia,SVK,2005,0.0,0.0,0.0,0.0
+Slovakia,SVK,2006,0.0,0.0,0.0,0.0
+Slovakia,SVK,2007,0.0,0.0,0.0,0.0
+Slovakia,SVK,2008,0.0,0.0,0.0,0.0
+Slovakia,SVK,2009,0.0,0.0,0.0,0.0
+Slovakia,SVK,2010,0.0,0.0,0.0,0.0
+Slovakia,SVK,2011,0.0,0.0,0.0,0.0
+Slovakia,SVK,2012,0.0,0.25,0.0,0.0
+Slovakia,SVK,2013,0.0,0.0,0.0,0.0
+Slovakia,SVK,2014,0.0,0.0,0.0,0.0
+Slovakia,SVK,2015,1.0,1.0,1.0,1.0
+Slovakia,SVK,2016,1.0,2.2,1.0,1.5
+Slovakia,SVK,2017,1.0,1.0,1.0,1.0
+Slovakia,SVK,2018,0.0,1.25,0.0,0.33329999
+Slovakia,SVK,2019,0.0,0.0,0.0,0.25
+Slovakia,SVK,2020,2.0,3.5555999,2.0,3.0555999
+Slovakia,SVK,2021,1.0,1.6984,1.0,1.6984
+Slovakia,SVK,2022,0.0,0.2,0.0,0.30000001
+Slovakia,SVK,2023,1.0,1.0,2.0,2.0999999
+Slovenia,SVN,1978,0.0,0.0,0.0,0.0
+Slovenia,SVN,1979,0.0,0.0,0.0,0.0
+Slovenia,SVN,1980,0.0,0.0,0.0,0.0
+Slovenia,SVN,1981,0.0,0.0,0.0,0.0
+Slovenia,SVN,1982,0.0,0.0,0.0,0.0
+Slovenia,SVN,1983,0.0,0.0,0.0,0.0
+Slovenia,SVN,1984,0.0,0.0,0.0,0.0
+Slovenia,SVN,1985,0.0,0.0,0.0,0.0
+Slovenia,SVN,1986,0.0,0.0,0.0,0.0
+Slovenia,SVN,1987,0.0,0.0,0.0,0.0
+Slovenia,SVN,1988,0.0,0.0,0.0,0.0
+Slovenia,SVN,1989,0.0,0.0,0.0,0.0
+Slovenia,SVN,1990,0.0,0.0,0.0,0.0
+Slovenia,SVN,1991,0.0,0.0,0.0,0.0
+Slovenia,SVN,1992,0.0,0.0,0.0,0.0
+Slovenia,SVN,1993,0.0,0.0,0.0,0.0
+Slovenia,SVN,1994,0.0,0.0,0.0,0.0
+Slovenia,SVN,1995,0.0,0.0,0.0,0.0
+Slovenia,SVN,1996,0.0,0.0,0.0,0.0
+Slovenia,SVN,1997,0.0,0.0,0.0,0.0
+Slovenia,SVN,1998,0.0,0.0,0.0,0.0
+Slovenia,SVN,1999,0.0,0.0,0.0,0.0
+Slovenia,SVN,2000,0.0,0.0,0.0,0.0
+Slovenia,SVN,2001,0.0,0.0,0.0,0.0
+Slovenia,SVN,2002,0.0,0.0,0.0,0.0
+Slovenia,SVN,2003,0.0,0.0,0.0,0.0
+Slovenia,SVN,2004,0.0,0.0,0.0,0.0
+Slovenia,SVN,2005,0.0,0.0,0.0,0.0
+Slovenia,SVN,2006,0.0,0.0,0.0,0.0
+Slovenia,SVN,2007,0.0,0.0,0.0,0.0
+Slovenia,SVN,2008,0.0,0.0,0.0,0.0
+Slovenia,SVN,2009,0.0,0.0,0.0,0.0
+Slovenia,SVN,2010,0.0,0.0,0.0,0.0
+Slovenia,SVN,2011,0.0,0.0,1.0,1.0
+Slovenia,SVN,2012,0.0,0.0,1.0,1.0
+Slovenia,SVN,2013,0.0,0.0,0.0,0.0
+Slovenia,SVN,2014,0.0,0.0,0.0,0.0
+Slovenia,SVN,2015,0.0,0.0,0.0,0.0
+Slovenia,SVN,2016,1.5,1.2,0.0,0.0
+Slovenia,SVN,2017,0.0,0.0,0.0,0.0
+Slovenia,SVN,2018,1.0,1.0,1.0,1.0
+Slovenia,SVN,2019,2.0,1.75,1.0,0.875
+Slovenia,SVN,2020,0.0,0.1429,0.0,0.0
+Slovenia,SVN,2021,0.0,0.0,0.0,1.0
+Slovenia,SVN,2022,0.0,0.0,0.0,0.16670001
+Slovenia,SVN,2023,2.0,2.0,0.0,0.0
+Sweden,SWE,1978,0.0,0.0,0.0,0.0
+Sweden,SWE,1979,0.0,0.0,0.0,0.0
+Sweden,SWE,1980,0.0,0.0,0.0,0.0
+Sweden,SWE,1981,0.0,1.0,0.0,0.0
+Sweden,SWE,1982,1.0,1.0,1.0,1.0
+Sweden,SWE,1983,0.0,0.0,0.0,0.0
+Sweden,SWE,1984,0.0,0.0,0.0,0.0
+Sweden,SWE,1985,1.0,1.0,1.0,1.0
+Sweden,SWE,1986,1.0,1.0,0.0,0.0
+Sweden,SWE,1987,0.0,0.0,0.0,0.0
+Sweden,SWE,1988,0.0,0.0,0.0,0.0
+Sweden,SWE,1989,0.0,0.0,0.0,0.0
+Sweden,SWE,1990,1.0,2.6666999,0.0,0.0
+Sweden,SWE,1991,1.0,0.5,1.0,0.0
+Sweden,SWE,1992,2.0,2.0,1.0,1.0
+Sweden,SWE,1993,1.0,1.0,1.0,1.0
+Sweden,SWE,1994,0.0,0.0,0.0,0.0
+Sweden,SWE,1995,1.0,1.0,0.0,0.0
+Sweden,SWE,1996,1.5,1.6667,0.5,0.66670001
+Sweden,SWE,1997,3.0,2.0,2.0,2.3333001
+Sweden,SWE,1998,4.5,2.0,4.5,2.0
+Sweden,SWE,1999,3.5,1.0,4.5,2.0
+Sweden,SWE,2000,2.0,2.0,2.0,2.0
+Sweden,SWE,2001,9.0,11.6667,13.0,13.9167
+Sweden,SWE,2002,5.0,3.0,6.0,4.0
+Sweden,SWE,2003,1.0,1.0,4.0,4.0
+Sweden,SWE,2004,8.0,8.0,3.0,3.0
+Sweden,SWE,2005,6.0,7.5,11.0,11.5
+Sweden,SWE,2006,6.0,5.1666999,6.0,6.6666999
+Sweden,SWE,2007,12.0,10.4167,9.0,8.75
+Sweden,SWE,2008,21.0,18.8333,23.0,19.1667
+Sweden,SWE,2009,21.0,21.0,15.0,15.6
+Sweden,SWE,2010,13.0,11.8333,12.0,12.8333
+Sweden,SWE,2011,26.0,20.2917,19.3333,15.2083
+Sweden,SWE,2012,17.0,16.9167,16.0,14.3167
+Sweden,SWE,2013,24.0,20.5,26.5,24.5
+Sweden,SWE,2014,36.0,35.044201,24.5,26.919201
+Sweden,SWE,2015,22.5,27.0833,15.3182,17.799999
+Sweden,SWE,2016,69.5,56.980801,46.0,37.25
+Sweden,SWE,2017,83.0,55.199799,69.0,47.514099
+Sweden,SWE,2018,96.333298,72.735703,94.833298,67.719002
+Sweden,SWE,2019,169.5,136.3905,151.1667,106.2738
+Sweden,SWE,2020,202.2,158.5087,186.2,135.87781
+Sweden,SWE,2021,226.0,176.43649,235.25,162.1377
+Sweden,SWE,2022,209.0,155.2075,225.3333,144.8373
+Sweden,SWE,2023,155.5,139.80161,241.0,165.94209
+Seychelles,SYC,1978,0.0,0.0,0.0,0.0
+Seychelles,SYC,1979,0.0,0.0,0.0,0.0
+Seychelles,SYC,1980,0.0,0.0,0.0,0.0
+Seychelles,SYC,1981,0.0,0.0,0.0,0.0
+Seychelles,SYC,1982,0.0,0.0,0.0,0.0
+Seychelles,SYC,1983,0.0,0.0,0.0,0.0
+Seychelles,SYC,1984,0.0,0.0,0.0,0.0
+Seychelles,SYC,1985,0.0,0.0,0.0,0.0
+Seychelles,SYC,1986,0.0,0.0,0.0,0.0
+Seychelles,SYC,1987,0.0,0.0,0.0,0.0
+Seychelles,SYC,1988,0.0,0.0,0.0,0.0
+Seychelles,SYC,1989,0.0,0.0,0.0,0.0
+Seychelles,SYC,1990,0.0,0.0,0.0,0.0
+Seychelles,SYC,1991,0.0,0.0,0.0,0.0
+Seychelles,SYC,1992,0.0,0.0,0.0,0.0
+Seychelles,SYC,1993,0.0,0.0,0.0,0.0
+Seychelles,SYC,1994,0.0,0.0,0.0,0.0
+Seychelles,SYC,1995,0.0,0.0,0.0,0.0
+Seychelles,SYC,1996,0.0,0.0,0.0,0.0
+Seychelles,SYC,1997,0.0,0.0,0.0,0.0
+Seychelles,SYC,1998,0.0,0.0,0.0,0.0
+Seychelles,SYC,1999,0.0,0.0,0.0,0.0
+Seychelles,SYC,2000,0.0,0.0,0.0,0.0
+Seychelles,SYC,2001,0.0,0.0,0.0,0.0
+Seychelles,SYC,2002,0.0,0.0,0.0,0.0
+Seychelles,SYC,2003,0.0,0.0,0.0,0.0
+Seychelles,SYC,2004,0.0,0.0,0.0,0.0
+Seychelles,SYC,2005,0.0,0.0,0.0,0.0
+Seychelles,SYC,2006,0.0,0.0,0.0,0.0
+Seychelles,SYC,2007,0.0,0.0,0.0,0.0
+Seychelles,SYC,2008,0.0,0.0,0.0,0.0
+Seychelles,SYC,2009,0.0,0.0,0.0,0.0
+Seychelles,SYC,2010,0.0,0.0,0.0,0.0
+Seychelles,SYC,2011,0.0,0.0,0.0,0.0
+Seychelles,SYC,2012,0.0,0.0,0.0,0.0
+Seychelles,SYC,2013,0.0,0.0,0.0,0.0
+Seychelles,SYC,2014,0.0,0.0,0.0,0.0
+Seychelles,SYC,2015,0.0,0.0,0.0,0.0
+Seychelles,SYC,2016,0.0,0.0,0.0,0.0
+Seychelles,SYC,2017,0.0,0.0,0.0,0.0
+Seychelles,SYC,2018,0.0,0.0,0.0,0.0
+Seychelles,SYC,2019,0.0,0.0,0.0,0.0
+Seychelles,SYC,2020,0.0,0.0,0.0,0.0
+Seychelles,SYC,2021,0.0,0.0,0.0,0.0
+Seychelles,SYC,2022,0.0,0.0,0.0,0.0
+Seychelles,SYC,2023,0.0,0.0,0.0,0.0
+Thailand,THA,1978,0.0,0.0,0.0,0.0
+Thailand,THA,1979,0.0,0.0,0.0,0.0
+Thailand,THA,1980,0.0,0.0,0.0,0.0
+Thailand,THA,1981,0.0,0.0,0.0,0.0
+Thailand,THA,1982,0.0,0.0,0.0,0.0
+Thailand,THA,1983,0.0,0.0,0.0,0.0
+Thailand,THA,1984,0.0,0.0,0.0,0.0
+Thailand,THA,1985,0.0,0.0,0.0,0.0
+Thailand,THA,1986,0.0,0.0,0.0,0.0
+Thailand,THA,1987,0.0,0.0,0.0,0.0
+Thailand,THA,1988,0.0,0.0,0.0,0.0
+Thailand,THA,1989,0.0,0.0,0.0,0.0
+Thailand,THA,1990,0.0,0.0,0.0,0.0
+Thailand,THA,1991,0.0,0.0,0.0,0.0
+Thailand,THA,1992,0.0,0.0,0.0,0.0
+Thailand,THA,1993,0.0,0.0,0.0,0.0
+Thailand,THA,1994,0.0,0.0,0.0,0.0
+Thailand,THA,1995,0.0,0.0,0.0,0.0
+Thailand,THA,1996,0.0,0.0,0.0,0.0
+Thailand,THA,1997,0.0,0.0,0.0,0.0
+Thailand,THA,1998,0.0,0.0,0.0,0.0
+Thailand,THA,1999,0.0,0.0,0.0,0.0
+Thailand,THA,2000,0.0,0.0,0.0,0.0
+Thailand,THA,2001,0.0,0.0,0.0,0.0
+Thailand,THA,2002,0.0,0.0,0.0,0.0
+Thailand,THA,2003,0.0,0.0,0.0,0.0
+Thailand,THA,2004,0.0,0.0,0.0,0.0
+Thailand,THA,2005,0.0,0.0,0.0,0.0
+Thailand,THA,2006,0.0,0.33329999,0.0,0.33329999
+Thailand,THA,2007,0.0,0.0,0.0,0.0
+Thailand,THA,2008,0.0,0.0,0.0,0.0
+Thailand,THA,2009,0.0,0.0,0.0,0.0
+Thailand,THA,2010,0.0,0.1429,0.0,0.1429
+Thailand,THA,2011,0.0,0.0,0.0,0.0
+Thailand,THA,2012,0.0,0.25,0.0,0.25
+Thailand,THA,2013,0.0,0.0,1.0,1.0
+Thailand,THA,2014,0.0,0.0,1.0,1.0
+Thailand,THA,2015,0.0,0.5,0.0,0.5
+Thailand,THA,2016,0.0,0.0,0.0,0.0
+Thailand,THA,2017,0.0,0.0,0.0,0.0
+Thailand,THA,2018,1.0,1.5714,2.0,2.0
+Thailand,THA,2019,0.0,1.1332999,1.0,1.8
+Thailand,THA,2020,2.0,1.8333,2.0,3.1666999
+Thailand,THA,2021,0.0,0.1429,2.0,2.8095
+Thailand,THA,2022,3.0,3.5,7.0,8.1667004
+Thailand,THA,2023,0.0,0.1429,5.0,6.2107
+Trinidad And Tobago,TTO,1978,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,1979,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,1980,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,1981,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,1982,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,1983,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,1984,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,1985,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,1986,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,1987,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,1988,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,1989,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,1990,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,1991,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,1992,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,1993,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,1994,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,1995,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,1996,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,1997,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,1998,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,1999,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,2000,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,2001,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,2002,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,2003,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,2004,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,2005,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,2006,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,2007,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,2008,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,2009,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,2010,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,2011,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,2012,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,2013,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,2014,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,2015,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,2016,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,2017,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,2018,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,2019,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,2020,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,2021,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,2022,0.0,0.0,0.0,0.0
+Trinidad And Tobago,TTO,2023,0.0,0.0,0.0,0.0
+Tunisia,TUN,1978,0.0,0.0,0.0,0.0
+Tunisia,TUN,1979,0.0,0.0,0.0,0.0
+Tunisia,TUN,1980,0.0,0.0,0.0,0.0
+Tunisia,TUN,1981,0.0,0.0,0.0,0.0
+Tunisia,TUN,1982,0.0,0.0,0.0,0.0
+Tunisia,TUN,1983,0.0,0.0,0.0,0.0
+Tunisia,TUN,1984,0.0,0.0,0.0,0.0
+Tunisia,TUN,1985,0.0,0.0,0.0,0.0
+Tunisia,TUN,1986,0.0,0.0,0.0,0.0
+Tunisia,TUN,1987,0.0,0.0,0.0,0.0
+Tunisia,TUN,1988,0.0,0.0,0.0,0.0
+Tunisia,TUN,1989,0.0,0.0,0.0,0.0
+Tunisia,TUN,1990,0.0,0.0,0.0,0.0
+Tunisia,TUN,1991,0.0,0.0,0.0,0.0
+Tunisia,TUN,1992,0.0,0.0,0.0,0.0
+Tunisia,TUN,1993,0.0,0.0,0.0,0.0
+Tunisia,TUN,1994,0.0,0.0,0.0,0.0
+Tunisia,TUN,1995,0.0,0.0,0.0,0.0
+Tunisia,TUN,1996,0.0,0.0,0.0,0.0
+Tunisia,TUN,1997,0.0,0.0,0.0,0.0
+Tunisia,TUN,1998,0.0,0.0,0.0,0.0
+Tunisia,TUN,1999,0.0,0.0,0.0,0.0
+Tunisia,TUN,2000,0.0,0.0,0.0,0.0
+Tunisia,TUN,2001,0.0,0.0,0.0,0.0
+Tunisia,TUN,2002,0.0,0.0,0.0,0.0
+Tunisia,TUN,2003,0.0,0.0,0.0,0.0
+Tunisia,TUN,2004,0.0,0.0,0.0,0.0
+Tunisia,TUN,2005,0.0,0.0,0.0,0.0
+Tunisia,TUN,2006,0.0,0.0,0.0,0.0
+Tunisia,TUN,2007,0.0,0.0,0.0,0.0
+Tunisia,TUN,2008,0.0,0.0,0.0,0.0
+Tunisia,TUN,2009,0.0,0.0,0.0,0.0
+Tunisia,TUN,2010,0.0,0.0,0.0,0.0
+Tunisia,TUN,2011,0.0,0.0,0.0,0.0
+Tunisia,TUN,2012,0.0,0.0,0.0,0.0
+Tunisia,TUN,2013,0.0,0.0,0.0,0.0
+Tunisia,TUN,2014,0.0,0.0,0.0,0.0
+Tunisia,TUN,2015,0.0,0.0,0.0,0.0
+Tunisia,TUN,2016,0.0,0.0,0.0,0.0
+Tunisia,TUN,2017,0.0,0.0,0.0,0.0
+Tunisia,TUN,2018,0.0,1.0,0.0,1.0
+Tunisia,TUN,2019,0.0,0.0,0.0,0.0
+Tunisia,TUN,2020,0.0,0.25,0.0,0.44999999
+Tunisia,TUN,2021,0.0,0.5,0.0,0.5
+Tunisia,TUN,2022,0.0,0.0,0.0,0.0
+Tunisia,TUN,2023,0.0,0.0,0.0,0.25
+Turkey,TUR,1978,0.0,0.0,0.0,0.0
+Turkey,TUR,1979,0.0,0.0,0.0,0.0
+Turkey,TUR,1980,0.0,0.0,0.0,0.0
+Turkey,TUR,1981,0.0,0.0,0.0,0.0
+Turkey,TUR,1982,0.0,0.0,0.0,0.0
+Turkey,TUR,1983,0.0,0.0,0.0,0.0
+Turkey,TUR,1984,0.0,0.0,0.0,0.0
+Turkey,TUR,1985,0.0,0.0,0.0,0.0
+Turkey,TUR,1986,0.0,0.0,0.0,0.0
+Turkey,TUR,1987,0.0,0.0,0.0,0.0
+Turkey,TUR,1988,0.0,0.0,0.0,0.0
+Turkey,TUR,1989,0.0,0.0,0.0,0.0
+Turkey,TUR,1990,0.0,0.0,0.0,0.0
+Turkey,TUR,1991,0.0,0.0,0.0,0.0
+Turkey,TUR,1992,0.0,0.0,0.0,0.0
+Turkey,TUR,1993,0.0,0.0,0.0,0.0
+Turkey,TUR,1994,0.0,0.0,0.0,0.0
+Turkey,TUR,1995,0.0,0.0,0.0,0.0
+Turkey,TUR,1996,0.0,0.0,0.0,0.0
+Turkey,TUR,1997,0.0,0.0,0.0,0.0
+Turkey,TUR,1998,0.0,0.0,0.0,0.0
+Turkey,TUR,1999,0.0,0.0,0.0,0.0
+Turkey,TUR,2000,0.0,0.0,0.0,0.0
+Turkey,TUR,2001,0.0,0.0,1.0,1.0
+Turkey,TUR,2002,0.0,0.0,0.0,0.0
+Turkey,TUR,2003,0.0,0.0,0.0,0.0
+Turkey,TUR,2004,0.0,0.0,0.0,0.0
+Turkey,TUR,2005,0.0,0.0,0.0,0.0
+Turkey,TUR,2006,0.0,0.16670001,0.0,0.16670001
+Turkey,TUR,2007,0.0,0.0,0.0,0.0
+Turkey,TUR,2008,0.0,0.0,0.0,0.0
+Turkey,TUR,2009,0.0,0.5,1.0,2.0
+Turkey,TUR,2010,0.0,1.0,3.0,4.0
+Turkey,TUR,2011,1.0,2.0,1.0,2.0
+Turkey,TUR,2012,4.0,4.0,3.0,3.75
+Turkey,TUR,2013,2.0,2.0,13.0,13.0
+Turkey,TUR,2014,1.0,1.0,4.0,4.0
+Turkey,TUR,2015,0.0,0.0,3.0,3.0
+Turkey,TUR,2016,2.0,2.5,2.0,3.1666999
+Turkey,TUR,2017,6.0,8.0,11.0,13.75
+Turkey,TUR,2018,7.0,8.0417004,14.0,13.625
+Turkey,TUR,2019,6.0,6.9166999,23.0,24.1667
+Turkey,TUR,2020,10.0,11.0,33.0,35.0
+Turkey,TUR,2021,14.0,13.6111,58.5,61.5397
+Turkey,TUR,2022,15.0,17.3333,61.25,65.033302
+Turkey,TUR,2023,6.5,10.8274,91.0,98.101196
+Taiwan,TWN,1978,0.0,0.0,0.0,0.0
+Taiwan,TWN,1979,0.0,0.0,0.0,0.0
+Taiwan,TWN,1980,0.0,0.0,0.0,0.0
+Taiwan,TWN,1981,0.0,0.0,0.0,0.0
+Taiwan,TWN,1982,0.0,0.0,0.0,0.0
+Taiwan,TWN,1983,0.0,0.0,0.0,0.0
+Taiwan,TWN,1984,0.0,0.0,0.0,0.0
+Taiwan,TWN,1985,0.0,0.0,0.0,0.0
+Taiwan,TWN,1986,0.0,0.0,0.0,0.0
+Taiwan,TWN,1987,0.0,0.0,0.0,0.0
+Taiwan,TWN,1988,0.0,0.0,0.0,0.0
+Taiwan,TWN,1989,1.0,1.0,0.0,0.0
+Taiwan,TWN,1990,0.0,0.0,0.0,0.0
+Taiwan,TWN,1991,0.0,0.0,0.0,0.0
+Taiwan,TWN,1992,0.0,0.0,0.0,0.0
+Taiwan,TWN,1993,0.5,0.0,0.0,0.0
+Taiwan,TWN,1994,0.0,0.0,0.0,0.0
+Taiwan,TWN,1995,0.0,0.0,0.0,0.0
+Taiwan,TWN,1996,0.0,0.0,0.0,0.0
+Taiwan,TWN,1997,0.0,0.5,0.0,0.0
+Taiwan,TWN,1998,0.0,0.0,0.0,0.0
+Taiwan,TWN,1999,0.0,0.0,0.0,0.0
+Taiwan,TWN,2000,0.0,2.0,0.0,0.0
+Taiwan,TWN,2001,3.0,2.0,1.0,0.0
+Taiwan,TWN,2002,1.0,0.0,1.0,0.0
+Taiwan,TWN,2003,0.0,0.0,0.0,0.0
+Taiwan,TWN,2004,0.0,0.0,0.0,0.0
+Taiwan,TWN,2005,0.0,0.0,0.0,0.0
+Taiwan,TWN,2006,0.0,0.0,0.0,0.0
+Taiwan,TWN,2007,1.0,1.0,0.0,0.5
+Taiwan,TWN,2008,3.0,3.0,1.0,1.0
+Taiwan,TWN,2009,1.0,1.0,0.0,0.0
+Taiwan,TWN,2010,3.0,3.0,0.0,0.0
+Taiwan,TWN,2011,3.5,3.5,0.5,0.5
+Taiwan,TWN,2012,2.0,2.0,1.0,1.0
+Taiwan,TWN,2013,5.0,5.0,1.0,1.0
+Taiwan,TWN,2014,3.0,3.0,1.0,2.0
+Taiwan,TWN,2015,7.0,7.2856998,3.5,4.1429
+Taiwan,TWN,2016,9.0,14.1429,1.8333,6.2262001
+Taiwan,TWN,2017,13.0,15.7857,11.0,12.8333
+Taiwan,TWN,2018,32.5,34.285702,12.0,13.4221
+Taiwan,TWN,2019,43.0,44.833302,22.0,25.75
+Taiwan,TWN,2020,23.0,22.8095,8.5,12.2595
+Taiwan,TWN,2021,50.0,51.7262,8.5,17.5595
+Taiwan,TWN,2022,31.5,32.165298,10.5,10.5986
+Taiwan,TWN,2023,57.5,58.690498,17.0,15.5683
+Ukraine,UKR,1978,0.0,0.0,0.0,0.0
+Ukraine,UKR,1979,0.0,0.0,0.0,0.0
+Ukraine,UKR,1980,0.0,0.0,0.0,0.0
+Ukraine,UKR,1981,0.0,0.0,0.0,0.0
+Ukraine,UKR,1982,0.0,0.0,0.0,0.0
+Ukraine,UKR,1983,0.0,0.0,0.0,0.0
+Ukraine,UKR,1984,0.0,0.0,0.0,0.0
+Ukraine,UKR,1985,0.0,0.0,0.0,0.0
+Ukraine,UKR,1986,0.0,0.0,0.0,0.0
+Ukraine,UKR,1987,0.0,0.0,0.0,0.0
+Ukraine,UKR,1988,0.0,0.0,0.0,0.0
+Ukraine,UKR,1989,0.0,0.0,0.0,0.0
+Ukraine,UKR,1990,0.0,0.0,0.0,0.0
+Ukraine,UKR,1991,0.0,0.0,0.0,0.0
+Ukraine,UKR,1992,0.0,0.0,0.0,0.0
+Ukraine,UKR,1993,0.0,0.0,0.0,0.0
+Ukraine,UKR,1994,0.0,0.0,0.0,0.0
+Ukraine,UKR,1995,0.0,0.0,0.0,0.28569999
+Ukraine,UKR,1996,0.0,0.0,0.0,0.0
+Ukraine,UKR,1997,0.0,0.0,0.0,0.0
+Ukraine,UKR,1998,0.0,0.0,0.0,0.0
+Ukraine,UKR,1999,0.0,0.0,0.0,0.0
+Ukraine,UKR,2000,0.0,0.0,0.0,0.0
+Ukraine,UKR,2001,1.0,1.0,0.5,0.5
+Ukraine,UKR,2002,0.0,0.0,0.0,0.0
+Ukraine,UKR,2003,0.0,0.0,1.0,1.0
+Ukraine,UKR,2004,0.0,0.0,0.0,0.0
+Ukraine,UKR,2005,0.0,0.0,0.0,0.0
+Ukraine,UKR,2006,0.0,0.0,0.0,0.0
+Ukraine,UKR,2007,0.0,0.0,0.0,0.5
+Ukraine,UKR,2008,0.0,0.0,0.0,1.0
+Ukraine,UKR,2009,0.0,0.0,0.0,0.0
+Ukraine,UKR,2010,0.0,0.0,0.0,0.0
+Ukraine,UKR,2011,0.0,0.0,0.0,0.5
+Ukraine,UKR,2012,0.0,0.80000001,0.0,0.40000001
+Ukraine,UKR,2013,0.0,1.0,0.0,3.2857001
+Ukraine,UKR,2014,0.0,1.0,1.0,1.0
+Ukraine,UKR,2015,0.0,0.0,0.0,0.16670001
+Ukraine,UKR,2016,0.0,0.5,2.0,2.5
+Ukraine,UKR,2017,0.0,0.60000002,0.40000001,2.4333
+Ukraine,UKR,2018,1.0,2.5555999,1.0,3.2221999
+Ukraine,UKR,2019,0.0,0.60000002,2.0,5.5999999
+Ukraine,UKR,2020,0.0,1.875,1.6667,9.2749996
+Ukraine,UKR,2021,0.0,1.2222,1.0,9.6651001
+Ukraine,UKR,2022,1.0,1.3333,2.3333001,5.0
+Ukraine,UKR,2023,0.0,3.5278001,2.0,9.4443998
+Uruguay,URY,1978,0.0,0.0,0.0,0.0
+Uruguay,URY,1979,0.0,0.0,0.0,0.0
+Uruguay,URY,1980,0.0,0.0,0.0,0.0
+Uruguay,URY,1981,0.0,0.0,0.0,0.0
+Uruguay,URY,1982,0.0,0.0,0.0,0.0
+Uruguay,URY,1983,0.0,0.0,0.0,0.0
+Uruguay,URY,1984,0.0,0.0,0.0,0.0
+Uruguay,URY,1985,0.0,0.0,0.0,0.0
+Uruguay,URY,1986,0.0,0.0,0.0,0.0
+Uruguay,URY,1987,0.0,0.0,0.0,0.0
+Uruguay,URY,1988,0.0,0.0,0.0,0.0
+Uruguay,URY,1989,0.0,0.0,0.0,0.0
+Uruguay,URY,1990,0.0,0.0,0.0,0.0
+Uruguay,URY,1991,0.0,0.0,0.0,0.0
+Uruguay,URY,1992,0.0,0.0,0.0,0.0
+Uruguay,URY,1993,0.0,0.0,0.0,0.0
+Uruguay,URY,1994,0.0,0.0,0.0,0.0
+Uruguay,URY,1995,0.0,0.0,0.0,0.0
+Uruguay,URY,1996,0.0,0.0,0.0,0.0
+Uruguay,URY,1997,0.0,0.0,0.0,0.0
+Uruguay,URY,1998,0.0,0.0,0.0,0.0
+Uruguay,URY,1999,0.0,0.0,0.0,0.0
+Uruguay,URY,2000,0.0,0.0,0.0,0.0
+Uruguay,URY,2001,0.0,0.0,0.0,0.0
+Uruguay,URY,2002,0.0,0.0,0.0,0.0
+Uruguay,URY,2003,0.0,0.0,0.0,0.0
+Uruguay,URY,2004,0.0,0.0,0.0,0.0
+Uruguay,URY,2005,0.0,0.0,0.0,0.0
+Uruguay,URY,2006,0.0,0.0,0.0,0.0
+Uruguay,URY,2007,0.0,0.0,0.0,0.0
+Uruguay,URY,2008,0.0,0.0,0.0,0.0
+Uruguay,URY,2009,0.0,0.0,0.0,0.0
+Uruguay,URY,2010,0.0,0.0,0.0,0.0
+Uruguay,URY,2011,0.0,0.0,0.0,0.0
+Uruguay,URY,2012,0.0,0.0,0.0,0.0
+Uruguay,URY,2013,0.0,0.0,0.0,0.0
+Uruguay,URY,2014,0.0,0.0,0.0,0.0
+Uruguay,URY,2015,0.0,0.0,0.0,0.0
+Uruguay,URY,2016,0.0,0.0,0.0,0.0
+Uruguay,URY,2017,2.0,0.0,1.0,0.0
+Uruguay,URY,2018,0.0,0.0,0.0,0.0
+Uruguay,URY,2019,0.0,0.5,0.0,0.5
+Uruguay,URY,2020,1.0,1.0,1.0,1.0
+Uruguay,URY,2021,0.0,0.0,0.0,0.5
+Uruguay,URY,2022,2.0,1.0,2.0,1.0
+Uruguay,URY,2023,0.0,0.0,0.0,0.0
+United States,USA,1978,1.0,2.0,1.0,1.0
+United States,USA,1979,8.5,6.3333001,0.5,0.0
+United States,USA,1980,3.0,3.0,3.0,3.0
+United States,USA,1981,14.0,12.0,2.0,1.0
+United States,USA,1982,8.5,7.5,2.0,1.0
+United States,USA,1983,13.5,13.0,1.0,0.0
+United States,USA,1984,16.0,15.0,5.0,5.0
+United States,USA,1985,18.0,15.5,5.0,5.0
+United States,USA,1986,27.0,24.3333,11.0,11.0
+United States,USA,1987,26.0,24.299999,8.0,8.0
+United States,USA,1988,40.0,38.666698,17.0,16.6667
+United States,USA,1989,47.0,44.190498,17.0,16.0
+United States,USA,1990,94.0,85.381699,38.0,39.0
+United States,USA,1991,103.0,99.866699,60.5,60.766701
+United States,USA,1992,92.0,85.0,42.0,39.333302
+United States,USA,1993,93.5,84.083298,37.0,34.5
+United States,USA,1994,89.0,78.553596,46.5,43.833302
+United States,USA,1995,75.5,79.5,54.5,51.314301
+United States,USA,1996,83.0,80.75,79.0,74.583298
+United States,USA,1997,91.0,81.75,91.5,87.708298
+United States,USA,1998,105.0,98.733299,123.6667,121.9667
+United States,USA,1999,159.0,146.3,145.5,137.46671
+United States,USA,2000,177.3333,160.1667,223.03329,211.35429
+United States,USA,2001,167.0,148.39169,271.5,258.71671
+United States,USA,2002,174.1667,168.4333,244.25,237.3802
+United States,USA,2003,163.0,174.48331,199.0,216.3
+United States,USA,2004,184.5,176.28571,239.5,242.019
+United States,USA,2005,210.0,222.9726,287.5,294.3869
+United States,USA,2006,226.23331,222.94051,342.73331,343.59641
+United States,USA,2007,191.5,200.5963,331.16669,341.0827
+United States,USA,2008,191.5,198.1349,351.70001,350.97699
+United States,USA,2009,231.1667,214.5643,299.38889,286.1857
+United States,USA,2010,206.75,206.7262,278.25,274.64291
+United States,USA,2011,293.33331,280.41431,411.0,370.04599
+United States,USA,2012,320.33331,302.13251,503.58331,472.19131
+United States,USA,2013,470.25,457.6004,680.58331,634.55499
+United States,USA,2014,600.65002,557.96289,894.15002,830.27362
+United States,USA,2015,723.41669,714.27252,1067.6985,1013.4091
+United States,USA,2016,917.5,918.04919,1318.2167,1256.1858
+United States,USA,2017,1377.9167,1397.4283,1978.7833,1932.908
+United States,USA,2018,1906.1667,1884.9825,2693.6001,2641.0808
+United States,USA,2019,2632.95,2639.5869,3590.2334,3540.5457
+United States,USA,2020,2891.5571,2916.241,3945.3025,3929.9556
+United States,USA,2021,2949.3333,2955.3281,4422.0439,4321.5811
+United States,USA,2022,2916.1924,2955.4678,4395.6255,4314.0068
+United States,USA,2023,1971.5594,2009.8489,3794.3076,3818.5427
+Uzbekistan,UZB,1978,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,1979,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,1980,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,1981,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,1982,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,1983,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,1984,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,1985,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,1986,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,1987,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,1988,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,1989,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,1990,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,1991,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,1992,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,1993,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,1994,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,1995,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,1996,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,1997,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,1998,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,1999,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,2000,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,2001,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,2002,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,2003,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,2004,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,2005,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,2006,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,2007,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,2008,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,2009,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,2010,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,2011,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,2012,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,2013,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,2014,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,2015,0.0,0.0,1.0,1.0
+Uzbekistan,UZB,2016,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,2017,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,2018,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,2019,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,2020,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,2021,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,2022,0.0,0.0,0.0,0.0
+Uzbekistan,UZB,2023,0.0,0.0,0.0,0.0
+Venezuela,VEN,1978,0.0,0.0,0.0,0.0
+Venezuela,VEN,1979,0.0,0.0,0.0,0.0
+Venezuela,VEN,1980,0.0,0.0,0.0,0.0
+Venezuela,VEN,1981,0.0,0.0,0.0,0.0
+Venezuela,VEN,1982,0.0,0.0,0.0,0.0
+Venezuela,VEN,1983,0.0,0.0,0.0,0.0
+Venezuela,VEN,1984,0.0,0.0,0.0,0.0
+Venezuela,VEN,1985,0.0,0.0,0.0,0.0
+Venezuela,VEN,1986,0.0,0.0,0.0,0.0
+Venezuela,VEN,1987,0.0,0.0,0.0,0.0
+Venezuela,VEN,1988,0.0,0.0,0.0,0.0
+Venezuela,VEN,1989,0.0,0.0,0.0,0.0
+Venezuela,VEN,1990,0.0,0.0,0.0,0.0
+Venezuela,VEN,1991,0.0,0.0,0.0,0.0
+Venezuela,VEN,1992,0.0,0.0,0.0,0.0
+Venezuela,VEN,1993,0.0,0.0,0.0,0.0
+Venezuela,VEN,1994,0.0,0.0,0.0,0.0
+Venezuela,VEN,1995,0.0,0.0,0.0,0.0
+Venezuela,VEN,1996,0.0,0.0,0.0,0.0
+Venezuela,VEN,1997,0.0,0.0,0.0,0.0
+Venezuela,VEN,1998,0.0,0.0,0.0,0.0
+Venezuela,VEN,1999,0.0,0.0,0.0,0.0
+Venezuela,VEN,2000,0.0,0.0,0.0,0.0
+Venezuela,VEN,2001,0.0,0.0,0.0,0.0
+Venezuela,VEN,2002,0.0,0.0,0.0,0.0
+Venezuela,VEN,2003,0.0,0.16670001,0.0,0.16670001
+Venezuela,VEN,2004,0.0,0.0,0.0,0.0
+Venezuela,VEN,2005,0.0,0.0,0.0,0.0
+Venezuela,VEN,2006,0.0,0.0,0.0,0.0
+Venezuela,VEN,2007,0.0,0.0,0.0,0.1429
+Venezuela,VEN,2008,0.0,0.0,0.0,0.0
+Venezuela,VEN,2009,0.0,0.0,0.0,0.0
+Venezuela,VEN,2010,0.0,0.0,0.0,0.0
+Venezuela,VEN,2011,0.0,0.0,0.0,0.0
+Venezuela,VEN,2012,0.0,0.0,0.0,0.0
+Venezuela,VEN,2013,0.0,0.0,0.0,0.1429
+Venezuela,VEN,2014,0.0,0.0,0.0,0.0
+Venezuela,VEN,2015,0.0,0.0,0.0,0.0
+Venezuela,VEN,2016,0.0,0.0,0.0,0.0
+Venezuela,VEN,2017,0.0,0.0,0.0,0.0
+Venezuela,VEN,2018,0.0,0.0,0.0,0.0
+Venezuela,VEN,2019,0.0,0.0,0.0,0.0
+Venezuela,VEN,2020,0.0,0.0,0.0,0.0
+Venezuela,VEN,2021,0.0,0.0,0.0,0.0
+Venezuela,VEN,2022,0.0,0.0,0.0,0.0
+Venezuela,VEN,2023,0.0,0.0,0.0,0.0
+South Africa,ZAF,1978,0.0,0.0,0.0,0.0
+South Africa,ZAF,1979,0.0,0.0,0.0,0.0
+South Africa,ZAF,1980,0.0,0.0,0.0,0.0
+South Africa,ZAF,1981,0.0,0.0,0.0,0.0
+South Africa,ZAF,1982,0.0,0.0,0.0,0.0
+South Africa,ZAF,1983,0.0,0.0,0.0,0.0
+South Africa,ZAF,1984,0.0,0.0,0.0,0.0
+South Africa,ZAF,1985,0.0,0.0,0.0,0.0
+South Africa,ZAF,1986,0.0,0.0,0.0,0.0
+South Africa,ZAF,1987,0.0,0.0,0.0,0.0
+South Africa,ZAF,1988,0.0,0.0,0.0,0.0
+South Africa,ZAF,1989,0.0,0.0,0.0,0.0
+South Africa,ZAF,1990,0.0,0.0,0.0,0.0
+South Africa,ZAF,1991,0.0,0.0,0.0,0.0
+South Africa,ZAF,1992,0.0,0.0,0.0,0.0
+South Africa,ZAF,1993,0.75,1.0,0.75,1.0
+South Africa,ZAF,1994,0.0,0.0,0.0,0.0
+South Africa,ZAF,1995,0.0,0.0,0.0,0.0
+South Africa,ZAF,1996,0.0,0.0,0.0,0.0
+South Africa,ZAF,1997,0.0,0.0,0.0,0.0
+South Africa,ZAF,1998,0.0,0.0,0.0,0.0
+South Africa,ZAF,1999,0.0,0.0,0.0,0.0
+South Africa,ZAF,2000,0.0,0.0,0.0,0.0
+South Africa,ZAF,2001,0.0,0.0,0.0,0.0
+South Africa,ZAF,2002,1.0,1.0,2.0,2.0
+South Africa,ZAF,2003,0.0,0.0,0.0,0.0
+South Africa,ZAF,2004,0.0,0.0,0.0,0.0
+South Africa,ZAF,2005,0.0,0.0,2.0,2.0
+South Africa,ZAF,2006,1.0,1.0,1.0,1.0
+South Africa,ZAF,2007,2.0,2.0,2.0,2.0
+South Africa,ZAF,2008,0.0,0.83329999,0.0,1.3333
+South Africa,ZAF,2009,0.0,0.0,3.0,2.0
+South Africa,ZAF,2010,1.0,1.0,3.0,3.0
+South Africa,ZAF,2011,0.0,0.0,0.0,0.0
+South Africa,ZAF,2012,2.5,2.25,1.5,1.5
+South Africa,ZAF,2013,0.0,0.0,0.0,0.0
+South Africa,ZAF,2014,1.0,1.0,1.0,1.0
+South Africa,ZAF,2015,0.0,0.0,1.0,1.0
+South Africa,ZAF,2016,0.0,0.0,0.0,0.0
+South Africa,ZAF,2017,0.0,0.0,3.0,3.0
+South Africa,ZAF,2018,2.0,4.6666999,3.0,4.6666999
+South Africa,ZAF,2019,4.0,5.3333001,9.0,9.3332996
+South Africa,ZAF,2020,1.0,2.9583001,1.0,1.2917
+South Africa,ZAF,2021,3.0,3.0,5.0,8.4048004
+South Africa,ZAF,2022,0.0,0.33329999,1.0,1.3333
+South Africa,ZAF,2023,2.5,3.0,3.5,4.5833001
+Zimbabwe,ZWE,1978,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,1979,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,1980,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,1981,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,1982,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,1983,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,1984,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,1985,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,1986,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,1987,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,1988,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,1989,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,1990,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,1991,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,1992,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,1993,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,1994,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,1995,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,1996,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,1997,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,1998,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,1999,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,2000,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,2001,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,2002,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,2003,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,2004,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,2005,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,2006,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,2007,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,2008,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,2009,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,2010,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,2011,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,2012,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,2013,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,2014,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,2015,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,2016,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,2017,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,2018,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,2019,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,2020,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,2021,0.0,0.0,0.33329999,0.5
+Zimbabwe,ZWE,2022,0.0,0.0,0.0,0.0
+Zimbabwe,ZWE,2023,0.0,0.0,0.0,0.0

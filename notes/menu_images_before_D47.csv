@@ -1,0 +1,33 @@
+panel,item,image_key
+topics-section,Frontier capability,W2-033
+topics-section,Research and innovation,W2-049
+topics-section,People and use,W2-002
+topics-section,Governance,W2-036
+topics-section,Digital economy,W2-082
+topics-section,Composite indices,W2-052
+countries-region,East Asia & Pacific,W2-028
+countries-region,Europe & Central Asia,W2-073
+countries-region,Latin America & Caribbean,W2-051
+countries-region,"Middle East, North Africa, Afghanistan & Pakistan",W2-050
+countries-region,North America,W2-027
+countries-region,South Asia,R-south_asia
+countries-region,Sub-Saharan Africa,W2-046
+countries-region,Other territories,D-composite_indices
+link,How indicators are selected,W2-023
+link,Why the Observatory selects indicators,W2-012
+link,Stage 1: eligibility gates,W2-083
+link,Stage 2: selection by question,W2-035
+link,"Result for wave 2, version 1",W2-088
+link,What happens to the metrics that are not selected,W2-044
+link,Reproducing the selection,W2-061
+link,GAID codebook on Harvard Dataverse,W2-077
+link,Download the GAID dataset,W2-032
+link,API,W2-030
+link,Sources,W2-004
+link,GAID wave 2 v1 on Harvard Dataverse,W2-079
+link,About the Observatory,W2-059
+link,How to cite,W2-075
+link,All pages,W2-041
+link,AI in Society,W2-078
+search,Search,M-search
+topics-domain,models_benchmarks,W2-059

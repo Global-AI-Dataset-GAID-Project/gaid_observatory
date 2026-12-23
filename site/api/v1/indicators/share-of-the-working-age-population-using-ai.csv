@@ -1,0 +1,298 @@
+# Hung, J. (2027). Share of the working-age population using AI [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/share-of-the-working-age-population-using-ai
+# Data: Microsoft AI Economy Institute - AI Diffusion Report (2026), AI Diffusion Report, Q2 2026 update, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: MIT (repository licence, microsoft/ai-diffusion-report); the report asks users to cite the technical paper, arXiv 2511.02781
+Entity,Code,Year,"AI diffusion, share of the working-age population using AI (Q2 2026)","AI diffusion, share of the working-age population using AI (H1 2025)","AI diffusion, share of the working-age population using AI (H2 2025)","AI diffusion, share of the working-age population using AI (Q1 2026)"
+Afghanistan,AFG,2025,,5.1,5.6,
+Afghanistan,AFG,2026,6.3,,,6.1
+Angola,AGO,2025,,8.9,9.7,
+Angola,AGO,2026,11.4,,,10.9
+Albania,ALB,2025,,15.8,16.5,
+Albania,ALB,2026,19.2,,,18.5
+United Arab Emirates,ARE,2025,,59.4,64.0,
+United Arab Emirates,ARE,2026,73.3,,,70.1
+Argentina,ARG,2025,,17.8,19.6,
+Argentina,ARG,2026,23.4,,,21.9
+Armenia,ARM,2025,,6.2,6.6,
+Armenia,ARM,2026,7.7,,,7.4
+Australia,AUS,2025,,34.5,36.9,
+Australia,AUS,2026,40.7,,,39.5
+Austria,AUT,2025,,29.1,31.4,
+Austria,AUT,2026,35.4,,,34.1
+Azerbaijan,AZE,2025,,14.2,15.5,
+Azerbaijan,AZE,2026,18.7,,,17.7
+Burundi,BDI,2025,,6.4,6.8,
+Burundi,BDI,2026,8.0,,,7.6
+Belgium,BEL,2025,,33.5,36.0,
+Belgium,BEL,2026,40.3,,,39.0
+Benin,BEN,2025,,8.7,9.3,
+Benin,BEN,2026,10.4,,,10.1
+Burkina Faso,BFA,2025,,8.7,9.3,
+Burkina Faso,BFA,2026,10.4,,,10.1
+Bangladesh,BGD,2025,,6.5,7.1,
+Bangladesh,BGD,2026,8.0,,,7.8
+Bulgaria,BGR,2025,,25.4,27.3,
+Bulgaria,BGR,2026,30.7,,,29.7
+Bosnia And Herzegovina,BIH,2025,,18.2,19.5,
+Bosnia And Herzegovina,BIH,2026,23.2,,,22.1
+Belarus,BLR,2025,,7.6,8.4,
+Belarus,BLR,2026,10.3,,,9.6
+Bolivia,BOL,2025,,10.9,11.6,
+Bolivia,BOL,2026,13.3,,,12.7
+Brazil,BRA,2025,,15.6,17.1,
+Brazil,BRA,2026,20.2,,,19.1
+Botswana,BWA,2025,,12.8,13.7,
+Botswana,BWA,2026,15.0,,,14.8
+Central African Republic,CAF,2025,,7.0,7.8,
+Central African Republic,CAF,2026,9.1,,,8.7
+Canada,CAN,2025,,33.5,35.0,
+Canada,CAN,2026,38.5,,,37.3
+Switzerland,CHE,2025,,32.4,34.8,
+Switzerland,CHE,2026,39.1,,,37.8
+Chile,CHL,2025,,19.6,20.8,
+Chile,CHL,2026,24.0,,,22.7
+China,CHN,2025,,15.4,16.3,
+China,CHN,2026,17.5,,,16.4
+Cote D'Ivoire,CIV,2025,,10.8,11.7,
+Cote D'Ivoire,CIV,2026,13.7,,,13.1
+Cameroon,CMR,2025,,7.0,7.8,
+Cameroon,CMR,2026,9.1,,,8.7
+Dr Congo,COD,2025,,7.0,7.8,
+Dr Congo,COD,2026,9.1,,,8.7
+Congo Republic,COG,2025,,7.0,7.8,
+Congo Republic,COG,2026,9.1,,,8.7
+Colombia,COL,2025,,20.4,22.0,
+Colombia,COL,2026,25.9,,,24.5
+Costa Rica,CRI,2025,,25.1,26.5,
+Costa Rica,CRI,2026,29.7,,,28.5
+Cuba,CUB,2025,,5.7,6.1,
+Cuba,CUB,2026,6.8,,,6.7
+Czechia,CZE,2025,,26.0,27.8,
+Czechia,CZE,2026,31.2,,,30.1
+Germany,DEU,2025,,26.5,28.6,
+Germany,DEU,2026,32.3,,,31.1
+Denmark,DNK,2025,,26.6,28.7,
+Denmark,DNK,2026,32.4,,,31.2
+Dominican Republic,DOM,2025,,22.0,22.7,
+Dominican Republic,DOM,2026,25.8,,,24.8
+Algeria,DZA,2025,,11.3,12.0,
+Algeria,DZA,2026,13.8,,,13.2
+Ecuador,ECU,2025,,17.0,17.7,
+Ecuador,ECU,2026,20.3,,,19.5
+Egypt,EGY,2025,,12.5,13.4,
+Egypt,EGY,2026,15.5,,,14.8
+Eritrea,ERI,2025,,6.4,6.8,
+Eritrea,ERI,2026,8.0,,,7.6
+Spain,ESP,2025,,39.7,41.8,
+Spain,ESP,2026,45.1,,,44.2
+Ethiopia,ETH,2025,,6.4,6.8,
+Ethiopia,ETH,2026,8.0,,,7.6
+Finland,FIN,2025,,25.6,27.3,
+Finland,FIN,2026,30.6,,,29.5
+France,FRA,2025,,40.9,44.0,
+France,FRA,2026,49.6,,,47.8
+Gabon,GAB,2025,,12.3,13.4,
+Gabon,GAB,2026,15.7,,,15.0
+United Kingdom,GBR,2025,,36.4,38.9,
+United Kingdom,GBR,2026,43.7,,,42.2
+Georgia,GEO,2025,,17.3,18.2,
+Georgia,GEO,2026,21.6,,,20.5
+Ghana,GHA,2025,,8.7,9.3,
+Ghana,GHA,2026,10.4,,,10.1
+Guinea,GIN,2025,,8.7,9.3,
+Guinea,GIN,2026,10.4,,,10.1
+Gambia,GMB,2025,,10.6,10.9,
+Gambia,GMB,2026,11.5,,,11.4
+Guinea-Bissau,GNB,2025,,8.7,9.3,
+Guinea-Bissau,GNB,2026,10.4,,,10.1
+Greece,GRC,2025,,17.7,19.1,
+Greece,GRC,2026,21.5,,,20.8
+Guatemala,GTM,2025,,13.7,14.8,
+Guatemala,GTM,2026,17.3,,,16.4
+French Guiana,GUF,2025,,8.3,9.0,
+French Guiana,GUF,2026,11.3,,,10.3
+Guyana,GUY,2025,,8.3,9.0,
+Guyana,GUY,2026,11.3,,,10.3
+Honduras,HND,2025,,12.4,13.1,
+Honduras,HND,2026,14.5,,,14.0
+Croatia,HRV,2025,,21.8,23.7,
+Croatia,HRV,2026,27.2,,,26.1
+Haiti,HTI,2025,,7.1,7.6,
+Haiti,HTI,2026,8.9,,,8.5
+Hungary,HUN,2025,,27.9,29.8,
+Hungary,HUN,2026,33.3,,,32.2
+Indonesia,IDN,2025,,11.7,12.7,
+Indonesia,IDN,2026,14.8,,,14.1
+India,IND,2025,,14.2,15.7,
+India,IND,2026,18.5,,,17.6
+Ireland,IRL,2025,,41.7,44.6,
+Ireland,IRL,2026,49.9,,,48.4
+Iran,IRN,2025,,9.6,10.7,
+Iran,IRN,2026,12.8,,,12.6
+Iraq,IRQ,2025,,10.3,11.2,
+Iraq,IRQ,2026,13.0,,,12.5
+Israel,ISR,2025,,33.9,36.1,
+Israel,ISR,2026,38.7,,,38.1
+Italy,ITA,2025,,25.8,27.8,
+Italy,ITA,2026,31.4,,,30.2
+Jamaica,JAM,2025,,22.2,22.1,
+Jamaica,JAM,2026,25.0,,,24.0
+Jordan,JOR,2025,,25.4,27.0,
+Jordan,JOR,2026,31.2,,,29.7
+Japan,JPN,2025,,16.7,19.1,
+Japan,JPN,2026,24.7,,,22.5
+Kazakhstan,KAZ,2025,,12.7,13.7,
+Kazakhstan,KAZ,2026,16.9,,,15.9
+Kenya,KEN,2025,,7.8,8.1,
+Kenya,KEN,2026,8.9,,,8.7
+Kyrgyzstan,KGZ,2025,,7.6,8.2,
+Kyrgyzstan,KGZ,2026,10.0,,,9.5
+Cambodia,KHM,2025,,4.6,5.1,
+Cambodia,KHM,2026,6.1,,,5.7
+South Korea,KOR,2025,,25.9,30.7,
+South Korea,KOR,2026,40.6,,,37.1
+Kuwait,KWT,2025,,17.7,19.1,
+Kuwait,KWT,2026,22.6,,,21.1
+Laos,LAO,2025,,6.0,6.7,
+Laos,LAO,2026,8.4,,,7.8
+Lebanon,LBN,2025,,24.8,25.7,
+Lebanon,LBN,2026,27.7,,,27.3
+Liberia,LBR,2025,,8.7,9.3,
+Liberia,LBR,2026,10.4,,,10.1
+Libya,LBY,2025,,12.7,13.7,
+Libya,LBY,2026,15.5,,,15.0
+Sri Lanka,LKA,2025,,6.2,6.6,
+Sri Lanka,LKA,2026,7.6,,,7.3
+Lesotho,LSO,2025,,8.8,9.1,
+Lesotho,LSO,2026,9.9,,,9.8
+Lithuania,LTU,2025,,21.0,22.4,
+Lithuania,LTU,2026,25.1,,,24.3
+Morocco,MAR,2025,,10.5,10.9,
+Morocco,MAR,2026,12.0,,,11.7
+Moldova,MDA,2025,,16.6,17.0,
+Moldova,MDA,2026,19.1,,,18.5
+Madagascar,MDG,2025,,8.9,9.7,
+Madagascar,MDG,2026,11.4,,,10.9
+Mexico,MEX,2025,,16.7,17.8,
+Mexico,MEX,2026,21.4,,,20.1
+Mali,MLI,2025,,8.7,9.3,
+Mali,MLI,2026,10.4,,,10.1
+Myanmar,MMR,2025,,8.4,9.1,
+Myanmar,MMR,2026,10.4,,,10.0
+Mongolia,MNG,2025,,12.6,14.3,
+Mongolia,MNG,2026,17.9,,,16.7
+Mozambique,MOZ,2025,,8.9,9.7,
+Mozambique,MOZ,2026,11.4,,,10.9
+Mauritania,MRT,2025,,8.7,9.3,
+Mauritania,MRT,2026,10.4,,,10.1
+Malawi,MWI,2025,,8.9,9.7,
+Malawi,MWI,2026,11.4,,,10.9
+Malaysia,MYS,2025,,18.3,19.7,
+Malaysia,MYS,2026,22.6,,,21.8
+Namibia,NAM,2025,,13.0,13.8,
+Namibia,NAM,2026,15.4,,,15.1
+Niger,NER,2025,,8.7,9.3,
+Niger,NER,2026,10.4,,,10.1
+Nigeria,NGA,2025,,8.7,9.3,
+Nigeria,NGA,2026,10.4,,,10.1
+Nicaragua,NIC,2025,,10.0,10.7,
+Nicaragua,NIC,2026,12.5,,,11.8
+Netherlands,NLD,2025,,36.3,38.9,
+Netherlands,NLD,2026,43.5,,,42.1
+Norway,NOR,2025,,45.3,46.4,
+Norway,NOR,2026,49.4,,,48.6
+Nepal,NPL,2025,,12.3,13.0,
+Nepal,NPL,2026,14.6,,,14.2
+New Zealand,NZL,2025,,37.6,40.5,
+New Zealand,NZL,2026,44.1,,,43.0
+Oman,OMN,2025,,22.6,24.2,
+Oman,OMN,2026,27.6,,,26.5
+Pakistan,PAK,2025,,9.7,10.3,
+Pakistan,PAK,2026,11.9,,,11.4
+Panama,PAN,2025,,20.3,21.5,
+Panama,PAN,2026,24.2,,,23.3
+Peru,PER,2025,,13.4,14.7,
+Peru,PER,2026,17.3,,,16.4
+Philippines,PHL,2025,,17.1,18.3,
+Philippines,PHL,2026,20.7,,,20.1
+Papua New Guinea,PNG,2025,,7.2,7.3,
+Papua New Guinea,PNG,2026,7.6,,,7.7
+Poland,POL,2025,,26.4,28.5,
+Poland,POL,2026,32.3,,,31.0
+Portugal,PRT,2025,,22.4,24.2,
+Portugal,PRT,2026,27.4,,,26.4
+Paraguay,PRY,2025,,10.1,11.0,
+Paraguay,PRY,2026,12.6,,,12.2
+Qatar,QAT,2025,,35.7,38.3,
+Qatar,QAT,2026,43.5,,,41.8
+Romania,ROU,2025,,15.3,16.2,
+Romania,ROU,2026,18.0,,,17.5
+Russia,RUS,2025,,7.6,8.0,
+Russia,RUS,2026,9.9,,,9.5
+Rwanda,RWA,2025,,6.0,6.3,
+Rwanda,RWA,2026,7.6,,,7.2
+Saudi Arabia,SAU,2025,,23.7,26.2,
+Saudi Arabia,SAU,2026,31.4,,,29.4
+Sudan,SDN,2025,,6.4,6.8,
+Sudan,SDN,2026,8.0,,,7.6
+Senegal,SEN,2025,,12.4,12.9,
+Senegal,SEN,2026,14.4,,,13.9
+Singapore,SGP,2025,,58.6,60.9,
+Singapore,SGP,2026,64.3,,,63.4
+Sierra Leone,SLE,2025,,8.7,9.3,
+Sierra Leone,SLE,2026,10.4,,,10.1
+El Salvador,SLV,2025,,14.6,16.2,
+El Salvador,SLV,2026,20.1,,,18.3
+Somalia,SOM,2025,,6.4,6.8,
+Somalia,SOM,2026,8.0,,,7.6
+Serbia,SRB,2025,,19.7,21.5,
+Serbia,SRB,2026,25.3,,,24.1
+South Sudan,SSD,2025,,6.4,6.8,
+South Sudan,SSD,2026,8.0,,,7.6
+Suriname,SUR,2025,,8.3,9.0,
+Suriname,SUR,2026,11.3,,,10.3
+Slovakia,SVK,2025,,22.1,23.8,
+Slovakia,SVK,2026,27.1,,,26.1
+Slovenia,SVN,2025,,24.6,26.5,
+Slovenia,SVN,2026,30.1,,,29.0
+Sweden,SWE,2025,,31.2,33.3,
+Sweden,SWE,2026,37.3,,,36.1
+Syria,SYR,2025,,6.7,7.1,
+Syria,SYR,2026,7.4,,,7.5
+Chad,TCD,2025,,7.0,7.8,
+Chad,TCD,2026,9.1,,,8.7
+Togo,TGO,2025,,8.7,9.3,
+Togo,TGO,2026,10.4,,,10.1
+Thailand,THA,2025,,9.1,10.7,
+Thailand,THA,2026,13.4,,,12.4
+Tajikistan,TJK,2025,,5.1,5.6,
+Tajikistan,TJK,2026,6.3,,,6.1
+Turkmenistan,TKM,2025,,5.1,5.6,
+Turkmenistan,TKM,2026,6.3,,,6.1
+Tunisia,TUN,2025,,12.3,12.7,
+Tunisia,TUN,2026,13.9,,,13.5
+Turkey,TUR,2025,,13.4,14.6,
+Turkey,TUR,2026,18.9,,,17.4
+Taiwan,TWN,2025,,26.4,28.4,
+Taiwan,TWN,2026,33.8,,,31.8
+Tanzania,TZA,2025,,6.4,6.8,
+Tanzania,TZA,2026,8.0,,,7.6
+Uganda,UGA,2025,,6.4,6.8,
+Uganda,UGA,2026,8.0,,,7.6
+Ukraine,UKR,2025,,9.1,9.0,
+Ukraine,UKR,2026,9.5,,,9.4
+Uruguay,URY,2025,,20.9,22.5,
+Uruguay,URY,2026,25.7,,,24.6
+United States,USA,2025,,26.3,28.3,
+United States,USA,2026,33.0,,,31.3
+Uzbekistan,UZB,2025,,5.7,6.3,
+Uzbekistan,UZB,2026,7.6,,,7.2
+Venezuela,VEN,2025,,8.3,9.0,
+Venezuela,VEN,2026,11.3,,,10.3
+Vietnam,VNM,2025,,21.2,23.5,
+Vietnam,VNM,2026,27.9,,,26.5
+South Africa,ZAF,2025,,19.3,21.1,
+South Africa,ZAF,2026,23.9,,,23.1
+Zambia,ZMB,2025,,11.7,12.3,
+Zambia,ZMB,2026,13.3,,,13.1
+Zimbabwe,ZWE,2025,,6.9,7.6,
+Zimbabwe,ZWE,2026,8.9,,,8.5

@@ -1,0 +1,20 @@
+# Hung, J. (2027). EU adequacy decisions on personal data protection [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/eu-adequacy-decisions-on-personal-data-protection
+# Data: European Commission (2026), Adequacy decisions (international dimension of data protection), processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 for EU-owned content on the Commission website unless otherwise indicated (Commission legal notice)
+Entity,Code,Year,EU adequacy decision on personal data protection in force (as listed in 2026)
+Andorra,AND,2010,1.0
+Argentina,ARG,2003,1.0
+Brazil,BRA,2026,1.0
+Canada,CAN,2002,1.0
+Switzerland,CHE,2000,1.0
+Faroe Islands,FRO,2010,1.0
+United Kingdom,GBR,2021,1.0
+Guernsey,GGY,2003,1.0
+Isle Of Man,IMN,2004,1.0
+Israel,ISR,2011,1.0
+Jersey,JEY,2008,1.0
+Japan,JPN,2019,1.0
+South Korea,KOR,2021,1.0
+New Zealand,NZL,2013,1.0
+Uruguay,URY,2012,1.0
+United States,USA,2023,1.0

@@ -1,0 +1,47 @@
+# Hung, J. (2027). Share of people using AI chatbots for news each week [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/share-of-people-using-ai-chatbots-for-news-each-week
+# Data: Reuters Institute for the Study of Journalism, University of Oxford (2026), Digital News Report 2026, country and market pages, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), per the report record in the Oxford University Research Archive
+Entity,Code,Year,Reuters Institute DNR: use AI chatbots for news weekly (% of online sample)
+Argentina,ARG,2026,9.0
+Australia,AUS,2026,9.0
+Austria,AUT,2026,6.0
+Belgium,BEL,2026,7.0
+Bulgaria,BGR,2026,9.0
+Brazil,BRA,2026,13.0
+Canada,CAN,2026,8.0
+Switzerland,CHE,2026,10.0
+Chile,CHL,2026,7.0
+Colombia,COL,2026,9.0
+Czechia,CZE,2026,9.0
+Germany,DEU,2026,5.0
+Denmark,DNK,2026,5.0
+Spain,ESP,2026,8.0
+Finland,FIN,2026,5.0
+France,FRA,2026,5.0
+United Kingdom,GBR,2026,4.0
+Greece,GRC,2026,12.0
+Hong Kong,HKG,2026,13.0
+Croatia,HRV,2026,5.0
+Hungary,HUN,2026,5.0
+Indonesia,IDN,2026,12.0
+Ireland,IRL,2026,7.0
+Italy,ITA,2026,6.0
+Japan,JPN,2026,9.0
+South Korea,KOR,2026,14.0
+Mexico,MEX,2026,10.0
+Malaysia,MYS,2026,11.0
+Netherlands,NLD,2026,7.0
+Norway,NOR,2026,7.0
+Peru,PER,2026,11.0
+Philippines,PHL,2026,9.0
+Poland,POL,2026,10.0
+Portugal,PRT,2026,7.0
+Romania,ROU,2026,8.0
+Singapore,SGP,2026,11.0
+Serbia,SRB,2026,9.0
+Slovakia,SVK,2026,6.0
+Sweden,SWE,2026,7.0
+Thailand,THA,2026,8.0
+Turkey,TUR,2026,14.0
+Taiwan,TWN,2026,7.0
+United States,USA,2026,6.0

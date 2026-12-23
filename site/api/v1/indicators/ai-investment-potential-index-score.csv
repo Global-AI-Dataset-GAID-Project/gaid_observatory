@@ -1,0 +1,583 @@
+# Hung, J. (2027). AI Investment Potential Index score [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-investment-potential-index-score
+# Data: Agence française de développement (AFD) (2026), AI Investment Potential Index (AIIPI), 2024 to 2026 editions, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (data.gouv.fr licence ‘cc-by’, https://creativecommons.org/licenses/by/4.0)
+Entity,Code,Year,"AFD AI Investment Potential Index, 2026 edition: index score","AFD AI Investment Potential Index, 2024 edition: index score","AFD AI Investment Potential Index, 2025 edition: index score"
+Afghanistan,AFG,2024,,22.56,
+Afghanistan,AFG,2025,,,27.71
+Afghanistan,AFG,2026,27.51,,
+Angola,AGO,2024,,29.05,
+Angola,AGO,2025,,,35.01
+Angola,AGO,2026,40.87,,
+Albania,ALB,2024,,53.12,
+Albania,ALB,2025,,,57.3
+Albania,ALB,2026,57.11,,
+Andorra,AND,2024,,54.96,
+Andorra,AND,2025,,,51.6
+Andorra,AND,2026,51.55,,
+United Arab Emirates,ARE,2024,,84.8,
+United Arab Emirates,ARE,2025,,,71.94
+United Arab Emirates,ARE,2026,72.42,,
+Argentina,ARG,2024,,64.96,
+Argentina,ARG,2025,,,64.03
+Argentina,ARG,2026,64.79,,
+Armenia,ARM,2024,,49.44,
+Armenia,ARM,2025,,,57.78
+Armenia,ARM,2026,57.55,,
+Antigua and Barbuda,ATG,2024,,40.08,
+Antigua and Barbuda,ATG,2025,,,43.82
+Antigua and Barbuda,ATG,2026,46.9,,
+Australia,AUS,2024,,73.35,
+Australia,AUS,2025,,,82.78
+Australia,AUS,2026,82.43,,
+Austria,AUT,2024,,85.93,
+Austria,AUT,2025,,,78.83
+Austria,AUT,2026,77.76,,
+Azerbaijan,AZE,2024,,58.51,
+Azerbaijan,AZE,2025,,,53.28
+Azerbaijan,AZE,2026,54.07,,
+Burundi,BDI,2024,,15.89,
+Burundi,BDI,2025,,,27.11
+Burundi,BDI,2026,19.75,,
+Belgium,BEL,2024,,68.28,
+Belgium,BEL,2025,,,77.32
+Belgium,BEL,2026,76.37,,
+Benin,BEN,2024,,47.22,
+Benin,BEN,2025,,,47.3
+Benin,BEN,2026,46.93,,
+Burkina Faso,BFA,2024,,25.84,
+Burkina Faso,BFA,2025,,,38.58
+Burkina Faso,BFA,2026,40.1,,
+Bangladesh,BGD,2024,,53.53,
+Bangladesh,BGD,2025,,,57.62
+Bangladesh,BGD,2026,57.54,,
+Bulgaria,BGR,2024,,80.26,
+Bulgaria,BGR,2025,,,68.23
+Bulgaria,BGR,2026,66.73,,
+Bahrain,BHR,2024,,70.85,
+Bahrain,BHR,2025,,,57.62
+Bahrain,BHR,2026,58.18,,
+Bahamas,BHS,2024,,55.66,
+Bahamas,BHS,2025,,,43.91
+Bahamas,BHS,2026,43.34,,
+Bosnia And Herzegovina,BIH,2024,,51.33,
+Bosnia And Herzegovina,BIH,2025,,,54.02
+Bosnia And Herzegovina,BIH,2026,53.46,,
+Belarus,BLR,2024,,40.17,
+Belarus,BLR,2025,,,52.28
+Belarus,BLR,2026,53.89,,
+Belize,BLZ,2024,,45.26,
+Belize,BLZ,2025,,,38.73
+Belize,BLZ,2026,38.99,,
+Bolivia,BOL,2024,,34.16,
+Bolivia,BOL,2025,,,41.26
+Bolivia,BOL,2026,40.06,,
+Brazil,BRA,2024,,65.8,
+Brazil,BRA,2025,,,71.05
+Brazil,BRA,2026,70.32,,
+Barbados,BRB,2024,,55.11,
+Barbados,BRB,2025,,,46.39
+Barbados,BRB,2026,48.56,,
+Brunei Darussalam,BRN,2024,,54.28,
+Brunei Darussalam,BRN,2025,,,53.27
+Brunei Darussalam,BRN,2026,58.14,,
+Bhutan,BTN,2024,,39.12,
+Bhutan,BTN,2025,,,41.16
+Bhutan,BTN,2026,41.25,,
+Botswana,BWA,2024,,58.49,
+Botswana,BWA,2025,,,49.75
+Botswana,BWA,2026,50.86,,
+Central African Republic,CAF,2024,,15.94,
+Central African Republic,CAF,2025,,,16.31
+Central African Republic,CAF,2026,26.6,,
+Canada,CAN,2024,,71.13,
+Canada,CAN,2025,,,83.63
+Canada,CAN,2026,82.94,,
+Switzerland,CHE,2024,,86.33,
+Switzerland,CHE,2025,,,77.28
+Switzerland,CHE,2026,75.38,,
+Chile,CHL,2024,,62.58,
+Chile,CHL,2025,,,69.96
+Chile,CHL,2026,70.34,,
+China,CHN,2024,,70.71,
+China,CHN,2025,,,76.85
+China,CHN,2026,77.11,,
+Cote D'Ivoire,CIV,2024,,40.54,
+Cote D'Ivoire,CIV,2025,,,46.23
+Cote D'Ivoire,CIV,2026,44.97,,
+Cameroon,CMR,2024,,28.6,
+Cameroon,CMR,2025,,,37.04
+Cameroon,CMR,2026,44.85,,
+Dr Congo,COD,2024,,29.43,
+Dr Congo,COD,2025,,,30.45
+Dr Congo,COD,2026,30.72,,
+Congo Republic,COG,2024,,44.15,
+Congo Republic,COG,2025,,,33.38
+Congo Republic,COG,2026,29.64,,
+Colombia,COL,2024,,64.75,
+Colombia,COL,2025,,,66.15
+Colombia,COL,2026,64.87,,
+Comoros,COM,2024,,28.29,
+Comoros,COM,2025,,,26.3
+Comoros,COM,2026,29.75,,
+Cabo Verde,CPV,2024,,38.58,
+Cabo Verde,CPV,2025,,,41.39
+Cabo Verde,CPV,2026,43.78,,
+Costa Rica,CRI,2024,,59.82,
+Costa Rica,CRI,2025,,,61.58
+Costa Rica,CRI,2026,62.93,,
+Cuba,CUB,2024,,32.89,
+Cuba,CUB,2025,,,47.39
+Cuba,CUB,2026,48.15,,
+Cyprus,CYP,2024,,64.73,
+Cyprus,CYP,2025,,,69.51
+Cyprus,CYP,2026,69.55,,
+Czechia,CZE,2024,,70.3,
+Czechia,CZE,2025,,,76.42
+Czechia,CZE,2026,74.82,,
+Germany,DEU,2024,,71.47,
+Germany,DEU,2025,,,84.22
+Germany,DEU,2026,83.97,,
+Djibouti,DJI,2024,,32.08,
+Djibouti,DJI,2025,,,24.86
+Djibouti,DJI,2026,24.1,,
+Dominica,DMA,2024,,58.87,
+Dominica,DMA,2025,,,34.27
+Dominica,DMA,2026,35.04,,
+Denmark,DNK,2024,,74.59,
+Denmark,DNK,2025,,,81.44
+Denmark,DNK,2026,81.22,,
+Dominican Republic,DOM,2024,,67.7,
+Dominican Republic,DOM,2025,,,50.78
+Dominican Republic,DOM,2026,51.65,,
+Algeria,DZA,2024,,36.24,
+Algeria,DZA,2025,,,55.37
+Algeria,DZA,2026,59.35,,
+Ecuador,ECU,2024,,59.4,
+Ecuador,ECU,2025,,,58.03
+Ecuador,ECU,2026,57.88,,
+Egypt,EGY,2024,,55.3,
+Egypt,EGY,2025,,,62.31
+Egypt,EGY,2026,62.06,,
+Eritrea,ERI,2024,,12.05,
+Eritrea,ERI,2025,,,24.03
+Eritrea,ERI,2026,24.57,,
+Spain,ESP,2024,,65.6,
+Spain,ESP,2025,,,80.94
+Spain,ESP,2026,80.89,,
+Estonia,EST,2024,,67.77,
+Estonia,EST,2025,,,72.46
+Estonia,EST,2026,71.74,,
+Ethiopia,ETH,2024,,28.36,
+Ethiopia,ETH,2025,,,42.02
+Ethiopia,ETH,2026,49.2,,
+Finland,FIN,2024,,79.45,
+Finland,FIN,2025,,,80.48
+Finland,FIN,2026,79.84,,
+Fiji,FJI,2024,,46.89,
+Fiji,FJI,2025,,,45.07
+Fiji,FJI,2026,45.47,,
+France,FRA,2024,,80.6,
+France,FRA,2025,,,82.21
+France,FRA,2026,80.58,,
+Gabon,GAB,2024,,62.56,
+Gabon,GAB,2025,,,40.4
+Gabon,GAB,2026,40.36,,
+United Kingdom,GBR,2024,,66.67,
+United Kingdom,GBR,2025,,,84.71
+United Kingdom,GBR,2026,84.01,,
+Georgia,GEO,2024,,63.48,
+Georgia,GEO,2025,,,58.85
+Georgia,GEO,2026,58.0,,
+Ghana,GHA,2024,,46.22,
+Ghana,GHA,2025,,,57.14
+Ghana,GHA,2026,57.35,,
+Guinea,GIN,2024,,26.14,
+Guinea,GIN,2025,,,28.72
+Guinea,GIN,2026,27.07,,
+Gambia,GMB,2024,,34.1,
+Gambia,GMB,2025,,,31.6
+Gambia,GMB,2026,30.74,,
+Guinea-Bissau,GNB,2024,,22.83,
+Guinea-Bissau,GNB,2025,,,20.62
+Guinea-Bissau,GNB,2026,20.26,,
+Equatorial Guinea,GNQ,2024,,29.3,
+Equatorial Guinea,GNQ,2025,,,25.41
+Equatorial Guinea,GNQ,2026,23.99,,
+Greece,GRC,2024,,47.58,
+Greece,GRC,2025,,,73.73
+Greece,GRC,2026,72.56,,
+Grenada,GRD,2024,,47.93,
+Grenada,GRD,2025,,,37.87
+Grenada,GRD,2026,42.98,,
+Guatemala,GTM,2024,,37.31,
+Guatemala,GTM,2025,,,41.25
+Guatemala,GTM,2026,40.9,,
+Guyana,GUY,2024,,46.77,
+Guyana,GUY,2025,,,35.49
+Guyana,GUY,2026,42.99,,
+Honduras,HND,2024,,52.32,
+Honduras,HND,2025,,,38.44
+Honduras,HND,2026,38.24,,
+Croatia,HRV,2024,,46.38,
+Croatia,HRV,2025,,,70.92
+Croatia,HRV,2026,70.0,,
+Haiti,HTI,2024,,24.38,
+Haiti,HTI,2025,,,19.21
+Haiti,HTI,2026,19.48,,
+Hungary,HUN,2024,,78.95,
+Hungary,HUN,2025,,,72.31
+Hungary,HUN,2026,71.46,,
+Indonesia,IDN,2024,,64.79,
+Indonesia,IDN,2025,,,70.2
+Indonesia,IDN,2026,68.82,,
+India,IND,2024,,66.04,
+India,IND,2025,,,73.64
+India,IND,2026,73.68,,
+Ireland,IRL,2024,,69.7,
+Ireland,IRL,2025,,,79.08
+Ireland,IRL,2026,78.72,,
+Iran,IRN,2024,,43.67,
+Iran,IRN,2025,,,55.74
+Iran,IRN,2026,56.18,,
+Iraq,IRQ,2024,,31.79,
+Iraq,IRQ,2025,,,48.43
+Iraq,IRQ,2026,49.59,,
+Iceland,ISL,2024,,92.22,
+Iceland,ISL,2025,,,68.75
+Iceland,ISL,2026,69.55,,
+Israel,ISR,2024,,55.65,
+Israel,ISR,2025,,,74.68
+Israel,ISR,2026,74.25,,
+Italy,ITA,2024,,71.13,
+Italy,ITA,2025,,,80.79
+Italy,ITA,2026,80.07,,
+Jamaica,JAM,2024,,49.03,
+Jamaica,JAM,2025,,,48.85
+Jamaica,JAM,2026,46.0,,
+Jordan,JOR,2024,,46.31,
+Jordan,JOR,2025,,,60.22
+Jordan,JOR,2026,63.98,,
+Japan,JPN,2024,,74.23,
+Japan,JPN,2025,,,85.06
+Japan,JPN,2026,86.06,,
+Kazakhstan,KAZ,2024,,67.92,
+Kazakhstan,KAZ,2025,,,58.98
+Kazakhstan,KAZ,2026,62.63,,
+Kenya,KEN,2024,,59.09,
+Kenya,KEN,2025,,,54.34
+Kenya,KEN,2026,55.38,,
+Kyrgyzstan,KGZ,2024,,45.37,
+Kyrgyzstan,KGZ,2025,,,45.03
+Kyrgyzstan,KGZ,2026,46.17,,
+Cambodia,KHM,2024,,31.66,
+Cambodia,KHM,2025,,,43.37
+Cambodia,KHM,2026,41.19,,
+Kiribati,KIR,2024,,46.3,
+Kiribati,KIR,2025,,,30.97
+Kiribati,KIR,2026,30.05,,
+St. Kitts And Nevis,KNA,2024,,56.26,
+St. Kitts And Nevis,KNA,2025,,,41.37
+St. Kitts And Nevis,KNA,2026,44.52,,
+South Korea,KOR,2024,,73.79,
+South Korea,KOR,2025,,,84.02
+South Korea,KOR,2026,83.64,,
+Kuwait,KWT,2024,,54.05,
+Kuwait,KWT,2025,,,51.95
+Kuwait,KWT,2026,53.59,,
+Laos,LAO,2024,,44.7,
+Laos,LAO,2025,,,33.66
+Laos,LAO,2026,36.84,,
+Lebanon,LBN,2024,,42.17,
+Lebanon,LBN,2025,,,47.98
+Lebanon,LBN,2026,47.89,,
+Liberia,LBR,2024,,18.82,
+Liberia,LBR,2025,,,27.49
+Liberia,LBR,2026,27.29,,
+Libya,LBY,2024,,26.13,
+Libya,LBY,2025,,,35.88
+Libya,LBY,2026,37.03,,
+St. Lucia,LCA,2024,,46.35,
+St. Lucia,LCA,2025,,,40.1
+St. Lucia,LCA,2026,49.38,,
+Liechtenstein,LIE,2024,,45.61,
+Liechtenstein,LIE,2025,,,59.64
+Liechtenstein,LIE,2026,58.94,,
+Sri Lanka,LKA,2024,,40.86,
+Sri Lanka,LKA,2025,,,56.16
+Sri Lanka,LKA,2026,55.96,,
+Lesotho,LSO,2024,,32.05,
+Lesotho,LSO,2025,,,34.52
+Lesotho,LSO,2026,34.32,,
+Lithuania,LTU,2024,,69.69,
+Lithuania,LTU,2025,,,71.68
+Lithuania,LTU,2026,71.74,,
+Luxembourg,LUX,2024,,85.58,
+Luxembourg,LUX,2025,,,74.42
+Luxembourg,LUX,2026,73.94,,
+Latvia,LVA,2024,,55.63,
+Latvia,LVA,2025,,,67.91
+Latvia,LVA,2026,66.94,,
+Morocco,MAR,2024,,67.79,
+Morocco,MAR,2025,,,63.34
+Morocco,MAR,2026,64.15,,
+Monaco,MCO,2024,,22.43,
+Monaco,MCO,2025,,,54.98
+Monaco,MCO,2026,53.06,,
+Moldova,MDA,2024,,56.75,
+Moldova,MDA,2025,,,53.53
+Moldova,MDA,2026,52.67,,
+Madagascar,MDG,2024,,43.06,
+Madagascar,MDG,2025,,,33.86
+Madagascar,MDG,2026,33.51,,
+Maldives,MDV,2024,,44.3,
+Maldives,MDV,2025,,,39.34
+Maldives,MDV,2026,38.53,,
+Mexico,MEX,2024,,61.87,
+Mexico,MEX,2025,,,70.5
+Mexico,MEX,2026,69.36,,
+Marshall Islands,MHL,2024,,45.73,
+Marshall Islands,MHL,2025,,,39.23
+Marshall Islands,MHL,2026,28.83,,
+North Macedonia,MKD,2024,,55.51,
+North Macedonia,MKD,2025,,,58.91
+North Macedonia,MKD,2026,57.6,,
+Mali,MLI,2024,,24.75,
+Mali,MLI,2025,,,34.5
+Mali,MLI,2026,32.9,,
+Malta,MLT,2024,,59.44,
+Malta,MLT,2025,,,65.55
+Malta,MLT,2026,65.4,,
+Myanmar,MMR,2024,,29.94,
+Myanmar,MMR,2025,,,36.58
+Myanmar,MMR,2026,37.11,,
+Montenegro,MNE,2024,,74.96,
+Montenegro,MNE,2025,,,56.11
+Montenegro,MNE,2026,56.49,,
+Mongolia,MNG,2024,,57.08,
+Mongolia,MNG,2025,,,51.16
+Mongolia,MNG,2026,49.79,,
+Mozambique,MOZ,2024,,35.7,
+Mozambique,MOZ,2025,,,31.37
+Mozambique,MOZ,2026,29.87,,
+Mauritania,MRT,2024,,25.84,
+Mauritania,MRT,2025,,,34.3
+Mauritania,MRT,2026,36.96,,
+Mauritius,MUS,2024,,63.62,
+Mauritius,MUS,2025,,,60.93
+Mauritius,MUS,2026,60.1,,
+Malawi,MWI,2024,,33.15,
+Malawi,MWI,2025,,,34.62
+Malawi,MWI,2026,41.67,,
+Malaysia,MYS,2024,,75.79,
+Malaysia,MYS,2025,,,71.48
+Malaysia,MYS,2026,72.33,,
+Namibia,NAM,2024,,41.48,
+Namibia,NAM,2025,,,41.11
+Namibia,NAM,2026,42.21,,
+Niger,NER,2024,,32.82,
+Niger,NER,2025,,,34.39
+Niger,NER,2026,33.13,,
+Nigeria,NGA,2024,,39.06,
+Nigeria,NGA,2025,,,51.84
+Nigeria,NGA,2026,54.86,,
+Nicaragua,NIC,2024,,30.47,
+Nicaragua,NIC,2025,,,35.18
+Nicaragua,NIC,2026,31.8,,
+Netherlands,NLD,2024,,69.87,
+Netherlands,NLD,2025,,,83.21
+Netherlands,NLD,2026,81.57,,
+Norway,NOR,2024,,88.61,
+Norway,NOR,2025,,,79.86
+Norway,NOR,2026,79.66,,
+Nepal,NPL,2024,,35.71,
+Nepal,NPL,2025,,,50.67
+Nepal,NPL,2026,47.18,,
+Nauru,NRU,2024,,46.17,
+Nauru,NRU,2025,,,38.11
+Nauru,NRU,2026,36.58,,
+New Zealand,NZL,2024,,59.7,
+New Zealand,NZL,2025,,,75.32
+New Zealand,NZL,2026,76.44,,
+Oman,OMN,2024,,63.98,
+Oman,OMN,2025,,,56.37
+Oman,OMN,2026,58.54,,
+Pakistan,PAK,2024,,45.74,
+Pakistan,PAK,2025,,,51.11
+Pakistan,PAK,2026,51.62,,
+Panama,PAN,2024,,56.33,
+Panama,PAN,2025,,,49.46
+Panama,PAN,2026,50.77,,
+Peru,PER,2024,,49.87,
+Peru,PER,2025,,,61.5
+Peru,PER,2026,62.1,,
+Philippines,PHL,2024,,52.15,
+Philippines,PHL,2025,,,66.85
+Philippines,PHL,2026,66.47,,
+Papua New Guinea,PNG,2024,,27.59,
+Papua New Guinea,PNG,2025,,,30.05
+Papua New Guinea,PNG,2026,30.02,,
+Poland,POL,2024,,63.37,
+Poland,POL,2025,,,76.88
+Poland,POL,2026,76.45,,
+North Korea,PRK,2024,,5.51,
+North Korea,PRK,2025,,,33.84
+North Korea,PRK,2026,33.98,,
+Portugal,PRT,2024,,69.25,
+Portugal,PRT,2025,,,77.44
+Portugal,PRT,2026,76.02,,
+Paraguay,PRY,2024,,53.23,
+Paraguay,PRY,2025,,,47.41
+Paraguay,PRY,2026,46.05,,
+Palestine,PSE,2024,,26.94,
+Palestine,PSE,2025,,,47.07
+Palestine,PSE,2026,45.93,,
+Qatar,QAT,2024,,59.6,
+Qatar,QAT,2025,,,64.7
+Qatar,QAT,2026,67.72,,
+Romania,ROU,2024,,75.28,
+Romania,ROU,2025,,,71.4
+Romania,ROU,2026,72.35,,
+Russia,RUS,2024,,57.51,
+Russia,RUS,2025,,,65.95
+Russia,RUS,2026,65.81,,
+Rwanda,RWA,2024,,61.88,
+Rwanda,RWA,2025,,,49.08
+Rwanda,RWA,2026,48.76,,
+Saudi Arabia,SAU,2024,,45.51,
+Saudi Arabia,SAU,2025,,,71.35
+Saudi Arabia,SAU,2026,71.73,,
+Sudan,SDN,2024,,24.04,
+Sudan,SDN,2025,,,28.56
+Sudan,SDN,2026,27.9,,
+Senegal,SEN,2024,,55.92,
+Senegal,SEN,2025,,,52.05
+Senegal,SEN,2026,53.15,,
+Singapore,SGP,2024,,74.51,
+Singapore,SGP,2025,,,80.78
+Singapore,SGP,2026,80.67,,
+Solomon Islands,SLB,2024,,26.42,
+Solomon Islands,SLB,2025,,,32.88
+Solomon Islands,SLB,2026,31.3,,
+Sierra Leone,SLE,2024,,35.28,
+Sierra Leone,SLE,2025,,,30.49
+Sierra Leone,SLE,2026,31.56,,
+El Salvador,SLV,2024,,44.86,
+El Salvador,SLV,2025,,,42.55
+El Salvador,SLV,2026,45.39,,
+San Marino,SMR,2024,,41.95,
+San Marino,SMR,2025,,,49.32
+San Marino,SMR,2026,50.23,,
+Somalia,SOM,2024,,24.52,
+Somalia,SOM,2025,,,24.02
+Somalia,SOM,2026,31.12,,
+Serbia,SRB,2024,,53.15,
+Serbia,SRB,2025,,,66.77
+Serbia,SRB,2026,65.68,,
+South Sudan,SSD,2024,,14.47,
+South Sudan,SSD,2025,,,23.54
+South Sudan,SSD,2026,14.23,,
+São Tomé and Principe,STP,2024,,30.22,
+São Tomé and Principe,STP,2025,,,35.03
+São Tomé and Principe,STP,2026,33.46,,
+Suriname,SUR,2024,,38.19,
+Suriname,SUR,2025,,,31.53
+Suriname,SUR,2026,32.42,,
+Slovakia,SVK,2024,,76.11,
+Slovakia,SVK,2025,,,70.62
+Slovakia,SVK,2026,69.65,,
+Slovenia,SVN,2024,,72.69,
+Slovenia,SVN,2025,,,73.05
+Slovenia,SVN,2026,72.0,,
+Sweden,SWE,2024,,87.39,
+Sweden,SWE,2025,,,81.47
+Sweden,SWE,2026,80.92,,
+Eswatini,SWZ,2024,,34.98,
+Eswatini,SWZ,2025,,,35.96
+Eswatini,SWZ,2026,37.87,,
+Seychelles,SYC,2024,,49.42,
+Seychelles,SYC,2025,,,40.13
+Seychelles,SYC,2026,40.4,,
+Syria,SYR,2024,,22.58,
+Syria,SYR,2025,,,35.28
+Syria,SYR,2026,35.84,,
+Chad,TCD,2024,,21.66,
+Chad,TCD,2025,,,23.59
+Chad,TCD,2026,25.83,,
+Togo,TGO,2024,,29.96,
+Togo,TGO,2025,,,34.24
+Togo,TGO,2026,34.52,,
+Thailand,THA,2024,,61.02,
+Thailand,THA,2025,,,66.37
+Thailand,THA,2026,66.92,,
+Tajikistan,TJK,2024,,54.32,
+Tajikistan,TJK,2025,,,38.51
+Tajikistan,TJK,2026,36.79,,
+Turkmenistan,TKM,2024,,29.85,
+Turkmenistan,TKM,2025,,,31.67
+Turkmenistan,TKM,2026,32.02,,
+Timor-Leste,TLS,2024,,29.99,
+Timor-Leste,TLS,2025,,,32.06
+Timor-Leste,TLS,2026,31.29,,
+Tonga,TON,2024,,44.82,
+Tonga,TON,2025,,,35.39
+Tonga,TON,2026,35.2,,
+Trinidad And Tobago,TTO,2024,,47.25,
+Trinidad And Tobago,TTO,2025,,,47.35
+Trinidad And Tobago,TTO,2026,48.13,,
+Tunisia,TUN,2024,,57.42,
+Tunisia,TUN,2025,,,63.2
+Tunisia,TUN,2026,62.27,,
+Turkey,TUR,2024,,69.74,
+Turkey,TUR,2025,,,72.59
+Turkey,TUR,2026,72.45,,
+Tuvalu,TUV,2024,,51.15,
+Tuvalu,TUV,2025,,,28.83
+Tuvalu,TUV,2026,33.79,,
+Taiwan,TWN,2024,,15.56,
+Taiwan,TWN,2025,,,62.71
+Taiwan,TWN,2026,69.07,,
+Tanzania,TZA,2024,,40.71,
+Tanzania,TZA,2025,,,44.8
+Tanzania,TZA,2026,44.36,,
+Uganda,UGA,2024,,49.07,
+Uganda,UGA,2025,,,43.58
+Uganda,UGA,2026,50.07,,
+Ukraine,UKR,2024,,72.1,
+Ukraine,UKR,2025,,,65.08
+Ukraine,UKR,2026,64.45,,
+Uruguay,URY,2024,,64.88,
+Uruguay,URY,2025,,,65.22
+Uruguay,URY,2026,64.22,,
+United States,USA,2024,,69.87,
+United States,USA,2025,,,88.37
+United States,USA,2026,87.71,,
+Uzbekistan,UZB,2024,,41.79,
+Uzbekistan,UZB,2025,,,54.46
+Uzbekistan,UZB,2026,59.06,,
+St. Vincent And The Grenadines,VCT,2024,,52.41,
+St. Vincent And The Grenadines,VCT,2025,,,36.9
+St. Vincent And The Grenadines,VCT,2026,36.75,,
+Venezuela,VEN,2024,,26.96,
+Venezuela,VEN,2025,,,35.54
+Venezuela,VEN,2026,34.17,,
+Vietnam,VNM,2024,,53.06,
+Vietnam,VNM,2025,,,63.67
+Vietnam,VNM,2026,62.5,,
+Vanuatu,VUT,2024,,29.18,
+Vanuatu,VUT,2025,,,37.43
+Vanuatu,VUT,2026,36.09,,
+Samoa,WSM,2024,,36.13,
+Samoa,WSM,2025,,,43.0
+Samoa,WSM,2026,35.0,,
+Yemen,YEM,2024,,17.35,
+Yemen,YEM,2025,,,31.56
+Yemen,YEM,2026,32.02,,
+South Africa,ZAF,2024,,29.52,
+South Africa,ZAF,2025,,,65.15
+South Africa,ZAF,2026,66.73,,
+Zambia,ZMB,2024,,44.6,
+Zambia,ZMB,2025,,,42.66
+Zambia,ZMB,2026,40.6,,
+Zimbabwe,ZWE,2024,,42.53,
+Zimbabwe,ZWE,2025,,,39.68
+Zimbabwe,ZWE,2026,42.16,,

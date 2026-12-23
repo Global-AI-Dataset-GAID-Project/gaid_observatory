@@ -1,0 +1,90 @@
+id,domain,nvals,ncty,metric
+W2-001,adoption,265,108,Stack Overflow Developer Survey: use AI tools in development (% of respondents)
+W2-002,adoption,99,147,"AI diffusion, share of the working-age population using AI (H1 2025)"
+W2-003,adoption,173,173,"OpenAI Signals (consumer ChatGPT): rank of messages per person (1 = highest), last quarter of the year"
+W2-004,adoption,11,43,Reuters Institute DNR: use AI chatbots for news weekly (% of online sample)
+W2-005,adoption,0,0,"All individuals, Use of generative AI tools*[Percentage of individuals]"
+W2-006,adoption,162,38,"Businesses using artificial intelligence (AI) (Total - all activities, 10 or more)"
+W2-007,adoption,98,121,"Anthropic Economic Index (Claude.ai usage), May 2026: usage_per_capita_index"
+W2-008,international_cooperation,1,46,OECD AI Principles: adheres to the OECD Recommendation on Artificial Intelligence (OECD/LEGAL/0449)
+W2-009,international_cooperation,4,193,"UN General Assembly recorded vote, A/RES/80/302 (International Day of Safe, Secure and Trustworthy Artificial Intelligence)"
+W2-010,international_cooperation,1,63,"AI Action Summit 2025: Statement on Inclusive and Sustainable AI for People and the Planet, signatory"
+W2-011,international_cooperation,1,29,Bletchley Declaration (AI Safety Summit 2023): country represented and endorsing
+W2-012,international_cooperation,1,9,"International Network for Advanced AI Measurement, Evaluation and Science (NAAIMES, formerly the International Network of AI Safety Institutes): member institute in the country"
+W2-013,international_cooperation,1,69,Hiroshima AI Process Friends Group: member
+W2-014,policy_regulation,20,90,CAIDP AI and Democratic Values Index: total score (0 to 12)
+W2-015,policy_regulation,3,188,AI Index 2026 (fig. 8.2.1): national AI strategy status code
+W2-016,policy_regulation,1,19,US AI Diffusion Framework: listed in paragraph (a) of Supplement No. 5 to Part 740 (AI authorisation countries)
+W2-017,policy_regulation,38,196,"AI Regulation Map: implementation index (mean of regulation status, policy lever and enforcement level)"
+W2-018,policy_regulation,9,14,"AI Index 2026 (fig. 8.4.3): AI-related bills passed into law, 2016-25 (sum)"
+W2-019,policy_regulation,25,65,STIP Compass: policy initiatives tagged 'artificial intelligence'
+W2-020,public_opinion,35,32,Ipsos AI Monitor: How much do you agree or disagree with the following? Products and services using artificial intelligence make me nervous: 'Agree' (% of adults)
+W2-021,public_opinion,28,47,"Melbourne/KPMG Trust in AI 2025: willing to trust AI systems ('somewhat', 'mostly' or 'completely' willing) (% of respondents)"
+W2-022,public_opinion,24,47,"Melbourne/KPMG Trust in AI 2025: regulation of AI is needed (% agreeing: 'somewhat agree', 'agree' or 'strongly agree')"
+W2-023,public_opinion,43,32,Ipsos AI Monitor: How much do you agree or disagree with the following? Products and services using artificial intelligence have more benefits than drawbacks: 'Agree' (% of adults)
+W2-024,public_opinion,254,144,"World Risk Poll: AI will help or harm people in the next 20 years, mostly harm (% of respondents)"
+W2-025,investment,25,2,AI Index 2026 (fig. 4.2.14): newly funded AI companies
+W2-026,investment,422,123,"Country Activity Tracker: Estimated private-market investment in AI companies (disclosed plus estimated undisclosed deals), all fields"
+W2-027,investment,18,83,BIS WP1343 geography of AI firms: number of AI firms headquartered (valuation USD 500 million or more)
+W2-028,investment,189,193,"AFD AI Investment Potential Index, 2026 edition: index score"
+W2-029,investment,18,22,AI startups in Africa: companies listed
+W2-030,compute_infrastructure,46,45,DIESL cloud census: availability zones of nine hyperscale cloud providers (end of year)
+W2-031,compute_infrastructure,680,215,"AI chip imports, compute capacity (H100e), cumulative since 2022 Q1"
+W2-032,compute_infrastructure,62,97,AI Index 2026 (fig. 1.3.1): number of data centres
+W2-033,compute_infrastructure,121,33,"AI supercomputers operational at year end, H100-equivalents"
+W2-034,compute_infrastructure,1020,58,TOP500 November list: share of the list's total Rmax
+W2-035,public_sector_ai,79,44,"OURdata: open, useful, reusable government data (2025, Digital government and open government data)"
+W2-036,public_sector_ai,26,37,"JRC Public Sector Tech Watch: public-sector AI use cases recorded, all statuses (in file)"
+W2-037,public_sector_ai,191,194,E-Government Development Index (EGDI)
+W2-038,public_sector_ai,1,97,AI Global Surveillance Index: documented AI and big data public surveillance capabilities
+W2-039,public_sector_ai,593,198,WB GovTech: Overall Maturity Index (GTMI)
+W2-040,digital_foundations,4317,208,Fixed broadband subscriptions (per 100 people)
+W2-041,digital_foundations,28,161,PCH IXP directory: active Internet exchange points
+W2-042,digital_foundations,128,159,"ITU ICT Development Index, 2026 edition: ICT Development Index (IDI), score"
+W2-043,digital_foundations,3153,221,M-Lab NDT median download speed
+W2-044,data_governance,3,193,Global Cyberlaw Tracker: Privacy and Data Protection legislation status
+W2-045,data_governance,1,16,EU adequacy decision on personal data protection in force (as listed in 2026)
+W2-046,data_governance,1,20,AU Malabo Convention (cyber security and personal data protection): ratification or accession
+W2-047,data_governance,1,9,Global CBPR Forum: member
+W2-048,composite_indices,165,165,IMF AI Preparedness Index: overall index
+W2-049,composite_indices,139,139,"Global Innovation Index 2026: Global Innovation Index, score"
+W2-050,composite_indices,44,22,Arab Digital Economy Index 2026: overall score (0 to 100)
+W2-051,composite_indices,20,20,ILIA 2026: ILIA total score (0 to 100)
+W2-052,energy_environment,4147,209,Ember electricity: demand
+W2-053,energy_environment,5129,209,"Ember electricity: total generation, emissions intensity"
+W2-054,energy_environment,6,2,Data center electricity consumption (TWh)
+W2-055,energy_environment,4526,209,"Ember electricity: clean, share of generation"
+W2-056,models_benchmarks,32,39,"AI models with open weights, number published"
+W2-057,models_benchmarks,28,34,"Notable AI models, number published"
+W2-058,models_benchmarks,16,20,"Large-scale AI models (training compute above 1e23 FLOP), number published"
+W2-059,models_benchmarks,224,42,Largest training compute of a model published in the year (FLOP)
+W2-060,labour,72,9,"Share of job postings mentioning AI-related terms, annual mean"
+W2-061,labour,458,47,AI Index 2026 (fig. 7.4.3): AI skills diffusion index (ai engineering skills)
+W2-062,labour,138,141,"Jagged Global Economy: national generative AI exposure (employment-weighted Gmyrek et al. scores), all workers"
+W2-063,labour,250,50,"AI Index 2026 (fig. 4.4.24): net AI talent migration per 10,000 LinkedIn members (annual series)"
+W2-064,military_ai,3,195,"ADR state position: supports the negotiation of a legally binding instrument on autonomous weapons systems (1 supports, 0 not yet declared, -1 does not support)"
+W2-065,military_ai,4,193,"UN General Assembly recorded vote, A/RES/79/239 (Artificial intelligence in the military domain and its implications for international peace and security)"
+W2-066,military_ai,1,45,REAIM 2026 Pathways to Action (A Coruna Declaration): endorsing country
+W2-067,military_ai,4,193,"UN General Assembly recorded vote, A/RES/80/57 (Lethal autonomous weapons systems)"
+W2-068,talent_education,167,102,"Proportion of individuals with ICT skills (SDG 4.4.1): Writing a computer program using a specialized programming language, all ages, both sexes"
+W2-069,talent_education,1805,164,"Percentage of graduates from tertiary education graduating from Information and Communication Technologies programmes, both sexes (%)"
+W2-070,talent_education,21,21,AI Index 2026 (fig. 1.8.1): number of top AI authors and inventors (thousands)
+W2-071,talent_education,69,36,Employed information and communications technology (ICT) specialists [Percentage of total employment]
+W2-072,semiconductors_supply_chain,591,219,"BACI: Exports of HS 854231 (Electronic integrated circuits: processors and controllers, whether or not combined with memories, converters, logic circuits, amplifiers, clock and timing circuits, or other circuits), thousands of current US dollars"
+W2-073,semiconductors_supply_chain,1,42,Wassenaar Arrangement: participating state
+W2-074,semiconductors_supply_chain,644,223,"BACI: Imports of HS 854231 (Electronic integrated circuits: processors and controllers, whether or not combined with memories, converters, logic circuits, amplifiers, clock and timing circuits, or other circuits), thousands of current US dollars"
+W2-075,patents,324,100,"Patent applications (European Patent Office, Application date, Applicant, Technologies related to artificial intelligence)"
+W2-076,patents,7,7,WIPO GenAI patent landscape: GenAI patent families: all GenAI (number)
+W2-077,patents,161,65,"Country Activity Tracker: AI patents granted, all fields"
+W2-078,responsible_ai,76,138,AI Index 2026 (fig. 3.7.1): Global Index on Responsible AI assessment: bias and unfair discrimination
+W2-079,responsible_ai,92,138,AI Index 2026 (fig. 3.6.1): Global Index on Responsible AI assessment: data protection and privacy
+W2-080,responsible_ai,34,121,"AIAAIC Repository: AI, algorithmic and automation incidents and controversies recorded with the country as jurisdiction, by year of occurrence"
+W2-081,trade,5331,190,"ICT service exports (% of service exports, BoP)"
+W2-082,trade,1110,191,ICT goods exports (% of total goods exports)
+W2-083,trade,288,128,Services trade restrictiveness index (Digital services)
+W2-084,inclusion,1273,213,"Digital Gender Gaps: internet use in the past 12 months, female-to-male ratio, annual mean of model estimates"
+W2-085,inclusion,854,214,"Digital Gender Gaps: mobile phone ownership, female-to-male ratio, annual mean of model estimates"
+W2-086,open_source_developers,137,60,"Developers who pushed to repositories with the topic 'ai', quarterly average"
+W2-087,open_source_developers,1577,231,"Developers who pushed code, quarterly average"
+W2-088,research,1255,191,"Country Activity Tracker: Citations of AI research articles, all fields"
+W2-089,research,967,208,OpenAlex: works with primary topic in subfield 1702 Artificial Intelligence (full counting)

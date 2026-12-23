@@ -1,0 +1,162 @@
+# Hung, J. (2027). Open-weight AI models published [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/open-weight-ai-models-published
+# Data: Epoch AI (2026), Epoch AI data hubs: AI models, GPU clusters, frontier AI data centres, frontier lab hiring, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/; Epoch AI data page and download READMEs: ‘free to use, distribute, and reproduce provided the source and authors are credited’)
+Entity,Code,Year,"AI models with open weights, number published"
+United Arab Emirates,ARE,2023,7.0
+United Arab Emirates,ARE,2024,4.0
+United Arab Emirates,ARE,2025,2.0
+Australia,AUS,2016,1.0
+Australia,AUS,2023,2.0
+Australia,AUS,2024,1.0
+Australia,AUS,2025,1.0
+Austria,AUT,2020,1.0
+Austria,AUT,2022,1.0
+Austria,AUT,2023,1.0
+Belgium,BEL,2018,2.0
+Bulgaria,BGR,2025,1.0
+Canada,CAN,2015,1.0
+Canada,CAN,2016,1.0
+Canada,CAN,2019,1.0
+Canada,CAN,2020,3.0
+Canada,CAN,2021,1.0
+Canada,CAN,2022,2.0
+Canada,CAN,2023,8.0
+Canada,CAN,2024,17.0
+Canada,CAN,2025,11.0
+Canada,CAN,2026,2.0
+Switzerland,CHE,2019,3.0
+Switzerland,CHE,2020,1.0
+Switzerland,CHE,2021,1.0
+Switzerland,CHE,2022,1.0
+Switzerland,CHE,2023,3.0
+Switzerland,CHE,2024,7.0
+Switzerland,CHE,2025,4.0
+China,CHN,2015,1.0
+China,CHN,2016,2.0
+China,CHN,2018,2.0
+China,CHN,2019,2.0
+China,CHN,2020,8.0
+China,CHN,2021,20.0
+China,CHN,2022,15.0
+China,CHN,2023,82.0
+China,CHN,2024,140.0
+China,CHN,2025,122.0
+China,CHN,2026,43.0
+Germany,DEU,2015,1.0
+Germany,DEU,2016,1.0
+Germany,DEU,2018,1.0
+Germany,DEU,2019,3.0
+Germany,DEU,2020,3.0
+Germany,DEU,2021,9.0
+Germany,DEU,2022,10.0
+Germany,DEU,2023,9.0
+Germany,DEU,2024,7.0
+Germany,DEU,2025,6.0
+Germany,DEU,2026,1.0
+Denmark,DNK,2024,1.0
+Spain,ESP,2022,1.0
+Spain,ESP,2023,2.0
+Spain,ESP,2024,1.0
+Finland,FIN,2019,1.0
+Finland,FIN,2021,2.0
+Finland,FIN,2023,2.0
+Finland,FIN,2024,1.0
+France,FRA,2016,1.0
+France,FRA,2018,4.0
+France,FRA,2019,4.0
+France,FRA,2020,7.0
+France,FRA,2021,13.0
+France,FRA,2022,9.0
+France,FRA,2023,7.0
+France,FRA,2024,23.0
+France,FRA,2025,21.0
+France,FRA,2026,3.0
+United Kingdom,GBR,2016,1.0
+United Kingdom,GBR,2018,3.0
+United Kingdom,GBR,2019,1.0
+United Kingdom,GBR,2020,2.0
+United Kingdom,GBR,2021,3.0
+United Kingdom,GBR,2022,6.0
+United Kingdom,GBR,2023,27.0
+United Kingdom,GBR,2024,34.0
+United Kingdom,GBR,2025,3.0
+United Kingdom,GBR,2026,1.0
+Hong Kong,HKG,2015,1.0
+Hong Kong,HKG,2022,2.0
+Hong Kong,HKG,2023,6.0
+Hong Kong,HKG,2024,19.0
+Hong Kong,HKG,2025,6.0
+Hungary,HUN,2023,1.0
+Indonesia,IDN,2024,1.0
+India,IND,2023,9.0
+India,IND,2024,3.0
+Ireland,IRL,2018,1.0
+Iceland,ISL,2025,2.0
+Israel,ISR,2018,1.0
+Israel,ISR,2019,2.0
+Israel,ISR,2022,3.0
+Israel,ISR,2023,6.0
+Israel,ISR,2024,6.0
+Israel,ISR,2025,5.0
+Italy,ITA,2008,1.0
+Italy,ITA,2022,1.0
+Italy,ITA,2024,4.0
+Japan,JPN,2018,4.0
+Japan,JPN,2020,1.0
+Japan,JPN,2021,1.0
+Japan,JPN,2022,4.0
+Japan,JPN,2023,11.0
+Japan,JPN,2024,3.0
+Japan,JPN,2025,2.0
+South Korea,KOR,2017,1.0
+South Korea,KOR,2019,1.0
+South Korea,KOR,2020,1.0
+South Korea,KOR,2021,5.0
+South Korea,KOR,2022,1.0
+South Korea,KOR,2023,5.0
+South Korea,KOR,2024,8.0
+South Korea,KOR,2025,13.0
+South Korea,KOR,2026,5.0
+Lebanon,LBN,2020,3.0
+Lebanon,LBN,2021,1.0
+Macau,MAC,2024,1.0
+Netherlands,NLD,2021,1.0
+Netherlands,NLD,2022,1.0
+Netherlands,NLD,2023,10.0
+Norway,NOR,2020,1.0
+New Zealand,NZL,2021,1.0
+Poland,POL,2021,1.0
+Poland,POL,2024,4.0
+Poland,POL,2025,1.0
+Russia,RUS,2022,1.0
+Russia,RUS,2023,4.0
+Russia,RUS,2024,6.0
+Russia,RUS,2025,4.0
+Saudi Arabia,SAU,2023,1.0
+Saudi Arabia,SAU,2024,2.0
+Singapore,SGP,2021,2.0
+Singapore,SGP,2023,10.0
+Singapore,SGP,2024,16.0
+Singapore,SGP,2025,4.0
+Singapore,SGP,2026,1.0
+Sweden,SWE,2023,2.0
+Sweden,SWE,2024,4.0
+Thailand,THA,2024,9.0
+Thailand,THA,2025,4.0
+Taiwan,TWN,2023,1.0
+Taiwan,TWN,2024,1.0
+Taiwan,TWN,2025,1.0
+Ukraine,UKR,2025,1.0
+United States,USA,2015,4.0
+United States,USA,2016,9.0
+United States,USA,2017,4.0
+United States,USA,2018,17.0
+United States,USA,2019,44.0
+United States,USA,2020,36.0
+United States,USA,2021,60.0
+United States,USA,2022,77.0
+United States,USA,2023,141.0
+United States,USA,2024,178.0
+United States,USA,2025,130.0
+United States,USA,2026,23.0
+Vietnam,VNM,2024,1.0

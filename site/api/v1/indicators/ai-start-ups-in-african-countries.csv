@@ -1,0 +1,59 @@
+# Hung, J. (2027). AI start-ups in African countries [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-start-ups-in-african-countries
+# Data: Harvard Dataverse deposit (AI Startups in Africa) (2026), AI Startups in Africa, version 4, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0), stated in the Dataverse dataset metadata
+Entity,Code,Year,AI startups in Africa: companies listed,AI startups in Africa: companies listed as Active
+Cote D'Ivoire,CIV,2025,4.0,2.0
+Cote D'Ivoire,CIV,2026,4.0,2.0
+Cameroon,CMR,2025,1.0,1.0
+Cameroon,CMR,2026,1.0,1.0
+Dr Congo,COD,2025,1.0,1.0
+Dr Congo,COD,2026,1.0,1.0
+Algeria,DZA,2025,1.0,0.0
+Algeria,DZA,2026,2.0,1.0
+Egypt,EGY,2022,3.0,
+Egypt,EGY,2025,11.0,9.0
+Egypt,EGY,2026,13.0,11.0
+Ethiopia,ETH,2025,3.0,3.0
+Ethiopia,ETH,2026,5.0,5.0
+Ghana,GHA,2022,8.0,
+Ghana,GHA,2025,13.0,11.0
+Ghana,GHA,2026,15.0,13.0
+Kenya,KEN,2022,16.0,
+Kenya,KEN,2025,31.0,26.0
+Kenya,KEN,2026,34.0,29.0
+Morocco,MAR,2025,3.0,3.0
+Morocco,MAR,2026,5.0,5.0
+Madagascar,MDG,2022,1.0,
+Madagascar,MDG,2025,1.0,1.0
+Madagascar,MDG,2026,1.0,1.0
+Niger,NER,2025,1.0,1.0
+Niger,NER,2026,1.0,1.0
+Nigeria,NGA,2022,26.0,
+Nigeria,NGA,2025,50.0,45.0
+Nigeria,NGA,2026,50.0,45.0
+Rwanda,RWA,2022,2.0,
+Rwanda,RWA,2025,7.0,7.0
+Rwanda,RWA,2026,7.0,7.0
+Senegal,SEN,2022,1.0,
+Senegal,SEN,2025,3.0,3.0
+Senegal,SEN,2026,3.0,3.0
+South Sudan,SSD,2025,1.0,1.0
+South Sudan,SSD,2026,1.0,1.0
+Togo,TGO,2025,2.0,2.0
+Togo,TGO,2026,2.0,2.0
+Tunisia,TUN,2022,4.0,
+Tunisia,TUN,2025,11.0,8.0
+Tunisia,TUN,2026,14.0,11.0
+Tanzania,TZA,2022,1.0,
+Tanzania,TZA,2025,4.0,2.0
+Tanzania,TZA,2026,4.0,2.0
+Uganda,UGA,2022,5.0,
+Uganda,UGA,2025,5.0,4.0
+Uganda,UGA,2026,6.0,5.0
+South Africa,ZAF,2022,34.0,
+South Africa,ZAF,2025,49.0,43.0
+South Africa,ZAF,2026,49.0,43.0
+Zambia,ZMB,2025,3.0,3.0
+Zambia,ZMB,2026,3.0,3.0
+Zimbabwe,ZWE,2025,1.0,1.0
+Zimbabwe,ZWE,2026,1.0,1.0

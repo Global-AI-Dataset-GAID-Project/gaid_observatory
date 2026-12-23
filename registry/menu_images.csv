@@ -1,0 +1,54 @@
+panel,item,image_key
+topics-section,Frontier capability,O-01
+topics-section,Research and innovation,O-02
+topics-section,People and use,O-03
+topics-section,Governance,O-04
+topics-section,Digital economy,O-05
+topics-section,Composite indices,O-06
+topics-domain,models_benchmarks,O-07
+topics-domain,compute_infrastructure,O-08
+topics-domain,semiconductors_supply_chain,O-09
+topics-domain,energy_environment,O-10
+topics-domain,research,O-11
+topics-domain,patents,O-12
+topics-domain,open_source_developers,O-13
+topics-domain,adoption,O-14
+topics-domain,investment,O-15
+topics-domain,public_opinion,O-16
+topics-domain,labour,O-17
+topics-domain,talent_education,O-18
+topics-domain,inclusion,O-19
+topics-domain,policy_regulation,O-20
+topics-domain,responsible_ai,O-21
+topics-domain,data_governance,O-22
+topics-domain,military_ai,O-23
+topics-domain,international_cooperation,O-24
+topics-domain,public_sector_ai,O-25
+topics-domain,digital_foundations,O-26
+topics-domain,trade,O-27
+topics-domain,composite_indices,O-28
+countries-region,East Asia & Pacific,O-29
+countries-region,Europe & Central Asia,O-30
+countries-region,Latin America & Caribbean,O-31
+countries-region,"Middle East, North Africa, Afghanistan & Pakistan",O-32
+countries-region,North America,O-33
+countries-region,South Asia,O-34
+countries-region,Sub-Saharan Africa,O-35
+countries-region,Other territories,O-36
+link,How indicators are selected,O-37
+link,Why the Observatory selects indicators,O-38
+link,Stage 1: eligibility gates,O-39
+link,Stage 2: selection by question,O-40
+link,"Result for wave 2, version 1",O-41
+link,What happens to the metrics that are not selected,O-42
+link,Reproducing the selection,O-43
+link,GAID codebook on Harvard Dataverse,O-44
+link,Download the GAID dataset,O-45
+link,API,O-46
+link,Sources,O-47
+link,GAID wave 2 v1 on Harvard Dataverse,O-48
+link,About the Observatory,O-49
+link,How to cite,O-50
+link,All pages,O-51
+link,AI in Society,O-52
+search,Search,M-search

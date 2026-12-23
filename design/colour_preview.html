@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<title>GAID Observatory: proposed chart colours</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:"Source Serif 4",serif;font-size:16px;line-height:1.6}
+.theme{padding:40px 56px}
+.light{background:#F0EBE0;color:#141414}
+.dark{background:#080808;color:#F5F0E8}
+h1,h2{font-family:"Cormorant Garamond",serif;font-weight:500;letter-spacing:.04em}
+h1{font-size:2.2rem;margin:0 0 6px}h2{font-size:1.6rem;margin:28px 0 10px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}
+.sw{width:104px;font-size:12px}
+.sw i{display:block;height:56px;border-radius:6px;margin-bottom:6px}
+.light .sw i{box-shadow:inset 0 0 0 1px rgba(20,20,20,.12)}
+.dark .sw i{box-shadow:inset 0 0 0 1px rgba(245,240,232,.12)}
+.ramp{display:flex;width:728px}.ramp i{flex:1;height:34px}
+.hatch{background:repeating-linear-gradient(45deg,transparent 0 4px,rgba(127,127,127,.55) 4px 5px)}
+svg text{font-family:"Source Serif 4",serif;font-size:12px}
+.note{font-size:14px;opacity:.75;max-width:760px}
+</style></head><body>
+<div id="themes"></div>
+<script>
+const P={
+ light:{bg:'#F0EBE0',ink:'#141414',grid:'rgba(20,20,20,.12)',name:'Light theme (Ἠώς), background #F0EBE0',
+   cat:['#3b6fd8','#c0392b','#1f9e86','#7c3aed','#d9822b','#2aa6c4','#b8478f','#7a9a2e'],
+   ramp:['#E4DDD2','#CFC6B8','#B3A896','#918674','#6E6556','#4A443B','#141414'],hi:'#3b6fd8',stone:'#D9D2C7'},
+ dark:{bg:'#080808',ink:'#F5F0E8',grid:'rgba(245,240,232,.12)',name:'Dark theme (Νύξ), background #080808',
+   cat:['#5b8def','#e0533f','#2fae8f','#9b6cf2','#d0832a','#3aaecb','#b94f93','#8aa93a'],
+   ramp:['#1E1E1E','#3A3733','#5C5750','#827C73','#ABA59B','#D3CDC2','#F5F0E8'],hi:'#5b8def',stone:'#2A2A2A'}};
+const names=['Electric blue','Signal red','Teal','Violet','Amber','Cyan','Magenta','Olive'];
+const countries=['United States','China','India','United Kingdom','Germany','France','Japan','Brazil'];
+let seed=7;const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+const series=countries.map((c,k)=>{let v=20+k*6+rnd()*10;return Array.from({length:10},()=>v=Math.max(2,v*(1.03+rnd()*0.12)))});
+const max=Math.max(...series.flat());
+function lineChart(t,m){const W=760,H=330,L=40,R=130,T=14,B=30;let s=`<svg width="${W}" height="${H}">`;
+ for(let g=0;g<=4;g++){const y=T+(H-T-B)*g/4;s+=`<line x1="${L}" x2="${W-R}" y1="${y}" y2="${y}" stroke="${t.grid}"/>`}
+ for(let y=0;y<10;y+=3)s+=`<text x="${L+(W-L-R)*y/9}" y="${H-8}" fill="${t.ink}" text-anchor="middle">${2017+y}</text>`;
+ const glow=m==='dark'?' filter="url(#g)"':'';
+ if(m==='dark')s+=`<defs><filter id="g" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>`;
+ const ends=[];series.forEach((d,k)=>{const pts=d.map((v,i)=>[L+(W-L-R)*i/9,T+(H-T-B)*(1-v/max)]);
+  s+=`<polyline fill="none" stroke="${t.cat[k]}" stroke-width="2" points="${pts.map(p=>p.join(',')).join(' ')}"${glow}/>`;
+  ends.push([pts[9][1],k,pts[9][0]])});
+ ends.sort((a,b)=>a[0]-b[0]);for(let i=1;i<ends.length;i++)if(ends[i][0]-ends[i-1][0]<15)ends[i][0]=ends[i-1][0]+15;
+ ends.forEach(([y,k,x])=>{s+=`<text x="${x+6}" y="${y+4}" fill="${t.ink}">${countries[k]}</text>`});
+ return s+'</svg>'}
+function bars(t){const v=[92,78,71,64,55,47,39,30];let s='<svg width="760" height="250">';
+ v.forEach((x,k)=>{const y=8+k*29;s+=`<text x="120" y="${y+15}" fill="${t.ink}" text-anchor="end">${countries[k]}</text><rect x="130" y="${y}" width="${x*5.5}" height="20" rx="3" fill="${k===2?t.hi:t.ramp[4]}"/><text x="${136+x*5.5}" y="${y+15}" fill="${t.ink}">${x}</text>`});
+ return s+'</svg>'}
+let html='';
+for(const m of ['light','dark']){const t=P[m];
+ html+=`<section class="theme ${m}"><h1>${t.name}</h1>
+ <h2>Line colours, in fixed order (each colour stays with its country)</h2><div class="row">`+
+ t.cat.map((c,k)=>`<div class="sw"><i style="background:${c}"></i>${k+1}. ${names[k]}<br>${c}</div>`).join('')+`</div>
+ <h2>Sample line chart (invented values, for colour only)</h2>${lineChart(t,m)}
+ <p class="note">${m==='dark'?'In the dark theme each line carries a faint glow of its own colour.':'Every line is named at its end, which the colour check requires for teal, amber, cyan and olive on this background.'}</p>
+ <h2>Map scale, low to high, and “No data”</h2><div class="row"><div class="ramp">`+t.ramp.map(c=>`<i style="background:${c}"></i>`).join('')+`</div>
+ <div class="sw"><i class="hatch" style="background-color:${t.bg}"></i>No data</div></div>
+ <h2>Lists of signatories and members</h2><div class="row"><div class="sw"><i style="background:${t.ink}"></i>Listed</div><div class="sw"><i style="background:${t.stone}"></i>Not listed</div></div>
+ <h2>Ranked bar chart, with the selected country in electric blue</h2>${bars(t)}
+ <h2>Diverging scale (for example gender-gap ratios around 1)</h2><div class="ramp">`+
+ [t.cat[1],m==='light'?'#d98a7f':'#8a3a30',t.stone,m==='light'?'#93acdf':'#2f4f8f',t.cat[0]].map(c=>`<i style="background:${c}"></i>`).join('')+`</div>
+ </section>`}
+document.getElementById('themes').innerHTML=html;
+</script></body></html>

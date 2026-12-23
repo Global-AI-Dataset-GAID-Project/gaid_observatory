@@ -1,0 +1,64 @@
+# Hung, J. (2027). Large-scale AI models published [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/large-scale-ai-models-published
+# Data: Epoch AI (2026), Epoch AI data hubs: AI models, GPU clusters, frontier AI data centres, frontier lab hiring, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/; Epoch AI data page and download READMEs: ‘free to use, distribute, and reproduce provided the source and authors are credited’)
+Entity,Code,Year,"Large-scale AI models (training compute above 1e23 FLOP), number published"
+United Arab Emirates,ARE,2023,3.0
+United Arab Emirates,ARE,2024,4.0
+United Arab Emirates,ARE,2025,1.0
+Australia,AUS,2024,1.0
+Bulgaria,BGR,2025,1.0
+Canada,CAN,2023,2.0
+Canada,CAN,2024,3.0
+Canada,CAN,2025,2.0
+Switzerland,CHE,2025,2.0
+China,CHN,2021,3.0
+China,CHN,2022,2.0
+China,CHN,2023,48.0
+China,CHN,2024,59.0
+China,CHN,2025,82.0
+China,CHN,2026,13.0
+Germany,DEU,2022,2.0
+Germany,DEU,2024,1.0
+Germany,DEU,2025,1.0
+Finland,FIN,2023,1.0
+Finland,FIN,2024,1.0
+France,FRA,2022,2.0
+France,FRA,2023,5.0
+France,FRA,2024,10.0
+France,FRA,2025,3.0
+France,FRA,2026,1.0
+United Kingdom,GBR,2019,1.0
+United Kingdom,GBR,2021,1.0
+United Kingdom,GBR,2022,2.0
+United Kingdom,GBR,2023,1.0
+United Kingdom,GBR,2024,3.0
+Hong Kong,HKG,2022,1.0
+Hong Kong,HKG,2023,2.0
+Hong Kong,HKG,2024,2.0
+Hong Kong,HKG,2025,2.0
+Israel,ISR,2021,1.0
+Israel,ISR,2023,2.0
+Israel,ISR,2024,1.0
+Japan,JPN,2023,3.0
+Japan,JPN,2024,1.0
+South Korea,KOR,2021,3.0
+South Korea,KOR,2023,8.0
+South Korea,KOR,2024,3.0
+South Korea,KOR,2025,4.0
+South Korea,KOR,2026,4.0
+Poland,POL,2025,1.0
+Russia,RUS,2022,1.0
+Russia,RUS,2023,1.0
+Russia,RUS,2024,1.0
+Russia,RUS,2025,1.0
+Saudi Arabia,SAU,2024,2.0
+Singapore,SGP,2023,1.0
+Singapore,SGP,2025,1.0
+Ukraine,UKR,2025,1.0
+United States,USA,2020,2.0
+United States,USA,2021,2.0
+United States,USA,2022,23.0
+United States,USA,2023,47.0
+United States,USA,2024,81.0
+United States,USA,2025,66.0
+United States,USA,2026,22.0

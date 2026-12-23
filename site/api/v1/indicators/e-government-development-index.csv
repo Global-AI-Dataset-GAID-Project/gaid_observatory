@@ -1,0 +1,198 @@
+# Hung, J. (2027). E-Government Development Index [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/e-government-development-index
+# Data: UN Department of Economic and Social Affairs (UN DESA) (2026), UN E-Government Survey 2026: E-Government Development Index, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: Not confirmed: the platform’s terms and copyright links lead to www.un.org pages that could not be read when the data were compiled; the UN DESA Data Center page reads ‘Copyright 2026 by United Nations’.
+Entity,Code,Year,E-Government Development Index (EGDI)
+Afghanistan,AFG,2026,0.3559
+Angola,AGO,2026,0.4025
+Albania,ALB,2026,0.8285
+Andorra,AND,2026,0.8009
+United Arab Emirates,ARE,2026,0.9711
+Argentina,ARG,2026,0.9093
+Armenia,ARM,2026,0.824
+Antigua and Barbuda,ATG,2026,0.5837
+Australia,AUS,2026,0.9513
+Austria,AUT,2026,0.9015
+Azerbaijan,AZE,2026,0.8847
+Burundi,BDI,2026,0.3896
+Belgium,BEL,2026,0.8112
+Benin,BEN,2026,0.5594
+Burkina Faso,BFA,2026,0.3335
+Bangladesh,BGD,2026,0.6893
+Bulgaria,BGR,2026,0.8034
+Bahrain,BHR,2026,0.942
+Bahamas,BHS,2026,0.6825
+Bosnia And Herzegovina,BIH,2026,0.5837
+Belarus,BLR,2026,0.7518
+Belize,BLZ,2026,0.5074
+Bolivia,BOL,2026,0.7446
+Brazil,BRA,2026,0.8831
+Barbados,BRB,2026,0.6517
+Brunei Darussalam,BRN,2026,0.7251
+Bhutan,BTN,2026,0.7213
+Botswana,BWA,2026,0.4533
+Central African Republic,CAF,2026,0.0996
+Canada,CAN,2026,0.8861
+Switzerland,CHE,2026,0.8561
+Chile,CHL,2026,0.896
+China,CHN,2026,0.8743
+Cote D'Ivoire,CIV,2026,0.6095
+Cameroon,CMR,2026,0.5986
+Dr Congo,COD,2026,0.306
+Congo Republic,COG,2026,0.4784
+Colombia,COL,2026,0.7982
+Comoros,COM,2026,0.3232
+Cabo Verde,CPV,2026,0.6624
+Costa Rica,CRI,2026,0.7804
+Cuba,CUB,2026,0.5725
+Cyprus,CYP,2026,0.887
+Czechia,CZE,2026,0.8126
+Germany,DEU,2026,0.9278
+Djibouti,DJI,2026,0.3146
+Dominica,DMA,2026,0.5677
+Denmark,DNK,2026,0.9777
+Dominican Republic,DOM,2026,0.7612
+Algeria,DZA,2026,0.6317
+Ecuador,ECU,2026,0.7659
+Egypt,EGY,2026,0.6584
+Eritrea,ERI,2026,0.1689
+Spain,ESP,2026,0.9497
+Estonia,EST,2026,0.9542
+Ethiopia,ETH,2026,0.471
+Finland,FIN,2026,0.9534
+Fiji,FJI,2026,0.7972
+France,FRA,2026,0.8655
+Micronesia,FSM,2026,0.4012
+Gabon,GAB,2026,0.5175
+United Kingdom,GBR,2026,0.9553
+Georgia,GEO,2026,0.8066
+Ghana,GHA,2026,0.6337
+Guinea,GIN,2026,0.433
+Gambia,GMB,2026,0.3895
+Guinea-Bissau,GNB,2026,0.2444
+Equatorial Guinea,GNQ,2026,0.259
+Greece,GRC,2026,0.8856
+Grenada,GRD,2026,0.6526
+Guatemala,GTM,2026,0.6041
+Guyana,GUY,2026,0.5603
+Honduras,HND,2026,0.4771
+Croatia,HRV,2026,0.8615
+Haiti,HTI,2026,0.2462
+Hungary,HUN,2026,0.7985
+Indonesia,IDN,2026,0.7645
+India,IND,2026,0.7592
+Ireland,IRL,2026,0.9196
+Iran,IRN,2026,0.7427
+Iraq,IRQ,2026,0.4718
+Iceland,ISL,2026,0.9557
+Israel,ISR,2026,0.9116
+Italy,ITA,2026,0.8687
+Jamaica,JAM,2026,0.6866
+Jordan,JOR,2026,0.7177
+Japan,JPN,2026,0.8968
+Kazakhstan,KAZ,2026,0.9363
+Kenya,KEN,2026,0.676
+Kyrgyzstan,KGZ,2026,0.7534
+Cambodia,KHM,2026,0.7454
+Kiribati,KIR,2026,0.4975
+St. Kitts And Nevis,KNA,2026,0.7582
+South Korea,KOR,2026,0.9794
+Kuwait,KWT,2026,0.7572
+Laos,LAO,2026,0.4071
+Lebanon,LBN,2026,0.5645
+Liberia,LBR,2026,0.3241
+Libya,LBY,2026,0.5644
+St. Lucia,LCA,2026,0.6668
+Liechtenstein,LIE,2026,0.7938
+Sri Lanka,LKA,2026,0.6577
+Lesotho,LSO,2026,0.4019
+Lithuania,LTU,2026,0.9134
+Luxembourg,LUX,2026,0.8426
+Latvia,LVA,2026,0.9052
+Morocco,MAR,2026,0.735
+Monaco,MCO,2026,0.8703
+Moldova,MDA,2026,0.8039
+Madagascar,MDG,2026,0.3873
+Maldives,MDV,2026,0.666
+Mexico,MEX,2026,0.7411
+Marshall Islands,MHL,2026,0.535
+North Macedonia,MKD,2026,0.7841
+Mali,MLI,2026,0.4352
+Malta,MLT,2026,0.8799
+Myanmar,MMR,2026,0.5612
+Montenegro,MNE,2026,0.7643
+Mongolia,MNG,2026,0.871
+Mozambique,MOZ,2026,0.2812
+Mauritania,MRT,2026,0.4972
+Mauritius,MUS,2026,0.7226
+Malawi,MWI,2026,0.4082
+Malaysia,MYS,2026,0.7748
+Namibia,NAM,2026,0.6817
+Niger,NER,2026,0.3178
+Nigeria,NGA,2026,0.5747
+Nicaragua,NIC,2026,0.5887
+Netherlands,NLD,2026,0.9392
+Norway,NOR,2026,0.9474
+Nepal,NPL,2026,0.6554
+Nauru,NRU,2026,0.5274
+New Zealand,NZL,2026,0.9181
+Oman,OMN,2026,0.8875
+Pakistan,PAK,2026,0.6264
+Panama,PAN,2026,0.6716
+Peru,PER,2026,0.7638
+Philippines,PHL,2026,0.8241
+Palau,PLW,2026,0.6308
+Papua New Guinea,PNG,2026,0.533
+Poland,POL,2026,0.9165
+North Korea,PRK,2026,0.2166
+Portugal,PRT,2026,0.8051
+Paraguay,PRY,2026,0.7244
+Palestine,PSE,2026,0.5749
+Qatar,QAT,2026,0.8051
+Romania,ROU,2026,0.7678
+Russia,RUS,2026,0.844
+Rwanda,RWA,2026,0.6725
+Saudi Arabia,SAU,2026,0.9721
+Sudan,SDN,2026,0.2212
+Senegal,SEN,2026,0.5567
+Singapore,SGP,2026,0.9722
+Solomon Islands,SLB,2026,0.3502
+Sierra Leone,SLE,2026,0.2939
+El Salvador,SLV,2026,0.5994
+San Marino,SMR,2026,0.6561
+Somalia,SOM,2026,0.157
+Serbia,SRB,2026,0.9156
+South Sudan,SSD,2026,0.2213
+São Tomé and Principe,STP,2026,0.4382
+Suriname,SUR,2026,0.7105
+Slovakia,SVK,2026,0.8645
+Slovenia,SVN,2026,0.8951
+Sweden,SWE,2026,0.9306
+Eswatini,SWZ,2026,0.5979
+Seychelles,SYC,2026,0.601
+Syria,SYR,2026,0.341
+Chad,TCD,2026,0.1981
+Togo,TGO,2026,0.5578
+Thailand,THA,2026,0.7732
+Tajikistan,TJK,2026,0.5782
+Turkmenistan,TKM,2026,0.5388
+Timor-Leste,TLS,2026,0.3427
+Tonga,TON,2026,0.5984
+Trinidad And Tobago,TTO,2026,0.7784
+Tunisia,TUN,2026,0.7086
+Turkey,TUR,2026,0.8855
+Tuvalu,TUV,2026,0.5618
+Tanzania,TZA,2026,0.4915
+Uganda,UGA,2026,0.5513
+Ukraine,UKR,2026,0.8982
+Uruguay,URY,2026,0.8494
+United States,USA,2026,0.944
+Uzbekistan,UZB,2026,0.893
+St. Vincent And The Grenadines,VCT,2026,0.6319
+Venezuela,VEN,2026,0.4788
+Vietnam,VNM,2026,0.764
+Vanuatu,VUT,2026,0.5782
+Samoa,WSM,2026,0.6746
+Yemen,YEM,2026,0.2473
+South Africa,ZAF,2026,0.8379
+Zambia,ZMB,2026,0.6853
+Zimbabwe,ZWE,2026,0.6081

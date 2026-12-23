@@ -1,0 +1,238 @@
+# Hung, J. (2027). AI policy initiatives reported by governments [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-policy-initiatives-reported-by-governments
+# Data: OECD and European Commission (STIP Compass) (2025), EC-OECD STIP survey: science, technology and innovation policy initiatives (2017, 2021, 2023 and 2025 rounds), processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: Not confirmed: the downloaded files state no licence, and the STIP Compass portal (stip.oecd.org) could not be read when the data were compiled.
+Entity,Code,Year,STIP Compass: policy initiatives tagged 'artificial intelligence',STIP Compass: all policy initiatives reported in the survey round
+Argentina,ARG,2017,1.0,78.0
+Argentina,ARG,2021,3.0,63.0
+Argentina,ARG,2023,0.0,56.0
+Argentina,ARG,2025,5.0,71.0
+Armenia,ARM,2025,1.0,43.0
+Australia,AUS,2017,0.0,182.0
+Australia,AUS,2021,13.0,234.0
+Australia,AUS,2023,9.0,209.0
+Australia,AUS,2025,4.0,197.0
+Austria,AUT,2017,2.0,188.0
+Austria,AUT,2021,3.0,182.0
+Austria,AUT,2023,3.0,199.0
+Austria,AUT,2025,5.0,217.0
+Belgium,BEL,2017,0.0,235.0
+Belgium,BEL,2021,3.0,276.0
+Belgium,BEL,2023,12.0,289.0
+Belgium,BEL,2025,23.0,345.0
+Bulgaria,BGR,2017,0.0,34.0
+Bulgaria,BGR,2021,1.0,51.0
+Bulgaria,BGR,2023,1.0,67.0
+Bulgaria,BGR,2025,2.0,73.0
+Bosnia And Herzegovina,BIH,2021,0.0,36.0
+Bosnia And Herzegovina,BIH,2023,1.0,36.0
+Bosnia And Herzegovina,BIH,2025,0.0,35.0
+Brazil,BRA,2017,0.0,122.0
+Brazil,BRA,2021,2.0,169.0
+Brazil,BRA,2023,1.0,176.0
+Brazil,BRA,2025,3.0,203.0
+Canada,CAN,2017,2.0,131.0
+Canada,CAN,2021,5.0,249.0
+Canada,CAN,2023,8.0,242.0
+Canada,CAN,2025,8.0,223.0
+Switzerland,CHE,2017,0.0,99.0
+Switzerland,CHE,2021,2.0,91.0
+Switzerland,CHE,2023,2.0,96.0
+Switzerland,CHE,2025,1.0,108.0
+Chile,CHL,2017,0.0,85.0
+Chile,CHL,2021,2.0,101.0
+Chile,CHL,2023,2.0,94.0
+Chile,CHL,2025,6.0,86.0
+China,CHN,2017,2.0,55.0
+China,CHN,2021,2.0,77.0
+China,CHN,2023,8.0,125.0
+China,CHN,2025,6.0,72.0
+Colombia,COL,2017,0.0,106.0
+Colombia,COL,2021,6.0,105.0
+Colombia,COL,2023,0.0,57.0
+Colombia,COL,2025,6.0,86.0
+Costa Rica,CRI,2017,0.0,71.0
+Costa Rica,CRI,2021,3.0,107.0
+Costa Rica,CRI,2023,3.0,90.0
+Costa Rica,CRI,2025,6.0,83.0
+Cyprus,CYP,2017,0.0,49.0
+Cyprus,CYP,2021,1.0,51.0
+Cyprus,CYP,2023,2.0,53.0
+Cyprus,CYP,2025,2.0,57.0
+Czechia,CZE,2017,0.0,60.0
+Czechia,CZE,2021,5.0,48.0
+Czechia,CZE,2023,4.0,82.0
+Czechia,CZE,2025,5.0,104.0
+Germany,DEU,2017,2.0,155.0
+Germany,DEU,2021,25.0,253.0
+Germany,DEU,2023,24.0,285.0
+Germany,DEU,2025,22.0,242.0
+Denmark,DNK,2017,0.0,81.0
+Denmark,DNK,2021,3.0,94.0
+Denmark,DNK,2023,2.0,94.0
+Denmark,DNK,2025,2.0,95.0
+Egypt,EGY,2017,0.0,19.0
+Egypt,EGY,2023,9.0,83.0
+Egypt,EGY,2025,9.0,76.0
+Spain,ESP,2017,0.0,177.0
+Spain,ESP,2021,5.0,180.0
+Spain,ESP,2023,15.0,254.0
+Spain,ESP,2025,21.0,369.0
+Estonia,EST,2017,0.0,63.0
+Estonia,EST,2021,0.0,60.0
+Estonia,EST,2023,0.0,66.0
+Estonia,EST,2025,2.0,83.0
+Finland,FIN,2017,1.0,93.0
+Finland,FIN,2021,6.0,121.0
+Finland,FIN,2023,5.0,140.0
+Finland,FIN,2025,5.0,133.0
+France,FRA,2017,1.0,129.0
+France,FRA,2021,6.0,193.0
+France,FRA,2023,7.0,201.0
+France,FRA,2025,9.0,234.0
+United Kingdom,GBR,2017,2.0,154.0
+United Kingdom,GBR,2021,10.0,240.0
+United Kingdom,GBR,2023,12.0,264.0
+United Kingdom,GBR,2025,8.0,283.0
+Georgia,GEO,2025,1.0,44.0
+Greece,GRC,2017,0.0,63.0
+Greece,GRC,2021,3.0,75.0
+Greece,GRC,2023,3.0,118.0
+Greece,GRC,2025,10.0,124.0
+Croatia,HRV,2017,0.0,73.0
+Croatia,HRV,2021,0.0,44.0
+Croatia,HRV,2023,0.0,71.0
+Croatia,HRV,2025,3.0,105.0
+Hungary,HUN,2017,0.0,146.0
+Hungary,HUN,2021,4.0,129.0
+Hungary,HUN,2023,8.0,148.0
+Hungary,HUN,2025,14.0,210.0
+Indonesia,IDN,2017,0.0,44.0
+Indonesia,IDN,2025,0.0,56.0
+India,IND,2023,2.0,128.0
+India,IND,2025,4.0,148.0
+Ireland,IRL,2017,0.0,154.0
+Ireland,IRL,2021,1.0,148.0
+Ireland,IRL,2023,1.0,187.0
+Ireland,IRL,2025,6.0,251.0
+Iceland,ISL,2017,0.0,22.0
+Iceland,ISL,2021,2.0,33.0
+Iceland,ISL,2023,2.0,47.0
+Iceland,ISL,2025,2.0,52.0
+Israel,ISR,2017,0.0,85.0
+Israel,ISR,2021,4.0,101.0
+Israel,ISR,2023,4.0,96.0
+Israel,ISR,2025,3.0,93.0
+Italy,ITA,2017,2.0,207.0
+Italy,ITA,2021,4.0,146.0
+Italy,ITA,2023,4.0,120.0
+Italy,ITA,2025,4.0,100.0
+Japan,JPN,2017,1.0,81.0
+Japan,JPN,2021,7.0,109.0
+Japan,JPN,2023,7.0,102.0
+Japan,JPN,2025,7.0,108.0
+Kazakhstan,KAZ,2017,0.0,8.0
+Kazakhstan,KAZ,2021,0.0,72.0
+Kazakhstan,KAZ,2023,0.0,69.0
+Kazakhstan,KAZ,2025,0.0,67.0
+South Korea,KOR,2017,4.0,94.0
+South Korea,KOR,2021,7.0,163.0
+South Korea,KOR,2023,15.0,280.0
+South Korea,KOR,2025,18.0,295.0
+Lithuania,LTU,2017,0.0,94.0
+Lithuania,LTU,2021,2.0,96.0
+Lithuania,LTU,2023,2.0,94.0
+Lithuania,LTU,2025,2.0,95.0
+Luxembourg,LUX,2017,1.0,72.0
+Luxembourg,LUX,2021,2.0,71.0
+Luxembourg,LUX,2023,2.0,76.0
+Luxembourg,LUX,2025,2.0,66.0
+Latvia,LVA,2017,0.0,61.0
+Latvia,LVA,2021,0.0,55.0
+Latvia,LVA,2023,0.0,49.0
+Latvia,LVA,2025,2.0,52.0
+Morocco,MAR,2017,1.0,55.0
+Moldova,MDA,2025,1.0,26.0
+Mexico,MEX,2017,0.0,40.0
+Mexico,MEX,2021,2.0,42.0
+Mexico,MEX,2023,2.0,46.0
+Mexico,MEX,2025,0.0,48.0
+North Macedonia,MKD,2021,0.0,17.0
+North Macedonia,MKD,2023,0.0,20.0
+North Macedonia,MKD,2025,0.0,16.0
+Malta,MLT,2017,1.0,76.0
+Malta,MLT,2021,4.0,88.0
+Malta,MLT,2023,4.0,102.0
+Malta,MLT,2025,7.0,110.0
+Montenegro,MNE,2021,0.0,36.0
+Montenegro,MNE,2023,0.0,32.0
+Montenegro,MNE,2025,0.0,30.0
+Malaysia,MYS,2017,0.0,71.0
+Malaysia,MYS,2021,1.0,184.0
+Malaysia,MYS,2023,1.0,160.0
+Malaysia,MYS,2025,1.0,156.0
+Netherlands,NLD,2017,1.0,133.0
+Netherlands,NLD,2021,0.0,125.0
+Netherlands,NLD,2023,0.0,142.0
+Netherlands,NLD,2025,1.0,162.0
+Norway,NOR,2017,0.0,135.0
+Norway,NOR,2021,5.0,170.0
+Norway,NOR,2023,7.0,178.0
+Norway,NOR,2025,9.0,200.0
+New Zealand,NZL,2017,1.0,51.0
+New Zealand,NZL,2021,1.0,106.0
+New Zealand,NZL,2023,1.0,121.0
+New Zealand,NZL,2025,3.0,98.0
+Peru,PER,2017,0.0,75.0
+Peru,PER,2021,0.0,101.0
+Peru,PER,2023,0.0,64.0
+Peru,PER,2025,3.0,81.0
+Poland,POL,2017,2.0,148.0
+Poland,POL,2021,2.0,185.0
+Poland,POL,2023,6.0,279.0
+Poland,POL,2025,16.0,360.0
+Portugal,PRT,2017,0.0,132.0
+Portugal,PRT,2021,7.0,251.0
+Portugal,PRT,2023,11.0,360.0
+Portugal,PRT,2025,15.0,417.0
+Romania,ROU,2017,0.0,36.0
+Romania,ROU,2021,2.0,37.0
+Romania,ROU,2023,3.0,44.0
+Romania,ROU,2025,5.0,44.0
+Russia,RUS,2017,1.0,88.0
+Russia,RUS,2021,10.0,164.0
+Serbia,SRB,2021,2.0,43.0
+Serbia,SRB,2023,3.0,47.0
+Serbia,SRB,2025,3.0,45.0
+Slovakia,SVK,2017,1.0,33.0
+Slovakia,SVK,2021,2.0,26.0
+Slovakia,SVK,2023,1.0,34.0
+Slovakia,SVK,2025,1.0,34.0
+Slovenia,SVN,2017,1.0,135.0
+Slovenia,SVN,2021,3.0,111.0
+Slovenia,SVN,2023,2.0,126.0
+Slovenia,SVN,2025,4.0,123.0
+Sweden,SWE,2017,0.0,70.0
+Sweden,SWE,2021,2.0,80.0
+Sweden,SWE,2023,1.0,100.0
+Sweden,SWE,2025,0.0,100.0
+Thailand,THA,2017,1.0,76.0
+Thailand,THA,2021,4.0,96.0
+Thailand,THA,2023,4.0,129.0
+Thailand,THA,2025,10.0,172.0
+Turkey,TUR,2017,0.0,136.0
+Turkey,TUR,2021,10.0,257.0
+Turkey,TUR,2023,10.0,329.0
+Turkey,TUR,2025,18.0,391.0
+Ukraine,UKR,2021,2.0,76.0
+Ukraine,UKR,2023,2.0,77.0
+Ukraine,UKR,2025,4.0,91.0
+United States,USA,2017,0.0,26.0
+United States,USA,2021,21.0,261.0
+United States,USA,2023,20.0,298.0
+United States,USA,2025,17.0,287.0
+Vietnam,VNM,2023,1.0,6.0
+Vietnam,VNM,2025,1.0,5.0
+South Africa,ZAF,2017,0.0,142.0
+South Africa,ZAF,2021,0.0,123.0
+South Africa,ZAF,2023,0.0,131.0
+South Africa,ZAF,2025,0.0,138.0

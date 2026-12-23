@@ -1,0 +1,3850 @@
+{
+ "wave": "GAID wave 2, version 1",
+ "doi": "https://doi.org/10.7910/DVN/CO99MB",
+ "built": "2026-12-22",
+ "indicators": [
+  {
+   "id": "W2-001",
+   "slug": "share-of-developers-using-ai-tools-in-their-work",
+   "title": "Share of developers using AI tools in their work",
+   "question": "What share of developers use AI tools in their work?",
+   "domain": "adoption",
+   "domain_label": "Adoption",
+   "section": "People and use",
+   "unit": "Percent",
+   "type": "Percentage",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2023,
+    2025
+   ],
+   "countries": 108,
+   "licence": {
+    "group": 4,
+    "label": "Share-alike or copyleft",
+    "statement": "Chart and data: ODbL 1.0 (https://opendatacommons.org/licenses/odbl/1-0/), cell contents DbCL 1.0; attribution ‘Stack Overflow Developer Survey, Stack Exchange Inc.’ (archive README and survey site footer) (share-alike terms of the source)",
+    "download": false
+   },
+   "source": {
+    "id": "stackoverflow_dev_survey",
+    "name": "Stack Overflow (Stack Exchange Inc.)",
+    "year": "2026",
+    "dataset": "Stack Overflow Developer Survey",
+    "url": "https://survey.stackoverflow.co/",
+    "kind": "Survey, opt-in or panel sample",
+    "data_line": "Stack Overflow (Stack Exchange Inc.) (2026), Stack Overflow Developer Survey"
+   },
+   "default_countries": [
+    "NPL",
+    "LKA",
+    "GHA",
+    "IRN",
+    "TWN",
+    "COL"
+   ]
+  },
+  {
+   "id": "W2-002",
+   "slug": "share-of-the-working-age-population-using-ai",
+   "title": "Share of the working-age population using AI",
+   "question": "What share of the working-age population uses AI?",
+   "domain": "adoption",
+   "domain_label": "Adoption",
+   "section": "People and use",
+   "unit": "Percentage of working-age population",
+   "type": "Percentage",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "bar"
+   ],
+   "years": [
+    2026,
+    2026
+   ],
+   "countries": 147,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: MIT (repository licence, microsoft/ai-diffusion-report); the report asks users to cite the technical paper, arXiv 2511.02781",
+    "download": true
+   },
+   "source": {
+    "id": "microsoft_ai_diffusion",
+    "name": "Microsoft AI Economy Institute - AI Diffusion Report",
+    "year": "2026",
+    "dataset": "AI Diffusion Report, Q2 2026 update",
+    "url": "https://github.com/microsoft/ai-diffusion-report/blob/main/data/AI_Diffusion_Q22026_Update.csv",
+    "kind": "Platform, administrative or measurement data",
+    "data_line": "Microsoft AI Economy Institute - AI Diffusion Report (2026), AI Diffusion Report, Q2 2026 update"
+   },
+   "default_countries": [
+    "ARE",
+    "SGP",
+    "IRL",
+    "FRA",
+    "CAN",
+    "TWN"
+   ]
+  },
+  {
+   "id": "W2-003",
+   "slug": "rank-of-chatgpt-messages-per-person",
+   "title": "Rank of ChatGPT messages per person",
+   "question": "How intensively do people in each country use ChatGPT?",
+   "domain": "adoption",
+   "domain_label": "Adoption",
+   "section": "People and use",
+   "unit": "Rank",
+   "type": "Rank",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2025,
+    2026
+   ],
+   "countries": 173,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), per https://openai.com/signals/data-download/ and the README in the bundle",
+    "download": true
+   },
+   "source": {
+    "id": "openai_signals",
+    "name": "OpenAI",
+    "year": "2026",
+    "dataset": "OpenAI Signals public data release (CSV bundle, README version 3.0)",
+    "url": "https://openai.com/signals/data-download/",
+    "kind": "Platform, administrative or measurement data",
+    "data_line": "OpenAI (2026), OpenAI Signals public data release (CSV bundle, README version 3.0)"
+   },
+   "default_countries": [
+    "AZE",
+    "SGP",
+    "NLD",
+    "EST",
+    "MLT",
+    "CYM"
+   ]
+  },
+  {
+   "id": "W2-004",
+   "slug": "share-of-people-using-ai-chatbots-for-news-each-week",
+   "title": "Share of people using AI chatbots for news each week",
+   "question": "What share of people use AI chatbots for news?",
+   "domain": "adoption",
+   "domain_label": "Adoption",
+   "section": "People and use",
+   "unit": "Percent",
+   "type": "Percentage",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "bar"
+   ],
+   "years": [
+    2026,
+    2026
+   ],
+   "countries": 43,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), per the report record in the Oxford University Research Archive",
+    "download": true
+   },
+   "source": {
+    "id": "reuters_dnr_2026_ai_chatbots",
+    "name": "Reuters Institute for the Study of Journalism, University of Oxford",
+    "year": "2026",
+    "dataset": "Digital News Report 2026, country and market pages",
+    "url": "https://reutersinstitute.politics.ox.ac.uk/sites/default/files/2026-06/DNR%202026%20FINAL_2.pdf",
+    "kind": "Survey, opt-in or panel sample",
+    "data_line": "Reuters Institute for the Study of Journalism, University of Oxford (2026), Digital News Report 2026, country and market pages"
+   },
+   "default_countries": [
+    "KOR",
+    "TUR",
+    "BRA",
+    "HKG",
+    "CAN",
+    "TWN"
+   ]
+  },
+  {
+   "id": "W2-005",
+   "slug": "share-of-people-using-generative-ai-tools",
+   "title": "Share of people using generative AI tools",
+   "question": "What share of people use generative AI tools?",
+   "domain": "adoption",
+   "domain_label": "Adoption",
+   "section": "People and use",
+   "unit": "Percentage of individuals",
+   "type": "Percentage",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "bar"
+   ],
+   "years": [
+    2025,
+    2025
+   ],
+   "countries": 35,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (Eurostat copyright notice, https://ec.europa.eu/eurostat/web/main/help/copyright-notice)",
+    "download": true
+   },
+   "source": {
+    "id": "eurostat_isoc_ai_iaiu",
+    "name": "Eurostat",
+    "year": "2026",
+    "dataset": "Eurostat - Individuals using generative AI tools (isoc_ai_iaiu)",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ai_iaiu?lang=EN",
+    "kind": "Official statistics",
+    "data_line": "Eurostat (2026), Eurostat - Individuals using generative AI tools (isoc_ai_iaiu)"
+   },
+   "default_countries": [
+    "NOR",
+    "DNK",
+    "CHE",
+    "EST",
+    "MLT",
+    "KSV"
+   ]
+  },
+  {
+   "id": "W2-006",
+   "slug": "share-of-businesses-using-ai",
+   "title": "Share of businesses using AI",
+   "question": "What share of businesses use AI?",
+   "domain": "adoption",
+   "domain_label": "Adoption",
+   "section": "People and use",
+   "unit": "Percentage of enterprises",
+   "type": "Percentage",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2017,
+    2025
+   ],
+   "countries": 38,
+   "licence": {
+    "group": 3,
+    "label": "Licence not confirmed",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Not confirmed: the OECD terms of use (https://www.oecd.org/en/about/terms-conditions.html) could not be read when the data were compiled",
+    "download": true
+   },
+   "source": {
+    "id": "oecd_ai",
+    "name": "OECD.ai",
+    "year": "2026",
+    "dataset": "OECD ICT Access and Usage by Businesses",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.STI.DEP,DSD_ICT_B@DF_BUSINESSES,/all?dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+    "kind": "Compilation of other sources",
+    "data_line": "OECD.ai (2026), OECD ICT Access and Usage by Businesses"
+   },
+   "default_countries": [
+    "DNK",
+    "FIN",
+    "SWE",
+    "BEL",
+    "BRA"
+   ]
+  },
+  {
+   "id": "W2-007",
+   "slug": "claude-usage-relative-to-working-age-population",
+   "title": "Claude usage relative to working-age population",
+   "question": "How intensively do people in each country use Claude, relative to population?",
+   "domain": "adoption",
+   "domain_label": "Adoption",
+   "section": "People and use",
+   "unit": "Index (1 = usage share equal to working-age population share)",
+   "type": "Score",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "bar"
+   ],
+   "years": [
+    2026,
+    2026
+   ],
+   "countries": 121,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY, version not stated (‘Data released under CC-BY’, release_2026_06_26/data_documentation.md and the dataset card)",
+    "download": true
+   },
+   "source": {
+    "id": "anthropic_economic_index",
+    "name": "Anthropic",
+    "year": "2026",
+    "dataset": "Anthropic Economic Index, release 2026-06-26 (Claude.ai, by country)",
+    "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex",
+    "kind": "Platform, administrative or measurement data",
+    "data_line": "Anthropic (2026), Anthropic Economic Index, release 2026-06-26 (Claude.ai, by country)"
+   },
+   "default_countries": [
+    "AUS",
+    "SGP",
+    "CHE",
+    "LUX",
+    "CAN",
+    "MLT"
+   ]
+  },
+  {
+   "id": "W2-008",
+   "slug": "adherence-to-the-oecd-ai-principles",
+   "title": "Adherence to the OECD AI Principles",
+   "question": "Which countries adhere to the OECD AI Principles?",
+   "domain": "international_cooperation",
+   "domain_label": "International cooperation",
+   "section": "Governance",
+   "unit": "Roster (1 = listed)",
+   "type": "Binary",
+   "status_list": true,
+   "views": [
+    "table",
+    "map"
+   ],
+   "years": [
+    2026,
+    2026
+   ],
+   "countries": 46,
+   "licence": {
+    "group": 2,
+    "label": "Facts only, terms silent",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: No data licence stated; page footer ‘© 2026 OECD. All rights reserved’",
+    "download": true
+   },
+   "source": {
+    "id": "oecd_ai_recommendation_adherents",
+    "name": "Organisation for Economic Co-operation and Development (OECD)",
+    "year": "2026",
+    "dataset": "Adherents to the Recommendation of the Council on Artificial Intelligence (OECD AI Principles)",
+    "url": "https://oecd.ai/en/ai-principles",
+    "kind": "Signatory, membership, vote or legal status list",
+    "data_line": "Organisation for Economic Co-operation and Development (OECD) (2026), Adherents to the Recommendation of the Council on Artificial Intelligence (OECD AI Principles)"
+   },
+   "default_countries": []
+  },
+  {
+   "id": "W2-009",
+   "slug": "un-vote-on-the-international-day-of-safe-secure-and-trustworthy-ai",
+   "title": "UN vote on the International Day of Safe, Secure and Trustworthy AI",
+   "question": "How did countries vote on the UN International Day of Safe, Secure and Trustworthy AI?",
+   "domain": "international_cooperation",
+   "domain_label": "International cooperation",
+   "section": "Governance",
+   "unit": "Vote code (1 yes, 2 no, 3 abstention, 4 non-voting)",
+   "type": "Categorical code",
+   "status_list": true,
+   "views": [
+    "table",
+    "map"
+   ],
+   "years": [
+    2026,
+    2026
+   ],
+   "countries": 193,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: ‘Copyright, United Nations; Non commercial use, with attribution’ (metadata file 2026_10_15_votes_ga_1.md), referring to https://digitallibrary.un.org/pages/?ln=en&page=tos and https://www.un.org/en/about-us/terms-of-use",
+    "download": true
+   },
+   "source": {
+    "id": "undl_unga_votes",
+    "name": "United Nations (UN Dag Hammarskjöld Library)",
+    "year": "2026",
+    "dataset": "United Nations General Assembly Voting Data: resolutions 1 to 81/1, version 6 (votes on AI resolutions)",
+    "url": "https://digitallibrary.un.org/record/4060887",
+    "kind": "Signatory, membership, vote or legal status list",
+    "data_line": "United Nations (UN Dag Hammarskjöld Library) (2026), United Nations General Assembly Voting Data: resolutions 1 to 81/1, version 6 (votes on AI resolutions)"
+   },
+   "default_countries": []
+  },
+  {
+   "id": "W2-010",
+   "slug": "signatories-of-the-paris-ai-action-summit-statement",
+   "title": "Signatories of the Paris AI Action Summit statement",
+   "question": "Which countries signed the Paris AI Action Summit statement?",
+   "domain": "international_cooperation",
+   "domain_label": "International cooperation",
+   "section": "Governance",
+   "unit": "Endorsement (1 = listed)",
+   "type": "Binary",
+   "status_list": true,
+   "views": [
+    "table",
+    "map"
+   ],
+   "years": [
+    2025,
+    2025
+   ],
+   "countries": 63,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: elysee.fr legal notice (https://www.elysee.fr/en/legal): official statements of the Presidency are not covered by copyright and may be reproduced freely",
+    "download": true
+   },
+   "source": {
+    "id": "paris_ai_action_statement",
+    "name": "Élysée (Presidency of the French Republic)",
+    "year": "2025",
+    "dataset": "Statement on Inclusive and Sustainable Artificial Intelligence for People and the Planet",
+    "url": "https://www.elysee.fr/en/emmanuel-macron/2025/02/11/statement-on-inclusive-and-sustainable-artificial-intelligence-for-people-and-the-planet",
+    "kind": "Signatory, membership, vote or legal status list",
+    "data_line": "Élysée (Presidency of the French Republic) (2025), Statement on Inclusive and Sustainable Artificial Intelligence for People and the Planet"
+   },
+   "default_countries": []
+  },
+  {
+   "id": "W2-011",
+   "slug": "endorsements-of-the-bletchley-declaration",
+   "title": "Endorsements of the Bletchley Declaration",
+   "question": "Which countries endorsed the Bletchley Declaration?",
+   "domain": "international_cooperation",
+   "domain_label": "International cooperation",
+   "section": "Governance",
+   "unit": "Endorsement (1 = listed)",
+   "type": "Binary",
+   "status_list": true,
+   "views": [
+    "table",
+    "map"
+   ],
+   "years": [
+    2023,
+    2024
+   ],
+   "countries": 29,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Open Government Licence v3.0 (statement on the GOV.UK page)",
+    "download": true
+   },
+   "source": {
+    "id": "bletchley_declaration",
+    "name": "UK Government (GOV.UK)",
+    "year": "2023",
+    "dataset": "The Bletchley Declaration by Countries Attending the AI Safety Summit, 1-2 November 2023",
+    "url": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration/the-bletchley-declaration-by-countries-attending-the-ai-safety-summit-1-2-november-2023",
+    "kind": "Signatory, membership, vote or legal status list",
+    "data_line": "UK Government (GOV.UK) (2023), The Bletchley Declaration by Countries Attending the AI Safety Summit, 1-2 November 2023"
+   },
+   "default_countries": []
+  },
+  {
+   "id": "W2-012",
+   "slug": "members-of-the-international-network-of-ai-safety-institutes",
+   "title": "Members of the international network of AI safety institutes",
+   "question": "Which countries belong to the international network of AI safety institutes?",
+   "domain": "international_cooperation",
+   "domain_label": "International cooperation",
+   "section": "Governance",
+   "unit": "Membership (1 = listed)",
+   "type": "Binary",
+   "status_list": true,
+   "views": [
+    "table",
+    "map"
+   ],
+   "years": [
+    2026,
+    2026
+   ],
+   "countries": 9,
+   "licence": {
+    "group": 2,
+    "label": "Facts only, terms silent",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Not stated on the page (aisi.gov.uk)",
+    "download": true
+   },
+   "source": {
+    "id": "naaimes",
+    "name": "AI Security Institute (UK), blog post",
+    "year": "2026",
+    "dataset": "NAAIMES member institutes",
+    "url": "https://www.aisi.gov.uk/blog/international-evaluation-best-practice-and-open-questions-in-ai-measurement",
+    "kind": "Signatory, membership, vote or legal status list",
+    "data_line": "AI Security Institute (UK), blog post (2026), NAAIMES member institutes"
+   },
+   "default_countries": []
+  },
+  {
+   "id": "W2-013",
+   "slug": "members-of-the-hiroshima-ai-process-friends-group",
+   "title": "Members of the Hiroshima AI Process Friends Group",
+   "question": "Which countries belong to the Hiroshima AI Process Friends Group?",
+   "domain": "international_cooperation",
+   "domain_label": "International cooperation",
+   "section": "Governance",
+   "unit": "Membership (1 = listed)",
+   "type": "Binary",
+   "status_list": true,
+   "views": [
+    "table",
+    "map"
+   ],
+   "years": [
+    2026,
+    2026
+   ],
+   "countries": 69,
+   "licence": {
+    "group": 2,
+    "label": "Facts only, terms silent",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Not stated; site footer ‘Copyright© Hiroshima AI Process. All Rights Reserved.’ Facts (country membership) only are included.",
+    "download": true
+   },
+   "source": {
+    "id": "haip_friends_group",
+    "name": "Hiroshima AI Process (Ministry of Internal Affairs and Communications, Japan)",
+    "year": "2026",
+    "dataset": "Hiroshima AI Process Friends Group: membership",
+    "url": "https://www.soumu.go.jp/hiroshimaaiprocess/en/supporters.html",
+    "kind": "Signatory, membership, vote or legal status list",
+    "data_line": "Hiroshima AI Process (Ministry of Internal Affairs and Communications, Japan) (2026), Hiroshima AI Process Friends Group: membership"
+   },
+   "default_countries": []
+  },
+  {
+   "id": "W2-014",
+   "slug": "ai-and-democratic-values-index-score",
+   "title": "AI and Democratic Values Index score",
+   "question": "How well do national AI policies reflect democratic values?",
+   "domain": "policy_regulation",
+   "domain_label": "Policy and regulation",
+   "section": "Governance",
+   "unit": "Score (0 to 12)",
+   "type": "Score",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "bar"
+   ],
+   "years": [
+    2026,
+    2026
+   ],
+   "countries": 90,
+   "licence": {
+    "group": 5,
+    "label": "Restrictive or unstated",
+    "statement": "Data © Center for AI and Digital Policy (CAIDP), shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "download": false
+   },
+   "source": {
+    "id": "caidp_aidv",
+    "name": "Center for AI and Digital Policy (CAIDP)",
+    "year": "2026",
+    "dataset": "Artificial Intelligence and Democratic Values, CAIDP Index 2026, Evaluation Grid",
+    "url": "https://www.caidp.org/reports/caidp-index-2026/",
+    "kind": "Composite index",
+    "data_line": "Center for AI and Digital Policy (CAIDP) (2026), Artificial Intelligence and Democratic Values, CAIDP Index 2026, Evaluation Grid"
+   },
+   "default_countries": [
+    "CAN",
+    "JPN",
+    "CHE",
+    "GBR",
+    "URY",
+    "ISR"
+   ]
+  },
+  {
+   "id": "W2-015",
+   "slug": "status-of-national-ai-strategies",
+   "title": "Status of national AI strategies",
+   "question": "Which countries have a national AI strategy?",
+   "domain": "policy_regulation",
+   "domain_label": "Policy and regulation",
+   "section": "Governance",
+   "unit": "Code as given in the data file (0, 50 or 100)",
+   "type": "Categorical code",
+   "status_list": true,
+   "views": [
+    "table",
+    "map"
+   ],
+   "years": [
+    2019,
+    2025
+   ],
+   "countries": 188,
+   "licence": {
+    "group": 5,
+    "label": "Restrictive or unstated",
+    "statement": "Data © Stanford Institute for Human-Centered AI (HAI), AI Index, shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "download": false
+   },
+   "source": {
+    "id": "stanford_ai_index",
+    "name": "Stanford Institute for Human-Centered AI (HAI), AI Index",
+    "year": "2026",
+    "dataset": "AI Index Report 2026: public chart data",
+    "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+    "kind": "Compilation of other sources",
+    "data_line": "Stanford Institute for Human-Centered AI (HAI), AI Index (2026), AI Index Report 2026: public chart data"
+   },
+   "default_countries": []
+  },
+  {
+   "id": "W2-016",
+   "slug": "countries-receiving-us-ai-chips-without-licence-limits",
+   "title": "Countries receiving US AI chips without licence limits",
+   "question": "Which countries receive AI chip exports from the United States without licence limits?",
+   "domain": "policy_regulation",
+   "domain_label": "Policy and regulation",
+   "section": "Governance",
+   "unit": "Binary (1 = listed)",
+   "type": "Binary",
+   "status_list": true,
+   "views": [
+    "table",
+    "map"
+   ],
+   "years": [
+    2025,
+    2025
+   ],
+   "countries": 19,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Work of the US Government, not subject to copyright in the US (17 U.S.C. 105); no site terms read, because federalregister.gov redirected the terms page to its bot-unblock page on 2026-12-03",
+    "download": true
+   },
+   "source": {
+    "id": "us_ai_diffusion_tiers",
+    "name": "US Department of Commerce, Bureau of Industry and Security (BIS)",
+    "year": "2025",
+    "dataset": "Framework for Artificial Intelligence Diffusion (interim final rule)",
+    "url": "https://www.federalregister.gov/documents/2025/01/15/2025-00636/framework-for-artificial-intelligence-diffusion",
+    "kind": "Signatory, membership, vote or legal status list",
+    "data_line": "US Department of Commerce, Bureau of Industry and Security (BIS) (2025), Framework for Artificial Intelligence Diffusion (interim final rule)"
+   },
+   "default_countries": []
+  },
+  {
+   "id": "W2-017",
+   "slug": "implementation-of-ai-regulation",
+   "title": "Implementation of AI regulation",
+   "question": "How far has each country implemented AI regulation?",
+   "domain": "policy_regulation",
+   "domain_label": "Policy and regulation",
+   "section": "Governance",
+   "unit": "Score (1 to 5)",
+   "type": "Score",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "bar"
+   ],
+   "years": [
+    2026,
+    2026
+   ],
+   "countries": 196,
+   "licence": {
+    "group": 4,
+    "label": "Share-alike or copyleft",
+    "statement": "Chart and data: GPL-3.0 (the repository’s licence; no separate data licence is stated). (share-alike terms of the source)",
+    "download": false
+   },
+   "source": {
+    "id": "airegulationmap",
+    "name": "AI Regulation Map (GitHub repository riadeane/airegulationmap)",
+    "year": "2026",
+    "dataset": "AI Regulation Map country scores",
+    "url": "https://airegulationmap.org",
+    "kind": "Expert-coded or curated dataset",
+    "data_line": "AI Regulation Map (GitHub repository riadeane/airegulationmap) (2026), AI Regulation Map country scores"
+   },
+   "default_countries": [
+    "CHN",
+    "KOR",
+    "ITA",
+    "KAZ",
+    "BRA",
+    "MLT"
+   ]
+  },
+  {
+   "id": "W2-018",
+   "slug": "ai-related-bills-passed-into-law",
+   "title": "AI-related bills passed into law",
+   "question": "How many AI-related bills have become law?",
+   "domain": "policy_regulation",
+   "domain_label": "Policy and regulation",
+   "section": "Governance",
+   "unit": "Count (cumulative 2016-25)",
+   "type": "Count",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "bar"
+   ],
+   "years": [
+    2025,
+    2025
+   ],
+   "countries": 14,
+   "licence": {
+    "group": 5,
+    "label": "Restrictive or unstated",
+    "statement": "Data © Stanford Institute for Human-Centered AI (HAI), AI Index, shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "download": false
+   },
+   "source": {
+    "id": "stanford_ai_index",
+    "name": "Stanford Institute for Human-Centered AI (HAI), AI Index",
+    "year": "2026",
+    "dataset": "AI Index Report 2026: public chart data",
+    "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+    "kind": "Compilation of other sources",
+    "data_line": "Stanford Institute for Human-Centered AI (HAI), AI Index (2026), AI Index Report 2026: public chart data"
+   },
+   "default_countries": [
+    "USA",
+    "KOR",
+    "FRA",
+    "JPN",
+    "BRA",
+    "IND"
+   ]
+  },
+  {
+   "id": "W2-019",
+   "slug": "ai-policy-initiatives-reported-by-governments",
+   "title": "AI policy initiatives reported by governments",
+   "question": "How many AI policy initiatives has each government reported?",
+   "domain": "policy_regulation",
+   "domain_label": "Policy and regulation",
+   "section": "Governance",
+   "unit": "Count of policy initiatives",
+   "type": "Count",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2017,
+    2025
+   ],
+   "countries": 65,
+   "licence": {
+    "group": 3,
+    "label": "Licence not confirmed",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Not confirmed: the downloaded files state no licence, and the STIP Compass portal (stip.oecd.org) could not be read when the data were compiled.",
+    "download": true
+   },
+   "source": {
+    "id": "stip_compass",
+    "name": "OECD and European Commission (STIP Compass)",
+    "year": "2025",
+    "dataset": "EC-OECD STIP survey: science, technology and innovation policy initiatives (2017, 2021, 2023 and 2025 rounds)",
+    "url": "https://stip.oecd.org/",
+    "kind": "Expert-coded or curated dataset",
+    "data_line": "OECD and European Commission (STIP Compass) (2025), EC-OECD STIP survey: science, technology and innovation policy initiatives (2017, 2021, 2023 and 2025 rounds)"
+   },
+   "default_countries": [
+    "BEL",
+    "DEU",
+    "ESP",
+    "KOR",
+    "USA",
+    "EGY"
+   ]
+  },
+  {
+   "id": "W2-020",
+   "slug": "share-of-people-nervous-about-ai-products",
+   "title": "Share of people nervous about AI products",
+   "question": "Do AI products make people nervous?",
+   "domain": "public_opinion",
+   "domain_label": "Public opinion",
+   "section": "People and use",
+   "unit": "Percent",
+   "type": "Percentage",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "bar"
+   ],
+   "years": [
+    2026,
+    2026
+   ],
+   "countries": 32,
+   "licence": {
+    "group": 5,
+    "label": "Restrictive or unstated",
+    "statement": "Data © Ipsos, shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "download": false
+   },
+   "source": {
+    "id": "ipsos_ai_monitor",
+    "name": "Ipsos",
+    "year": "2026",
+    "dataset": "Ipsos AI Monitor 2026",
+    "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-06/Ipsos-AI-Monitor-2026.pdf",
+    "kind": "Survey, opt-in or panel sample",
+    "data_line": "Ipsos (2026), Ipsos AI Monitor 2026"
+   },
+   "default_countries": [
+    "ISR",
+    "CHN",
+    "JPN",
+    "KOR",
+    "BRA",
+    "DEU"
+   ]
+  },
+  {
+   "id": "W2-021",
+   "slug": "share-of-people-willing-to-trust-ai-systems",
+   "title": "Share of people willing to trust AI systems",
+   "question": "How willing are people to trust AI systems?",
+   "domain": "public_opinion",
+   "domain_label": "Public opinion",
+   "section": "People and use",
+   "unit": "Percent",
+   "type": "Percentage",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "bar"
+   ],
+   "years": [
+    2025,
+    2025
+   ],
+   "countries": 47,
+   "licence": {
+    "group": 4,
+    "label": "Share-alike or copyleft",
+    "statement": "Chart and data: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/) per the figshare record; the PDF footer says ‘All rights reserved’ (KPMG International); conflict flagged (share-alike terms of the source)",
+    "download": false
+   },
+   "source": {
+    "id": "kpmg_melbourne_trust_ai",
+    "name": "University of Melbourne and KPMG",
+    "year": "2025",
+    "dataset": "Trust, Attitudes and Use of Artificial Intelligence: A Global Study 2025 (report figures)",
+    "url": "https://doi.org/10.26188/28822919",
+    "kind": "Survey, opt-in or panel sample",
+    "data_line": "University of Melbourne and KPMG (2025), Trust, Attitudes and Use of Artificial Intelligence: A Global Study 2025 (report figures)"
+   },
+   "default_countries": [
+    "NGA",
+    "IND",
+    "EGY",
+    "CHN",
+    "TUR",
+    "BRA"
+   ]
+  },
+  {
+   "id": "W2-022",
+   "slug": "share-of-people-who-think-ai-regulation-is-needed",
+   "title": "Share of people who think AI regulation is needed",
+   "question": "Do people think AI regulation is needed?",
+   "domain": "public_opinion",
+   "domain_label": "Public opinion",
+   "section": "People and use",
+   "unit": "Percent",
+   "type": "Percentage",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "bar"
+   ],
+   "years": [
+    2025,
+    2025
+   ],
+   "countries": 47,
+   "licence": {
+    "group": 4,
+    "label": "Share-alike or copyleft",
+    "statement": "Chart and data: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/) per the figshare record; the PDF footer says ‘All rights reserved’ (KPMG International); conflict flagged (share-alike terms of the source)",
+    "download": false
+   },
+   "source": {
+    "id": "kpmg_melbourne_trust_ai",
+    "name": "University of Melbourne and KPMG",
+    "year": "2025",
+    "dataset": "Trust, Attitudes and Use of Artificial Intelligence: A Global Study 2025 (report figures)",
+    "url": "https://doi.org/10.26188/28822919",
+    "kind": "Survey, opt-in or panel sample",
+    "data_line": "University of Melbourne and KPMG (2025), Trust, Attitudes and Use of Artificial Intelligence: A Global Study 2025 (report figures)"
+   },
+   "default_countries": [
+    "FIN",
+    "ESP",
+    "NZL",
+    "GBR",
+    "CHL",
+    "CAN"
+   ]
+  },
+  {
+   "id": "W2-023",
+   "slug": "share-of-people-who-think-ai-products-have-more-benefits-than-drawbacks",
+   "title": "Share of people who think AI products have more benefits than drawbacks",
+   "question": "Do people think AI products have more benefits than drawbacks?",
+   "domain": "public_opinion",
+   "domain_label": "Public opinion",
+   "section": "People and use",
+   "unit": "Percent",
+   "type": "Percentage",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "bar"
+   ],
+   "years": [
+    2026,
+    2026
+   ],
+   "countries": 32,
+   "licence": {
+    "group": 5,
+    "label": "Restrictive or unstated",
+    "statement": "Data © Ipsos, shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "download": false
+   },
+   "source": {
+    "id": "ipsos_ai_monitor",
+    "name": "Ipsos",
+    "year": "2026",
+    "dataset": "Ipsos AI Monitor 2026",
+    "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-06/Ipsos-AI-Monitor-2026.pdf",
+    "kind": "Survey, opt-in or panel sample",
+    "data_line": "Ipsos (2026), Ipsos AI Monitor 2026"
+   },
+   "default_countries": [
+    "CAN",
+    "NLD",
+    "USA",
+    "DEU",
+    "AUS",
+    "ISR"
+   ]
+  },
+  {
+   "id": "W2-024",
+   "slug": "share-of-people-who-expect-ai-to-mostly-help",
+   "title": "Share of people who expect AI to mostly help",
+   "question": "Do people expect AI to help or harm people?",
+   "domain": "public_opinion",
+   "domain_label": "Public opinion",
+   "section": "People and use",
+   "unit": "Per cent",
+   "type": "Percentage",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2019,
+    2021
+   ],
+   "countries": 144,
+   "licence": {
+    "group": 4,
+    "label": "Share-alike or copyleft",
+    "statement": "Chart and data: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), stated in the repository LICENSE file (share-alike terms of the source)",
+    "download": false
+   },
+   "source": {
+    "id": "lrf_world_risk_poll",
+    "name": "Lloyd’s Register Foundation (fieldwork by Gallup)",
+    "year": "2021",
+    "dataset": "World Risk Poll",
+    "url": "https://github.com/lrfoundation/world_risk_poll_data",
+    "kind": "Survey, probability sample",
+    "data_line": "Lloyd’s Register Foundation (fieldwork by Gallup) (2021), World Risk Poll"
+   },
+   "default_countries": [
+    "KOR",
+    "FIN",
+    "JPN",
+    "DEU",
+    "ARE",
+    "MLI"
+   ]
+  },
+  {
+   "id": "W2-026",
+   "slug": "private-investment-in-ai-companies",
+   "title": "Private investment in AI companies",
+   "question": "How much private investment flows into AI companies in each country?",
+   "domain": "investment",
+   "domain_label": "Investment",
+   "section": "Research and innovation",
+   "unit": "Millions of US dollars",
+   "type": "Currency",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2016,
+    2026
+   ],
+   "countries": 123,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY-NC 4.0 (Zenodo record; ETO terms of use, https://eto.tech/tou). Investment inputs come from Crunchbase, a commercial dataset.",
+    "download": true
+   },
+   "source": {
+    "id": "cset_eto_cat",
+    "name": "Emerging Technology Observatory (CSET, Georgetown University)",
+    "year": "2026",
+    "dataset": "Country AI Activity Metrics (version 1.12.0)",
+    "url": "https://zenodo.org/records/22772306",
+    "kind": "Patent and publication data",
+    "data_line": "Emerging Technology Observatory (CSET, Georgetown University) (2026), Country AI Activity Metrics (version 1.12.0)"
+   },
+   "default_countries": [
+    "USA",
+    "SRB",
+    "CHN",
+    "GBR",
+    "ISR",
+    "IND"
+   ]
+  },
+  {
+   "id": "W2-027",
+   "slug": "ai-firms-valued-at-usd-500-million-or-more",
+   "title": "AI firms valued at USD 500 million or more",
+   "question": "How many AI firms valued at USD 500 million or more are headquartered in each country?",
+   "domain": "investment",
+   "domain_label": "Investment",
+   "section": "Research and innovation",
+   "unit": "Count",
+   "type": "Count",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "bar"
+   ],
+   "years": [
+    2025,
+    2025
+   ],
+   "countries": 83,
+   "licence": {
+    "group": 5,
+    "label": "Restrictive or unstated",
+    "statement": "Data © Bank for International Settlements (BIS), shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "download": false
+   },
+   "source": {
+    "id": "bis_wp1343_ai_firms",
+    "name": "Bank for International Settlements (BIS)",
+    "year": "2026",
+    "dataset": "The Geography of AI Firms, BIS Working Papers No 1343, cross-country dataset",
+    "url": "https://www.bis.org/publications/working-paper-1343-geography-ai-firms",
+    "kind": "Research estimates",
+    "data_line": "Bank for International Settlements (BIS) (2026), The Geography of AI Firms, BIS Working Papers No 1343, cross-country dataset"
+   },
+   "default_countries": [
+    "USA",
+    "CHN",
+    "ISR",
+    "GBR",
+    "IND",
+    "TWN"
+   ]
+  },
+  {
+   "id": "W2-028",
+   "slug": "ai-investment-potential-index-score",
+   "title": "AI Investment Potential Index score",
+   "question": "How attractive is each country for AI investment?",
+   "domain": "investment",
+   "domain_label": "Investment",
+   "section": "Research and innovation",
+   "unit": "Score (as published)",
+   "type": "Score",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "bar"
+   ],
+   "years": [
+    2026,
+    2026
+   ],
+   "countries": 193,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (data.gouv.fr licence ‘cc-by’, https://creativecommons.org/licenses/by/4.0)",
+    "download": true
+   },
+   "source": {
+    "id": "afd_aiipi",
+    "name": "Agence française de développement (AFD)",
+    "year": "2026",
+    "dataset": "AI Investment Potential Index (AIIPI), 2024 to 2026 editions",
+    "url": "https://www.data.gouv.fr/datasets/index-du-potentiel-dinvestissement-dans-lia",
+    "kind": "Composite index",
+    "data_line": "Agence française de développement (AFD) (2026), AI Investment Potential Index (AIIPI), 2024 to 2026 editions"
+   },
+   "default_countries": [
+    "USA",
+    "JPN",
+    "GBR",
+    "DEU",
+    "ISR",
+    "IND"
+   ]
+  },
+  {
+   "id": "W2-029",
+   "slug": "ai-start-ups-in-african-countries",
+   "title": "AI start-ups in African countries",
+   "question": "How many AI start-ups operate in African countries?",
+   "domain": "investment",
+   "domain_label": "Investment",
+   "section": "Research and innovation",
+   "unit": "Count",
+   "type": "Count",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2022,
+    2026
+   ],
+   "countries": 22,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0), stated in the Dataverse dataset metadata",
+    "download": true
+   },
+   "source": {
+    "id": "ai_startups_africa",
+    "name": "Harvard Dataverse deposit (AI Startups in Africa)",
+    "year": "2026",
+    "dataset": "AI Startups in Africa, version 4",
+    "url": "https://doi.org/10.7910/DVN/Z0PKGO",
+    "kind": "Expert-coded or curated dataset",
+    "data_line": "Harvard Dataverse deposit (AI Startups in Africa) (2026), AI Startups in Africa, version 4"
+   },
+   "default_countries": [
+    "NGA",
+    "ZAF",
+    "KEN",
+    "GHA",
+    "TUN"
+   ]
+  },
+  {
+   "id": "W2-030",
+   "slug": "hyperscale-cloud-availability-zones",
+   "title": "Hyperscale cloud availability zones",
+   "question": "Where have hyperscale cloud providers built availability zones?",
+   "domain": "compute_infrastructure",
+   "domain_label": "Compute infrastructure",
+   "section": "Frontier capability",
+   "unit": "Count",
+   "type": "Count",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2006,
+    2025
+   ],
+   "countries": 45,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), per the repository and dataset READMEs",
+    "download": true
+   },
+   "source": {
+    "id": "diesl_repository",
+    "name": "Digital Economic Security Lab (DIESL), Aalto University",
+    "year": "2026",
+    "dataset": "DIESL Data Repository v1.0: Cloud Availability Zone Expansion Data (cloud_availability_zones_2025.csv)",
+    "url": "https://doi.org/10.5281/zenodo.19236572",
+    "kind": "Expert-coded or curated dataset",
+    "data_line": "Digital Economic Security Lab (DIESL), Aalto University (2026), DIESL Data Repository v1.0: Cloud Availability Zone Expansion Data (cloud_availability_zones_2025.csv)"
+   },
+   "default_countries": [
+    "CHN",
+    "USA",
+    "DEU",
+    "JPN",
+    "IND",
+    "MEX"
+   ]
+  },
+  {
+   "id": "W2-031",
+   "slug": "ai-computing-capacity-imported",
+   "title": "AI computing capacity imported",
+   "question": "How much AI computing capacity has each country imported?",
+   "domain": "compute_infrastructure",
+   "domain_label": "Compute infrastructure",
+   "section": "Frontier capability",
+   "unit": "H100-equivalents",
+   "type": "Count",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2022,
+    2026
+   ],
+   "countries": 215,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/, stated in the README of the download); cite: Epoch AI, ‘Data on AI chip imports’, https://epoch.ai/data/ai-chip-imports",
+    "download": true
+   },
+   "source": {
+    "id": "epoch_ai_chip_imports",
+    "name": "Epoch AI - AI chip imports",
+    "year": "2026",
+    "dataset": "Data on AI chip imports (update of 2026-11-12)",
+    "url": "https://epoch.ai/data/ai-chip-imports",
+    "kind": "Research estimates",
+    "data_line": "Epoch AI - AI chip imports (2026), Data on AI chip imports (update of 2026-11-12)"
+   },
+   "default_countries": [
+    "USA",
+    "CHN",
+    "MYS",
+    "IND",
+    "GBR",
+    "ARE"
+   ]
+  },
+  {
+   "id": "W2-032",
+   "slug": "number-of-data-centres",
+   "title": "Number of data centres",
+   "question": "How many data centres does each country have?",
+   "domain": "compute_infrastructure",
+   "domain_label": "Compute infrastructure",
+   "section": "Frontier capability",
+   "unit": "Count",
+   "type": "Count",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "bar"
+   ],
+   "years": [
+    2025,
+    2025
+   ],
+   "countries": 97,
+   "licence": {
+    "group": 5,
+    "label": "Restrictive or unstated",
+    "statement": "Data © Stanford Institute for Human-Centered AI (HAI), AI Index, shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "download": false
+   },
+   "source": {
+    "id": "stanford_ai_index",
+    "name": "Stanford Institute for Human-Centered AI (HAI), AI Index",
+    "year": "2026",
+    "dataset": "AI Index Report 2026: public chart data",
+    "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+    "kind": "Compilation of other sources",
+    "data_line": "Stanford Institute for Human-Centered AI (HAI), AI Index (2026), AI Index Report 2026: public chart data"
+   },
+   "default_countries": [
+    "USA",
+    "DEU",
+    "GBR",
+    "CHN",
+    "BRA",
+    "IND"
+   ]
+  },
+  {
+   "id": "W2-033",
+   "slug": "operational-ai-supercomputing-capacity",
+   "title": "Operational AI supercomputing capacity",
+   "question": "How much AI supercomputing capacity is operational in each country?",
+   "domain": "compute_infrastructure",
+   "domain_label": "Compute infrastructure",
+   "section": "Frontier capability",
+   "unit": "H100-equivalents",
+   "type": "Count",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2010,
+    2026
+   ],
+   "countries": 33,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/; Epoch AI data page and download READMEs: ‘free to use, distribute, and reproduce provided the source and authors are credited’)",
+    "download": true
+   },
+   "source": {
+    "id": "epoch_ai",
+    "name": "Epoch AI",
+    "year": "2026",
+    "dataset": "Epoch AI data hubs: AI models, GPU clusters, frontier AI data centres, frontier lab hiring",
+    "url": "https://epoch.ai/data",
+    "kind": "Expert-coded or curated dataset",
+    "data_line": "Epoch AI (2026), Epoch AI data hubs: AI models, GPU clusters, frontier AI data centres, frontier lab hiring"
+   },
+   "default_countries": [
+    "USA",
+    "CHN",
+    "DEU",
+    "NOR",
+    "SAU",
+    "IND"
+   ]
+  },
+  {
+   "id": "W2-034",
+   "slug": "share-of-global-top-supercomputing-performance",
+   "title": "Share of global top supercomputing performance",
+   "question": "What share of the world’s top supercomputing performance does each country hold?",
+   "domain": "compute_infrastructure",
+   "domain_label": "Compute infrastructure",
+   "section": "Frontier capability",
+   "unit": "Per cent",
+   "type": "Percentage",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    1993,
+    2026
+   ],
+   "countries": 58,
+   "licence": {
+    "group": 5,
+    "label": "Restrictive or unstated",
+    "statement": "Data © TOP500, shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "download": false
+   },
+   "source": {
+    "id": "top500",
+    "name": "TOP500",
+    "year": "2026",
+    "dataset": "TOP500 lists of supercomputers, June and November 1993 to 2026",
+    "url": "https://www.top500.org/lists/top500/",
+    "kind": "Platform, administrative or measurement data",
+    "data_line": "TOP500 (2026), TOP500 lists of supercomputers, June and November 1993 to 2026"
+   },
+   "default_countries": [
+    "USA",
+    "CHN",
+    "JPN",
+    "ITA",
+    "SAU",
+    "TWN"
+   ]
+  },
+  {
+   "id": "W2-035",
+   "slug": "open-useful-and-reusable-government-data-ourdata-index",
+   "title": "Open, useful and reusable government data (OURdata Index)",
+   "question": "How open, useful and reusable is government data?",
+   "domain": "public_sector_ai",
+   "domain_label": "Public sector AI",
+   "section": "Governance",
+   "unit": "Index",
+   "type": "Score",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2022,
+    2025
+   ],
+   "countries": 44,
+   "licence": {
+    "group": 3,
+    "label": "Licence not confirmed",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Not confirmed: the OECD terms of use (https://www.oecd.org/en/about/terms-conditions.html) could not be read when the data were compiled",
+    "download": true
+   },
+   "source": {
+    "id": "oecd_gaag_2025_digital_indexes",
+    "name": "OECD - Government at a Glance 2025",
+    "year": "2026",
+    "dataset": "OECD Digital Government Index and OURdata Index 2025",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.GOV.GIP,DSD_GOV@DF_GOV_DGOGD_2025,/all?dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+    "kind": "Composite index",
+    "data_line": "OECD - Government at a Glance 2025 (2026), OECD Digital Government Index and OURdata Index 2025"
+   },
+   "default_countries": [
+    "FRA",
+    "KOR",
+    "POL",
+    "EST",
+    "BRA",
+    "CAN"
+   ]
+  },
+  {
+   "id": "W2-036",
+   "slug": "public-sector-ai-use-cases-in-europe",
+   "title": "Public-sector AI use cases in Europe",
+   "question": "How many public-sector AI use cases are recorded in European countries?",
+   "domain": "public_sector_ai",
+   "domain_label": "Public sector AI",
+   "section": "Governance",
+   "unit": "Count",
+   "type": "Count",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "bar"
+   ],
+   "years": [
+    2026,
+    2026
+   ],
+   "countries": 37,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), as listed for each file in the JRC Data Catalogue entry",
+    "download": true
+   },
+   "source": {
+    "id": "jrc_pstw",
+    "name": "European Commission, Joint Research Centre (JRC)",
+    "year": "2026",
+    "dataset": "PSTW: Public Sector Tech Watch latest dataset of selected cases",
+    "url": "https://data.jrc.ec.europa.eu/dataset/e8e7bddd-8510-4936-9fa6-7e1b399cbd92",
+    "kind": "Expert-coded or curated dataset",
+    "data_line": "European Commission, Joint Research Centre (JRC) (2026), PSTW: Public Sector Tech Watch latest dataset of selected cases"
+   },
+   "default_countries": [
+    "DEU",
+    "NLD",
+    "ITA",
+    "GBR",
+    "MLT",
+    "VAT"
+   ]
+  },
+  {
+   "id": "W2-037",
+   "slug": "e-government-development-index",
+   "title": "E-Government Development Index",
+   "question": "How developed is each country’s e-government?",
+   "domain": "public_sector_ai",
+   "domain_label": "Public sector AI",
+   "section": "Governance",
+   "unit": "Index (0 to 1)",
+   "type": "Score",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "bar"
+   ],
+   "years": [
+    2026,
+    2026
+   ],
+   "countries": 194,
+   "licence": {
+    "group": 3,
+    "label": "Licence not confirmed",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Not confirmed: the platform’s terms and copyright links lead to www.un.org pages that could not be read when the data were compiled; the UN DESA Data Center page reads ‘Copyright 2026 by United Nations’.",
+    "download": true
+   },
+   "source": {
+    "id": "un_egdi",
+    "name": "UN Department of Economic and Social Affairs (UN DESA)",
+    "year": "2026",
+    "dataset": "UN E-Government Survey 2026: E-Government Development Index",
+    "url": "https://ekap.desa.un.org/",
+    "kind": "Composite index",
+    "data_line": "UN Department of Economic and Social Affairs (UN DESA) (2026), UN E-Government Survey 2026: E-Government Development Index"
+   },
+   "default_countries": [
+    "KOR",
+    "DNK",
+    "SGP",
+    "SAU",
+    "USA",
+    "ARG"
+   ]
+  },
+  {
+   "id": "W2-038",
+   "slug": "government-use-of-ai-for-public-surveillance",
+   "title": "Government use of AI for public surveillance",
+   "question": "Which governments use AI for public surveillance?",
+   "domain": "public_sector_ai",
+   "domain_label": "Public sector AI",
+   "section": "Governance",
+   "unit": "Indicator (1 = marked)",
+   "type": "Binary",
+   "status_list": true,
+   "views": [
+    "table",
+    "map"
+   ],
+   "years": [
+    2022,
+    2022
+   ],
+   "countries": 97,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (http://creativecommons.org/licenses/by/4.0), stated in the Mendeley Data record and the DataCite record for doi:10.17632/gjhf5y4xjp.4",
+    "download": true
+   },
+   "source": {
+    "id": "carnegie_aigs",
+    "name": "Carnegie Endowment for International Peace (dataset on Mendeley Data)",
+    "year": "2022",
+    "dataset": "AI & Big Data Global Surveillance Index (2022 updated), version 4",
+    "url": "https://data.mendeley.com/datasets/gjhf5y4xjp/4",
+    "kind": "Expert-coded or curated dataset",
+    "data_line": "Carnegie Endowment for International Peace (dataset on Mendeley Data) (2022), AI & Big Data Global Surveillance Index (2022 updated), version 4"
+   },
+   "default_countries": []
+  },
+  {
+   "id": "W2-039",
+   "slug": "govtech-maturity-index",
+   "title": "GovTech Maturity Index",
+   "question": "How mature is each government’s use of digital technology?",
+   "domain": "public_sector_ai",
+   "domain_label": "Public sector AI",
+   "section": "Governance",
+   "unit": "Score (0 to 1)",
+   "type": "Score",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2020,
+    2025
+   ],
+   "countries": 198,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (World Bank Data Catalog entry 0037889, https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)",
+    "download": true
+   },
+   "source": {
+    "id": "worldbank_gtmi",
+    "name": "World Bank",
+    "year": "2025",
+    "dataset": "GovTech Maturity Index (GTMI), GovTech Dataset",
+    "url": "https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset",
+    "kind": "Composite index",
+    "data_line": "World Bank (2025), GovTech Maturity Index (GTMI), GovTech Dataset"
+   },
+   "default_countries": [
+    "KOR",
+    "SAU",
+    "EST",
+    "BRA",
+    "IND",
+    "CAN"
+   ]
+  },
+  {
+   "id": "W2-040",
+   "slug": "fixed-broadband-subscriptions-per-100-people",
+   "title": "Fixed broadband subscriptions per 100 people",
+   "question": "How many fixed broadband subscriptions are there per 100 people?",
+   "domain": "digital_foundations",
+   "domain_label": "Digital foundations",
+   "section": "Digital economy",
+   "unit": "per 100 people",
+   "type": "Rate",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    1998,
+    2024
+   ],
+   "countries": 208,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (series metadata License_Type ‘CC BY-4.0’, https://datacatalog.worldbank.org/public-licenses#cc-by)",
+    "download": true
+   },
+   "source": {
+    "id": "wdi_broadband",
+    "name": "World Bank - World Development Indicators",
+    "year": "2026",
+    "dataset": "WDI - Fixed broadband subscriptions",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/IT.NET.BBND.P2?format=json&per_page=20000&date=1960:2026",
+    "kind": "Official statistics",
+    "data_line": "World Bank - World Development Indicators (2026), WDI - Fixed broadband subscriptions"
+   },
+   "default_countries": [
+    "MCO",
+    "AND",
+    "BMU",
+    "LIE",
+    "KOR",
+    "MLT"
+   ]
+  },
+  {
+   "id": "W2-041",
+   "slug": "active-internet-exchange-points",
+   "title": "Active internet exchange points",
+   "question": "How many internet exchange points does each country have?",
+   "domain": "digital_foundations",
+   "domain_label": "Digital foundations",
+   "section": "Digital economy",
+   "unit": "Count",
+   "type": "Count",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "bar"
+   ],
+   "years": [
+    2026,
+    2026
+   ],
+   "countries": 161,
+   "licence": {
+    "group": 4,
+    "label": "Share-alike or copyleft",
+    "statement": "Chart and data: CC BY-NC-SA 3.0 Unported (API data, per https://www.pch.net/ixp/data); share-alike. (share-alike terms of the source)",
+    "download": false
+   },
+   "source": {
+    "id": "pch_ixp_directory",
+    "name": "Packet Clearing House (PCH)",
+    "year": "2026",
+    "dataset": "Internet Exchange Point directory",
+    "url": "https://www.pch.net/ixp/data",
+    "kind": "Expert-coded or curated dataset",
+    "data_line": "Packet Clearing House (PCH) (2026), Internet Exchange Point directory"
+   },
+   "default_countries": [
+    "USA",
+    "BRA",
+    "RUS",
+    "DEU",
+    "IND",
+    "IDN"
+   ]
+  },
+  {
+   "id": "W2-042",
+   "slug": "ict-development-index-score",
+   "title": "ICT Development Index score",
+   "question": "How developed is each country’s ICT infrastructure and use?",
+   "domain": "digital_foundations",
+   "domain_label": "Digital foundations",
+   "section": "Digital economy",
+   "unit": "Score (0 to 100)",
+   "type": "Score",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "bar"
+   ],
+   "years": [
+    2026,
+    2026
+   ],
+   "countries": 159,
+   "licence": {
+    "group": 5,
+    "label": "Restrictive or unstated",
+    "statement": "Data © International Telecommunication Union (ITU), shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "download": false
+   },
+   "source": {
+    "id": "itu_idi",
+    "name": "International Telecommunication Union (ITU)",
+    "year": "2026",
+    "dataset": "ICT Development Index (IDI), 2023 to 2026 editions",
+    "url": "https://www.itu.int/itu-d/reports/statistics/wp-content/uploads/sites/5/2026/06/IDI2026dataset.xlsx",
+    "kind": "Composite index",
+    "data_line": "International Telecommunication Union (ITU) (2026), ICT Development Index (IDI), 2023 to 2026 editions"
+   },
+   "default_countries": [
+    "SAU",
+    "ARE",
+    "EST",
+    "FIN",
+    "HKG",
+    "USA"
+   ]
+  },
+  {
+   "id": "W2-043",
+   "slug": "median-internet-download-speed",
+   "title": "Median internet download speed",
+   "question": "How fast is each country’s internet?",
+   "domain": "digital_foundations",
+   "domain_label": "Digital foundations",
+   "section": "Digital economy",
+   "unit": "Mbit/s",
+   "type": "Quantity",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2009,
+    2026
+   ],
+   "countries": 221,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC0 1.0 Universal, stated on https://measurementlab.net/data/monthly-stats/ (cite as ‘The M-Lab Monthly Stats, 2009-01-01 to present’)",
+    "download": true
+   },
+   "source": {
+    "id": "mlab_monthly_stats",
+    "name": "Measurement Lab (M-Lab)",
+    "year": "2026",
+    "dataset": "M-Lab Monthly Stats (NDT), by country",
+    "url": "https://measurementlab.net/data/monthly-stats/",
+    "kind": "Platform, administrative or measurement data",
+    "data_line": "Measurement Lab (M-Lab) (2026), M-Lab Monthly Stats (NDT), by country"
+   },
+   "default_countries": [
+    "MAC",
+    "JEY",
+    "GIB",
+    "SMR",
+    "MLT",
+    "USA"
+   ]
+  },
+  {
+   "id": "W2-044",
+   "slug": "status-of-data-protection-legislation",
+   "title": "Status of data protection legislation",
+   "question": "Which countries have data protection laws?",
+   "domain": "data_governance",
+   "domain_label": "Data governance",
+   "section": "Governance",
+   "unit": "2 = Legislation, 1 = Draft Legislation, 0 = No Legislation",
+   "type": "Categorical code",
+   "status_list": true,
+   "views": [
+    "table",
+    "map"
+   ],
+   "years": [
+    2026,
+    2026
+   ],
+   "countries": 193,
+   "licence": {
+    "group": 2,
+    "label": "Facts only, terms silent",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Not confirmed: the file states no licence, and the unctad.org terms of use could not be read when the data were compiled.",
+    "download": true
+   },
+   "source": {
+    "id": "unctad_dp_legislation",
+    "name": "UN Trade and Development (UNCTAD)",
+    "year": "2026",
+    "dataset": "Global Cyberlaw Tracker",
+    "url": "https://unctad.org/page/data-protection-and-privacy-legislation-worldwide",
+    "kind": "Signatory, membership, vote or legal status list",
+    "data_line": "UN Trade and Development (UNCTAD) (2026), Global Cyberlaw Tracker"
+   },
+   "default_countries": []
+  },
+  {
+   "id": "W2-045",
+   "slug": "eu-adequacy-decisions-on-personal-data-protection",
+   "title": "EU adequacy decisions on personal data protection",
+   "question": "Which countries does the EU recognise as protecting personal data adequately?",
+   "domain": "data_governance",
+   "domain_label": "Data governance",
+   "section": "Governance",
+   "unit": "Adequacy decision (1 = in force)",
+   "type": "Binary",
+   "status_list": true,
+   "views": [
+    "table",
+    "map"
+   ],
+   "years": [
+    2000,
+    2026
+   ],
+   "countries": 16,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 for EU-owned content on the Commission website unless otherwise indicated (Commission legal notice)",
+    "download": true
+   },
+   "source": {
+    "id": "eu_adequacy_decisions",
+    "name": "European Commission",
+    "year": "2026",
+    "dataset": "Adequacy decisions (international dimension of data protection)",
+    "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en",
+    "kind": "Signatory, membership, vote or legal status list",
+    "data_line": "European Commission (2026), Adequacy decisions (international dimension of data protection)"
+   },
+   "default_countries": []
+  },
+  {
+   "id": "W2-046",
+   "slug": "ratifications-of-the-malabo-convention",
+   "title": "Ratifications of the Malabo Convention",
+   "question": "Which African countries have ratified the Malabo Convention?",
+   "domain": "data_governance",
+   "domain_label": "Data governance",
+   "section": "Governance",
+   "unit": "Ratification (1 = ratified or acceded)",
+   "type": "Binary",
+   "status_list": true,
+   "views": [
+    "table",
+    "map"
+   ],
+   "years": [
+    2016,
+    2025
+   ],
+   "countries": 20,
+   "licence": {
+    "group": 2,
+    "label": "Facts only, terms silent",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Not stated on the treaty page or the status list. Facts (treaty actions) only are included.",
+    "download": true
+   },
+   "source": {
+    "id": "au_malabo_convention",
+    "name": "African Union Commission",
+    "year": "2026",
+    "dataset": "List of countries which have signed, ratified/acceded to the African Union Convention on Cyber Security and Personal Data Protection",
+    "url": "https://au.int/en/treaties/african-union-convention-cyber-security-and-personal-data-protection",
+    "kind": "Signatory, membership, vote or legal status list",
+    "data_line": "African Union Commission (2026), List of countries which have signed, ratified/acceded to the African Union Convention on Cyber Security and Personal Data Protection"
+   },
+   "default_countries": []
+  },
+  {
+   "id": "W2-047",
+   "slug": "members-of-the-global-cross-border-privacy-rules-forum",
+   "title": "Members of the Global Cross-Border Privacy Rules Forum",
+   "question": "Which countries are members of the Global Cross-Border Privacy Rules Forum?",
+   "domain": "data_governance",
+   "domain_label": "Data governance",
+   "section": "Governance",
+   "unit": "Membership (1 = listed)",
+   "type": "Binary",
+   "status_list": true,
+   "views": [
+    "table",
+    "map"
+   ],
+   "years": [
+    2026,
+    2026
+   ],
+   "countries": 9,
+   "licence": {
+    "group": 2,
+    "label": "Facts only, terms silent",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Not stated; footer ‘© 2024 Global Cross-Border Privacy Rules Forum’. Facts (membership) only are included.",
+    "download": true
+   },
+   "source": {
+    "id": "global_cbpr_forum",
+    "name": "Global Cross-Border Privacy Rules (CBPR) Forum",
+    "year": "2026",
+    "dataset": "Global CBPR Forum members and associates",
+    "url": "https://www.globalcbpr.org/about/membership/",
+    "kind": "Signatory, membership, vote or legal status list",
+    "data_line": "Global Cross-Border Privacy Rules (CBPR) Forum (2026), Global CBPR Forum members and associates"
+   },
+   "default_countries": []
+  },
+  {
+   "id": "W2-048",
+   "slug": "ai-preparedness-index",
+   "title": "AI Preparedness Index",
+   "question": "How prepared is each country for AI?",
+   "domain": "composite_indices",
+   "domain_label": "Composite indices",
+   "section": "Composite indices",
+   "unit": "Index",
+   "type": "Score",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "bar"
+   ],
+   "years": [
+    2023,
+    2023
+   ],
+   "countries": 165,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: IMF Copyright and Usage, Special Terms for Statistical Data (https://www.imf.org/en/about/copyright-and-terms): reuse with attribution; commercial reuse needs IMF permission.",
+    "download": true
+   },
+   "source": {
+    "id": "imf_aipi",
+    "name": "International Monetary Fund (IMF)",
+    "year": "2024",
+    "dataset": "AI Preparedness Index (AIPI)",
+    "url": "https://www.imf.org/external/datamapper/AI_PI@AIPI/ADVEC/EME/LIC",
+    "kind": "Composite index",
+    "data_line": "International Monetary Fund (IMF) (2024), AI Preparedness Index (AIPI)"
+   },
+   "default_countries": [
+    "SGP",
+    "DNK",
+    "USA",
+    "NLD",
+    "ISR",
+    "CHL"
+   ]
+  },
+  {
+   "id": "W2-049",
+   "slug": "global-innovation-index-score",
+   "title": "Global Innovation Index score",
+   "question": "How innovative is each country’s economy?",
+   "domain": "composite_indices",
+   "domain_label": "Composite indices",
+   "section": "Composite indices",
+   "unit": "Score (0 to 100)",
+   "type": "Score",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "bar"
+   ],
+   "years": [
+    2026,
+    2026
+   ],
+   "countries": 139,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (licence link on the WIPO publication pages https://www.wipo.int/publications/en/details.jsp?id=4807 and https://www.wipo.int/publications/en/details.jsp?id=4873)",
+    "download": true
+   },
+   "source": {
+    "id": "wipo_gii",
+    "name": "World Intellectual Property Organization (WIPO)",
+    "year": "2026",
+    "dataset": "Global Innovation Index 2025 and 2026",
+    "url": "https://www.wipo.int/edocs/pubdocs/en/wipo-pub-2000-2026-tech1.xlsx (2026); https://www.wipo.int/edocs/pubdocs/en/wipo-pub-2000-2025-tech1.xlsx (2025)",
+    "kind": "Composite index",
+    "data_line": "World Intellectual Property Organization (WIPO) (2026), Global Innovation Index 2025 and 2026"
+   },
+   "default_countries": [
+    "CHE",
+    "SWE",
+    "USA",
+    "KOR",
+    "ISR",
+    "IND"
+   ]
+  },
+  {
+   "id": "W2-050",
+   "slug": "arab-digital-economy-index-score",
+   "title": "Arab Digital Economy Index score",
+   "question": "How developed is the digital economy in Arab countries?",
+   "domain": "composite_indices",
+   "domain_label": "Composite indices",
+   "section": "Composite indices",
+   "unit": "Score (0 to 100)",
+   "type": "Score",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2024,
+    2026
+   ],
+   "countries": 22,
+   "licence": {
+    "group": 5,
+    "label": "Restrictive or unstated",
+    "statement": "Data © Arab Federation for Digital Economy (Council of Arab Economic Unity), shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "download": false
+   },
+   "source": {
+    "id": "arab_digital_economy_index",
+    "name": "Arab Federation for Digital Economy (Council of Arab Economic Unity)",
+    "year": "2026",
+    "dataset": "Arab Digital Economy Index 2026 (fifth edition)",
+    "url": "https://arab-digital-economy.org/28913",
+    "kind": "Composite index",
+    "data_line": "Arab Federation for Digital Economy (Council of Arab Economic Unity) (2026), Arab Digital Economy Index 2026 (fifth edition)"
+   },
+   "default_countries": [
+    "ARE",
+    "SAU",
+    "BHR",
+    "QAT",
+    "MRT"
+   ]
+  },
+  {
+   "id": "W2-051",
+   "slug": "latin-american-ai-index-ilia-score",
+   "title": "Latin American AI Index (ILIA) score",
+   "question": "How advanced is AI in Latin American countries?",
+   "domain": "composite_indices",
+   "domain_label": "Composite indices",
+   "section": "Composite indices",
+   "unit": "Score (0 to 100)",
+   "type": "Score",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "bar"
+   ],
+   "years": [
+    2026,
+    2026
+   ],
+   "countries": 20,
+   "licence": {
+    "group": 5,
+    "label": "Restrictive or unstated",
+    "statement": "Data © Centro Nacional de Inteligencia Artificial (CENIA) and ECLAC (CEPAL), shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "download": false
+   },
+   "source": {
+    "id": "ilia",
+    "name": "Centro Nacional de Inteligencia Artificial (CENIA) and ECLAC (CEPAL)",
+    "year": "2026",
+    "dataset": "Índice Latinoamericano de Inteligencia Artificial (ILIA) 2026",
+    "url": "https://repositorio.cepal.org/handle/11362/90413",
+    "kind": "Composite index",
+    "data_line": "Centro Nacional de Inteligencia Artificial (CENIA) and ECLAC (CEPAL) (2026), Índice Latinoamericano de Inteligencia Artificial (ILIA) 2026"
+   },
+   "default_countries": [
+    "CHL",
+    "BRA",
+    "URY",
+    "COL"
+   ]
+  },
+  {
+   "id": "W2-052",
+   "slug": "electricity-demand",
+   "title": "Electricity demand",
+   "question": "How much electricity does each country consume?",
+   "domain": "energy_environment",
+   "domain_label": "Energy and environment",
+   "section": "Frontier capability",
+   "unit": "TWh",
+   "type": "Quantity",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    1985,
+    2025
+   ],
+   "countries": 209,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://ember-energy.org/data/yearly-electricity-data/)",
+    "download": true
+   },
+   "source": {
+    "id": "ember_yearly_electricity",
+    "name": "Ember",
+    "year": "2026",
+    "dataset": "Yearly electricity data (global release)",
+    "url": "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv",
+    "kind": "Compilation of other sources",
+    "data_line": "Ember (2026), Yearly electricity data (global release)"
+   },
+   "default_countries": [
+    "CHN",
+    "USA",
+    "IND",
+    "RUS",
+    "BRA",
+    "SAU"
+   ]
+  },
+  {
+   "id": "W2-053",
+   "slug": "carbon-intensity-of-electricity",
+   "title": "Carbon intensity of electricity",
+   "question": "How carbon-intensive is each country’s electricity?",
+   "domain": "energy_environment",
+   "domain_label": "Energy and environment",
+   "section": "Frontier capability",
+   "unit": "gCO2e/kWh",
+   "type": "Quantity",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    1985,
+    2025
+   ],
+   "countries": 209,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://ember-energy.org/data/yearly-electricity-data/)",
+    "download": true
+   },
+   "source": {
+    "id": "ember_yearly_electricity",
+    "name": "Ember",
+    "year": "2026",
+    "dataset": "Yearly electricity data (global release)",
+    "url": "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv",
+    "kind": "Compilation of other sources",
+    "data_line": "Ember (2026), Yearly electricity data (global release)"
+   },
+   "default_countries": [
+    "TKM",
+    "UZB",
+    "KSV",
+    "BHR",
+    "BRN",
+    "BWA"
+   ]
+  },
+  {
+   "id": "W2-055",
+   "slug": "share-of-electricity-from-clean-sources",
+   "title": "Share of electricity from clean sources",
+   "question": "What share of each country’s electricity comes from clean sources?",
+   "domain": "energy_environment",
+   "domain_label": "Energy and environment",
+   "section": "Frontier capability",
+   "unit": "Per cent",
+   "type": "Percentage",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    1985,
+    2025
+   ],
+   "countries": 209,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://ember-energy.org/data/yearly-electricity-data/)",
+    "download": true
+   },
+   "source": {
+    "id": "ember_yearly_electricity",
+    "name": "Ember",
+    "year": "2026",
+    "dataset": "Yearly electricity data (global release)",
+    "url": "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv",
+    "kind": "Compilation of other sources",
+    "data_line": "Ember (2026), Yearly electricity data (global release)"
+   },
+   "default_countries": [
+    "ALB",
+    "COD",
+    "ISL",
+    "PRY",
+    "BTN",
+    "AFG"
+   ]
+  },
+  {
+   "id": "W2-056",
+   "slug": "open-weight-ai-models-published",
+   "title": "Open-weight AI models published",
+   "question": "How many open-weight AI models does each country publish?",
+   "domain": "models_benchmarks",
+   "domain_label": "Models and benchmarks",
+   "section": "Frontier capability",
+   "unit": "Number of models",
+   "type": "Count",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2008,
+    2026
+   ],
+   "countries": 39,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/; Epoch AI data page and download READMEs: ‘free to use, distribute, and reproduce provided the source and authors are credited’)",
+    "download": true
+   },
+   "source": {
+    "id": "epoch_ai",
+    "name": "Epoch AI",
+    "year": "2026",
+    "dataset": "Epoch AI data hubs: AI models, GPU clusters, frontier AI data centres, frontier lab hiring",
+    "url": "https://epoch.ai/data",
+    "kind": "Expert-coded or curated dataset",
+    "data_line": "Epoch AI (2026), Epoch AI data hubs: AI models, GPU clusters, frontier AI data centres, frontier lab hiring"
+   },
+   "default_countries": [
+    "USA",
+    "CHN",
+    "FRA",
+    "KOR",
+    "ISR",
+    "TWN"
+   ]
+  },
+  {
+   "id": "W2-057",
+   "slug": "notable-ai-models-developed",
+   "title": "Notable AI models developed",
+   "question": "How many notable AI models are developed in each country?",
+   "domain": "models_benchmarks",
+   "domain_label": "Models and benchmarks",
+   "section": "Frontier capability",
+   "unit": "Number of models",
+   "type": "Count",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    1950,
+    2026
+   ],
+   "countries": 34,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/; Epoch AI data page and download READMEs: ‘free to use, distribute, and reproduce provided the source and authors are credited’)",
+    "download": true
+   },
+   "source": {
+    "id": "epoch_ai",
+    "name": "Epoch AI",
+    "year": "2026",
+    "dataset": "Epoch AI data hubs: AI models, GPU clusters, frontier AI data centres, frontier lab hiring",
+    "url": "https://epoch.ai/data",
+    "kind": "Expert-coded or curated dataset",
+    "data_line": "Epoch AI (2026), Epoch AI data hubs: AI models, GPU clusters, frontier AI data centres, frontier lab hiring"
+   },
+   "default_countries": [
+    "USA",
+    "CHN",
+    "FRA",
+    "GBR",
+    "SAU"
+   ]
+  },
+  {
+   "id": "W2-058",
+   "slug": "large-scale-ai-models-published",
+   "title": "Large-scale AI models published",
+   "question": "How many large-scale AI models (above 1e23 FLOP) does each country publish?",
+   "domain": "models_benchmarks",
+   "domain_label": "Models and benchmarks",
+   "section": "Frontier capability",
+   "unit": "Number of models",
+   "type": "Count",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2019,
+    2026
+   ],
+   "countries": 20,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/; Epoch AI data page and download READMEs: ‘free to use, distribute, and reproduce provided the source and authors are credited’)",
+    "download": true
+   },
+   "source": {
+    "id": "epoch_ai",
+    "name": "Epoch AI",
+    "year": "2026",
+    "dataset": "Epoch AI data hubs: AI models, GPU clusters, frontier AI data centres, frontier lab hiring",
+    "url": "https://epoch.ai/data",
+    "kind": "Expert-coded or curated dataset",
+    "data_line": "Epoch AI (2026), Epoch AI data hubs: AI models, GPU clusters, frontier AI data centres, frontier lab hiring"
+   },
+   "default_countries": [
+    "CHN",
+    "USA",
+    "KOR",
+    "FRA",
+    "ARE"
+   ]
+  },
+  {
+   "id": "W2-059",
+   "slug": "largest-training-compute-of-a-model-published",
+   "title": "Largest training compute of a model published",
+   "question": "How much compute was used to train each country’s largest model?",
+   "domain": "models_benchmarks",
+   "domain_label": "Models and benchmarks",
+   "section": "Frontier capability",
+   "unit": "FLOP",
+   "type": "Quantity",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    1950,
+    2026
+   ],
+   "countries": 42,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/; Epoch AI data page and download READMEs: ‘free to use, distribute, and reproduce provided the source and authors are credited’)",
+    "download": true
+   },
+   "source": {
+    "id": "epoch_ai",
+    "name": "Epoch AI",
+    "year": "2026",
+    "dataset": "Epoch AI data hubs: AI models, GPU clusters, frontier AI data centres, frontier lab hiring",
+    "url": "https://epoch.ai/data",
+    "kind": "Expert-coded or curated dataset",
+    "data_line": "Epoch AI (2026), Epoch AI data hubs: AI models, GPU clusters, frontier AI data centres, frontier lab hiring"
+   },
+   "default_countries": [
+    "USA",
+    "CHN",
+    "CHE",
+    "ARE"
+   ]
+  },
+  {
+   "id": "W2-060",
+   "slug": "share-of-job-postings-mentioning-ai",
+   "title": "Share of job postings mentioning AI",
+   "question": "What share of job postings mention AI?",
+   "domain": "labour",
+   "domain_label": "Labour",
+   "section": "People and use",
+   "unit": "Percentage of job postings",
+   "type": "Percentage",
+   "status_list": false,
+   "views": [
+    "table",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2019,
+    2026
+   ],
+   "countries": 9,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (README and LICENSE file, https://github.com/hiring-lab/ai-tracker); cite Hiring Lab",
+    "download": true
+   },
+   "source": {
+    "id": "indeed_ai_tracker",
+    "name": "Indeed Hiring Lab - AI Tracker",
+    "year": "2026",
+    "dataset": "Indeed Hiring Lab AI Tracker (AI_posting.csv, GenAI_posting.csv)",
+    "url": "https://github.com/hiring-lab/ai-tracker",
+    "kind": "Platform, administrative or measurement data",
+    "data_line": "Indeed Hiring Lab - AI Tracker (2026), Indeed Hiring Lab AI Tracker (AI_posting.csv, GenAI_posting.csv)"
+   },
+   "default_countries": [
+    "CAN",
+    "IRL",
+    "GBR",
+    "AUS"
+   ]
+  },
+  {
+   "id": "W2-061",
+   "slug": "ai-engineering-skills-diffusion",
+   "title": "AI engineering skills diffusion",
+   "question": "How widespread are AI engineering skills among workers?",
+   "domain": "labour",
+   "domain_label": "Labour",
+   "section": "People and use",
+   "unit": "Index (as in the data file)",
+   "type": "Score",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2016,
+    2025
+   ],
+   "countries": 47,
+   "licence": {
+    "group": 5,
+    "label": "Restrictive or unstated",
+    "statement": "Data © Stanford Institute for Human-Centered AI (HAI), AI Index, shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "download": false
+   },
+   "source": {
+    "id": "stanford_ai_index",
+    "name": "Stanford Institute for Human-Centered AI (HAI), AI Index",
+    "year": "2026",
+    "dataset": "AI Index Report 2026: public chart data",
+    "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+    "kind": "Compilation of other sources",
+    "data_line": "Stanford Institute for Human-Centered AI (HAI), AI Index (2026), AI Index Report 2026: public chart data"
+   },
+   "default_countries": [
+    "ARE",
+    "CHL",
+    "ZAF",
+    "ARG",
+    "IDN",
+    "IND"
+   ]
+  },
+  {
+   "id": "W2-062",
+   "slug": "worker-exposure-to-generative-ai",
+   "title": "Worker exposure to generative AI",
+   "question": "How exposed are workers in each country to generative AI?",
+   "domain": "labour",
+   "domain_label": "Labour",
+   "section": "People and use",
+   "unit": "Unitless share-like score",
+   "type": "Ratio",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "bar"
+   ],
+   "years": [
+    2009,
+    2025
+   ],
+   "countries": 141,
+   "licence": {
+    "group": 5,
+    "label": "Restrictive or unstated",
+    "statement": "Data © The Jagged Global Economy project (arXiv 2607.05404), shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "download": false
+   },
+   "source": {
+    "id": "jagged_global_economy",
+    "name": "The Jagged Global Economy project (arXiv 2607.05404)",
+    "year": "2026",
+    "dataset": "The Jagged Global Economy: national AI exposure, public data release",
+    "url": "https://jagged-global-economy.github.io/",
+    "kind": "Research estimates",
+    "data_line": "The Jagged Global Economy project (arXiv 2607.05404) (2026), The Jagged Global Economy: national AI exposure, public data release"
+   },
+   "default_countries": [
+    "LUX",
+    "SGP",
+    "NLD",
+    "CHE",
+    "ISR",
+    "ARG"
+   ]
+  },
+  {
+   "id": "W2-063",
+   "slug": "net-ai-talent-migration",
+   "title": "Net AI talent migration",
+   "question": "Do countries gain or lose AI talent through migration?",
+   "domain": "labour",
+   "domain_label": "Labour",
+   "section": "People and use",
+   "unit": "Per 10,000 LinkedIn members",
+   "type": "Rate",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2021,
+    2025
+   ],
+   "countries": 50,
+   "licence": {
+    "group": 5,
+    "label": "Restrictive or unstated",
+    "statement": "Data © Stanford Institute for Human-Centered AI (HAI), AI Index, shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "download": false
+   },
+   "source": {
+    "id": "stanford_ai_index",
+    "name": "Stanford Institute for Human-Centered AI (HAI), AI Index",
+    "year": "2026",
+    "dataset": "AI Index Report 2026: public chart data",
+    "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+    "kind": "Compilation of other sources",
+    "data_line": "Stanford Institute for Human-Centered AI (HAI), AI Index (2026), AI Index Report 2026: public chart data"
+   },
+   "default_countries": [
+    "LUX",
+    "ARE",
+    "CYP",
+    "IRL",
+    "AUS",
+    "USA"
+   ]
+  },
+  {
+   "id": "W2-064",
+   "slug": "support-for-a-treaty-on-autonomous-weapons",
+   "title": "Support for a treaty on autonomous weapons",
+   "question": "Which countries support a treaty on autonomous weapons?",
+   "domain": "military_ai",
+   "domain_label": "Military AI",
+   "section": "Governance",
+   "unit": "Category (1 supports, 0 has not yet declared support, -1 does not support)",
+   "type": "Categorical code",
+   "status_list": true,
+   "views": [
+    "table",
+    "map"
+   ],
+   "years": [
+    2026,
+    2026
+   ],
+   "countries": 195,
+   "licence": {
+    "group": 5,
+    "label": "Restrictive or unstated",
+    "statement": "Data © Automated Decision Research (Stop Killer Robots), shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "download": false
+   },
+   "source": {
+    "id": "adr_state_positions",
+    "name": "Automated Decision Research (Stop Killer Robots)",
+    "year": "2026",
+    "dataset": "State positions on a legally binding instrument on autonomous weapons systems",
+    "url": "https://automatedresearch.org/state-positions/",
+    "kind": "Expert-coded or curated dataset",
+    "data_line": "Automated Decision Research (Stop Killer Robots) (2026), State positions on a legally binding instrument on autonomous weapons systems"
+   },
+   "default_countries": []
+  },
+  {
+   "id": "W2-065",
+   "slug": "un-vote-on-ai-in-the-military-domain",
+   "title": "UN vote on AI in the military domain",
+   "question": "How did countries vote on the UN resolution on AI in the military domain?",
+   "domain": "military_ai",
+   "domain_label": "Military AI",
+   "section": "Governance",
+   "unit": "Vote code (1 yes, 2 no, 3 abstention, 4 non-voting)",
+   "type": "Categorical code",
+   "status_list": true,
+   "views": [
+    "table",
+    "map"
+   ],
+   "years": [
+    2024,
+    2024
+   ],
+   "countries": 193,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: ‘Copyright, United Nations; Non commercial use, with attribution’ (metadata file 2026_10_15_votes_ga_1.md), referring to https://digitallibrary.un.org/pages/?ln=en&page=tos and https://www.un.org/en/about-us/terms-of-use",
+    "download": true
+   },
+   "source": {
+    "id": "undl_unga_votes",
+    "name": "United Nations (UN Dag Hammarskjöld Library)",
+    "year": "2026",
+    "dataset": "United Nations General Assembly Voting Data: resolutions 1 to 81/1, version 6 (votes on AI resolutions)",
+    "url": "https://digitallibrary.un.org/record/4060887",
+    "kind": "Signatory, membership, vote or legal status list",
+    "data_line": "United Nations (UN Dag Hammarskjöld Library) (2026), United Nations General Assembly Voting Data: resolutions 1 to 81/1, version 6 (votes on AI resolutions)"
+   },
+   "default_countries": []
+  },
+  {
+   "id": "W2-066",
+   "slug": "endorsements-of-the-reaim-2026-declaration-on-military-ai",
+   "title": "Endorsements of the REAIM 2026 declaration on military AI",
+   "question": "Which countries endorsed the REAIM 2026 declaration on military AI?",
+   "domain": "military_ai",
+   "domain_label": "Military AI",
+   "section": "Governance",
+   "unit": "Endorsement (1 = listed)",
+   "type": "Binary",
+   "status_list": true,
+   "views": [
+    "table",
+    "map"
+   ],
+   "years": [
+    2026,
+    2026
+   ],
+   "countries": 45,
+   "licence": {
+    "group": 5,
+    "label": "Restrictive or unstated",
+    "statement": "Data © Ministry of Foreign Affairs, European Union and Cooperation of Spain, shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "download": false
+   },
+   "source": {
+    "id": "reaim2026_pathways",
+    "name": "Ministry of Foreign Affairs, European Union and Cooperation of Spain",
+    "year": "2026",
+    "dataset": "REAIM 2026 Pathways to Action (A Coruna Declaration): endorsing countries",
+    "url": "https://exteriores.gob.es/en/REAIM2026/Paginas/default.aspx",
+    "kind": "Signatory, membership, vote or legal status list",
+    "data_line": "Ministry of Foreign Affairs, European Union and Cooperation of Spain (2026), REAIM 2026 Pathways to Action (A Coruna Declaration): endorsing countries"
+   },
+   "default_countries": []
+  },
+  {
+   "id": "W2-067",
+   "slug": "un-vote-on-lethal-autonomous-weapons-2025",
+   "title": "UN vote on lethal autonomous weapons, 2025",
+   "question": "How did countries vote on the 2025 UN resolution on lethal autonomous weapons?",
+   "domain": "military_ai",
+   "domain_label": "Military AI",
+   "section": "Governance",
+   "unit": "Vote code (1 yes, 2 no, 3 abstention, 4 non-voting)",
+   "type": "Categorical code",
+   "status_list": true,
+   "views": [
+    "table",
+    "map"
+   ],
+   "years": [
+    2025,
+    2025
+   ],
+   "countries": 193,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: ‘Copyright, United Nations; Non commercial use, with attribution’ (metadata file 2026_10_15_votes_ga_1.md), referring to https://digitallibrary.un.org/pages/?ln=en&page=tos and https://www.un.org/en/about-us/terms-of-use",
+    "download": true
+   },
+   "source": {
+    "id": "undl_unga_votes",
+    "name": "United Nations (UN Dag Hammarskjöld Library)",
+    "year": "2026",
+    "dataset": "United Nations General Assembly Voting Data: resolutions 1 to 81/1, version 6 (votes on AI resolutions)",
+    "url": "https://digitallibrary.un.org/record/4060887",
+    "kind": "Signatory, membership, vote or legal status list",
+    "data_line": "United Nations (UN Dag Hammarskjöld Library) (2026), United Nations General Assembly Voting Data: resolutions 1 to 81/1, version 6 (votes on AI resolutions)"
+   },
+   "default_countries": []
+  },
+  {
+   "id": "W2-068",
+   "slug": "share-of-adults-who-can-write-a-computer-program",
+   "title": "Share of adults who can write a computer program",
+   "question": "What share of adults can write a computer program?",
+   "domain": "talent_education",
+   "domain_label": "Talent and education",
+   "section": "People and use",
+   "unit": "Per cent",
+   "type": "Percentage",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2011,
+    2024
+   ],
+   "countries": 102,
+   "licence": {
+    "group": 5,
+    "label": "Restrictive or unstated",
+    "statement": "Data © International Telecommunication Union (ITU), shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "download": false
+   },
+   "source": {
+    "id": "itu_sdg441_skills",
+    "name": "International Telecommunication Union (ITU)",
+    "year": "2025",
+    "dataset": "SDG indicator 4.4.1, proportion of youth and adults with ICT skills, by type of skill (2025 revised file)",
+    "url": "https://www.itu.int/en/ITU-D/Statistics/Documents/intlcoop/sdgs/2025%20SDG%204.4.1_REV.xlsx",
+    "kind": "Official statistics",
+    "data_line": "International Telecommunication Union (ITU) (2025), SDG indicator 4.4.1, proportion of youth and adults with ICT skills, by type of skill (2025 revised file)"
+   },
+   "default_countries": [
+    "SAU",
+    "ARE",
+    "OMN",
+    "MYS",
+    "CHL",
+    "NOR"
+   ]
+  },
+  {
+   "id": "W2-069",
+   "slug": "share-of-tertiary-graduates-in-ict",
+   "title": "Share of tertiary graduates in ICT",
+   "question": "What share of tertiary graduates study ICT?",
+   "domain": "talent_education",
+   "domain_label": "Talent and education",
+   "section": "People and use",
+   "unit": "%",
+   "type": "Percentage",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    1998,
+    2026
+   ],
+   "countries": 164,
+   "licence": {
+    "group": 4,
+    "label": "Share-alike or copyleft",
+    "statement": "Chart and data: CC BY-SA 4.0 (https://databrowser.uis.unesco.org/terms-and-conditions); credit: UNESCO Institute for Statistics, https://databrowser.uis.unesco.org/, extracted 2026-12-03; adapted from the original (share-alike terms of the source)",
+    "download": false
+   },
+   "source": {
+    "id": "uis_education_ict",
+    "name": "UNESCO Institute for Statistics",
+    "year": "2026",
+    "dataset": "UIS - ICT graduates, ICT skills (SDG 4.4.1) and ICT in schools",
+    "url": "https://api.uis.unesco.org/api/public/data/indicators",
+    "kind": "Official statistics",
+    "data_line": "UNESCO Institute for Statistics (2026), UIS - ICT graduates, ICT skills (SDG 4.4.1) and ICT in schools"
+   },
+   "default_countries": [
+    "TUN",
+    "SAU",
+    "MUS",
+    "MKD",
+    "SGP",
+    "HND"
+   ]
+  },
+  {
+   "id": "W2-070",
+   "slug": "top-ai-authors-and-inventors",
+   "title": "Top AI authors and inventors",
+   "question": "How many top AI authors and inventors does each country have?",
+   "domain": "talent_education",
+   "domain_label": "Talent and education",
+   "section": "People and use",
+   "unit": "Thousands",
+   "type": "Count",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "bar"
+   ],
+   "years": [
+    2025,
+    2025
+   ],
+   "countries": 21,
+   "licence": {
+    "group": 5,
+    "label": "Restrictive or unstated",
+    "statement": "Data © Stanford Institute for Human-Centered AI (HAI), AI Index, shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "download": false
+   },
+   "source": {
+    "id": "stanford_ai_index",
+    "name": "Stanford Institute for Human-Centered AI (HAI), AI Index",
+    "year": "2026",
+    "dataset": "AI Index Report 2026: public chart data",
+    "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+    "kind": "Compilation of other sources",
+    "data_line": "Stanford Institute for Human-Centered AI (HAI), AI Index (2026), AI Index Report 2026: public chart data"
+   },
+   "default_countries": [
+    "USA",
+    "IND",
+    "DEU",
+    "GBR",
+    "AUS",
+    "BRA"
+   ]
+  },
+  {
+   "id": "W2-071",
+   "slug": "share-of-employment-in-ict-specialist-jobs",
+   "title": "Share of employment in ICT specialist jobs",
+   "question": "What share of employment is in ICT specialist jobs?",
+   "domain": "talent_education",
+   "domain_label": "Talent and education",
+   "section": "People and use",
+   "unit": "Percentage of total employment",
+   "type": "Percentage",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2004,
+    2025
+   ],
+   "countries": 36,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (Eurostat copyright notice, https://ec.europa.eu/eurostat/web/main/help/copyright-notice)",
+    "download": true
+   },
+   "source": {
+    "id": "eurostat_ict_specialists",
+    "name": "Eurostat",
+    "year": "2026",
+    "dataset": "Eurostat - ICT specialists in employment (isoc_sks_itspt, isoc_sks_itsps)",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_sks_itspt,isoc_sks_itsps?lang=EN",
+    "kind": "Official statistics",
+    "data_line": "Eurostat (2026), Eurostat - ICT specialists in employment (isoc_sks_itspt, isoc_sks_itsps)"
+   },
+   "default_countries": [
+    "SWE",
+    "LUX",
+    "FIN",
+    "NLD",
+    "MLT"
+   ]
+  },
+  {
+   "id": "W2-072",
+   "slug": "exports-of-processor-chips",
+   "title": "Exports of processor chips",
+   "question": "Which countries export processor chips?",
+   "domain": "semiconductors_supply_chain",
+   "domain_label": "Semiconductors and supply chain",
+   "section": "Frontier capability",
+   "unit": "Thousands of current US dollars",
+   "type": "Currency",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2022,
+    2024
+   ],
+   "countries": 219,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Etalab Open Licence 2.0 (any use authorised provided the source is cited); cite Gaulier and Zignago (2010), CEPII Working Paper No. 2010-23. BACI is built from UN Comtrade data.",
+    "download": true
+   },
+   "source": {
+    "id": "cepii_baci",
+    "name": "CEPII",
+    "year": "2026",
+    "dataset": "BACI: International Trade Database at the Product-Level (HS22, version 202601)",
+    "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+    "kind": "Official statistics",
+    "data_line": "CEPII (2026), BACI: International Trade Database at the Product-Level (HS22, version 202601)"
+   },
+   "default_countries": [
+    "TWN",
+    "CHN",
+    "MYS",
+    "KOR",
+    "USA",
+    "IRL"
+   ]
+  },
+  {
+   "id": "W2-073",
+   "slug": "participants-in-the-wassenaar-arrangement",
+   "title": "Participants in the Wassenaar Arrangement",
+   "question": "Which countries take part in the Wassenaar export-control arrangement?",
+   "domain": "semiconductors_supply_chain",
+   "domain_label": "Semiconductors and supply chain",
+   "section": "Frontier capability",
+   "unit": "Membership (1 = listed)",
+   "type": "Binary",
+   "status_list": true,
+   "views": [
+    "table",
+    "map"
+   ],
+   "years": [
+    2026,
+    2026
+   ],
+   "countries": 42,
+   "licence": {
+    "group": 2,
+    "label": "Facts only, terms silent",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: No licence or terms stated on the page; only membership facts are included.",
+    "download": true
+   },
+   "source": {
+    "id": "wassenaar_participating_states",
+    "name": "Wassenaar Arrangement Secretariat",
+    "year": "2026",
+    "dataset": "Wassenaar Arrangement participating states",
+    "url": "https://www.wassenaar.org/about-us/",
+    "kind": "Signatory, membership, vote or legal status list",
+    "data_line": "Wassenaar Arrangement Secretariat (2026), Wassenaar Arrangement participating states"
+   },
+   "default_countries": []
+  },
+  {
+   "id": "W2-074",
+   "slug": "imports-of-processor-chips",
+   "title": "Imports of processor chips",
+   "question": "Which countries import processor chips?",
+   "domain": "semiconductors_supply_chain",
+   "domain_label": "Semiconductors and supply chain",
+   "section": "Frontier capability",
+   "unit": "Thousands of current US dollars",
+   "type": "Currency",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2022,
+    2024
+   ],
+   "countries": 223,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Etalab Open Licence 2.0 (any use authorised provided the source is cited); cite Gaulier and Zignago (2010), CEPII Working Paper No. 2010-23. BACI is built from UN Comtrade data.",
+    "download": true
+   },
+   "source": {
+    "id": "cepii_baci",
+    "name": "CEPII",
+    "year": "2026",
+    "dataset": "BACI: International Trade Database at the Product-Level (HS22, version 202601)",
+    "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
+    "kind": "Official statistics",
+    "data_line": "CEPII (2026), BACI: International Trade Database at the Product-Level (HS22, version 202601)"
+   },
+   "default_countries": [
+    "HKG",
+    "CHN",
+    "SGP",
+    "VNM",
+    "USA",
+    "MEX"
+   ]
+  },
+  {
+   "id": "W2-075",
+   "slug": "ai-patent-applications",
+   "title": "AI patent applications",
+   "question": "How many AI patent applications does each country file?",
+   "domain": "patents",
+   "domain_label": "Patents",
+   "section": "Research and innovation",
+   "unit": "Patents",
+   "type": "Count",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    1978,
+    2023
+   ],
+   "countries": 100,
+   "licence": {
+    "group": 3,
+    "label": "Licence not confirmed",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Not confirmed: the OECD terms of use (https://www.oecd.org/en/about/terms-conditions.html) could not be read when the data were compiled",
+    "download": true
+   },
+   "source": {
+    "id": "oecd_patents_ai",
+    "name": "OECD - Patents by technology",
+    "year": "2026",
+    "dataset": "OECD patents in selected technologies: AI, ICT and total",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.STI.PIE,DSD_PATENTS@DF_PATENTS_OECDSPECIFIC,/6F0.A.........AI+ICT+_T?dimensionAtObservation=AllDimensions&format=csvfilewithlabels (one query per key; see Note)",
+    "kind": "Patent and publication data",
+    "data_line": "OECD - Patents by technology (2026), OECD patents in selected technologies: AI, ICT and total"
+   },
+   "default_countries": [
+    "USA",
+    "CHN",
+    "DEU",
+    "JPN",
+    "IND",
+    "ISR"
+   ]
+  },
+  {
+   "id": "W2-076",
+   "slug": "generative-ai-patent-families",
+   "title": "Generative AI patent families",
+   "question": "How many generative AI patent families come from each country?",
+   "domain": "patents",
+   "domain_label": "Patents",
+   "section": "Research and innovation",
+   "unit": "Count",
+   "type": "Count",
+   "status_list": false,
+   "views": [
+    "table",
+    "bar"
+   ],
+   "years": [
+    2023,
+    2023
+   ],
+   "countries": 7,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (report page 4); changes: restructured into the GAID long format; WIPO’s derivative-work disclaimer applies",
+    "download": true
+   },
+   "source": {
+    "id": "wipo_genai_landscape",
+    "name": "World Intellectual Property Organization (WIPO)",
+    "year": "2024",
+    "dataset": "Generative Artificial Intelligence: Patent Landscape Report (2024), Tables 6, 9 and 12",
+    "url": "https://doi.org/10.34667/tind.49740",
+    "kind": "Patent and publication data",
+    "data_line": "World Intellectual Property Organization (WIPO) (2024), Generative Artificial Intelligence: Patent Landscape Report (2024), Tables 6, 9 and 12"
+   },
+   "default_countries": [
+    "CHN",
+    "USA",
+    "KOR",
+    "JPN",
+    "IND",
+    "GBR"
+   ]
+  },
+  {
+   "id": "W2-077",
+   "slug": "ai-patents-granted",
+   "title": "AI patents granted",
+   "question": "How many AI patents are granted to each country?",
+   "domain": "patents",
+   "domain_label": "Patents",
+   "section": "Research and innovation",
+   "unit": "Count of patents",
+   "type": "Count",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2016,
+    2026
+   ],
+   "countries": 65,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY-NC 4.0 (Zenodo record; ETO terms of use, https://eto.tech/tou). Investment inputs come from Crunchbase, a commercial dataset.",
+    "download": true
+   },
+   "source": {
+    "id": "cset_eto_cat",
+    "name": "Emerging Technology Observatory (CSET, Georgetown University)",
+    "year": "2026",
+    "dataset": "Country AI Activity Metrics (version 1.12.0)",
+    "url": "https://zenodo.org/records/22772306",
+    "kind": "Patent and publication data",
+    "data_line": "Emerging Technology Observatory (CSET, Georgetown University) (2026), Country AI Activity Metrics (version 1.12.0)"
+   },
+   "default_countries": [
+    "CHN",
+    "KOR",
+    "USA",
+    "TWN",
+    "DEU",
+    "ZAF"
+   ]
+  },
+  {
+   "id": "W2-078",
+   "slug": "protection-against-ai-bias-and-discrimination",
+   "title": "Protection against AI bias and discrimination",
+   "question": "How well do countries protect against AI bias and discrimination?",
+   "domain": "responsible_ai",
+   "domain_label": "Responsible AI",
+   "section": "Governance",
+   "unit": "Score (as in the data file)",
+   "type": "Score",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "bar"
+   ],
+   "years": [
+    2024,
+    2024
+   ],
+   "countries": 138,
+   "licence": {
+    "group": 5,
+    "label": "Restrictive or unstated",
+    "statement": "Data © Stanford Institute for Human-Centered AI (HAI), AI Index, shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "download": false
+   },
+   "source": {
+    "id": "stanford_ai_index",
+    "name": "Stanford Institute for Human-Centered AI (HAI), AI Index",
+    "year": "2026",
+    "dataset": "AI Index Report 2026: public chart data",
+    "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+    "kind": "Compilation of other sources",
+    "data_line": "Stanford Institute for Human-Centered AI (HAI), AI Index (2026), AI Index Report 2026: public chart data"
+   },
+   "default_countries": [
+    "USA",
+    "CAN",
+    "NLD",
+    "NZL",
+    "URY",
+    "TWN"
+   ]
+  },
+  {
+   "id": "W2-079",
+   "slug": "protection-of-data-and-privacy-in-ai",
+   "title": "Protection of data and privacy in AI",
+   "question": "How well do countries protect data and privacy in AI?",
+   "domain": "responsible_ai",
+   "domain_label": "Responsible AI",
+   "section": "Governance",
+   "unit": "Score (as in the data file)",
+   "type": "Score",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "bar"
+   ],
+   "years": [
+    2024,
+    2024
+   ],
+   "countries": 138,
+   "licence": {
+    "group": 5,
+    "label": "Restrictive or unstated",
+    "statement": "Data © Stanford Institute for Human-Centered AI (HAI), AI Index, shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "download": false
+   },
+   "source": {
+    "id": "stanford_ai_index",
+    "name": "Stanford Institute for Human-Centered AI (HAI), AI Index",
+    "year": "2026",
+    "dataset": "AI Index Report 2026: public chart data",
+    "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+    "kind": "Compilation of other sources",
+    "data_line": "Stanford Institute for Human-Centered AI (HAI), AI Index (2026), AI Index Report 2026: public chart data"
+   },
+   "default_countries": [
+    "NLD",
+    "IRL",
+    "EST",
+    "DEU",
+    "AUS",
+    "URY"
+   ]
+  },
+  {
+   "id": "W2-080",
+   "slug": "recorded-ai-incidents-and-controversies",
+   "title": "Recorded AI incidents and controversies",
+   "question": "How many AI incidents and controversies are recorded in each country?",
+   "domain": "responsible_ai",
+   "domain_label": "Responsible AI",
+   "section": "Governance",
+   "unit": "Count",
+   "type": "Count",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2009,
+    2026
+   ],
+   "countries": 121,
+   "licence": {
+    "group": 4,
+    "label": "Share-alike or copyleft",
+    "statement": "Chart and data: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), per the AIAAIC site footer (‘AIAAIC content is available to use, copy, adapt, and redistribute under a CC BY-SA 4.0 licence’); share-alike terms differ from GAID’s CC BY-NC 4.0, flagged for legal review (share-alike terms of the source)",
+    "download": false
+   },
+   "source": {
+    "id": "aiaaic",
+    "name": "AIAAIC (AI, Algorithmic and Automation Incidents and Controversies)",
+    "year": "2026",
+    "dataset": "AIAAIC Repository, Incidents sheet",
+    "url": "https://www.aiaaic.org/aiaaic-repository",
+    "kind": "Expert-coded or curated dataset",
+    "data_line": "AIAAIC (AI, Algorithmic and Automation Incidents and Controversies) (2026), AIAAIC Repository, Incidents sheet"
+   },
+   "default_countries": [
+    "USA",
+    "GBR",
+    "CHN",
+    "IND",
+    "MEX",
+    "PAK"
+   ]
+  },
+  {
+   "id": "W2-081",
+   "slug": "ict-services-as-a-share-of-service-exports",
+   "title": "ICT services as a share of service exports",
+   "question": "How important are ICT services in each country’s exports?",
+   "domain": "trade",
+   "domain_label": "Trade",
+   "section": "Digital economy",
+   "unit": "% of service exports, BoP",
+   "type": "Percentage",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    1960,
+    2025
+   ],
+   "countries": 190,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (series metadata License_Type ‘CC BY-4.0’, https://datacatalog.worldbank.org/public-licenses#cc-by)",
+    "download": true
+   },
+   "source": {
+    "id": "wdi_ict_trade",
+    "name": "World Bank - World Development Indicators",
+    "year": "2026",
+    "dataset": "WDI - ICT goods and services trade",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/BX.GSR.CCIS.CD;BX.GSR.CCIS.ZS;TX.VAL.ICTG.ZS.UN;TM.VAL.ICTG.ZS.UN?format=json&per_page=20000&date=1960:2026",
+    "kind": "Official statistics",
+    "data_line": "World Bank - World Development Indicators (2026), WDI - ICT goods and services trade"
+   },
+   "default_countries": [
+    "IRL",
+    "ISR",
+    "KWT",
+    "IND",
+    "MWI",
+    "URY"
+   ]
+  },
+  {
+   "id": "W2-082",
+   "slug": "ict-goods-as-a-share-of-goods-exports",
+   "title": "ICT goods as a share of goods exports",
+   "question": "How important are ICT goods in each country’s exports?",
+   "domain": "trade",
+   "domain_label": "Trade",
+   "section": "Digital economy",
+   "unit": "% of total goods exports",
+   "type": "Percentage",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2000,
+    2024
+   ],
+   "countries": 191,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (series metadata License_Type ‘CC BY-4.0’, https://datacatalog.worldbank.org/public-licenses#cc-by)",
+    "download": true
+   },
+   "source": {
+    "id": "wdi_ict_trade",
+    "name": "World Bank - World Development Indicators",
+    "year": "2026",
+    "dataset": "WDI - ICT goods and services trade",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/BX.GSR.CCIS.CD;BX.GSR.CCIS.ZS;TX.VAL.ICTG.ZS.UN;TM.VAL.ICTG.ZS.UN?format=json&per_page=20000&date=1960:2026",
+    "kind": "Official statistics",
+    "data_line": "World Bank - World Development Indicators (2026), WDI - ICT goods and services trade"
+   },
+   "default_countries": [
+    "HKG",
+    "PHL",
+    "MYS",
+    "SGP",
+    "MLT",
+    "CYM"
+   ]
+  },
+  {
+   "id": "W2-083",
+   "slug": "restrictions-on-trade-in-digital-services",
+   "title": "Restrictions on trade in digital services",
+   "question": "How restrictive is each country towards trade in digital services?",
+   "domain": "trade",
+   "domain_label": "Trade",
+   "section": "Digital economy",
+   "unit": "Index",
+   "type": "Score",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2014,
+    2025
+   ],
+   "countries": 128,
+   "licence": {
+    "group": 3,
+    "label": "Licence not confirmed",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Not confirmed: the OECD terms of use (https://www.oecd.org/en/about/terms-conditions.html) could not be read when the data were compiled",
+    "download": true
+   },
+   "source": {
+    "id": "oecd_digital_stri",
+    "name": "OECD - Digital Services Trade Restrictiveness Index",
+    "year": "2026",
+    "dataset": "OECD Digital STRI",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.TAD.TPD,DSD_STRI@DF_STRI_DIGITAL,/all?dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+    "kind": "Composite index",
+    "data_line": "OECD - Digital Services Trade Restrictiveness Index (2026), OECD Digital STRI"
+   },
+   "default_countries": [
+    "SOM",
+    "KAZ",
+    "LAO",
+    "TUN",
+    "NPL",
+    "BOL"
+   ]
+  },
+  {
+   "id": "W2-084",
+   "slug": "gender-gap-in-internet-use",
+   "title": "Gender gap in internet use",
+   "question": "How large is the gender gap in internet use?",
+   "domain": "inclusion",
+   "domain_label": "Inclusion",
+   "section": "People and use",
+   "unit": "Ratio",
+   "type": "Ratio",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2015,
+    2026
+   ],
+   "countries": 213,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), per the privacy policy page (https://www.digitalgendergaps.org/privacy-policy/)",
+    "download": true
+   },
+   "source": {
+    "id": "digital_gender_gaps",
+    "name": "Digital Gender Gaps project (digitalgendergaps.org)",
+    "year": "2026",
+    "dataset": "Digital Gender Gaps national estimates (API v2, download_csv, national level)",
+    "url": "https://www.digitalgendergaps.org/api/",
+    "kind": "Research estimates",
+    "data_line": "Digital Gender Gaps project (digitalgendergaps.org) (2026), Digital Gender Gaps national estimates (API v2, download_csv, national level)"
+   },
+   "default_countries": [
+    "AFG",
+    "NER",
+    "TCD",
+    "MLI",
+    "TJK",
+    "IND"
+   ]
+  },
+  {
+   "id": "W2-085",
+   "slug": "gender-gap-in-mobile-phone-ownership",
+   "title": "Gender gap in mobile phone ownership",
+   "question": "How large is the gender gap in mobile phone ownership?",
+   "domain": "inclusion",
+   "domain_label": "Inclusion",
+   "section": "People and use",
+   "unit": "Ratio",
+   "type": "Ratio",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2015,
+    2026
+   ],
+   "countries": 214,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), per the privacy policy page (https://www.digitalgendergaps.org/privacy-policy/)",
+    "download": true
+   },
+   "source": {
+    "id": "digital_gender_gaps",
+    "name": "Digital Gender Gaps project (digitalgendergaps.org)",
+    "year": "2026",
+    "dataset": "Digital Gender Gaps national estimates (API v2, download_csv, national level)",
+    "url": "https://www.digitalgendergaps.org/api/",
+    "kind": "Research estimates",
+    "data_line": "Digital Gender Gaps project (digitalgendergaps.org) (2026), Digital Gender Gaps national estimates (API v2, download_csv, national level)"
+   },
+   "default_countries": [
+    "AFG",
+    "NER",
+    "TCD",
+    "SOM",
+    "TJK",
+    "IND"
+   ]
+  },
+  {
+   "id": "W2-086",
+   "slug": "developers-working-on-ai-repositories",
+   "title": "Developers working on AI repositories",
+   "question": "How many developers work on AI repositories in each country?",
+   "domain": "open_source_developers",
+   "domain_label": "Open source and developers",
+   "section": "Research and innovation",
+   "unit": "Developers",
+   "type": "Count",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2020,
+    2026
+   ],
+   "countries": 60,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC0 1.0 Universal (LICENSE.md, github/innovationgraph)",
+    "download": true
+   },
+   "source": {
+    "id": "github_innovation_graph",
+    "name": "GitHub Innovation Graph",
+    "year": "2026",
+    "dataset": "GitHub Innovation Graph (developers, pushes, organisations, repositories, AI topics)",
+    "url": "https://github.com/github/innovationgraph/tree/main/data",
+    "kind": "Platform, administrative or measurement data",
+    "data_line": "GitHub Innovation Graph (2026), GitHub Innovation Graph (developers, pushes, organisations, repositories, AI topics)"
+   },
+   "default_countries": [
+    "USA",
+    "IND",
+    "DEU",
+    "GBR",
+    "JPN",
+    "BRA"
+   ]
+  },
+  {
+   "id": "W2-087",
+   "slug": "software-developers-active-on-github",
+   "title": "Software developers active on GitHub",
+   "question": "How many software developers are active on GitHub in each country?",
+   "domain": "open_source_developers",
+   "domain_label": "Open source and developers",
+   "section": "Research and innovation",
+   "unit": "Developers",
+   "type": "Count",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2020,
+    2026
+   ],
+   "countries": 231,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC0 1.0 Universal (LICENSE.md, github/innovationgraph)",
+    "download": true
+   },
+   "source": {
+    "id": "github_innovation_graph",
+    "name": "GitHub Innovation Graph",
+    "year": "2026",
+    "dataset": "GitHub Innovation Graph (developers, pushes, organisations, repositories, AI topics)",
+    "url": "https://github.com/github/innovationgraph/tree/main/data",
+    "kind": "Platform, administrative or measurement data",
+    "data_line": "GitHub Innovation Graph (2026), GitHub Innovation Graph (developers, pushes, organisations, repositories, AI topics)"
+   },
+   "default_countries": [
+    "USA",
+    "IND",
+    "CHN",
+    "BRA",
+    "GBR",
+    "PAK"
+   ]
+  },
+  {
+   "id": "W2-088",
+   "slug": "citations-of-ai-research",
+   "title": "Citations of AI research",
+   "question": "How often is each country’s AI research cited?",
+   "domain": "research",
+   "domain_label": "Research",
+   "section": "Research and innovation",
+   "unit": "Count of citations",
+   "type": "Count",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2016,
+    2026
+   ],
+   "countries": 191,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY-NC 4.0 (Zenodo record; ETO terms of use, https://eto.tech/tou). Investment inputs come from Crunchbase, a commercial dataset.",
+    "download": true
+   },
+   "source": {
+    "id": "cset_eto_cat",
+    "name": "Emerging Technology Observatory (CSET, Georgetown University)",
+    "year": "2026",
+    "dataset": "Country AI Activity Metrics (version 1.12.0)",
+    "url": "https://zenodo.org/records/22772306",
+    "kind": "Patent and publication data",
+    "data_line": "Emerging Technology Observatory (CSET, Georgetown University) (2026), Country AI Activity Metrics (version 1.12.0)"
+   },
+   "default_countries": [
+    "CHN",
+    "USA",
+    "IND",
+    "GBR",
+    "SAU",
+    "TWN"
+   ]
+  },
+  {
+   "id": "W2-089",
+   "slug": "ai-research-works",
+   "title": "AI research works",
+   "question": "How many AI research works does each country produce?",
+   "domain": "research",
+   "domain_label": "Research",
+   "section": "Research and innovation",
+   "unit": "Number of works",
+   "type": "Count",
+   "status_list": false,
+   "views": [
+    "table",
+    "map",
+    "line",
+    "slope",
+    "bar"
+   ],
+   "years": [
+    2000,
+    2025
+   ],
+   "countries": 208,
+   "licence": {
+    "group": 1,
+    "label": "Clear",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC0 (stated in the API root response, https://api.openalex.org/)",
+    "download": true
+   },
+   "source": {
+    "id": "openalex_ai_publications",
+    "name": "OpenAlex",
+    "year": "2026",
+    "dataset": "OpenAlex works grouped by author country and year",
+    "url": "https://api.openalex.org/works?filter=publication_year:2025,primary_topic.subfield.id:1702&group_by=authorships.countries",
+    "kind": "Patent and publication data",
+    "data_line": "OpenAlex (2026), OpenAlex works grouped by author country and year"
+   },
+   "default_countries": [
+    "CHN",
+    "USA",
+    "IND",
+    "GBR",
+    "BRA",
+    "SAU"
+   ]
+  }
+ ]
+}
