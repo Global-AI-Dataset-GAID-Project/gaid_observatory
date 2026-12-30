@@ -112,6 +112,7 @@ for d in IND.values():
     NAMES.update(d['names'])
 COUNTRIES = sorted(NAMES, key=lambda i: NAMES[i])
 SHOWN = {i: smart(n) for i, n in NAMES.items()}   # names on pages; data files keep the spelling of the GAID dataset
+SHOWN.update({i: n for i, n in {'COD': 'DR Congo', 'IMN': 'Isle of Man'}.items() if i in SHOWN})   # the GAID dataset writes “Dr Congo” and “Isle Of Man”
 cjson = {i: {'n': SHOWN[i], 'r': wb.region.get(i), 'i': wb.income.get(i)} for i in COUNTRIES}
 for i in wb.index:
     if i not in cjson:
@@ -315,7 +316,23 @@ def scholar_tags(title, url, extra='', date=None):
             % (e(title), (date or PUB_YEAR).replace('-', '/'), e(url), extra))
 
 
-def page(path, title, body, desc='', active=None, head_extra='', scripts='', scholar=None, typewriter=False, search_body=True, image=None, main_class='wrap'):
+PAGE_KIND = {'/topics/': 'CollectionPage', '/country/': 'CollectionPage', '/sources/': 'CollectionPage', '/all/': 'CollectionPage', '/about/': 'AboutPage'}
+
+
+def whole_sentences(t, most=300):
+    """The text up to the last sentence that ends within the limit, so that a description never stops inside a word."""
+    out = ''
+    for part in re.split(r'(?<=[.?!])\s+(?=[A-Z“])', t.strip()):
+        if len(out) >= 100 and len(out) + 1 + len(part) > most:
+            break
+        out = (out + ' ' + part).strip()
+    return out
+
+
+def page(path, title, body, desc='', active=None, head_extra='', scripts='', scholar=None, typewriter=False, search_body=True, image=None, main_class='wrap',
+         trail=(), kind='website', about=None, date=None, index=True):
+    """trail: the pages above this page as (name, path), then the name of this page, for the hidden breadcrumb record (D85).
+    about: a schema.org record of the subject of a page without an authored record. index=False keeps a page out of search results."""
     url = SITE + path
     # link preview: a chart page shows its own chart, every other page the site image (made by code/preview_images.mjs)
     img, img_alt = image or ('site', 'The globe of the GAID Observatory, AI in Society')
@@ -325,7 +342,16 @@ def page(path, title, body, desc='', active=None, head_extra='', scripts='', sch
     nav = ''.join(('<li><a href="%s" class="mm-trigger%s" data-menu="%s" aria-expanded="false" aria-haspopup="true">%s<span class="caret" aria-hidden="true"></span></a></li>'
                    % (h, ' active' if t == active else '', m, t)) if m else
                   '<li><a href="%s">%s</a></li>' % (h, t) for t, h, m in NAV)
-    desc = e(desc or 'GAID Observatory: AI data for every country, from the Global AI Dataset (GAID) wave 2.')
+    plain = desc or 'GAID Observatory: AI data for every country, from the Global AI Dataset (GAID) wave 2.'
+    desc = e(plain)
+    records = scholar or ''
+    if index and 'application/ld+json' not in records:   # a page without an authored record says what kind of page it is
+        records += ld_script(dict({'@type': PAGE_KIND.get(path, 'WebPage'), '@id': url, 'name': title.split(' | ')[0], 'url': url, 'description': plain,
+                                   'inLanguage': 'en-GB', 'isAccessibleForFree': True, 'dateModified': LAST_UPDATED, 'publisher': PUBLISHER},
+                                  **({'about': about} if about else {})))
+    if trail:
+        records += ld_script({'@type': 'BreadcrumbList', 'itemListElement': [
+            dict({'@type': 'ListItem', 'position': n, 'name': t}, **({'item': SITE + h} if h else {})) for n, (t, h) in enumerate(trail, 1)]})
     doc = '''<!DOCTYPE html>
 <html lang="en-GB" class="eos nyx">
 <head>
@@ -333,11 +359,12 @@ def page(path, title, body, desc='', active=None, head_extra='', scripts='', sch
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>%(title)s</title>
 <meta name="description" content="%(desc)s">
+<meta name="robots" content="%(robots)s">
 <link rel="canonical" href="%(url)s">
 <meta property="og:title" content="%(title)s">
 <meta property="og:description" content="%(desc)s">
-<meta property="og:type" content="website">
-<meta property="og:url" content="%(url)s">
+<meta property="og:type" content="%(kind)s">
+%(dates)s<meta property="og:url" content="%(url)s">
 <meta property="og:site_name" content="GAID Observatory">
 <meta property="og:image" content="%(site)s/previews/%(img)s.png">
 <meta property="og:image:width" content="1200">
@@ -386,7 +413,9 @@ def page(path, title, body, desc='', active=None, head_extra='', scripts='', sch
 %(scripts)s
 </body>
 </html>
-''' % dict(title=e(title), desc=desc, url=e(url), site=SITE, img=img, img_alt=e(img_alt), scholar=scholar or '', v=VERSION, head_extra=head_extra,
+''' % dict(title=e(title), desc=desc, url=e(url), site=SITE, img=img, img_alt=e(img_alt), scholar=records, v=VERSION,
+                 robots='index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1' if index else 'noindex, follow', kind=kind,
+                 dates='<meta property="article:published_time" content="%s">\n<meta property="article:modified_time" content="%s">\n' % (date, date) if date else '', head_extra=head_extra,
            tw=' class="typewriter"' if typewriter else '', nav=nav, body=body, doi=DOI, scripts=scripts,
            gaid_name='GAID dataset' if 'Global AI Dataset (GAID)' in body else 'Global AI Dataset (GAID)',
            pf=' data-pagefind-body' if search_body else '', menus=MENUS, mc=main_class,
@@ -524,6 +553,14 @@ def work_record(kind, title, url, date=None, link=None, based_on=None, **more):
                  'mainEntityOfPage': url, 'isBasedOn': based_on or DATASET_REF}, **more)
 
 
+def first_sentence(markup):
+    """The first sentence of an approved article without its citation, as the description of the page in search results."""
+    t = html.unescape(re.sub(r'<[^>]+>', '', re.search(r'<p[^>]*>(.*?)</p>', markup, re.S)[1]))
+    m = re.match(r'(.+?) \(Hung, 2026\)\.(?=\s|$)', re.sub(r'\s+', ' ', t).strip())
+    assert m, t[:80]
+    return m[1] + '.'
+
+
 def article_head(r):
     """Google Scholar tags and a schema.org record with the ORCID of the author."""
     more = {'identifier': {'@type': 'PropertyValue', 'propertyID': 'DOI', 'value': r['doi']}} if r['doi'] else {}
@@ -609,7 +646,8 @@ for iid in ORDER:
     pre = ''.join('<link rel="preload" href="%s?v=%s" as="fetch" crossorigin="anonymous">\n' % (u, VERSION) for u in
                   ('/data/indicators/%s.json' % slug, '/data/countries.json', '/assets/vendor/world.json', '/data/scatter_pairs.json'))
     pre += '<link rel="preload" href="/assets/vendor/d3.min.js?v=%s" as="script">\n<link rel="preload" href="/assets/chart.js?v=%s" as="script">\n' % (VERSION, VERSION)
-    page(path, '%s | GAID Observatory' % d['title'], pt.one_introduction(body), desc=d['question'] + ' ' + d['subtitle'][:200], active='Topics',
+    page(path, '%s | GAID Observatory' % d['title'], pt.one_introduction(body), desc=whole_sentences(d['question'] + ' ' + d['subtitle']), active='Topics',
+         trail=(('Topics', '/topics/'), (DOMAIN_LABEL[d['domain']], '/topics/%s/' % d['domain']), (d['title'], '')),
          scholar=scholar_tags(d['title'], SITE + path, ld_script(work_record(
              'CreativeWork', d['title'], SITE + path, genre='Interactive chart', description=d['question'],
              image='%s/previews/%s.png' % (SITE, slug),
@@ -691,7 +729,8 @@ for dom, ids in DOMAIN_IDS.items():
 %(secs)s
 </div></div></article>''' % dict(sec=e(SECTION_OF[dom]), title=e(rec['title']), toc=toc, secs=secs, i_list=I_LIST, i_fold=I_FOLD, i_quote=I_QUOTE,
                                   i_share=I_SHARE, i_print=I_PRINT, date=date, i_book=I_BOOK)
-    page(path, '%s | GAID Observatory' % rec['title'], body, desc='%s: %d indicators from the Global AI Dataset (GAID) wave 2.' % (lab, len(ids)),
+    page(path, '%s | GAID Observatory' % rec['title'], body, desc=first_sentence(text[0][2]), kind='article', date=rec['date'] or None,
+         trail=(('Topics', '/topics/'), (lab, '')),
          active='Topics', scholar=article_head(rec), main_class='topic',
          scripts='<script src="/assets/page.js?v=%s"></script>\n<script src="/assets/topic.js?v=%s"></script>' % (VERSION, VERSION))
 
@@ -719,6 +758,26 @@ def spark_svg(pts):
 
 
 country_counts = {}
+# D85. The description of a country page in search results names up to four subjects with data for that country, in this order.
+SUBJECTS = [('adoption', 'the use of AI'), ('investment', 'investment in AI'), ('research', 'AI research'), ('patents', 'AI patents'),
+            ('policy_regulation', 'AI policy'), ('labour', 'jobs'), ('compute_infrastructure', 'computers for AI'), ('open_source_developers', 'software developers'),
+            ('trade', 'digital trade'), ('digital_foundations', 'internet access'), ('energy_environment', 'electricity'), ('talent_education', 'digital skills'),
+            ('data_governance', 'data protection'), ('composite_indices', 'readiness for AI'), ('semiconductors_supply_chain', 'trade in chips'),
+            ('international_cooperation', 'international agreements on AI'), ('inclusion', 'gender gaps in internet use'), ('public_sector_ai', 'AI in government'),
+            ('military_ai', 'military AI'), ('responsible_ai', 'responsible AI'), ('public_opinion', 'public opinion on AI'), ('models_benchmarks', 'AI models')]
+assert {a for a, _ in SUBJECTS} == set(DOMAIN_LABEL), 'a topic has no words for the country descriptions'
+WITH_THE = re.compile(r'(Islands|Islands \(Malvinas\)|Republic|Territory|Territories|States|Kingdom|Emirates)$|^(Bahamas|Comoros|DR Congo|Gambia|Isle of Man|Maldives|Netherlands|Philippines|Vatican)$')
+
+
+def country_description(iso, n, doms):
+    who = ('the ' if WITH_THE.search(SHOWN[iso]) else '') + SHOWN[iso]
+    subj = [t for d_, t in SUBJECTS if d_ in doms][:4]
+    listed = subj[0] if len(subj) == 1 else ', '.join(subj[:-1]) + ' and ' + subj[-1]
+    count = ['one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'][n - 1] if n < 10 else str(n)
+    return 'The page shows data on artificial intelligence (AI) for %s from %s %s%s %s. Each indicator links to a chart that compares countries.' % (
+        who, count, 'indicator' if n == 1 else 'indicators', ', including data on' if len(doms) > 4 else ' on', listed)
+
+
 ROW_WARN = {}       # D76: warning at one value on a country page, by (country, indicator)
 GLOBE_VALS = {}   # D40: the same values, years and ranks as the country pages, kept for the home-page globe
 for iso in COUNTRIES:
@@ -764,7 +823,7 @@ for iso in COUNTRIES:
         for dom in doms:
             if dom not in with_data:
                 continue
-            rows += '<h3 class="lbl" style="margin-top:1.6rem">%s</h3>' % e(DOMAIN_LABEL[dom])
+            rows += '<h2 class="lbl" style="margin:1.6rem 0 1em;font-family:inherit;color:inherit">%s</h2>' % e(DOMAIN_LABEL[dom])
             for iid, txt, posn, sv in with_data[dom]:
                 d = IND[iid]
                 rows += ('<div class="country-row"><div><a href="/grapher/%s/?country=%s">%s</a><small>%s · %s</small></div>'
@@ -777,7 +836,9 @@ for iso in COUNTRIES:
             '<h2 class="sec-title">Indicators without data</h2><div class="divider"></div><ul class="ind-list">%s</ul>'
             '<p class="note">The year of each value is in brackets. For a list of countries, such as the members of an international agreement, “Listed” means that the country is on the list and “Not listed” means that the country is not on the list. The page of each chart describes the source of the data and the licence.</p>') % (
         e(SHOWN[iso]), e(reg_ or 'Region not classified'), (' · ' + e(inc_)) if isinstance(inc_, str) else '', n, rows, nod or '<li>All 87 indicators have data.</li>')
-    page('/country/%s/' % iso, '%s | GAID Observatory' % SHOWN[iso], pt.one_introduction(body), desc='AI data for %s: %d indicators from the Global AI Dataset (GAID) wave 2.' % (SHOWN[iso], n), active='Countries')
+    page('/country/%s/' % iso, '%s: AI data from %d %s | GAID Observatory' % (SHOWN[iso], n, 'indicator' if n == 1 else 'indicators'), pt.one_introduction(body),
+         desc=country_description(iso, n, [dom for dom in with_data if any(r[1] != 'Not listed' for r in with_data[dom])]), active='Countries',
+         trail=(('Countries', '/country/'), (SHOWN[iso], '')), about={'@type': 'Place', 'name': SHOWN[iso], 'identifier': iso})
 
 # ── globe data (D40): one headline figure per section, the first listed indicator with data for the country ──
 GLOBE_PICKS = [('Frontier capability', ['W2-031', 'W2-074', 'W2-072']),
@@ -839,7 +900,7 @@ for sid in SIDS:
         e(name), e(dset), web_link(url), licence_text(sid), e(pt.kind(s.Source_Kind, sid)), '{:,}'.format(int(s.Rows)),
         source_text(sid), inds, apa_source(sid))
     page('/sources/%s/' % sid, '%s | GAID Observatory' % SOURCE_PAGE[sid].get('title', name), pt.one_introduction(body),
-         desc=source_description(sid), active='Data')
+         desc=source_description(sid), active='Data', trail=(('Sources', '/sources/'), (name, '')))
 
 page('/sources/', 'Sources | GAID Observatory', '<div class="page-title"><h1>Sources</h1><p class="lede">The sources of the indicators shown on the GAID Observatory, with their licences.</p></div><div class="prose" style="max-width:none">%s</div>' % ''.join(
     '<div class="country-row"><div><a href="/sources/%s/">%s</a><small>%s</small></div><div class="v">%s</div></div>' % (
@@ -1023,7 +1084,7 @@ page('/donate/', 'Donate | GAID Observatory', donate_body, scripts=donate_js,
 
 # ── search, all pages, 404 ─────────────────────────────────────────
 page('/search/', 'Search | GAID Observatory', '<div class="page-title"><h1>Search</h1><p class="lede">Search the 87 charts, 22 topics, countries and sources.</p></div><div id="search"></div>',
-     head_extra='<link href="/pagefind/pagefind-ui.css" rel="stylesheet">', active='Search', search_body=False,
+     head_extra='<link href="/pagefind/pagefind-ui.css" rel="stylesheet">', active='Search', search_body=False, index=False,
      scripts='<script src="/pagefind/pagefind-ui.js"></script><script>new PagefindUI({element:"#search",showSubResults:false,showImages:false,autofocus:true});'
              'var q=new URLSearchParams(location.search).get("q");if(q){setTimeout(function(){var i=document.querySelector("#search input");i.value=q;i.dispatchEvent(new Event("input"));},300);}</script>')
 allp = '<h2 class="sec-title">Topics</h2><ul class="ind-list">%s</ul>' % ''.join('<li><a href="/topics/%s/">%s</a></li>' % (x, e(DOMAIN_LABEL[x])) for s_ in SECTIONS.values() for x in s_)
@@ -1031,7 +1092,7 @@ allp += '<h2 class="sec-title">Charts</h2><ul class="ind-list">%s</ul>' % ''.joi
 allp += '<h2 class="sec-title">Other</h2><ul class="ind-list"><li><a href="/methodology/">Methodology</a></li><li><a href="/country/">Countries</a></li><li><a href="/download/">Data</a></li><li><a href="/api/">API</a></li><li><a href="/cite/">How to cite</a></li><li><a href="/about/">About</a></li><li><a href="/donate/">Donate</a></li></ul>'
 page('/all/', 'All pages | GAID Observatory', '<div class="page-title"><h1>All pages</h1></div><div class="prose">%s</div>' % allp,
      desc='The page lists the 22 topics and the 87 charts on artificial intelligence (AI) of the GAID Observatory, with links to the methodology, the countries and the data.', search_body=False)
-page('/404.html', 'Page not found | GAID Observatory', '<div class="page-title"><h1>This page does not exist</h1><p class="lede">The link may be mistyped, or the page may have moved.</p></div>'
+page('/404.html', 'Page not found | GAID Observatory', index=False, body= '<div class="page-title"><h1>This page does not exist</h1><p class="lede">The link may be mistyped, or the page may have moved.</p></div>'
      '<form class="search-box" action="/search/"><input name="q" type="search" placeholder="Search the GAID Observatory" aria-label="Search"></form><p style="text-align:center"><a class="cta-link" href="/">Go to the home page</a></p>', search_body=False)
 
 # ── home ───────────────────────────────────────────────────────────
@@ -1070,7 +1131,8 @@ home = GLOBE_HERO + '''<div class="page-title" id="observatory"><h1>GAID Observa
 SITE_NAME = json.dumps({'@context': 'https://schema.org', '@type': 'WebSite', 'name': 'GAID Observatory',
                         'alternateName': ['GAID Observatory, AI in Society'], 'url': SITE + '/'}, ensure_ascii=False)
 page('/', 'GAID Observatory | AI in Society', home, typewriter=True, search_body=False,
-     scholar='<script type="application/ld+json">%s</script>\n' % SITE_NAME,
+     desc='The GAID Observatory is a free website with 87 charts on artificial intelligence (AI) for %d countries and territories. The charts show data on the use of AI, investment, research and laws.' % len(COUNTRIES),
+     scholar='<script type="application/ld+json">%s</script>\n' % SITE_NAME + ld_script(dict(PUBLISHER, logo=SITE + '/assets/brand/ais-logo-192.png')),
      head_extra=('<link rel="preload" href="/assets/globe/day_1k.webp?v=%(v)s" as="image" type="image/webp" crossorigin="anonymous" fetchpriority="high">\n'
                 '<link rel="modulepreload" href="/assets/vendor/three/three.module.min.js">\n'
                 '<link rel="modulepreload" href="/assets/globe.js?v=%(g)s">\n') % {'v': VERSION, 'g': _own_version('globe.js')},
