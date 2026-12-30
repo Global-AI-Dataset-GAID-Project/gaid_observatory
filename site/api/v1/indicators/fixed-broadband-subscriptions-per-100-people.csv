@@ -1,6 +1,6 @@
-# Hung, J. (2027). Fixed broadband subscriptions per 100 people [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/fixed-broadband-subscriptions-per-100-people
-# Data: World Bank - World Development Indicators (2026), WDI - Fixed broadband subscriptions, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
-# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (series metadata License_Type ‘CC BY-4.0’, https://datacatalog.worldbank.org/public-licenses#cc-by)
+# Hung, J. (2026). Fixed broadband subscriptions per 100 people [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/fixed-broadband-subscriptions-per-100-people
+# Data: World Bank (2026), World Development Indicators, fixed broadband subscriptions, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.
 Entity,Code,Year,Fixed broadband subscriptions (per 100 people)
 Aruba,ABW,2003,1.51554544469722
 Aruba,ABW,2004,7.46998809178977

@@ -1,6 +1,6 @@
-# Hung, J. (2027). AI research works [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-research-works
-# Data: OpenAlex (2026), OpenAlex works grouped by author country and year, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
-# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC0 (stated in the API root response, https://api.openalex.org/)
+# Hung, J. (2026). AI research works [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-research-works
+# Data: OpenAlex (2026), Research publications on AI by country of the authors, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC0 (public domain).
 Entity,Code,Year,OpenAlex: works with primary topic in subfield 1702 Artificial Intelligence (full counting),"OpenAlex: works with at least one author affiliated in the country (full counting), all fields"
 Aruba,ABW,2001,,3.0
 Aruba,ABW,2003,,3.0

@@ -1,6 +1,6 @@
-# Hung, J. (2027). Public-sector AI use cases in Europe [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/public-sector-ai-use-cases-in-europe
-# Data: European Commission, Joint Research Centre (JRC) (2026), PSTW: Public Sector Tech Watch latest dataset of selected cases, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
-# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), as listed for each file in the JRC Data Catalogue entry
+# Hung, J. (2026). Public-sector AI use cases in Europe [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/public-sector-ai-use-cases-in-europe
+# Data: European Commission, Joint Research Centre (2026), Public Sector Tech Watch, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.
 Entity,Code,Year,"JRC Public Sector Tech Watch: public-sector AI use cases recorded, all statuses (in file)","JRC Public Sector Tech Watch: public-sector AI use cases recorded, status: Implemented (in file)","JRC Public Sector Tech Watch: public-sector AI use cases recorded, status: In development (in file)","JRC Public Sector Tech Watch: public-sector AI use cases recorded, status: Not in use (in file)","JRC Public Sector Tech Watch: public-sector AI use cases recorded, status: Pilot (in file)","JRC Public Sector Tech Watch: public-sector AI use cases recorded, status: Planned (in file)","JRC Public Sector Tech Watch: public-sector AI use cases recorded, tagged generative AI (in file)"
 Albania,ALB,2026,2.0,1.0,,,,1.0,1.0
 Austria,AUT,2026,16.0,11.0,,1.0,4.0,,1.0

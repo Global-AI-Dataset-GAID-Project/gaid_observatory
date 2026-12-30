@@ -1,6 +1,6 @@
-# Hung, J. (2027). E-Government Development Index [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/e-government-development-index
-# Data: UN Department of Economic and Social Affairs (UN DESA) (2026), UN E-Government Survey 2026: E-Government Development Index, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
-# Chart: GAID Observatory, CC BY-NC 4.0. Data: Not confirmed: the platform’s terms and copyright links lead to www.un.org pages that could not be read when the data were compiled; the UN DESA Data Center page reads ‘Copyright 2026 by United Nations’.
+# Hung, J. (2026). E-Government Development Index [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/e-government-development-index
+# Data: UN Department of Economic and Social Affairs (2026), E-Government Development Index, UN E-Government Survey 2026, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: licence not confirmed.
 Entity,Code,Year,E-Government Development Index (EGDI)
 Afghanistan,AFG,2026,0.3559
 Angola,AGO,2026,0.4025

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: Please cite the GAID Observatory as below, and cite the GAID dataset for the data.
+title: GAID Observatory
+type: software
+authors:
+  - family-names: Hung
+    given-names: Jason
+    orcid: https://orcid.org/0000-0002-0267-3925
+url: https://observatory.aiinsocietyhub.com/
+repository-code: https://github.com/Global-AI-Dataset-GAID-Project/gaid_observatory
+license: MIT
+references:
+  - type: data
+    title: Global AI Dataset (GAID) dataset w2 v1, 1946–2026
+    version: "1"
+    year: 2026
+    authors:
+      - family-names: Hung
+        given-names: Jason
+        orcid: https://orcid.org/0000-0002-0267-3925
+    publisher:
+      name: Harvard Dataverse
+    doi: 10.7910/DVN/CO99MB

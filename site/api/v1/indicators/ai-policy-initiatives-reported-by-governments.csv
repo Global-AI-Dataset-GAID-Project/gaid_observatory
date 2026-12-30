@@ -1,6 +1,6 @@
-# Hung, J. (2027). AI policy initiatives reported by governments [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-policy-initiatives-reported-by-governments
-# Data: OECD and European Commission (STIP Compass) (2025), EC-OECD STIP survey: science, technology and innovation policy initiatives (2017, 2021, 2023 and 2025 rounds), processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
-# Chart: GAID Observatory, CC BY-NC 4.0. Data: Not confirmed: the downloaded files state no licence, and the STIP Compass portal (stip.oecd.org) could not be read when the data were compiled.
+# Hung, J. (2026). AI policy initiatives reported by governments [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-policy-initiatives-reported-by-governments
+# Data: Organisation for Economic Co-operation and Development and European Commission (2025), STIP Compass, a database of science, technology and innovation policies, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: licence not confirmed.
 Entity,Code,Year,STIP Compass: policy initiatives tagged 'artificial intelligence',STIP Compass: all policy initiatives reported in the survey round
 Argentina,ARG,2017,1.0,78.0
 Argentina,ARG,2021,3.0,63.0

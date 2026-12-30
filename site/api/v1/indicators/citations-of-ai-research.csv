@@ -1,6 +1,6 @@
-# Hung, J. (2027). Citations of AI research [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/citations-of-ai-research
-# Data: Emerging Technology Observatory (CSET, Georgetown University) (2026), Country AI Activity Metrics (version 1.12.0), processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
-# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY-NC 4.0 (Zenodo record; ETO terms of use, https://eto.tech/tou). Investment inputs come from Crunchbase, a commercial dataset.
+# Hung, J. (2026). Citations of AI research [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/citations-of-ai-research
+# Data: Emerging Technology Observatory (CSET, Georgetown University) (2026), Country AI Activity Metrics, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY-NC 4.0.
 Entity,Code,Year,"Country Activity Tracker: Citations of AI research articles, all fields","Country Activity Tracker: Citations of AI research articles, field: AI Safety","Country Activity Tracker: Citations of AI research articles, field: Computer Vision","Country Activity Tracker: Citations of AI research articles, field: Large language models","Country Activity Tracker: Citations of AI research articles, field: Natural Language Processing","Country Activity Tracker: Citations of AI research articles, field: Robotics"
 Afghanistan,AFG,2017,5.0,,5.0,,,
 Afghanistan,AFG,2018,13.0,,,,,

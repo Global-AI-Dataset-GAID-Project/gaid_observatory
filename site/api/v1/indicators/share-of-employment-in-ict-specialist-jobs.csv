@@ -1,6 +1,6 @@
-# Hung, J. (2027). Share of employment in ICT specialist jobs [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/share-of-employment-in-ict-specialist-jobs
-# Data: Eurostat (2026), Eurostat - ICT specialists in employment (isoc_sks_itspt, isoc_sks_itsps), processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
-# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (Eurostat copyright notice, https://ec.europa.eu/eurostat/web/main/help/copyright-notice)
+# Hung, J. (2026). Share of employment in ICT specialist jobs [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/share-of-employment-in-ict-specialist-jobs
+# Data: Eurostat (2026), ICT specialists in employment, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.
 Entity,Code,Year,Employed information and communications technology (ICT) specialists [Percentage of total employment],Employed information and communications technology (ICT) specialists [Thousand persons]
 Austria,AUT,2004,2.9,106.1
 Austria,AUT,2005,3.1,116.0

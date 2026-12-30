@@ -1,7 +1,8 @@
 {
  "wave": "GAID wave 2, version 1",
  "doi": "https://doi.org/10.7910/DVN/CO99MB",
- "built": "2026-12-22",
+ "dataset_citation": "Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB",
+ "built": "2026-12-30",
  "indicators": [
   {
    "id": "W2-001",
@@ -28,18 +29,20 @@
    "countries": 108,
    "licence": {
     "group": 4,
-    "label": "Share-alike or copyleft",
-    "statement": "Chart and data: ODbL 1.0 (https://opendatacommons.org/licenses/odbl/1-0/), cell contents DbCL 1.0; attribution ‘Stack Overflow Developer Survey, Stack Exchange Inc.’ (archive README and survey site footer) (share-alike terms of the source)",
+    "label": "Open Database License 1.0",
+    "text": "The data have the Open Database License 1.0 (ODbL 1.0). Anyone who credits the source may share and adapt the data, and an adapted database must have the same licence.",
+    "link": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "statement": "Chart and data: Open Database License 1.0, the licence of the source.",
     "download": false
    },
    "source": {
     "id": "stackoverflow_dev_survey",
-    "name": "Stack Overflow (Stack Exchange Inc.)",
+    "name": "Stack Overflow",
     "year": "2026",
     "dataset": "Stack Overflow Developer Survey",
     "url": "https://survey.stackoverflow.co/",
-    "kind": "Survey, opt-in or panel sample",
-    "data_line": "Stack Overflow (Stack Exchange Inc.) (2026), Stack Overflow Developer Survey"
+    "kind": "A survey of volunteers or of members of a survey panel",
+    "data_line": "Stack Overflow (2026), Stack Overflow Developer Survey"
    },
    "default_countries": [
     "NPL",
@@ -48,7 +51,9 @@
     "IRN",
     "TWN",
     "COL"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Share of developers using AI tools in their work [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/share-of-developers-using-ai-tools-in-their-work",
+   "data_citation": "Data: Stack Overflow (2026), Stack Overflow Developer Survey, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-002",
@@ -73,18 +78,20 @@
    "countries": 147,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: MIT (repository licence, microsoft/ai-diffusion-report); the report asks users to cite the technical paper, arXiv 2511.02781",
+    "label": "MIT License",
+    "text": "The data have the MIT License. Anyone may use, share and adapt the data if the copies include the text of the licence.",
+    "link": "https://github.com/microsoft/ai-diffusion-report",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: MIT License.",
     "download": true
    },
    "source": {
     "id": "microsoft_ai_diffusion",
-    "name": "Microsoft AI Economy Institute - AI Diffusion Report",
+    "name": "Microsoft AI Economy Institute",
     "year": "2026",
-    "dataset": "AI Diffusion Report, Q2 2026 update",
+    "dataset": "AI Diffusion Report, second quarter of 2026",
     "url": "https://github.com/microsoft/ai-diffusion-report/blob/main/data/AI_Diffusion_Q22026_Update.csv",
-    "kind": "Platform, administrative or measurement data",
-    "data_line": "Microsoft AI Economy Institute - AI Diffusion Report (2026), AI Diffusion Report, Q2 2026 update"
+    "kind": "Records of an online platform, a public authority or a measuring instrument",
+    "data_line": "Microsoft AI Economy Institute (2026), AI Diffusion Report, second quarter of 2026"
    },
    "default_countries": [
     "ARE",
@@ -93,7 +100,9 @@
     "FRA",
     "CAN",
     "TWN"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Share of the working-age population using AI [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/share-of-the-working-age-population-using-ai",
+   "data_citation": "Data: Microsoft AI Economy Institute (2026), AI Diffusion Report, second quarter of 2026, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-003",
@@ -120,18 +129,20 @@
    "countries": 173,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), per https://openai.com/signals/data-download/ and the README in the bundle",
+    "label": "CC BY 4.0",
+    "text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+    "link": "https://creativecommons.org/licenses/by/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.",
     "download": true
    },
    "source": {
     "id": "openai_signals",
     "name": "OpenAI",
     "year": "2026",
-    "dataset": "OpenAI Signals public data release (CSV bundle, README version 3.0)",
+    "dataset": "OpenAI Signals",
     "url": "https://openai.com/signals/data-download/",
-    "kind": "Platform, administrative or measurement data",
-    "data_line": "OpenAI (2026), OpenAI Signals public data release (CSV bundle, README version 3.0)"
+    "kind": "Records of an online platform, a public authority or a measuring instrument",
+    "data_line": "OpenAI (2026), OpenAI Signals"
    },
    "default_countries": [
     "AZE",
@@ -140,7 +151,9 @@
     "EST",
     "MLT",
     "CYM"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Rank of ChatGPT messages per person [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/rank-of-chatgpt-messages-per-person",
+   "data_citation": "Data: OpenAI (2026), OpenAI Signals, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-004",
@@ -165,18 +178,20 @@
    "countries": 43,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), per the report record in the Oxford University Research Archive",
+    "label": "CC BY 4.0",
+    "text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+    "link": "https://creativecommons.org/licenses/by/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.",
     "download": true
    },
    "source": {
     "id": "reuters_dnr_2026_ai_chatbots",
     "name": "Reuters Institute for the Study of Journalism, University of Oxford",
     "year": "2026",
-    "dataset": "Digital News Report 2026, country and market pages",
+    "dataset": "Digital News Report 2026",
     "url": "https://reutersinstitute.politics.ox.ac.uk/sites/default/files/2026-06/DNR%202026%20FINAL_2.pdf",
-    "kind": "Survey, opt-in or panel sample",
-    "data_line": "Reuters Institute for the Study of Journalism, University of Oxford (2026), Digital News Report 2026, country and market pages"
+    "kind": "A survey of volunteers or of members of a survey panel",
+    "data_line": "Reuters Institute for the Study of Journalism, University of Oxford (2026), Digital News Report 2026"
    },
    "default_countries": [
     "KOR",
@@ -185,7 +200,9 @@
     "HKG",
     "CAN",
     "TWN"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Share of people using AI chatbots for news each week [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/share-of-people-using-ai-chatbots-for-news-each-week",
+   "data_citation": "Data: Reuters Institute for the Study of Journalism, University of Oxford (2026), Digital News Report 2026, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-005",
@@ -210,18 +227,20 @@
    "countries": 35,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (Eurostat copyright notice, https://ec.europa.eu/eurostat/web/main/help/copyright-notice)",
+    "label": "CC BY 4.0",
+    "text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+    "link": "https://creativecommons.org/licenses/by/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.",
     "download": true
    },
    "source": {
     "id": "eurostat_isoc_ai_iaiu",
     "name": "Eurostat",
     "year": "2026",
-    "dataset": "Eurostat - Individuals using generative AI tools (isoc_ai_iaiu)",
-    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ai_iaiu?lang=EN",
+    "dataset": "Individuals using generative AI tools",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ai_iaiu/default/table?lang=en",
     "kind": "Official statistics",
-    "data_line": "Eurostat (2026), Eurostat - Individuals using generative AI tools (isoc_ai_iaiu)"
+    "data_line": "Eurostat (2026), Individuals using generative AI tools"
    },
    "default_countries": [
     "NOR",
@@ -230,7 +249,9 @@
     "EST",
     "MLT",
     "KSV"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Share of people using generative AI tools [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/share-of-people-using-generative-ai-tools",
+   "data_citation": "Data: Eurostat (2026), Individuals using generative AI tools, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-006",
@@ -257,18 +278,20 @@
    "countries": 38,
    "licence": {
     "group": 3,
-    "label": "Licence not confirmed",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Not confirmed: the OECD terms of use (https://www.oecd.org/en/about/terms-conditions.html) could not be read when the data were compiled",
+    "label": "licence not confirmed",
+    "text": "The GAID Observatory could not confirm the licence of the data. Please check the terms of the OECD before using the data again.",
+    "link": "https://www.oecd.org/en/about/terms-conditions.html",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: licence not confirmed.",
     "download": true
    },
    "source": {
     "id": "oecd_ai",
-    "name": "OECD.ai",
+    "name": "Organisation for Economic Co-operation and Development",
     "year": "2026",
-    "dataset": "OECD ICT Access and Usage by Businesses",
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.STI.DEP,DSD_ICT_B@DF_BUSINESSES,/all?dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
-    "kind": "Compilation of other sources",
-    "data_line": "OECD.ai (2026), OECD ICT Access and Usage by Businesses"
+    "dataset": "ICT Access and Usage by Businesses",
+    "url": "https://data-explorer.oecd.org/",
+    "kind": "A collection of data from other sources",
+    "data_line": "Organisation for Economic Co-operation and Development (2026), ICT Access and Usage by Businesses"
    },
    "default_countries": [
     "DNK",
@@ -276,7 +299,9 @@
     "SWE",
     "BEL",
     "BRA"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Share of businesses using AI [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/share-of-businesses-using-ai",
+   "data_citation": "Data: Organisation for Economic Co-operation and Development (2026), ICT Access and Usage by Businesses, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-007",
@@ -286,7 +311,7 @@
    "domain": "adoption",
    "domain_label": "Adoption",
    "section": "People and use",
-   "unit": "Index (1 = usage share equal to working-age population share)",
+   "unit": "Index (1 = share of Claude.ai usage equals share of working-age population)",
    "type": "Score",
    "status_list": false,
    "views": [
@@ -301,18 +326,20 @@
    "countries": 121,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY, version not stated (‘Data released under CC-BY’, release_2026_06_26/data_documentation.md and the dataset card)",
+    "label": "CC BY",
+    "text": "The data have a Creative Commons Attribution licence (CC BY). The source does not state the version of the licence. Anyone who credits the source may share and adapt the data.",
+    "link": "",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY.",
     "download": true
    },
    "source": {
     "id": "anthropic_economic_index",
     "name": "Anthropic",
     "year": "2026",
-    "dataset": "Anthropic Economic Index, release 2026-06-26 (Claude.ai, by country)",
+    "dataset": "Anthropic Economic Index, June 2026",
     "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex",
-    "kind": "Platform, administrative or measurement data",
-    "data_line": "Anthropic (2026), Anthropic Economic Index, release 2026-06-26 (Claude.ai, by country)"
+    "kind": "Records of an online platform, a public authority or a measuring instrument",
+    "data_line": "Anthropic (2026), Anthropic Economic Index, June 2026"
    },
    "default_countries": [
     "AUS",
@@ -321,7 +348,9 @@
     "LUX",
     "CAN",
     "MLT"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Claude usage relative to working-age population [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/claude-usage-relative-to-working-age-population",
+   "data_citation": "Data: Anthropic (2026), Anthropic Economic Index, June 2026, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-008",
@@ -331,7 +360,7 @@
    "domain": "international_cooperation",
    "domain_label": "International cooperation",
    "section": "Governance",
-   "unit": "Roster (1 = listed)",
+   "unit": "Listed or not listed",
    "type": "Binary",
    "status_list": true,
    "views": [
@@ -345,20 +374,24 @@
    "countries": 46,
    "licence": {
     "group": 2,
-    "label": "Facts only, terms silent",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: No data licence stated; page footer ‘© 2026 OECD. All rights reserved’",
+    "label": "no licence stated by the source",
+    "text": "The source states no licence. The GAID Observatory shows only facts from the source, namely which countries have committed to the OECD AI Principles.",
+    "link": "",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: no licence stated by the source.",
     "download": true
    },
    "source": {
     "id": "oecd_ai_recommendation_adherents",
-    "name": "Organisation for Economic Co-operation and Development (OECD)",
+    "name": "Organisation for Economic Co-operation and Development",
     "year": "2026",
-    "dataset": "Adherents to the Recommendation of the Council on Artificial Intelligence (OECD AI Principles)",
+    "dataset": "Adherents to the OECD AI Principles",
     "url": "https://oecd.ai/en/ai-principles",
-    "kind": "Signatory, membership, vote or legal status list",
-    "data_line": "Organisation for Economic Co-operation and Development (OECD) (2026), Adherents to the Recommendation of the Council on Artificial Intelligence (OECD AI Principles)"
+    "kind": "A list of countries that signed, joined, voted on or adopted an agreement or a law",
+    "data_line": "Organisation for Economic Co-operation and Development (2026), Adherents to the OECD AI Principles"
    },
-   "default_countries": []
+   "default_countries": [],
+   "citation": "Hung, J. (2026). Adherence to the OECD AI Principles [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/adherence-to-the-oecd-ai-principles",
+   "data_citation": "Data: Organisation for Economic Co-operation and Development (2026), Adherents to the OECD AI Principles, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-009",
@@ -368,7 +401,7 @@
    "domain": "international_cooperation",
    "domain_label": "International cooperation",
    "section": "Governance",
-   "unit": "Vote code (1 yes, 2 no, 3 abstention, 4 non-voting)",
+   "unit": "Vote (yes, no, abstention or non-voting)",
    "type": "Categorical code",
    "status_list": true,
    "views": [
@@ -382,20 +415,24 @@
    "countries": 193,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: ‘Copyright, United Nations; Non commercial use, with attribution’ (metadata file 2026_10_15_votes_ga_1.md), referring to https://digitallibrary.un.org/pages/?ln=en&page=tos and https://www.un.org/en/about-us/terms-of-use",
+    "label": "© United Nations, non-commercial use with attribution",
+    "text": "The United Nations holds the copyright and allows non-commercial use of the data with credit to the source.",
+    "link": "https://www.un.org/en/about-us/terms-of-use",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: © United Nations, non-commercial use with attribution.",
     "download": true
    },
    "source": {
     "id": "undl_unga_votes",
-    "name": "United Nations (UN Dag Hammarskjöld Library)",
+    "name": "United Nations, Dag Hammarskjöld Library",
     "year": "2026",
-    "dataset": "United Nations General Assembly Voting Data: resolutions 1 to 81/1, version 6 (votes on AI resolutions)",
+    "dataset": "General Assembly voting data on AI resolutions",
     "url": "https://digitallibrary.un.org/record/4060887",
-    "kind": "Signatory, membership, vote or legal status list",
-    "data_line": "United Nations (UN Dag Hammarskjöld Library) (2026), United Nations General Assembly Voting Data: resolutions 1 to 81/1, version 6 (votes on AI resolutions)"
+    "kind": "A list of countries that signed, joined, voted on or adopted an agreement or a law",
+    "data_line": "United Nations, Dag Hammarskjöld Library (2026), General Assembly voting data on AI resolutions"
    },
-   "default_countries": []
+   "default_countries": [],
+   "citation": "Hung, J. (2026). UN vote on the International Day of Safe, Secure and Trustworthy AI [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/un-vote-on-the-international-day-of-safe-secure-and-trustworthy-ai",
+   "data_citation": "Data: United Nations, Dag Hammarskjöld Library (2026), General Assembly voting data on AI resolutions, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-010",
@@ -405,7 +442,7 @@
    "domain": "international_cooperation",
    "domain_label": "International cooperation",
    "section": "Governance",
-   "unit": "Endorsement (1 = listed)",
+   "unit": "Listed or not listed",
    "type": "Binary",
    "status_list": true,
    "views": [
@@ -419,8 +456,10 @@
    "countries": 63,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: elysee.fr legal notice (https://www.elysee.fr/en/legal): official statements of the Presidency are not covered by copyright and may be reproduced freely",
+    "label": "no copyright, free to reproduce",
+    "text": "Official statements of the French Presidency are not protected by copyright, and anyone may reproduce the statements freely.",
+    "link": "https://www.elysee.fr/en/legal",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: no copyright, free to reproduce.",
     "download": true
    },
    "source": {
@@ -429,10 +468,12 @@
     "year": "2025",
     "dataset": "Statement on Inclusive and Sustainable Artificial Intelligence for People and the Planet",
     "url": "https://www.elysee.fr/en/emmanuel-macron/2025/02/11/statement-on-inclusive-and-sustainable-artificial-intelligence-for-people-and-the-planet",
-    "kind": "Signatory, membership, vote or legal status list",
+    "kind": "A list of countries that signed, joined, voted on or adopted an agreement or a law",
     "data_line": "Élysée (Presidency of the French Republic) (2025), Statement on Inclusive and Sustainable Artificial Intelligence for People and the Planet"
    },
-   "default_countries": []
+   "default_countries": [],
+   "citation": "Hung, J. (2026). Signatories of the Paris AI Action Summit statement [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/signatories-of-the-paris-ai-action-summit-statement",
+   "data_citation": "Data: Élysée (Presidency of the French Republic) (2025), Statement on Inclusive and Sustainable Artificial Intelligence for People and the Planet, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-011",
@@ -442,7 +483,7 @@
    "domain": "international_cooperation",
    "domain_label": "International cooperation",
    "section": "Governance",
-   "unit": "Endorsement (1 = listed)",
+   "unit": "Listed or not listed",
    "type": "Binary",
    "status_list": true,
    "views": [
@@ -456,20 +497,24 @@
    "countries": 29,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Open Government Licence v3.0 (statement on the GOV.UK page)",
+    "label": "Open Government Licence v3.0",
+    "text": "The text has the Open Government Licence, version 3.0. Anyone who credits the source may share and adapt the content.",
+    "link": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Open Government Licence v3.0.",
     "download": true
    },
    "source": {
     "id": "bletchley_declaration",
-    "name": "UK Government (GOV.UK)",
+    "name": "UK Government",
     "year": "2023",
     "dataset": "The Bletchley Declaration by Countries Attending the AI Safety Summit, 1-2 November 2023",
     "url": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration/the-bletchley-declaration-by-countries-attending-the-ai-safety-summit-1-2-november-2023",
-    "kind": "Signatory, membership, vote or legal status list",
-    "data_line": "UK Government (GOV.UK) (2023), The Bletchley Declaration by Countries Attending the AI Safety Summit, 1-2 November 2023"
+    "kind": "A list of countries that signed, joined, voted on or adopted an agreement or a law",
+    "data_line": "UK Government (2023), The Bletchley Declaration by Countries Attending the AI Safety Summit, 1-2 November 2023"
    },
-   "default_countries": []
+   "default_countries": [],
+   "citation": "Hung, J. (2026). Endorsements of the Bletchley Declaration [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/endorsements-of-the-bletchley-declaration",
+   "data_citation": "Data: UK Government (2023), The Bletchley Declaration by Countries Attending the AI Safety Summit, 1-2 November 2023, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-012",
@@ -479,7 +524,7 @@
    "domain": "international_cooperation",
    "domain_label": "International cooperation",
    "section": "Governance",
-   "unit": "Membership (1 = listed)",
+   "unit": "Listed or not listed",
    "type": "Binary",
    "status_list": true,
    "views": [
@@ -493,20 +538,24 @@
    "countries": 9,
    "licence": {
     "group": 2,
-    "label": "Facts only, terms silent",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Not stated on the page (aisi.gov.uk)",
+    "label": "no licence stated by the source",
+    "text": "The source states no licence. The GAID Observatory shows only facts from the source, namely which countries have an institute in the network.",
+    "link": "",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: no licence stated by the source.",
     "download": true
    },
    "source": {
     "id": "naaimes",
-    "name": "AI Security Institute (UK), blog post",
+    "name": "AI Security Institute, United Kingdom",
     "year": "2026",
-    "dataset": "NAAIMES member institutes",
+    "dataset": "Members of the International Network for Advanced AI Measurement, Evaluation and Science",
     "url": "https://www.aisi.gov.uk/blog/international-evaluation-best-practice-and-open-questions-in-ai-measurement",
-    "kind": "Signatory, membership, vote or legal status list",
-    "data_line": "AI Security Institute (UK), blog post (2026), NAAIMES member institutes"
+    "kind": "A list of countries that signed, joined, voted on or adopted an agreement or a law",
+    "data_line": "AI Security Institute, United Kingdom (2026), Members of the International Network for Advanced AI Measurement, Evaluation and Science"
    },
-   "default_countries": []
+   "default_countries": [],
+   "citation": "Hung, J. (2026). Members of the international network of AI safety institutes [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/members-of-the-international-network-of-ai-safety-institutes",
+   "data_citation": "Data: AI Security Institute, United Kingdom (2026), Members of the International Network for Advanced AI Measurement, Evaluation and Science, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-013",
@@ -516,7 +565,7 @@
    "domain": "international_cooperation",
    "domain_label": "International cooperation",
    "section": "Governance",
-   "unit": "Membership (1 = listed)",
+   "unit": "Listed or not listed",
    "type": "Binary",
    "status_list": true,
    "views": [
@@ -530,20 +579,24 @@
    "countries": 69,
    "licence": {
     "group": 2,
-    "label": "Facts only, terms silent",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Not stated; site footer ‘Copyright© Hiroshima AI Process. All Rights Reserved.’ Facts (country membership) only are included.",
+    "label": "no licence stated by the source",
+    "text": "The source states no licence. The GAID Observatory shows only facts from the source, namely which countries are members of the Hiroshima AI Process Friends Group.",
+    "link": "",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: no licence stated by the source.",
     "download": true
    },
    "source": {
     "id": "haip_friends_group",
     "name": "Hiroshima AI Process (Ministry of Internal Affairs and Communications, Japan)",
     "year": "2026",
-    "dataset": "Hiroshima AI Process Friends Group: membership",
+    "dataset": "Members of the Hiroshima AI Process Friends Group",
     "url": "https://www.soumu.go.jp/hiroshimaaiprocess/en/supporters.html",
-    "kind": "Signatory, membership, vote or legal status list",
-    "data_line": "Hiroshima AI Process (Ministry of Internal Affairs and Communications, Japan) (2026), Hiroshima AI Process Friends Group: membership"
+    "kind": "A list of countries that signed, joined, voted on or adopted an agreement or a law",
+    "data_line": "Hiroshima AI Process (Ministry of Internal Affairs and Communications, Japan) (2026), Members of the Hiroshima AI Process Friends Group"
    },
-   "default_countries": []
+   "default_countries": [],
+   "citation": "Hung, J. (2026). Members of the Hiroshima AI Process Friends Group [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/members-of-the-hiroshima-ai-process-friends-group",
+   "data_citation": "Data: Hiroshima AI Process (Ministry of Internal Affairs and Communications, Japan) (2026), Members of the Hiroshima AI Process Friends Group, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-014",
@@ -568,18 +621,20 @@
    "countries": 90,
    "licence": {
     "group": 5,
-    "label": "Restrictive or unstated",
-    "statement": "Data © Center for AI and Digital Policy (CAIDP), shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "label": "all rights remain with the source",
+    "text": "The source states no licence, and the website has a copyright notice of the Center for AI and Digital Policy. Please check the terms of the source before using the data again.",
+    "link": "",
+    "statement": "Data © Center for AI and Digital Policy. The GAID Observatory credits the source and cannot give permission to reuse the data.",
     "download": false
    },
    "source": {
     "id": "caidp_aidv",
-    "name": "Center for AI and Digital Policy (CAIDP)",
+    "name": "Center for AI and Digital Policy",
     "year": "2026",
-    "dataset": "Artificial Intelligence and Democratic Values, CAIDP Index 2026, Evaluation Grid",
+    "dataset": "Artificial Intelligence and Democratic Values Index 2026",
     "url": "https://www.caidp.org/reports/caidp-index-2026/",
-    "kind": "Composite index",
-    "data_line": "Center for AI and Digital Policy (CAIDP) (2026), Artificial Intelligence and Democratic Values, CAIDP Index 2026, Evaluation Grid"
+    "kind": "An index that combines several measures into one score",
+    "data_line": "Center for AI and Digital Policy (2026), Artificial Intelligence and Democratic Values Index 2026"
    },
    "default_countries": [
     "CAN",
@@ -588,7 +643,9 @@
     "GBR",
     "URY",
     "ISR"
-   ]
+   ],
+   "citation": "Hung, J. (2026). AI and Democratic Values Index score [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-and-democratic-values-index-score",
+   "data_citation": "Data: Center for AI and Digital Policy (2026), Artificial Intelligence and Democratic Values Index 2026, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-015",
@@ -598,7 +655,7 @@
    "domain": "policy_regulation",
    "domain_label": "Policy and regulation",
    "section": "Governance",
-   "unit": "Code as given in the data file (0, 50 or 100)",
+   "unit": "Status code (0, 50 or 100)",
    "type": "Categorical code",
    "status_list": true,
    "views": [
@@ -612,20 +669,24 @@
    "countries": 188,
    "licence": {
     "group": 5,
-    "label": "Restrictive or unstated",
-    "statement": "Data © Stanford Institute for Human-Centered AI (HAI), AI Index, shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "label": "all rights remain with the source",
+    "text": "The source states no licence for the data files. The rights remain with the organisations that collected the data.",
+    "link": "",
+    "statement": "Data © Stanford Institute for Human-Centered AI. The GAID Observatory credits the source and cannot give permission to reuse the data.",
     "download": false
    },
    "source": {
     "id": "stanford_ai_index",
-    "name": "Stanford Institute for Human-Centered AI (HAI), AI Index",
+    "name": "Stanford Institute for Human-Centered AI",
     "year": "2026",
-    "dataset": "AI Index Report 2026: public chart data",
+    "dataset": "AI Index Report 2026",
     "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
-    "kind": "Compilation of other sources",
-    "data_line": "Stanford Institute for Human-Centered AI (HAI), AI Index (2026), AI Index Report 2026: public chart data"
+    "kind": "A collection of data from other sources",
+    "data_line": "Stanford Institute for Human-Centered AI (2026), AI Index Report 2026"
    },
-   "default_countries": []
+   "default_countries": [],
+   "citation": "Hung, J. (2026). Status of national AI strategies [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/status-of-national-ai-strategies",
+   "data_citation": "Data: Stanford Institute for Human-Centered AI (2026), AI Index Report 2026, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-016",
@@ -635,7 +696,7 @@
    "domain": "policy_regulation",
    "domain_label": "Policy and regulation",
    "section": "Governance",
-   "unit": "Binary (1 = listed)",
+   "unit": "Listed or not listed",
    "type": "Binary",
    "status_list": true,
    "views": [
@@ -649,20 +710,24 @@
    "countries": 19,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Work of the US Government, not subject to copyright in the US (17 U.S.C. 105); no site terms read, because federalregister.gov redirected the terms page to its bot-unblock page on 2026-12-03",
+    "label": "public domain in the United States",
+    "text": "The rule is a work of the US government, which has no copyright in the United States.",
+    "link": "",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: public domain in the United States.",
     "download": true
    },
    "source": {
     "id": "us_ai_diffusion_tiers",
-    "name": "US Department of Commerce, Bureau of Industry and Security (BIS)",
+    "name": "US Department of Commerce, Bureau of Industry and Security",
     "year": "2025",
-    "dataset": "Framework for Artificial Intelligence Diffusion (interim final rule)",
+    "dataset": "Framework for Artificial Intelligence Diffusion, a rule of January 2025",
     "url": "https://www.federalregister.gov/documents/2025/01/15/2025-00636/framework-for-artificial-intelligence-diffusion",
-    "kind": "Signatory, membership, vote or legal status list",
-    "data_line": "US Department of Commerce, Bureau of Industry and Security (BIS) (2025), Framework for Artificial Intelligence Diffusion (interim final rule)"
+    "kind": "A list of countries that signed, joined, voted on or adopted an agreement or a law",
+    "data_line": "US Department of Commerce, Bureau of Industry and Security (2025), Framework for Artificial Intelligence Diffusion, a rule of January 2025"
    },
-   "default_countries": []
+   "default_countries": [],
+   "citation": "Hung, J. (2026). Countries receiving US AI chips without licence limits [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/countries-receiving-us-ai-chips-without-licence-limits",
+   "data_citation": "Data: US Department of Commerce, Bureau of Industry and Security (2025), Framework for Artificial Intelligence Diffusion, a rule of January 2025, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-017",
@@ -687,18 +752,20 @@
    "countries": 196,
    "licence": {
     "group": 4,
-    "label": "Share-alike or copyleft",
-    "statement": "Chart and data: GPL-3.0 (the repository’s licence; no separate data licence is stated). (share-alike terms of the source)",
+    "label": "GPL-3.0",
+    "text": "The project has the GNU General Public License, version 3 (GPL-3.0), and states no other licence for the data. Anyone may share and adapt the project, and an adapted version must have the same licence.",
+    "link": "https://www.gnu.org/licenses/gpl-3.0.html",
+    "statement": "Chart and data: GPL-3.0, the licence of the source.",
     "download": false
    },
    "source": {
     "id": "airegulationmap",
-    "name": "AI Regulation Map (GitHub repository riadeane/airegulationmap)",
+    "name": "AI Regulation Map",
     "year": "2026",
     "dataset": "AI Regulation Map country scores",
     "url": "https://airegulationmap.org",
-    "kind": "Expert-coded or curated dataset",
-    "data_line": "AI Regulation Map (GitHub repository riadeane/airegulationmap) (2026), AI Regulation Map country scores"
+    "kind": "A dataset that experts built from documents and other records",
+    "data_line": "AI Regulation Map (2026), AI Regulation Map country scores"
    },
    "default_countries": [
     "CHN",
@@ -707,7 +774,9 @@
     "KAZ",
     "BRA",
     "MLT"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Implementation of AI regulation [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/implementation-of-ai-regulation",
+   "data_citation": "Data: AI Regulation Map (2026), AI Regulation Map country scores, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-018",
@@ -717,7 +786,7 @@
    "domain": "policy_regulation",
    "domain_label": "Policy and regulation",
    "section": "Governance",
-   "unit": "Count (cumulative 2016-25)",
+   "unit": "Number of bills passed into law, 2016 to 2025",
    "type": "Count",
    "status_list": false,
    "views": [
@@ -732,18 +801,20 @@
    "countries": 14,
    "licence": {
     "group": 5,
-    "label": "Restrictive or unstated",
-    "statement": "Data © Stanford Institute for Human-Centered AI (HAI), AI Index, shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "label": "all rights remain with the source",
+    "text": "The source states no licence for the data files. The rights remain with the organisations that collected the data.",
+    "link": "",
+    "statement": "Data © Stanford Institute for Human-Centered AI. The GAID Observatory credits the source and cannot give permission to reuse the data.",
     "download": false
    },
    "source": {
     "id": "stanford_ai_index",
-    "name": "Stanford Institute for Human-Centered AI (HAI), AI Index",
+    "name": "Stanford Institute for Human-Centered AI",
     "year": "2026",
-    "dataset": "AI Index Report 2026: public chart data",
+    "dataset": "AI Index Report 2026",
     "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
-    "kind": "Compilation of other sources",
-    "data_line": "Stanford Institute for Human-Centered AI (HAI), AI Index (2026), AI Index Report 2026: public chart data"
+    "kind": "A collection of data from other sources",
+    "data_line": "Stanford Institute for Human-Centered AI (2026), AI Index Report 2026"
    },
    "default_countries": [
     "USA",
@@ -752,7 +823,9 @@
     "JPN",
     "BRA",
     "IND"
-   ]
+   ],
+   "citation": "Hung, J. (2026). AI-related bills passed into law [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-related-bills-passed-into-law",
+   "data_citation": "Data: Stanford Institute for Human-Centered AI (2026), AI Index Report 2026, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-019",
@@ -762,7 +835,7 @@
    "domain": "policy_regulation",
    "domain_label": "Policy and regulation",
    "section": "Governance",
-   "unit": "Count of policy initiatives",
+   "unit": "Number of policy initiatives",
    "type": "Count",
    "status_list": false,
    "views": [
@@ -779,18 +852,20 @@
    "countries": 65,
    "licence": {
     "group": 3,
-    "label": "Licence not confirmed",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Not confirmed: the downloaded files state no licence, and the STIP Compass portal (stip.oecd.org) could not be read when the data were compiled.",
+    "label": "licence not confirmed",
+    "text": "The GAID Observatory could not confirm the licence of the data. Please check the terms of the STIP Compass before using the data again.",
+    "link": "",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: licence not confirmed.",
     "download": true
    },
    "source": {
     "id": "stip_compass",
-    "name": "OECD and European Commission (STIP Compass)",
+    "name": "Organisation for Economic Co-operation and Development and European Commission",
     "year": "2025",
-    "dataset": "EC-OECD STIP survey: science, technology and innovation policy initiatives (2017, 2021, 2023 and 2025 rounds)",
+    "dataset": "STIP Compass, a database of science, technology and innovation policies",
     "url": "https://stip.oecd.org/",
-    "kind": "Expert-coded or curated dataset",
-    "data_line": "OECD and European Commission (STIP Compass) (2025), EC-OECD STIP survey: science, technology and innovation policy initiatives (2017, 2021, 2023 and 2025 rounds)"
+    "kind": "A dataset that experts built from documents and other records",
+    "data_line": "Organisation for Economic Co-operation and Development and European Commission (2025), STIP Compass, a database of science, technology and innovation policies"
    },
    "default_countries": [
     "BEL",
@@ -799,7 +874,9 @@
     "KOR",
     "USA",
     "EGY"
-   ]
+   ],
+   "citation": "Hung, J. (2026). AI policy initiatives reported by governments [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-policy-initiatives-reported-by-governments",
+   "data_citation": "Data: Organisation for Economic Co-operation and Development and European Commission (2025), STIP Compass, a database of science, technology and innovation policies, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-020",
@@ -824,8 +901,10 @@
    "countries": 32,
    "licence": {
     "group": 5,
-    "label": "Restrictive or unstated",
-    "statement": "Data © Ipsos, shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "label": "all rights remain with the source",
+    "text": "Ipsos allows the use of public opinion polls with credit to the source, but the website of Ipsos also asks for written permission for some uses. Please check the terms of Ipsos before using the data again.",
+    "link": "https://www.ipsos.com/en/legal-mentions",
+    "statement": "Data © Ipsos. The GAID Observatory credits the source and cannot give permission to reuse the data.",
     "download": false
    },
    "source": {
@@ -834,7 +913,7 @@
     "year": "2026",
     "dataset": "Ipsos AI Monitor 2026",
     "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-06/Ipsos-AI-Monitor-2026.pdf",
-    "kind": "Survey, opt-in or panel sample",
+    "kind": "A survey of volunteers or of members of a survey panel",
     "data_line": "Ipsos (2026), Ipsos AI Monitor 2026"
    },
    "default_countries": [
@@ -844,7 +923,9 @@
     "KOR",
     "BRA",
     "DEU"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Share of people nervous about AI products [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/share-of-people-nervous-about-ai-products",
+   "data_citation": "Data: Ipsos (2026), Ipsos AI Monitor 2026, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-021",
@@ -869,18 +950,20 @@
    "countries": 47,
    "licence": {
     "group": 4,
-    "label": "Share-alike or copyleft",
-    "statement": "Chart and data: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/) per the figshare record; the PDF footer says ‘All rights reserved’ (KPMG International); conflict flagged (share-alike terms of the source)",
+    "label": "CC BY-NC-SA 4.0",
+    "text": "The data have a Creative Commons Attribution-NonCommercial-ShareAlike licence (CC BY-NC-SA 4.0). Anyone who credits the source may share and adapt the data for non-commercial purposes, and an adapted version must have the same licence.",
+    "link": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "statement": "Chart and data: CC BY-NC-SA 4.0, the licence of the source.",
     "download": false
    },
    "source": {
     "id": "kpmg_melbourne_trust_ai",
     "name": "University of Melbourne and KPMG",
     "year": "2025",
-    "dataset": "Trust, Attitudes and Use of Artificial Intelligence: A Global Study 2025 (report figures)",
+    "dataset": "Trust, Attitudes and Use of Artificial Intelligence: A Global Study 2025",
     "url": "https://doi.org/10.26188/28822919",
-    "kind": "Survey, opt-in or panel sample",
-    "data_line": "University of Melbourne and KPMG (2025), Trust, Attitudes and Use of Artificial Intelligence: A Global Study 2025 (report figures)"
+    "kind": "A survey of volunteers or of members of a survey panel",
+    "data_line": "University of Melbourne and KPMG (2025), Trust, Attitudes and Use of Artificial Intelligence: A Global Study 2025"
    },
    "default_countries": [
     "NGA",
@@ -889,7 +972,9 @@
     "CHN",
     "TUR",
     "BRA"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Share of people willing to trust AI systems [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/share-of-people-willing-to-trust-ai-systems",
+   "data_citation": "Data: University of Melbourne and KPMG (2025), Trust, Attitudes and Use of Artificial Intelligence: A Global Study 2025, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-022",
@@ -914,18 +999,20 @@
    "countries": 47,
    "licence": {
     "group": 4,
-    "label": "Share-alike or copyleft",
-    "statement": "Chart and data: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/) per the figshare record; the PDF footer says ‘All rights reserved’ (KPMG International); conflict flagged (share-alike terms of the source)",
+    "label": "CC BY-NC-SA 4.0",
+    "text": "The data have a Creative Commons Attribution-NonCommercial-ShareAlike licence (CC BY-NC-SA 4.0). Anyone who credits the source may share and adapt the data for non-commercial purposes, and an adapted version must have the same licence.",
+    "link": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "statement": "Chart and data: CC BY-NC-SA 4.0, the licence of the source.",
     "download": false
    },
    "source": {
     "id": "kpmg_melbourne_trust_ai",
     "name": "University of Melbourne and KPMG",
     "year": "2025",
-    "dataset": "Trust, Attitudes and Use of Artificial Intelligence: A Global Study 2025 (report figures)",
+    "dataset": "Trust, Attitudes and Use of Artificial Intelligence: A Global Study 2025",
     "url": "https://doi.org/10.26188/28822919",
-    "kind": "Survey, opt-in or panel sample",
-    "data_line": "University of Melbourne and KPMG (2025), Trust, Attitudes and Use of Artificial Intelligence: A Global Study 2025 (report figures)"
+    "kind": "A survey of volunteers or of members of a survey panel",
+    "data_line": "University of Melbourne and KPMG (2025), Trust, Attitudes and Use of Artificial Intelligence: A Global Study 2025"
    },
    "default_countries": [
     "FIN",
@@ -934,7 +1021,9 @@
     "GBR",
     "CHL",
     "CAN"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Share of people who think AI regulation is needed [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/share-of-people-who-think-ai-regulation-is-needed",
+   "data_citation": "Data: University of Melbourne and KPMG (2025), Trust, Attitudes and Use of Artificial Intelligence: A Global Study 2025, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-023",
@@ -959,8 +1048,10 @@
    "countries": 32,
    "licence": {
     "group": 5,
-    "label": "Restrictive or unstated",
-    "statement": "Data © Ipsos, shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "label": "all rights remain with the source",
+    "text": "Ipsos allows the use of public opinion polls with credit to the source, but the website of Ipsos also asks for written permission for some uses. Please check the terms of Ipsos before using the data again.",
+    "link": "https://www.ipsos.com/en/legal-mentions",
+    "statement": "Data © Ipsos. The GAID Observatory credits the source and cannot give permission to reuse the data.",
     "download": false
    },
    "source": {
@@ -969,7 +1060,7 @@
     "year": "2026",
     "dataset": "Ipsos AI Monitor 2026",
     "url": "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-06/Ipsos-AI-Monitor-2026.pdf",
-    "kind": "Survey, opt-in or panel sample",
+    "kind": "A survey of volunteers or of members of a survey panel",
     "data_line": "Ipsos (2026), Ipsos AI Monitor 2026"
    },
    "default_countries": [
@@ -979,7 +1070,9 @@
     "DEU",
     "AUS",
     "ISR"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Share of people who think AI products have more benefits than drawbacks [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/share-of-people-who-think-ai-products-have-more-benefits-than-drawbacks",
+   "data_citation": "Data: Ipsos (2026), Ipsos AI Monitor 2026, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-024",
@@ -989,7 +1082,7 @@
    "domain": "public_opinion",
    "domain_label": "Public opinion",
    "section": "People and use",
-   "unit": "Per cent",
+   "unit": "Percent",
    "type": "Percentage",
    "status_list": false,
    "views": [
@@ -1006,8 +1099,10 @@
    "countries": 144,
    "licence": {
     "group": 4,
-    "label": "Share-alike or copyleft",
-    "statement": "Chart and data: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), stated in the repository LICENSE file (share-alike terms of the source)",
+    "label": "CC BY-SA 4.0",
+    "text": "The data have a Creative Commons Attribution-ShareAlike licence (CC BY-SA 4.0). Anyone who credits the source may share and adapt the data, and an adapted version must have the same licence.",
+    "link": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "statement": "Chart and data: CC BY-SA 4.0, the licence of the source.",
     "download": false
    },
    "source": {
@@ -1016,7 +1111,7 @@
     "year": "2021",
     "dataset": "World Risk Poll",
     "url": "https://github.com/lrfoundation/world_risk_poll_data",
-    "kind": "Survey, probability sample",
+    "kind": "A survey of a random sample of the population",
     "data_line": "Lloyd’s Register Foundation (fieldwork by Gallup) (2021), World Risk Poll"
    },
    "default_countries": [
@@ -1026,7 +1121,9 @@
     "DEU",
     "ARE",
     "MLI"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Share of people who expect AI to mostly help [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/share-of-people-who-expect-ai-to-mostly-help",
+   "data_citation": "Data: Lloyd’s Register Foundation (fieldwork by Gallup) (2021), World Risk Poll, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-026",
@@ -1053,18 +1150,20 @@
    "countries": 123,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY-NC 4.0 (Zenodo record; ETO terms of use, https://eto.tech/tou). Investment inputs come from Crunchbase, a commercial dataset.",
+    "label": "CC BY-NC 4.0",
+    "text": "The data have a Creative Commons Attribution-NonCommercial licence (CC BY-NC 4.0). Anyone who credits the source may share and adapt the data for non-commercial purposes.",
+    "link": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY-NC 4.0.",
     "download": true
    },
    "source": {
     "id": "cset_eto_cat",
     "name": "Emerging Technology Observatory (CSET, Georgetown University)",
     "year": "2026",
-    "dataset": "Country AI Activity Metrics (version 1.12.0)",
+    "dataset": "Country AI Activity Metrics",
     "url": "https://zenodo.org/records/22772306",
-    "kind": "Patent and publication data",
-    "data_line": "Emerging Technology Observatory (CSET, Georgetown University) (2026), Country AI Activity Metrics (version 1.12.0)"
+    "kind": "Records of investment in companies",
+    "data_line": "Emerging Technology Observatory (CSET, Georgetown University) (2026), Country AI Activity Metrics"
    },
    "default_countries": [
     "USA",
@@ -1073,7 +1172,9 @@
     "GBR",
     "ISR",
     "IND"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Private investment in AI companies [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/private-investment-in-ai-companies",
+   "data_citation": "Data: Emerging Technology Observatory (CSET, Georgetown University) (2026), Country AI Activity Metrics, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-027",
@@ -1083,7 +1184,7 @@
    "domain": "investment",
    "domain_label": "Investment",
    "section": "Research and innovation",
-   "unit": "Count",
+   "unit": "Number of AI firms",
    "type": "Count",
    "status_list": false,
    "views": [
@@ -1098,18 +1199,20 @@
    "countries": 83,
    "licence": {
     "group": 5,
-    "label": "Restrictive or unstated",
-    "statement": "Data © Bank for International Settlements (BIS), shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "label": "all rights remain with the source",
+    "text": "All rights remain with the Bank for International Settlements (BIS). The BIS allows non-commercial downloads and sharing, with limits on the length of extracts. The data on firms come from PitchBook, a commercial database.",
+    "link": "https://www.bis.org/about/terms-conditions",
+    "statement": "Data © Bank for International Settlements. The GAID Observatory credits the source and cannot give permission to reuse the data.",
     "download": false
    },
    "source": {
     "id": "bis_wp1343_ai_firms",
-    "name": "Bank for International Settlements (BIS)",
+    "name": "Bank for International Settlements",
     "year": "2026",
-    "dataset": "The Geography of AI Firms, BIS Working Papers No 1343, cross-country dataset",
+    "dataset": "The Geography of AI Firms, BIS Working Paper 1343",
     "url": "https://www.bis.org/publications/working-paper-1343-geography-ai-firms",
-    "kind": "Research estimates",
-    "data_line": "Bank for International Settlements (BIS) (2026), The Geography of AI Firms, BIS Working Papers No 1343, cross-country dataset"
+    "kind": "Estimates by researchers",
+    "data_line": "Bank for International Settlements (2026), The Geography of AI Firms, BIS Working Paper 1343"
    },
    "default_countries": [
     "USA",
@@ -1118,7 +1221,9 @@
     "GBR",
     "IND",
     "TWN"
-   ]
+   ],
+   "citation": "Hung, J. (2026). AI firms valued at USD 500 million or more [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-firms-valued-at-usd-500-million-or-more",
+   "data_citation": "Data: Bank for International Settlements (2026), The Geography of AI Firms, BIS Working Paper 1343, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-028",
@@ -1128,7 +1233,7 @@
    "domain": "investment",
    "domain_label": "Investment",
    "section": "Research and innovation",
-   "unit": "Score (as published)",
+   "unit": "Score",
    "type": "Score",
    "status_list": false,
    "views": [
@@ -1143,18 +1248,20 @@
    "countries": 193,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (data.gouv.fr licence ‘cc-by’, https://creativecommons.org/licenses/by/4.0)",
+    "label": "CC BY 4.0",
+    "text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+    "link": "https://creativecommons.org/licenses/by/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.",
     "download": true
    },
    "source": {
     "id": "afd_aiipi",
-    "name": "Agence française de développement (AFD)",
+    "name": "Agence française de développement",
     "year": "2026",
     "dataset": "AI Investment Potential Index (AIIPI), 2024 to 2026 editions",
     "url": "https://www.data.gouv.fr/datasets/index-du-potentiel-dinvestissement-dans-lia",
-    "kind": "Composite index",
-    "data_line": "Agence française de développement (AFD) (2026), AI Investment Potential Index (AIIPI), 2024 to 2026 editions"
+    "kind": "An index that combines several measures into one score",
+    "data_line": "Agence française de développement (2026), AI Investment Potential Index (AIIPI), 2024 to 2026 editions"
    },
    "default_countries": [
     "USA",
@@ -1163,7 +1270,9 @@
     "DEU",
     "ISR",
     "IND"
-   ]
+   ],
+   "citation": "Hung, J. (2026). AI Investment Potential Index score [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-investment-potential-index-score",
+   "data_citation": "Data: Agence française de développement (2026), AI Investment Potential Index (AIIPI), 2024 to 2026 editions, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-029",
@@ -1173,7 +1282,7 @@
    "domain": "investment",
    "domain_label": "Investment",
    "section": "Research and innovation",
-   "unit": "Count",
+   "unit": "Number of AI start-ups",
    "type": "Count",
    "status_list": false,
    "views": [
@@ -1190,18 +1299,20 @@
    "countries": 22,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0), stated in the Dataverse dataset metadata",
+    "label": "CC BY-NC 4.0",
+    "text": "The data have a Creative Commons Attribution-NonCommercial licence (CC BY-NC 4.0). Anyone who credits the source may share and adapt the data for non-commercial purposes.",
+    "link": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY-NC 4.0.",
     "download": true
    },
    "source": {
     "id": "ai_startups_africa",
-    "name": "Harvard Dataverse deposit (AI Startups in Africa)",
+    "name": "AI Startups in Africa (Harvard Dataverse)",
     "year": "2026",
-    "dataset": "AI Startups in Africa, version 4",
+    "dataset": "AI Startups in Africa",
     "url": "https://doi.org/10.7910/DVN/Z0PKGO",
-    "kind": "Expert-coded or curated dataset",
-    "data_line": "Harvard Dataverse deposit (AI Startups in Africa) (2026), AI Startups in Africa, version 4"
+    "kind": "A dataset that experts built from documents and other records",
+    "data_line": "AI Startups in Africa (Harvard Dataverse) (2026), AI Startups in Africa"
    },
    "default_countries": [
     "NGA",
@@ -1209,7 +1320,9 @@
     "KEN",
     "GHA",
     "TUN"
-   ]
+   ],
+   "citation": "Hung, J. (2026). AI start-ups in African countries [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-start-ups-in-african-countries",
+   "data_citation": "Data: AI Startups in Africa (Harvard Dataverse) (2026), AI Startups in Africa, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-030",
@@ -1219,7 +1332,7 @@
    "domain": "compute_infrastructure",
    "domain_label": "Compute infrastructure",
    "section": "Frontier capability",
-   "unit": "Count",
+   "unit": "Number of cloud availability zones",
    "type": "Count",
    "status_list": false,
    "views": [
@@ -1236,18 +1349,20 @@
    "countries": 45,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/), per the repository and dataset READMEs",
+    "label": "CC0 1.0 (public domain)",
+    "text": "The source has given up all rights in the data (CC0 1.0), so anyone may use the data for any purpose.",
+    "link": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC0 1.0 (public domain).",
     "download": true
    },
    "source": {
     "id": "diesl_repository",
-    "name": "Digital Economic Security Lab (DIESL), Aalto University",
+    "name": "Digital Economic Security Lab, Aalto University",
     "year": "2026",
-    "dataset": "DIESL Data Repository v1.0: Cloud Availability Zone Expansion Data (cloud_availability_zones_2025.csv)",
+    "dataset": "Cloud Availability Zone Expansion Data",
     "url": "https://doi.org/10.5281/zenodo.19236572",
-    "kind": "Expert-coded or curated dataset",
-    "data_line": "Digital Economic Security Lab (DIESL), Aalto University (2026), DIESL Data Repository v1.0: Cloud Availability Zone Expansion Data (cloud_availability_zones_2025.csv)"
+    "kind": "A dataset that experts built from documents and other records",
+    "data_line": "Digital Economic Security Lab, Aalto University (2026), Cloud Availability Zone Expansion Data"
    },
    "default_countries": [
     "CHN",
@@ -1256,7 +1371,9 @@
     "JPN",
     "IND",
     "MEX"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Hyperscale cloud availability zones [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/hyperscale-cloud-availability-zones",
+   "data_citation": "Data: Digital Economic Security Lab, Aalto University (2026), Cloud Availability Zone Expansion Data, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-031",
@@ -1283,18 +1400,20 @@
    "countries": 215,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/, stated in the README of the download); cite: Epoch AI, ‘Data on AI chip imports’, https://epoch.ai/data/ai-chip-imports",
+    "label": "CC BY 4.0",
+    "text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+    "link": "https://creativecommons.org/licenses/by/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.",
     "download": true
    },
    "source": {
     "id": "epoch_ai_chip_imports",
-    "name": "Epoch AI - AI chip imports",
+    "name": "Epoch AI",
     "year": "2026",
-    "dataset": "Data on AI chip imports (update of 2026-11-12)",
+    "dataset": "Data on AI chip imports",
     "url": "https://epoch.ai/data/ai-chip-imports",
-    "kind": "Research estimates",
-    "data_line": "Epoch AI - AI chip imports (2026), Data on AI chip imports (update of 2026-11-12)"
+    "kind": "Estimates by researchers",
+    "data_line": "Epoch AI (2026), Data on AI chip imports"
    },
    "default_countries": [
     "USA",
@@ -1303,7 +1422,9 @@
     "IND",
     "GBR",
     "ARE"
-   ]
+   ],
+   "citation": "Hung, J. (2026). AI computing capacity imported [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-computing-capacity-imported",
+   "data_citation": "Data: Epoch AI (2026), Data on AI chip imports, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-032",
@@ -1313,7 +1434,7 @@
    "domain": "compute_infrastructure",
    "domain_label": "Compute infrastructure",
    "section": "Frontier capability",
-   "unit": "Count",
+   "unit": "Number of data centres",
    "type": "Count",
    "status_list": false,
    "views": [
@@ -1328,18 +1449,20 @@
    "countries": 97,
    "licence": {
     "group": 5,
-    "label": "Restrictive or unstated",
-    "statement": "Data © Stanford Institute for Human-Centered AI (HAI), AI Index, shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "label": "all rights remain with the source",
+    "text": "The source states no licence for the data files. The rights remain with the organisations that collected the data.",
+    "link": "",
+    "statement": "Data © Stanford Institute for Human-Centered AI. The GAID Observatory credits the source and cannot give permission to reuse the data.",
     "download": false
    },
    "source": {
     "id": "stanford_ai_index",
-    "name": "Stanford Institute for Human-Centered AI (HAI), AI Index",
+    "name": "Stanford Institute for Human-Centered AI",
     "year": "2026",
-    "dataset": "AI Index Report 2026: public chart data",
+    "dataset": "AI Index Report 2026",
     "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
-    "kind": "Compilation of other sources",
-    "data_line": "Stanford Institute for Human-Centered AI (HAI), AI Index (2026), AI Index Report 2026: public chart data"
+    "kind": "A collection of data from other sources",
+    "data_line": "Stanford Institute for Human-Centered AI (2026), AI Index Report 2026"
    },
    "default_countries": [
     "USA",
@@ -1348,7 +1471,9 @@
     "CHN",
     "BRA",
     "IND"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Number of data centres [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/number-of-data-centres",
+   "data_citation": "Data: Stanford Institute for Human-Centered AI (2026), AI Index Report 2026, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-033",
@@ -1375,18 +1500,20 @@
    "countries": 33,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/; Epoch AI data page and download READMEs: ‘free to use, distribute, and reproduce provided the source and authors are credited’)",
+    "label": "CC BY 4.0",
+    "text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+    "link": "https://creativecommons.org/licenses/by/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.",
     "download": true
    },
    "source": {
     "id": "epoch_ai",
     "name": "Epoch AI",
     "year": "2026",
-    "dataset": "Epoch AI data hubs: AI models, GPU clusters, frontier AI data centres, frontier lab hiring",
+    "dataset": "Data on AI models, computer clusters, data centres and hiring",
     "url": "https://epoch.ai/data",
-    "kind": "Expert-coded or curated dataset",
-    "data_line": "Epoch AI (2026), Epoch AI data hubs: AI models, GPU clusters, frontier AI data centres, frontier lab hiring"
+    "kind": "A dataset that experts built from documents and other records",
+    "data_line": "Epoch AI (2026), Data on AI models, computer clusters, data centres and hiring"
    },
    "default_countries": [
     "USA",
@@ -1395,7 +1522,9 @@
     "NOR",
     "SAU",
     "IND"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Operational AI supercomputing capacity [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/operational-ai-supercomputing-capacity",
+   "data_citation": "Data: Epoch AI (2026), Data on AI models, computer clusters, data centres and hiring, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-034",
@@ -1405,7 +1534,7 @@
    "domain": "compute_infrastructure",
    "domain_label": "Compute infrastructure",
    "section": "Frontier capability",
-   "unit": "Per cent",
+   "unit": "Percent",
    "type": "Percentage",
    "status_list": false,
    "views": [
@@ -1422,18 +1551,20 @@
    "countries": 58,
    "licence": {
     "group": 5,
-    "label": "Restrictive or unstated",
-    "statement": "Data © TOP500, shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "label": "all rights remain with the source",
+    "text": "The source states no data licence and says that the lists are freely available.",
+    "link": "https://www.top500.org/lists/top500/",
+    "statement": "Data © TOP500. The GAID Observatory credits the source and cannot give permission to reuse the data.",
     "download": false
    },
    "source": {
     "id": "top500",
     "name": "TOP500",
     "year": "2026",
-    "dataset": "TOP500 lists of supercomputers, June and November 1993 to 2026",
+    "dataset": "TOP500 lists of the fastest supercomputers, 1993 to 2026",
     "url": "https://www.top500.org/lists/top500/",
-    "kind": "Platform, administrative or measurement data",
-    "data_line": "TOP500 (2026), TOP500 lists of supercomputers, June and November 1993 to 2026"
+    "kind": "Records of an online platform, a public authority or a measuring instrument",
+    "data_line": "TOP500 (2026), TOP500 lists of the fastest supercomputers, 1993 to 2026"
    },
    "default_countries": [
     "USA",
@@ -1442,7 +1573,9 @@
     "ITA",
     "SAU",
     "TWN"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Share of global top supercomputing performance [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/share-of-global-top-supercomputing-performance",
+   "data_citation": "Data: TOP500 (2026), TOP500 lists of the fastest supercomputers, 1993 to 2026, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-035",
@@ -1452,7 +1585,7 @@
    "domain": "public_sector_ai",
    "domain_label": "Public sector AI",
    "section": "Governance",
-   "unit": "Index",
+   "unit": "Index (0 to 1)",
    "type": "Score",
    "status_list": false,
    "views": [
@@ -1469,18 +1602,20 @@
    "countries": 44,
    "licence": {
     "group": 3,
-    "label": "Licence not confirmed",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Not confirmed: the OECD terms of use (https://www.oecd.org/en/about/terms-conditions.html) could not be read when the data were compiled",
+    "label": "licence not confirmed",
+    "text": "The GAID Observatory could not confirm the licence of the data. Please check the terms of the OECD before using the data again.",
+    "link": "https://www.oecd.org/en/about/terms-conditions.html",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: licence not confirmed.",
     "download": true
    },
    "source": {
     "id": "oecd_gaag_2025_digital_indexes",
-    "name": "OECD - Government at a Glance 2025",
+    "name": "Organisation for Economic Co-operation and Development",
     "year": "2026",
-    "dataset": "OECD Digital Government Index and OURdata Index 2025",
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.GOV.GIP,DSD_GOV@DF_GOV_DGOGD_2025,/all?dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
-    "kind": "Composite index",
-    "data_line": "OECD - Government at a Glance 2025 (2026), OECD Digital Government Index and OURdata Index 2025"
+    "dataset": "Digital Government Index and OURdata Index 2025, from Government at a Glance 2025",
+    "url": "https://data-explorer.oecd.org/",
+    "kind": "An index that combines several measures into one score",
+    "data_line": "Organisation for Economic Co-operation and Development (2026), Digital Government Index and OURdata Index 2025, from Government at a Glance 2025"
    },
    "default_countries": [
     "FRA",
@@ -1489,7 +1624,9 @@
     "EST",
     "BRA",
     "CAN"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Open, useful and reusable government data (OURdata Index) [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/open-useful-and-reusable-government-data-ourdata-index",
+   "data_citation": "Data: Organisation for Economic Co-operation and Development (2026), Digital Government Index and OURdata Index 2025, from Government at a Glance 2025, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-036",
@@ -1499,7 +1636,7 @@
    "domain": "public_sector_ai",
    "domain_label": "Public sector AI",
    "section": "Governance",
-   "unit": "Count",
+   "unit": "Number of AI use cases",
    "type": "Count",
    "status_list": false,
    "views": [
@@ -1514,18 +1651,20 @@
    "countries": 37,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), as listed for each file in the JRC Data Catalogue entry",
+    "label": "CC BY 4.0",
+    "text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+    "link": "https://creativecommons.org/licenses/by/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.",
     "download": true
    },
    "source": {
     "id": "jrc_pstw",
-    "name": "European Commission, Joint Research Centre (JRC)",
+    "name": "European Commission, Joint Research Centre",
     "year": "2026",
-    "dataset": "PSTW: Public Sector Tech Watch latest dataset of selected cases",
+    "dataset": "Public Sector Tech Watch",
     "url": "https://data.jrc.ec.europa.eu/dataset/e8e7bddd-8510-4936-9fa6-7e1b399cbd92",
-    "kind": "Expert-coded or curated dataset",
-    "data_line": "European Commission, Joint Research Centre (JRC) (2026), PSTW: Public Sector Tech Watch latest dataset of selected cases"
+    "kind": "A dataset that experts built from documents and other records",
+    "data_line": "European Commission, Joint Research Centre (2026), Public Sector Tech Watch"
    },
    "default_countries": [
     "DEU",
@@ -1534,7 +1673,9 @@
     "GBR",
     "MLT",
     "VAT"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Public-sector AI use cases in Europe [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/public-sector-ai-use-cases-in-europe",
+   "data_citation": "Data: European Commission, Joint Research Centre (2026), Public Sector Tech Watch, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-037",
@@ -1559,18 +1700,20 @@
    "countries": 194,
    "licence": {
     "group": 3,
-    "label": "Licence not confirmed",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Not confirmed: the platform’s terms and copyright links lead to www.un.org pages that could not be read when the data were compiled; the UN DESA Data Center page reads ‘Copyright 2026 by United Nations’.",
+    "label": "licence not confirmed",
+    "text": "The GAID Observatory could not confirm the licence of the data. Please check the terms of the United Nations before using the data again.",
+    "link": "",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: licence not confirmed.",
     "download": true
    },
    "source": {
     "id": "un_egdi",
-    "name": "UN Department of Economic and Social Affairs (UN DESA)",
+    "name": "UN Department of Economic and Social Affairs",
     "year": "2026",
-    "dataset": "UN E-Government Survey 2026: E-Government Development Index",
+    "dataset": "E-Government Development Index, UN E-Government Survey 2026",
     "url": "https://ekap.desa.un.org/",
-    "kind": "Composite index",
-    "data_line": "UN Department of Economic and Social Affairs (UN DESA) (2026), UN E-Government Survey 2026: E-Government Development Index"
+    "kind": "An index that combines several measures into one score",
+    "data_line": "UN Department of Economic and Social Affairs (2026), E-Government Development Index, UN E-Government Survey 2026"
    },
    "default_countries": [
     "KOR",
@@ -1579,7 +1722,9 @@
     "SAU",
     "USA",
     "ARG"
-   ]
+   ],
+   "citation": "Hung, J. (2026). E-Government Development Index [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/e-government-development-index",
+   "data_citation": "Data: UN Department of Economic and Social Affairs (2026), E-Government Development Index, UN E-Government Survey 2026, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-038",
@@ -1589,7 +1734,7 @@
    "domain": "public_sector_ai",
    "domain_label": "Public sector AI",
    "section": "Governance",
-   "unit": "Indicator (1 = marked)",
+   "unit": "Listed or not listed",
    "type": "Binary",
    "status_list": true,
    "views": [
@@ -1603,20 +1748,24 @@
    "countries": 97,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (http://creativecommons.org/licenses/by/4.0), stated in the Mendeley Data record and the DataCite record for doi:10.17632/gjhf5y4xjp.4",
+    "label": "CC BY 4.0",
+    "text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+    "link": "https://creativecommons.org/licenses/by/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.",
     "download": true
    },
    "source": {
     "id": "carnegie_aigs",
-    "name": "Carnegie Endowment for International Peace (dataset on Mendeley Data)",
+    "name": "Carnegie Endowment for International Peace",
     "year": "2022",
-    "dataset": "AI & Big Data Global Surveillance Index (2022 updated), version 4",
+    "dataset": "AI & Big Data Global Surveillance Index, 2022 edition",
     "url": "https://data.mendeley.com/datasets/gjhf5y4xjp/4",
-    "kind": "Expert-coded or curated dataset",
-    "data_line": "Carnegie Endowment for International Peace (dataset on Mendeley Data) (2022), AI & Big Data Global Surveillance Index (2022 updated), version 4"
+    "kind": "A dataset that experts built from documents and other records",
+    "data_line": "Carnegie Endowment for International Peace (2022), AI & Big Data Global Surveillance Index, 2022 edition"
    },
-   "default_countries": []
+   "default_countries": [],
+   "citation": "Hung, J. (2026). Government use of AI for public surveillance [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/government-use-of-ai-for-public-surveillance",
+   "data_citation": "Data: Carnegie Endowment for International Peace (2022), AI & Big Data Global Surveillance Index, 2022 edition, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-039",
@@ -1643,18 +1792,20 @@
    "countries": 198,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (World Bank Data Catalog entry 0037889, https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)",
+    "label": "CC BY 4.0",
+    "text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+    "link": "https://creativecommons.org/licenses/by/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.",
     "download": true
    },
    "source": {
     "id": "worldbank_gtmi",
     "name": "World Bank",
     "year": "2025",
-    "dataset": "GovTech Maturity Index (GTMI), GovTech Dataset",
+    "dataset": "GovTech Maturity Index",
     "url": "https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset",
-    "kind": "Composite index",
-    "data_line": "World Bank (2025), GovTech Maturity Index (GTMI), GovTech Dataset"
+    "kind": "An index that combines several measures into one score",
+    "data_line": "World Bank (2025), GovTech Maturity Index"
    },
    "default_countries": [
     "KOR",
@@ -1663,7 +1814,9 @@
     "BRA",
     "IND",
     "CAN"
-   ]
+   ],
+   "citation": "Hung, J. (2026). GovTech Maturity Index [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/govtech-maturity-index",
+   "data_citation": "Data: World Bank (2025), GovTech Maturity Index, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-040",
@@ -1673,7 +1826,7 @@
    "domain": "digital_foundations",
    "domain_label": "Digital foundations",
    "section": "Digital economy",
-   "unit": "per 100 people",
+   "unit": "Subscriptions per 100 people",
    "type": "Rate",
    "status_list": false,
    "views": [
@@ -1690,18 +1843,20 @@
    "countries": 208,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (series metadata License_Type ‘CC BY-4.0’, https://datacatalog.worldbank.org/public-licenses#cc-by)",
+    "label": "CC BY 4.0",
+    "text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+    "link": "https://creativecommons.org/licenses/by/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.",
     "download": true
    },
    "source": {
     "id": "wdi_broadband",
-    "name": "World Bank - World Development Indicators",
+    "name": "World Bank",
     "year": "2026",
-    "dataset": "WDI - Fixed broadband subscriptions",
-    "url": "https://api.worldbank.org/v2/country/all/indicator/IT.NET.BBND.P2?format=json&per_page=20000&date=1960:2026",
+    "dataset": "World Development Indicators, fixed broadband subscriptions",
+    "url": "https://data.worldbank.org/indicator/IT.NET.BBND.P2",
     "kind": "Official statistics",
-    "data_line": "World Bank - World Development Indicators (2026), WDI - Fixed broadband subscriptions"
+    "data_line": "World Bank (2026), World Development Indicators, fixed broadband subscriptions"
    },
    "default_countries": [
     "MCO",
@@ -1710,7 +1865,9 @@
     "LIE",
     "KOR",
     "MLT"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Fixed broadband subscriptions per 100 people [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/fixed-broadband-subscriptions-per-100-people",
+   "data_citation": "Data: World Bank (2026), World Development Indicators, fixed broadband subscriptions, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-041",
@@ -1720,7 +1877,7 @@
    "domain": "digital_foundations",
    "domain_label": "Digital foundations",
    "section": "Digital economy",
-   "unit": "Count",
+   "unit": "Number of internet exchange points",
    "type": "Count",
    "status_list": false,
    "views": [
@@ -1735,18 +1892,20 @@
    "countries": 161,
    "licence": {
     "group": 4,
-    "label": "Share-alike or copyleft",
-    "statement": "Chart and data: CC BY-NC-SA 3.0 Unported (API data, per https://www.pch.net/ixp/data); share-alike. (share-alike terms of the source)",
+    "label": "CC BY-NC-SA 3.0",
+    "text": "The data have a Creative Commons Attribution-NonCommercial-ShareAlike licence (CC BY-NC-SA 3.0). Anyone who credits the source may share and adapt the data for non-commercial purposes, and an adapted version must have the same licence.",
+    "link": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "statement": "Chart and data: CC BY-NC-SA 3.0, the licence of the source.",
     "download": false
    },
    "source": {
     "id": "pch_ixp_directory",
-    "name": "Packet Clearing House (PCH)",
+    "name": "Packet Clearing House",
     "year": "2026",
     "dataset": "Internet Exchange Point directory",
     "url": "https://www.pch.net/ixp/data",
-    "kind": "Expert-coded or curated dataset",
-    "data_line": "Packet Clearing House (PCH) (2026), Internet Exchange Point directory"
+    "kind": "A dataset that experts built from documents and other records",
+    "data_line": "Packet Clearing House (2026), Internet Exchange Point directory"
    },
    "default_countries": [
     "USA",
@@ -1755,7 +1914,9 @@
     "DEU",
     "IND",
     "IDN"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Active internet exchange points [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/active-internet-exchange-points",
+   "data_citation": "Data: Packet Clearing House (2026), Internet Exchange Point directory, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-042",
@@ -1780,18 +1941,20 @@
    "countries": 159,
    "licence": {
     "group": 5,
-    "label": "Restrictive or unstated",
-    "statement": "Data © International Telecommunication Union (ITU), shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "label": "all rights remain with the source",
+    "text": "The International Telecommunication Union (ITU) states no licence for the data files. Please check the terms of the ITU before using the data again.",
+    "link": "",
+    "statement": "Data © International Telecommunication Union. The GAID Observatory credits the source and cannot give permission to reuse the data.",
     "download": false
    },
    "source": {
     "id": "itu_idi",
-    "name": "International Telecommunication Union (ITU)",
+    "name": "International Telecommunication Union",
     "year": "2026",
-    "dataset": "ICT Development Index (IDI), 2023 to 2026 editions",
+    "dataset": "ICT Development Index, 2023 to 2026 editions",
     "url": "https://www.itu.int/itu-d/reports/statistics/wp-content/uploads/sites/5/2026/06/IDI2026dataset.xlsx",
-    "kind": "Composite index",
-    "data_line": "International Telecommunication Union (ITU) (2026), ICT Development Index (IDI), 2023 to 2026 editions"
+    "kind": "An index that combines several measures into one score",
+    "data_line": "International Telecommunication Union (2026), ICT Development Index, 2023 to 2026 editions"
    },
    "default_countries": [
     "SAU",
@@ -1800,7 +1963,9 @@
     "FIN",
     "HKG",
     "USA"
-   ]
+   ],
+   "citation": "Hung, J. (2026). ICT Development Index score [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ict-development-index-score",
+   "data_citation": "Data: International Telecommunication Union (2026), ICT Development Index, 2023 to 2026 editions, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-043",
@@ -1810,7 +1975,7 @@
    "domain": "digital_foundations",
    "domain_label": "Digital foundations",
    "section": "Digital economy",
-   "unit": "Mbit/s",
+   "unit": "Megabits per second",
    "type": "Quantity",
    "status_list": false,
    "views": [
@@ -1827,18 +1992,20 @@
    "countries": 221,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC0 1.0 Universal, stated on https://measurementlab.net/data/monthly-stats/ (cite as ‘The M-Lab Monthly Stats, 2009-01-01 to present’)",
+    "label": "CC0 1.0 (public domain)",
+    "text": "The source has given up all rights in the data (CC0 1.0), so anyone may use the data for any purpose.",
+    "link": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC0 1.0 (public domain).",
     "download": true
    },
    "source": {
     "id": "mlab_monthly_stats",
-    "name": "Measurement Lab (M-Lab)",
+    "name": "Measurement Lab",
     "year": "2026",
-    "dataset": "M-Lab Monthly Stats (NDT), by country",
+    "dataset": "Monthly statistics on internet speed by country",
     "url": "https://measurementlab.net/data/monthly-stats/",
-    "kind": "Platform, administrative or measurement data",
-    "data_line": "Measurement Lab (M-Lab) (2026), M-Lab Monthly Stats (NDT), by country"
+    "kind": "Records of an online platform, a public authority or a measuring instrument",
+    "data_line": "Measurement Lab (2026), Monthly statistics on internet speed by country"
    },
    "default_countries": [
     "MAC",
@@ -1847,7 +2014,9 @@
     "SMR",
     "MLT",
     "USA"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Median internet download speed [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/median-internet-download-speed",
+   "data_citation": "Data: Measurement Lab (2026), Monthly statistics on internet speed by country, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-044",
@@ -1857,7 +2026,7 @@
    "domain": "data_governance",
    "domain_label": "Data governance",
    "section": "Governance",
-   "unit": "2 = Legislation, 1 = Draft Legislation, 0 = No Legislation",
+   "unit": "Status (legislation, draft legislation or no legislation)",
    "type": "Categorical code",
    "status_list": true,
    "views": [
@@ -1871,20 +2040,24 @@
    "countries": 193,
    "licence": {
     "group": 2,
-    "label": "Facts only, terms silent",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Not confirmed: the file states no licence, and the unctad.org terms of use could not be read when the data were compiled.",
+    "label": "no licence stated by the source",
+    "text": "The source states no licence for the data. Please check the terms of UNCTAD before using the data again.",
+    "link": "",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: no licence stated by the source.",
     "download": true
    },
    "source": {
     "id": "unctad_dp_legislation",
-    "name": "UN Trade and Development (UNCTAD)",
+    "name": "UN Trade and Development",
     "year": "2026",
     "dataset": "Global Cyberlaw Tracker",
     "url": "https://unctad.org/page/data-protection-and-privacy-legislation-worldwide",
-    "kind": "Signatory, membership, vote or legal status list",
-    "data_line": "UN Trade and Development (UNCTAD) (2026), Global Cyberlaw Tracker"
+    "kind": "A list of countries that signed, joined, voted on or adopted an agreement or a law",
+    "data_line": "UN Trade and Development (2026), Global Cyberlaw Tracker"
    },
-   "default_countries": []
+   "default_countries": [],
+   "citation": "Hung, J. (2026). Status of data protection legislation [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/status-of-data-protection-legislation",
+   "data_citation": "Data: UN Trade and Development (2026), Global Cyberlaw Tracker, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-045",
@@ -1894,7 +2067,7 @@
    "domain": "data_governance",
    "domain_label": "Data governance",
    "section": "Governance",
-   "unit": "Adequacy decision (1 = in force)",
+   "unit": "Listed or not listed",
    "type": "Binary",
    "status_list": true,
    "views": [
@@ -1908,20 +2081,24 @@
    "countries": 16,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 for EU-owned content on the Commission website unless otherwise indicated (Commission legal notice)",
+    "label": "CC BY 4.0",
+    "text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+    "link": "https://creativecommons.org/licenses/by/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.",
     "download": true
    },
    "source": {
     "id": "eu_adequacy_decisions",
     "name": "European Commission",
     "year": "2026",
-    "dataset": "Adequacy decisions (international dimension of data protection)",
+    "dataset": "Adequacy decisions on the protection of personal data",
     "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en",
-    "kind": "Signatory, membership, vote or legal status list",
-    "data_line": "European Commission (2026), Adequacy decisions (international dimension of data protection)"
+    "kind": "A list of countries that signed, joined, voted on or adopted an agreement or a law",
+    "data_line": "European Commission (2026), Adequacy decisions on the protection of personal data"
    },
-   "default_countries": []
+   "default_countries": [],
+   "citation": "Hung, J. (2026). EU adequacy decisions on personal data protection [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/eu-adequacy-decisions-on-personal-data-protection",
+   "data_citation": "Data: European Commission (2026), Adequacy decisions on the protection of personal data, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-046",
@@ -1931,7 +2108,7 @@
    "domain": "data_governance",
    "domain_label": "Data governance",
    "section": "Governance",
-   "unit": "Ratification (1 = ratified or acceded)",
+   "unit": "Listed or not listed",
    "type": "Binary",
    "status_list": true,
    "views": [
@@ -1945,20 +2122,24 @@
    "countries": 20,
    "licence": {
     "group": 2,
-    "label": "Facts only, terms silent",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Not stated on the treaty page or the status list. Facts (treaty actions) only are included.",
+    "label": "no licence stated by the source",
+    "text": "The source states no licence. The GAID Observatory shows only facts from the source, namely which countries signed, ratified or acceded to the Malabo Convention.",
+    "link": "",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: no licence stated by the source.",
     "download": true
    },
    "source": {
     "id": "au_malabo_convention",
     "name": "African Union Commission",
     "year": "2026",
-    "dataset": "List of countries which have signed, ratified/acceded to the African Union Convention on Cyber Security and Personal Data Protection",
+    "dataset": "List of countries that signed, ratified or acceded to the African Union Convention on Cyber Security and Personal Data Protection",
     "url": "https://au.int/en/treaties/african-union-convention-cyber-security-and-personal-data-protection",
-    "kind": "Signatory, membership, vote or legal status list",
-    "data_line": "African Union Commission (2026), List of countries which have signed, ratified/acceded to the African Union Convention on Cyber Security and Personal Data Protection"
+    "kind": "A list of countries that signed, joined, voted on or adopted an agreement or a law",
+    "data_line": "African Union Commission (2026), List of countries that signed, ratified or acceded to the African Union Convention on Cyber Security and Personal Data Protection"
    },
-   "default_countries": []
+   "default_countries": [],
+   "citation": "Hung, J. (2026). Ratifications of the Malabo Convention [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ratifications-of-the-malabo-convention",
+   "data_citation": "Data: African Union Commission (2026), List of countries that signed, ratified or acceded to the African Union Convention on Cyber Security and Personal Data Protection, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-047",
@@ -1968,7 +2149,7 @@
    "domain": "data_governance",
    "domain_label": "Data governance",
    "section": "Governance",
-   "unit": "Membership (1 = listed)",
+   "unit": "Listed or not listed",
    "type": "Binary",
    "status_list": true,
    "views": [
@@ -1982,20 +2163,24 @@
    "countries": 9,
    "licence": {
     "group": 2,
-    "label": "Facts only, terms silent",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Not stated; footer ‘© 2024 Global Cross-Border Privacy Rules Forum’. Facts (membership) only are included.",
+    "label": "no licence stated by the source",
+    "text": "The source states no licence. The GAID Observatory shows only facts from the source, namely which countries are members or associates of the Global CBPR Forum.",
+    "link": "",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: no licence stated by the source.",
     "download": true
    },
    "source": {
     "id": "global_cbpr_forum",
-    "name": "Global Cross-Border Privacy Rules (CBPR) Forum",
+    "name": "Global Cross-Border Privacy Rules Forum",
     "year": "2026",
     "dataset": "Global CBPR Forum members and associates",
     "url": "https://www.globalcbpr.org/about/membership/",
-    "kind": "Signatory, membership, vote or legal status list",
-    "data_line": "Global Cross-Border Privacy Rules (CBPR) Forum (2026), Global CBPR Forum members and associates"
+    "kind": "A list of countries that signed, joined, voted on or adopted an agreement or a law",
+    "data_line": "Global Cross-Border Privacy Rules Forum (2026), Global CBPR Forum members and associates"
    },
-   "default_countries": []
+   "default_countries": [],
+   "citation": "Hung, J. (2026). Members of the Global Cross-Border Privacy Rules Forum [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/members-of-the-global-cross-border-privacy-rules-forum",
+   "data_citation": "Data: Global Cross-Border Privacy Rules Forum (2026), Global CBPR Forum members and associates, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-048",
@@ -2020,18 +2205,20 @@
    "countries": 165,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: IMF Copyright and Usage, Special Terms for Statistical Data (https://www.imf.org/en/about/copyright-and-terms): reuse with attribution; commercial reuse needs IMF permission.",
+    "label": "Terms of the International Monetary Fund, reuse with attribution",
+    "text": "The International Monetary Fund (IMF) allows reuse of the data with credit to the source. Commercial reuse needs permission from the IMF.",
+    "link": "https://www.imf.org/en/about/copyright-and-terms",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Terms of the International Monetary Fund, reuse with attribution.",
     "download": true
    },
    "source": {
     "id": "imf_aipi",
-    "name": "International Monetary Fund (IMF)",
+    "name": "International Monetary Fund",
     "year": "2024",
     "dataset": "AI Preparedness Index (AIPI)",
     "url": "https://www.imf.org/external/datamapper/AI_PI@AIPI/ADVEC/EME/LIC",
-    "kind": "Composite index",
-    "data_line": "International Monetary Fund (IMF) (2024), AI Preparedness Index (AIPI)"
+    "kind": "An index that combines several measures into one score",
+    "data_line": "International Monetary Fund (2024), AI Preparedness Index (AIPI)"
    },
    "default_countries": [
     "SGP",
@@ -2040,7 +2227,9 @@
     "NLD",
     "ISR",
     "CHL"
-   ]
+   ],
+   "citation": "Hung, J. (2026). AI Preparedness Index [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-preparedness-index",
+   "data_citation": "Data: International Monetary Fund (2024), AI Preparedness Index (AIPI), processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-049",
@@ -2065,18 +2254,20 @@
    "countries": 139,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (licence link on the WIPO publication pages https://www.wipo.int/publications/en/details.jsp?id=4807 and https://www.wipo.int/publications/en/details.jsp?id=4873)",
+    "label": "CC BY 4.0",
+    "text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+    "link": "https://creativecommons.org/licenses/by/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.",
     "download": true
    },
    "source": {
     "id": "wipo_gii",
-    "name": "World Intellectual Property Organization (WIPO)",
+    "name": "World Intellectual Property Organization",
     "year": "2026",
     "dataset": "Global Innovation Index 2025 and 2026",
-    "url": "https://www.wipo.int/edocs/pubdocs/en/wipo-pub-2000-2026-tech1.xlsx (2026); https://www.wipo.int/edocs/pubdocs/en/wipo-pub-2000-2025-tech1.xlsx (2025)",
-    "kind": "Composite index",
-    "data_line": "World Intellectual Property Organization (WIPO) (2026), Global Innovation Index 2025 and 2026"
+    "url": "https://www.wipo.int/edocs/pubdocs/en/wipo-pub-2000-2026-tech1.xlsx",
+    "kind": "An index that combines several measures into one score",
+    "data_line": "World Intellectual Property Organization (2026), Global Innovation Index 2025 and 2026"
    },
    "default_countries": [
     "CHE",
@@ -2085,7 +2276,9 @@
     "KOR",
     "ISR",
     "IND"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Global Innovation Index score [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/global-innovation-index-score",
+   "data_citation": "Data: World Intellectual Property Organization (2026), Global Innovation Index 2025 and 2026, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-050",
@@ -2112,18 +2305,20 @@
    "countries": 22,
    "licence": {
     "group": 5,
-    "label": "Restrictive or unstated",
-    "statement": "Data © Arab Federation for Digital Economy (Council of Arab Economic Unity), shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "label": "all rights remain with the source",
+    "text": "All rights remain with the Arab Federation for Digital Economy. The website of the federation allows non-commercial use, such as academic research, with credit to the source and without changes to the content.",
+    "link": "https://arab-digital-economy.org/?page_id=20746&lang=en",
+    "statement": "Data © Arab Federation for Digital Economy (Council of Arab Economic Unity). The GAID Observatory credits the source and cannot give permission to reuse the data.",
     "download": false
    },
    "source": {
     "id": "arab_digital_economy_index",
     "name": "Arab Federation for Digital Economy (Council of Arab Economic Unity)",
     "year": "2026",
-    "dataset": "Arab Digital Economy Index 2026 (fifth edition)",
+    "dataset": "Arab Digital Economy Index 2026",
     "url": "https://arab-digital-economy.org/28913",
-    "kind": "Composite index",
-    "data_line": "Arab Federation for Digital Economy (Council of Arab Economic Unity) (2026), Arab Digital Economy Index 2026 (fifth edition)"
+    "kind": "An index that combines several measures into one score",
+    "data_line": "Arab Federation for Digital Economy (Council of Arab Economic Unity) (2026), Arab Digital Economy Index 2026"
    },
    "default_countries": [
     "ARE",
@@ -2131,7 +2326,9 @@
     "BHR",
     "QAT",
     "MRT"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Arab Digital Economy Index score [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/arab-digital-economy-index-score",
+   "data_citation": "Data: Arab Federation for Digital Economy (Council of Arab Economic Unity) (2026), Arab Digital Economy Index 2026, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-051",
@@ -2156,25 +2353,29 @@
    "countries": 20,
    "licence": {
     "group": 5,
-    "label": "Restrictive or unstated",
-    "statement": "Data © Centro Nacional de Inteligencia Artificial (CENIA) and ECLAC (CEPAL), shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "label": "all rights remain with the source",
+    "text": "The United Nations holds the copyright. Anyone except a member state of the United Nations needs permission from the Economic Commission for Latin America and the Caribbean (ECLAC) to reproduce the data.",
+    "link": "",
+    "statement": "Data © Centro Nacional de Inteligencia Artificial and Economic Commission for Latin America and the Caribbean. The GAID Observatory credits the source and cannot give permission to reuse the data.",
     "download": false
    },
    "source": {
     "id": "ilia",
-    "name": "Centro Nacional de Inteligencia Artificial (CENIA) and ECLAC (CEPAL)",
+    "name": "Centro Nacional de Inteligencia Artificial and Economic Commission for Latin America and the Caribbean",
     "year": "2026",
-    "dataset": "Índice Latinoamericano de Inteligencia Artificial (ILIA) 2026",
+    "dataset": "Latin American Artificial Intelligence Index 2026",
     "url": "https://repositorio.cepal.org/handle/11362/90413",
-    "kind": "Composite index",
-    "data_line": "Centro Nacional de Inteligencia Artificial (CENIA) and ECLAC (CEPAL) (2026), Índice Latinoamericano de Inteligencia Artificial (ILIA) 2026"
+    "kind": "An index that combines several measures into one score",
+    "data_line": "Centro Nacional de Inteligencia Artificial and Economic Commission for Latin America and the Caribbean (2026), Latin American Artificial Intelligence Index 2026"
    },
    "default_countries": [
     "CHL",
     "BRA",
     "URY",
     "COL"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Latin American AI Index (ILIA) score [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/latin-american-ai-index-ilia-score",
+   "data_citation": "Data: Centro Nacional de Inteligencia Artificial and Economic Commission for Latin America and the Caribbean (2026), Latin American Artificial Intelligence Index 2026, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-052",
@@ -2184,7 +2385,7 @@
    "domain": "energy_environment",
    "domain_label": "Energy and environment",
    "section": "Frontier capability",
-   "unit": "TWh",
+   "unit": "Terawatt-hours (billions of kilowatt-hours)",
    "type": "Quantity",
    "status_list": false,
    "views": [
@@ -2201,18 +2402,20 @@
    "countries": 209,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://ember-energy.org/data/yearly-electricity-data/)",
+    "label": "CC BY 4.0",
+    "text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+    "link": "https://creativecommons.org/licenses/by/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.",
     "download": true
    },
    "source": {
     "id": "ember_yearly_electricity",
     "name": "Ember",
     "year": "2026",
-    "dataset": "Yearly electricity data (global release)",
-    "url": "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv",
-    "kind": "Compilation of other sources",
-    "data_line": "Ember (2026), Yearly electricity data (global release)"
+    "dataset": "Yearly electricity data",
+    "url": "https://ember-energy.org/data/yearly-electricity-data/",
+    "kind": "A collection of data from other sources",
+    "data_line": "Ember (2026), Yearly electricity data"
    },
    "default_countries": [
     "CHN",
@@ -2221,7 +2424,9 @@
     "RUS",
     "BRA",
     "SAU"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Electricity demand [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/electricity-demand",
+   "data_citation": "Data: Ember (2026), Yearly electricity data, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-053",
@@ -2231,7 +2436,7 @@
    "domain": "energy_environment",
    "domain_label": "Energy and environment",
    "section": "Frontier capability",
-   "unit": "gCO2e/kWh",
+   "unit": "Grams of carbon dioxide equivalent per kilowatt-hour",
    "type": "Quantity",
    "status_list": false,
    "views": [
@@ -2248,18 +2453,20 @@
    "countries": 209,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://ember-energy.org/data/yearly-electricity-data/)",
+    "label": "CC BY 4.0",
+    "text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+    "link": "https://creativecommons.org/licenses/by/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.",
     "download": true
    },
    "source": {
     "id": "ember_yearly_electricity",
     "name": "Ember",
     "year": "2026",
-    "dataset": "Yearly electricity data (global release)",
-    "url": "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv",
-    "kind": "Compilation of other sources",
-    "data_line": "Ember (2026), Yearly electricity data (global release)"
+    "dataset": "Yearly electricity data",
+    "url": "https://ember-energy.org/data/yearly-electricity-data/",
+    "kind": "A collection of data from other sources",
+    "data_line": "Ember (2026), Yearly electricity data"
    },
    "default_countries": [
     "TKM",
@@ -2268,7 +2475,9 @@
     "BHR",
     "BRN",
     "BWA"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Carbon intensity of electricity [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/carbon-intensity-of-electricity",
+   "data_citation": "Data: Ember (2026), Yearly electricity data, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-055",
@@ -2278,7 +2487,7 @@
    "domain": "energy_environment",
    "domain_label": "Energy and environment",
    "section": "Frontier capability",
-   "unit": "Per cent",
+   "unit": "Percent",
    "type": "Percentage",
    "status_list": false,
    "views": [
@@ -2295,18 +2504,20 @@
    "countries": 209,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://ember-energy.org/data/yearly-electricity-data/)",
+    "label": "CC BY 4.0",
+    "text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+    "link": "https://creativecommons.org/licenses/by/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.",
     "download": true
    },
    "source": {
     "id": "ember_yearly_electricity",
     "name": "Ember",
     "year": "2026",
-    "dataset": "Yearly electricity data (global release)",
-    "url": "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv",
-    "kind": "Compilation of other sources",
-    "data_line": "Ember (2026), Yearly electricity data (global release)"
+    "dataset": "Yearly electricity data",
+    "url": "https://ember-energy.org/data/yearly-electricity-data/",
+    "kind": "A collection of data from other sources",
+    "data_line": "Ember (2026), Yearly electricity data"
    },
    "default_countries": [
     "ALB",
@@ -2315,7 +2526,9 @@
     "PRY",
     "BTN",
     "AFG"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Share of electricity from clean sources [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/share-of-electricity-from-clean-sources",
+   "data_citation": "Data: Ember (2026), Yearly electricity data, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-056",
@@ -2342,18 +2555,20 @@
    "countries": 39,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/; Epoch AI data page and download READMEs: ‘free to use, distribute, and reproduce provided the source and authors are credited’)",
+    "label": "CC BY 4.0",
+    "text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+    "link": "https://creativecommons.org/licenses/by/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.",
     "download": true
    },
    "source": {
     "id": "epoch_ai",
     "name": "Epoch AI",
     "year": "2026",
-    "dataset": "Epoch AI data hubs: AI models, GPU clusters, frontier AI data centres, frontier lab hiring",
+    "dataset": "Data on AI models, computer clusters, data centres and hiring",
     "url": "https://epoch.ai/data",
-    "kind": "Expert-coded or curated dataset",
-    "data_line": "Epoch AI (2026), Epoch AI data hubs: AI models, GPU clusters, frontier AI data centres, frontier lab hiring"
+    "kind": "A dataset that experts built from documents and other records",
+    "data_line": "Epoch AI (2026), Data on AI models, computer clusters, data centres and hiring"
    },
    "default_countries": [
     "USA",
@@ -2362,7 +2577,9 @@
     "KOR",
     "ISR",
     "TWN"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Open-weight AI models published [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/open-weight-ai-models-published",
+   "data_citation": "Data: Epoch AI (2026), Data on AI models, computer clusters, data centres and hiring, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-057",
@@ -2389,18 +2606,20 @@
    "countries": 34,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/; Epoch AI data page and download READMEs: ‘free to use, distribute, and reproduce provided the source and authors are credited’)",
+    "label": "CC BY 4.0",
+    "text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+    "link": "https://creativecommons.org/licenses/by/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.",
     "download": true
    },
    "source": {
     "id": "epoch_ai",
     "name": "Epoch AI",
     "year": "2026",
-    "dataset": "Epoch AI data hubs: AI models, GPU clusters, frontier AI data centres, frontier lab hiring",
+    "dataset": "Data on AI models, computer clusters, data centres and hiring",
     "url": "https://epoch.ai/data",
-    "kind": "Expert-coded or curated dataset",
-    "data_line": "Epoch AI (2026), Epoch AI data hubs: AI models, GPU clusters, frontier AI data centres, frontier lab hiring"
+    "kind": "A dataset that experts built from documents and other records",
+    "data_line": "Epoch AI (2026), Data on AI models, computer clusters, data centres and hiring"
    },
    "default_countries": [
     "USA",
@@ -2408,7 +2627,9 @@
     "FRA",
     "GBR",
     "SAU"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Notable AI models developed [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/notable-ai-models-developed",
+   "data_citation": "Data: Epoch AI (2026), Data on AI models, computer clusters, data centres and hiring, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-058",
@@ -2435,18 +2656,20 @@
    "countries": 20,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/; Epoch AI data page and download READMEs: ‘free to use, distribute, and reproduce provided the source and authors are credited’)",
+    "label": "CC BY 4.0",
+    "text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+    "link": "https://creativecommons.org/licenses/by/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.",
     "download": true
    },
    "source": {
     "id": "epoch_ai",
     "name": "Epoch AI",
     "year": "2026",
-    "dataset": "Epoch AI data hubs: AI models, GPU clusters, frontier AI data centres, frontier lab hiring",
+    "dataset": "Data on AI models, computer clusters, data centres and hiring",
     "url": "https://epoch.ai/data",
-    "kind": "Expert-coded or curated dataset",
-    "data_line": "Epoch AI (2026), Epoch AI data hubs: AI models, GPU clusters, frontier AI data centres, frontier lab hiring"
+    "kind": "A dataset that experts built from documents and other records",
+    "data_line": "Epoch AI (2026), Data on AI models, computer clusters, data centres and hiring"
    },
    "default_countries": [
     "CHN",
@@ -2454,7 +2677,9 @@
     "KOR",
     "FRA",
     "ARE"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Large-scale AI models published [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/large-scale-ai-models-published",
+   "data_citation": "Data: Epoch AI (2026), Data on AI models, computer clusters, data centres and hiring, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-059",
@@ -2464,7 +2689,7 @@
    "domain": "models_benchmarks",
    "domain_label": "Models and benchmarks",
    "section": "Frontier capability",
-   "unit": "FLOP",
+   "unit": "Floating-point operations (FLOP)",
    "type": "Quantity",
    "status_list": false,
    "views": [
@@ -2481,25 +2706,29 @@
    "countries": 42,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/; Epoch AI data page and download READMEs: ‘free to use, distribute, and reproduce provided the source and authors are credited’)",
+    "label": "CC BY 4.0",
+    "text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+    "link": "https://creativecommons.org/licenses/by/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.",
     "download": true
    },
    "source": {
     "id": "epoch_ai",
     "name": "Epoch AI",
     "year": "2026",
-    "dataset": "Epoch AI data hubs: AI models, GPU clusters, frontier AI data centres, frontier lab hiring",
+    "dataset": "Data on AI models, computer clusters, data centres and hiring",
     "url": "https://epoch.ai/data",
-    "kind": "Expert-coded or curated dataset",
-    "data_line": "Epoch AI (2026), Epoch AI data hubs: AI models, GPU clusters, frontier AI data centres, frontier lab hiring"
+    "kind": "A dataset that experts built from documents and other records",
+    "data_line": "Epoch AI (2026), Data on AI models, computer clusters, data centres and hiring"
    },
    "default_countries": [
     "USA",
     "CHN",
     "CHE",
     "ARE"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Largest training compute of a model published [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/largest-training-compute-of-a-model-published",
+   "data_citation": "Data: Epoch AI (2026), Data on AI models, computer clusters, data centres and hiring, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-060",
@@ -2525,25 +2754,29 @@
    "countries": 9,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (README and LICENSE file, https://github.com/hiring-lab/ai-tracker); cite Hiring Lab",
+    "label": "CC BY 4.0",
+    "text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+    "link": "https://creativecommons.org/licenses/by/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.",
     "download": true
    },
    "source": {
     "id": "indeed_ai_tracker",
-    "name": "Indeed Hiring Lab - AI Tracker",
+    "name": "Indeed Hiring Lab",
     "year": "2026",
-    "dataset": "Indeed Hiring Lab AI Tracker (AI_posting.csv, GenAI_posting.csv)",
+    "dataset": "AI Tracker",
     "url": "https://github.com/hiring-lab/ai-tracker",
-    "kind": "Platform, administrative or measurement data",
-    "data_line": "Indeed Hiring Lab - AI Tracker (2026), Indeed Hiring Lab AI Tracker (AI_posting.csv, GenAI_posting.csv)"
+    "kind": "Records of an online platform, a public authority or a measuring instrument",
+    "data_line": "Indeed Hiring Lab (2026), AI Tracker"
    },
    "default_countries": [
     "CAN",
     "IRL",
     "GBR",
     "AUS"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Share of job postings mentioning AI [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/share-of-job-postings-mentioning-ai",
+   "data_citation": "Data: Indeed Hiring Lab (2026), AI Tracker, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-061",
@@ -2553,7 +2786,7 @@
    "domain": "labour",
    "domain_label": "Labour",
    "section": "People and use",
-   "unit": "Index (as in the data file)",
+   "unit": "Index",
    "type": "Score",
    "status_list": false,
    "views": [
@@ -2570,18 +2803,20 @@
    "countries": 47,
    "licence": {
     "group": 5,
-    "label": "Restrictive or unstated",
-    "statement": "Data © Stanford Institute for Human-Centered AI (HAI), AI Index, shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "label": "all rights remain with the source",
+    "text": "The source states no licence for the data files. The rights remain with the organisations that collected the data.",
+    "link": "",
+    "statement": "Data © Stanford Institute for Human-Centered AI. The GAID Observatory credits the source and cannot give permission to reuse the data.",
     "download": false
    },
    "source": {
     "id": "stanford_ai_index",
-    "name": "Stanford Institute for Human-Centered AI (HAI), AI Index",
+    "name": "Stanford Institute for Human-Centered AI",
     "year": "2026",
-    "dataset": "AI Index Report 2026: public chart data",
+    "dataset": "AI Index Report 2026",
     "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
-    "kind": "Compilation of other sources",
-    "data_line": "Stanford Institute for Human-Centered AI (HAI), AI Index (2026), AI Index Report 2026: public chart data"
+    "kind": "A collection of data from other sources",
+    "data_line": "Stanford Institute for Human-Centered AI (2026), AI Index Report 2026"
    },
    "default_countries": [
     "ARE",
@@ -2590,7 +2825,9 @@
     "ARG",
     "IDN",
     "IND"
-   ]
+   ],
+   "citation": "Hung, J. (2026). AI engineering skills diffusion [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-engineering-skills-diffusion",
+   "data_citation": "Data: Stanford Institute for Human-Centered AI (2026), AI Index Report 2026, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-062",
@@ -2600,7 +2837,7 @@
    "domain": "labour",
    "domain_label": "Labour",
    "section": "People and use",
-   "unit": "Unitless share-like score",
+   "unit": "Score (0 to 1)",
    "type": "Ratio",
    "status_list": false,
    "views": [
@@ -2615,18 +2852,20 @@
    "countries": 141,
    "licence": {
     "group": 5,
-    "label": "Restrictive or unstated",
-    "statement": "Data © The Jagged Global Economy project (arXiv 2607.05404), shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "label": "all rights remain with the source",
+    "text": "The project states no licence for the country scores. The research paper has a Creative Commons Attribution licence (CC BY 4.0).",
+    "link": "",
+    "statement": "Data © The Jagged Global Economy project. The GAID Observatory credits the source and cannot give permission to reuse the data.",
     "download": false
    },
    "source": {
     "id": "jagged_global_economy",
-    "name": "The Jagged Global Economy project (arXiv 2607.05404)",
+    "name": "The Jagged Global Economy project",
     "year": "2026",
-    "dataset": "The Jagged Global Economy: national AI exposure, public data release",
+    "dataset": "National scores of exposure to AI",
     "url": "https://jagged-global-economy.github.io/",
-    "kind": "Research estimates",
-    "data_line": "The Jagged Global Economy project (arXiv 2607.05404) (2026), The Jagged Global Economy: national AI exposure, public data release"
+    "kind": "Estimates by researchers",
+    "data_line": "The Jagged Global Economy project (2026), National scores of exposure to AI"
    },
    "default_countries": [
     "LUX",
@@ -2635,7 +2874,9 @@
     "CHE",
     "ISR",
     "ARG"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Worker exposure to generative AI [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/worker-exposure-to-generative-ai",
+   "data_citation": "Data: The Jagged Global Economy project (2026), National scores of exposure to AI, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-063",
@@ -2645,7 +2886,7 @@
    "domain": "labour",
    "domain_label": "Labour",
    "section": "People and use",
-   "unit": "Per 10,000 LinkedIn members",
+   "unit": "People per 10,000 LinkedIn members",
    "type": "Rate",
    "status_list": false,
    "views": [
@@ -2662,18 +2903,20 @@
    "countries": 50,
    "licence": {
     "group": 5,
-    "label": "Restrictive or unstated",
-    "statement": "Data © Stanford Institute for Human-Centered AI (HAI), AI Index, shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "label": "all rights remain with the source",
+    "text": "The source states no licence for the data files. The rights remain with the organisations that collected the data.",
+    "link": "",
+    "statement": "Data © Stanford Institute for Human-Centered AI. The GAID Observatory credits the source and cannot give permission to reuse the data.",
     "download": false
    },
    "source": {
     "id": "stanford_ai_index",
-    "name": "Stanford Institute for Human-Centered AI (HAI), AI Index",
+    "name": "Stanford Institute for Human-Centered AI",
     "year": "2026",
-    "dataset": "AI Index Report 2026: public chart data",
+    "dataset": "AI Index Report 2026",
     "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
-    "kind": "Compilation of other sources",
-    "data_line": "Stanford Institute for Human-Centered AI (HAI), AI Index (2026), AI Index Report 2026: public chart data"
+    "kind": "A collection of data from other sources",
+    "data_line": "Stanford Institute for Human-Centered AI (2026), AI Index Report 2026"
    },
    "default_countries": [
     "LUX",
@@ -2682,7 +2925,9 @@
     "IRL",
     "AUS",
     "USA"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Net AI talent migration [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/net-ai-talent-migration",
+   "data_citation": "Data: Stanford Institute for Human-Centered AI (2026), AI Index Report 2026, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-064",
@@ -2692,7 +2937,7 @@
    "domain": "military_ai",
    "domain_label": "Military AI",
    "section": "Governance",
-   "unit": "Category (1 supports, 0 has not yet declared support, -1 does not support)",
+   "unit": "Position (supports, has not yet declared support or does not support)",
    "type": "Categorical code",
    "status_list": true,
    "views": [
@@ -2706,20 +2951,24 @@
    "countries": 195,
    "licence": {
     "group": 5,
-    "label": "Restrictive or unstated",
-    "statement": "Data © Automated Decision Research (Stop Killer Robots), shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "label": "all rights remain with the source",
+    "text": "The source states no licence. Please check the terms of the source before using the data again.",
+    "link": "",
+    "statement": "Data © Automated Decision Research (Stop Killer Robots). The GAID Observatory credits the source and cannot give permission to reuse the data.",
     "download": false
    },
    "source": {
     "id": "adr_state_positions",
     "name": "Automated Decision Research (Stop Killer Robots)",
     "year": "2026",
-    "dataset": "State positions on a legally binding instrument on autonomous weapons systems",
+    "dataset": "State positions on a treaty on autonomous weapons systems",
     "url": "https://automatedresearch.org/state-positions/",
-    "kind": "Expert-coded or curated dataset",
-    "data_line": "Automated Decision Research (Stop Killer Robots) (2026), State positions on a legally binding instrument on autonomous weapons systems"
+    "kind": "A dataset that experts built from documents and other records",
+    "data_line": "Automated Decision Research (Stop Killer Robots) (2026), State positions on a treaty on autonomous weapons systems"
    },
-   "default_countries": []
+   "default_countries": [],
+   "citation": "Hung, J. (2026). Support for a treaty on autonomous weapons [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/support-for-a-treaty-on-autonomous-weapons",
+   "data_citation": "Data: Automated Decision Research (Stop Killer Robots) (2026), State positions on a treaty on autonomous weapons systems, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-065",
@@ -2729,7 +2978,7 @@
    "domain": "military_ai",
    "domain_label": "Military AI",
    "section": "Governance",
-   "unit": "Vote code (1 yes, 2 no, 3 abstention, 4 non-voting)",
+   "unit": "Vote (yes, no, abstention or non-voting)",
    "type": "Categorical code",
    "status_list": true,
    "views": [
@@ -2743,20 +2992,24 @@
    "countries": 193,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: ‘Copyright, United Nations; Non commercial use, with attribution’ (metadata file 2026_10_15_votes_ga_1.md), referring to https://digitallibrary.un.org/pages/?ln=en&page=tos and https://www.un.org/en/about-us/terms-of-use",
+    "label": "© United Nations, non-commercial use with attribution",
+    "text": "The United Nations holds the copyright and allows non-commercial use of the data with credit to the source.",
+    "link": "https://www.un.org/en/about-us/terms-of-use",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: © United Nations, non-commercial use with attribution.",
     "download": true
    },
    "source": {
     "id": "undl_unga_votes",
-    "name": "United Nations (UN Dag Hammarskjöld Library)",
+    "name": "United Nations, Dag Hammarskjöld Library",
     "year": "2026",
-    "dataset": "United Nations General Assembly Voting Data: resolutions 1 to 81/1, version 6 (votes on AI resolutions)",
+    "dataset": "General Assembly voting data on AI resolutions",
     "url": "https://digitallibrary.un.org/record/4060887",
-    "kind": "Signatory, membership, vote or legal status list",
-    "data_line": "United Nations (UN Dag Hammarskjöld Library) (2026), United Nations General Assembly Voting Data: resolutions 1 to 81/1, version 6 (votes on AI resolutions)"
+    "kind": "A list of countries that signed, joined, voted on or adopted an agreement or a law",
+    "data_line": "United Nations, Dag Hammarskjöld Library (2026), General Assembly voting data on AI resolutions"
    },
-   "default_countries": []
+   "default_countries": [],
+   "citation": "Hung, J. (2026). UN vote on AI in the military domain [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/un-vote-on-ai-in-the-military-domain",
+   "data_citation": "Data: United Nations, Dag Hammarskjöld Library (2026), General Assembly voting data on AI resolutions, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-066",
@@ -2766,7 +3019,7 @@
    "domain": "military_ai",
    "domain_label": "Military AI",
    "section": "Governance",
-   "unit": "Endorsement (1 = listed)",
+   "unit": "Listed or not listed",
    "type": "Binary",
    "status_list": true,
    "views": [
@@ -2780,20 +3033,24 @@
    "countries": 45,
    "licence": {
     "group": 5,
-    "label": "Restrictive or unstated",
-    "statement": "Data © Ministry of Foreign Affairs, European Union and Cooperation of Spain, shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "label": "all rights remain with the source",
+    "text": "The website of the Spanish ministry allows downloads and private use, with credit to the source and without changes to the content.",
+    "link": "https://exteriores.gob.es/en/Paginas/AvisoLegal.aspx",
+    "statement": "Data © Ministry of Foreign Affairs, European Union and Cooperation of Spain. The GAID Observatory credits the source and cannot give permission to reuse the data.",
     "download": false
    },
    "source": {
     "id": "reaim2026_pathways",
     "name": "Ministry of Foreign Affairs, European Union and Cooperation of Spain",
     "year": "2026",
-    "dataset": "REAIM 2026 Pathways to Action (A Coruna Declaration): endorsing countries",
+    "dataset": "Countries that endorsed the REAIM 2026 Pathways to Action",
     "url": "https://exteriores.gob.es/en/REAIM2026/Paginas/default.aspx",
-    "kind": "Signatory, membership, vote or legal status list",
-    "data_line": "Ministry of Foreign Affairs, European Union and Cooperation of Spain (2026), REAIM 2026 Pathways to Action (A Coruna Declaration): endorsing countries"
+    "kind": "A list of countries that signed, joined, voted on or adopted an agreement or a law",
+    "data_line": "Ministry of Foreign Affairs, European Union and Cooperation of Spain (2026), Countries that endorsed the REAIM 2026 Pathways to Action"
    },
-   "default_countries": []
+   "default_countries": [],
+   "citation": "Hung, J. (2026). Endorsements of the REAIM 2026 declaration on military AI [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/endorsements-of-the-reaim-2026-declaration-on-military-ai",
+   "data_citation": "Data: Ministry of Foreign Affairs, European Union and Cooperation of Spain (2026), Countries that endorsed the REAIM 2026 Pathways to Action, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-067",
@@ -2803,7 +3060,7 @@
    "domain": "military_ai",
    "domain_label": "Military AI",
    "section": "Governance",
-   "unit": "Vote code (1 yes, 2 no, 3 abstention, 4 non-voting)",
+   "unit": "Vote (yes, no, abstention or non-voting)",
    "type": "Categorical code",
    "status_list": true,
    "views": [
@@ -2817,20 +3074,24 @@
    "countries": 193,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: ‘Copyright, United Nations; Non commercial use, with attribution’ (metadata file 2026_10_15_votes_ga_1.md), referring to https://digitallibrary.un.org/pages/?ln=en&page=tos and https://www.un.org/en/about-us/terms-of-use",
+    "label": "© United Nations, non-commercial use with attribution",
+    "text": "The United Nations holds the copyright and allows non-commercial use of the data with credit to the source.",
+    "link": "https://www.un.org/en/about-us/terms-of-use",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: © United Nations, non-commercial use with attribution.",
     "download": true
    },
    "source": {
     "id": "undl_unga_votes",
-    "name": "United Nations (UN Dag Hammarskjöld Library)",
+    "name": "United Nations, Dag Hammarskjöld Library",
     "year": "2026",
-    "dataset": "United Nations General Assembly Voting Data: resolutions 1 to 81/1, version 6 (votes on AI resolutions)",
+    "dataset": "General Assembly voting data on AI resolutions",
     "url": "https://digitallibrary.un.org/record/4060887",
-    "kind": "Signatory, membership, vote or legal status list",
-    "data_line": "United Nations (UN Dag Hammarskjöld Library) (2026), United Nations General Assembly Voting Data: resolutions 1 to 81/1, version 6 (votes on AI resolutions)"
+    "kind": "A list of countries that signed, joined, voted on or adopted an agreement or a law",
+    "data_line": "United Nations, Dag Hammarskjöld Library (2026), General Assembly voting data on AI resolutions"
    },
-   "default_countries": []
+   "default_countries": [],
+   "citation": "Hung, J. (2026). UN vote on lethal autonomous weapons, 2025 [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/un-vote-on-lethal-autonomous-weapons-2025",
+   "data_citation": "Data: United Nations, Dag Hammarskjöld Library (2026), General Assembly voting data on AI resolutions, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-068",
@@ -2840,7 +3101,7 @@
    "domain": "talent_education",
    "domain_label": "Talent and education",
    "section": "People and use",
-   "unit": "Per cent",
+   "unit": "Percent",
    "type": "Percentage",
    "status_list": false,
    "views": [
@@ -2857,18 +3118,20 @@
    "countries": 102,
    "licence": {
     "group": 5,
-    "label": "Restrictive or unstated",
-    "statement": "Data © International Telecommunication Union (ITU), shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "label": "all rights remain with the source",
+    "text": "The International Telecommunication Union (ITU) states no licence for the data file. Please check the terms of the ITU before using the data again.",
+    "link": "",
+    "statement": "Data © International Telecommunication Union. The GAID Observatory credits the source and cannot give permission to reuse the data.",
     "download": false
    },
    "source": {
     "id": "itu_sdg441_skills",
-    "name": "International Telecommunication Union (ITU)",
+    "name": "International Telecommunication Union",
     "year": "2025",
-    "dataset": "SDG indicator 4.4.1, proportion of youth and adults with ICT skills, by type of skill (2025 revised file)",
+    "dataset": "Share of young people and adults with ICT skills (Sustainable Development Goal indicator 4.4.1)",
     "url": "https://www.itu.int/en/ITU-D/Statistics/Documents/intlcoop/sdgs/2025%20SDG%204.4.1_REV.xlsx",
     "kind": "Official statistics",
-    "data_line": "International Telecommunication Union (ITU) (2025), SDG indicator 4.4.1, proportion of youth and adults with ICT skills, by type of skill (2025 revised file)"
+    "data_line": "International Telecommunication Union (2025), Share of young people and adults with ICT skills (Sustainable Development Goal indicator 4.4.1)"
    },
    "default_countries": [
     "SAU",
@@ -2877,7 +3140,9 @@
     "MYS",
     "CHL",
     "NOR"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Share of adults who can write a computer program [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/share-of-adults-who-can-write-a-computer-program",
+   "data_citation": "Data: International Telecommunication Union (2025), Share of young people and adults with ICT skills (Sustainable Development Goal indicator 4.4.1), processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-069",
@@ -2887,7 +3152,7 @@
    "domain": "talent_education",
    "domain_label": "Talent and education",
    "section": "People and use",
-   "unit": "%",
+   "unit": "Percentage of tertiary graduates",
    "type": "Percentage",
    "status_list": false,
    "views": [
@@ -2904,18 +3169,20 @@
    "countries": 164,
    "licence": {
     "group": 4,
-    "label": "Share-alike or copyleft",
-    "statement": "Chart and data: CC BY-SA 4.0 (https://databrowser.uis.unesco.org/terms-and-conditions); credit: UNESCO Institute for Statistics, https://databrowser.uis.unesco.org/, extracted 2026-12-03; adapted from the original (share-alike terms of the source)",
+    "label": "CC BY-SA 4.0",
+    "text": "The data have a Creative Commons Attribution-ShareAlike licence (CC BY-SA 4.0). Anyone who credits the source may share and adapt the data, and an adapted version must have the same licence.",
+    "link": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "statement": "Chart and data: CC BY-SA 4.0, the licence of the source.",
     "download": false
    },
    "source": {
     "id": "uis_education_ict",
     "name": "UNESCO Institute for Statistics",
     "year": "2026",
-    "dataset": "UIS - ICT graduates, ICT skills (SDG 4.4.1) and ICT in schools",
-    "url": "https://api.uis.unesco.org/api/public/data/indicators",
+    "dataset": "Graduates in ICT, ICT skills and ICT in schools",
+    "url": "https://databrowser.uis.unesco.org/",
     "kind": "Official statistics",
-    "data_line": "UNESCO Institute for Statistics (2026), UIS - ICT graduates, ICT skills (SDG 4.4.1) and ICT in schools"
+    "data_line": "UNESCO Institute for Statistics (2026), Graduates in ICT, ICT skills and ICT in schools"
    },
    "default_countries": [
     "TUN",
@@ -2924,7 +3191,9 @@
     "MKD",
     "SGP",
     "HND"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Share of tertiary graduates in ICT [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/share-of-tertiary-graduates-in-ict",
+   "data_citation": "Data: UNESCO Institute for Statistics (2026), Graduates in ICT, ICT skills and ICT in schools, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-070",
@@ -2934,7 +3203,7 @@
    "domain": "talent_education",
    "domain_label": "Talent and education",
    "section": "People and use",
-   "unit": "Thousands",
+   "unit": "Thousands of people",
    "type": "Count",
    "status_list": false,
    "views": [
@@ -2949,18 +3218,20 @@
    "countries": 21,
    "licence": {
     "group": 5,
-    "label": "Restrictive or unstated",
-    "statement": "Data © Stanford Institute for Human-Centered AI (HAI), AI Index, shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "label": "all rights remain with the source",
+    "text": "The source states no licence for the data files. The rights remain with the organisations that collected the data.",
+    "link": "",
+    "statement": "Data © Stanford Institute for Human-Centered AI. The GAID Observatory credits the source and cannot give permission to reuse the data.",
     "download": false
    },
    "source": {
     "id": "stanford_ai_index",
-    "name": "Stanford Institute for Human-Centered AI (HAI), AI Index",
+    "name": "Stanford Institute for Human-Centered AI",
     "year": "2026",
-    "dataset": "AI Index Report 2026: public chart data",
+    "dataset": "AI Index Report 2026",
     "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
-    "kind": "Compilation of other sources",
-    "data_line": "Stanford Institute for Human-Centered AI (HAI), AI Index (2026), AI Index Report 2026: public chart data"
+    "kind": "A collection of data from other sources",
+    "data_line": "Stanford Institute for Human-Centered AI (2026), AI Index Report 2026"
    },
    "default_countries": [
     "USA",
@@ -2969,7 +3240,9 @@
     "GBR",
     "AUS",
     "BRA"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Top AI authors and inventors [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/top-ai-authors-and-inventors",
+   "data_citation": "Data: Stanford Institute for Human-Centered AI (2026), AI Index Report 2026, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-071",
@@ -2996,18 +3269,20 @@
    "countries": 36,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (Eurostat copyright notice, https://ec.europa.eu/eurostat/web/main/help/copyright-notice)",
+    "label": "CC BY 4.0",
+    "text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+    "link": "https://creativecommons.org/licenses/by/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.",
     "download": true
    },
    "source": {
     "id": "eurostat_ict_specialists",
     "name": "Eurostat",
     "year": "2026",
-    "dataset": "Eurostat - ICT specialists in employment (isoc_sks_itspt, isoc_sks_itsps)",
-    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_sks_itspt,isoc_sks_itsps?lang=EN",
+    "dataset": "ICT specialists in employment",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_sks_itspt/default/table?lang=en",
     "kind": "Official statistics",
-    "data_line": "Eurostat (2026), Eurostat - ICT specialists in employment (isoc_sks_itspt, isoc_sks_itsps)"
+    "data_line": "Eurostat (2026), ICT specialists in employment"
    },
    "default_countries": [
     "SWE",
@@ -3015,7 +3290,9 @@
     "FIN",
     "NLD",
     "MLT"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Share of employment in ICT specialist jobs [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/share-of-employment-in-ict-specialist-jobs",
+   "data_citation": "Data: Eurostat (2026), ICT specialists in employment, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-072",
@@ -3042,18 +3319,20 @@
    "countries": 219,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Etalab Open Licence 2.0 (any use authorised provided the source is cited); cite Gaulier and Zignago (2010), CEPII Working Paper No. 2010-23. BACI is built from UN Comtrade data.",
+    "label": "Etalab Open Licence 2.0",
+    "text": "The data have the Etalab Open Licence 2.0, an open licence of the French government. Anyone who credits the source may use the data for any purpose.",
+    "link": "",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Etalab Open Licence 2.0.",
     "download": true
    },
    "source": {
     "id": "cepii_baci",
-    "name": "CEPII",
+    "name": "CEPII, a French research centre on the world economy",
     "year": "2026",
-    "dataset": "BACI: International Trade Database at the Product-Level (HS22, version 202601)",
+    "dataset": "BACI, a database of international trade by product",
     "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
     "kind": "Official statistics",
-    "data_line": "CEPII (2026), BACI: International Trade Database at the Product-Level (HS22, version 202601)"
+    "data_line": "CEPII, a French research centre on the world economy (2026), BACI, a database of international trade by product"
    },
    "default_countries": [
     "TWN",
@@ -3062,7 +3341,9 @@
     "KOR",
     "USA",
     "IRL"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Exports of processor chips [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/exports-of-processor-chips",
+   "data_citation": "Data: CEPII, a French research centre on the world economy (2026), BACI, a database of international trade by product, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-073",
@@ -3072,7 +3353,7 @@
    "domain": "semiconductors_supply_chain",
    "domain_label": "Semiconductors and supply chain",
    "section": "Frontier capability",
-   "unit": "Membership (1 = listed)",
+   "unit": "Listed or not listed",
    "type": "Binary",
    "status_list": true,
    "views": [
@@ -3086,20 +3367,24 @@
    "countries": 42,
    "licence": {
     "group": 2,
-    "label": "Facts only, terms silent",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: No licence or terms stated on the page; only membership facts are included.",
+    "label": "no licence stated by the source",
+    "text": "The source states no licence. The GAID Observatory shows only facts from the source, namely which countries participate in the Wassenaar Arrangement.",
+    "link": "",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: no licence stated by the source.",
     "download": true
    },
    "source": {
     "id": "wassenaar_participating_states",
     "name": "Wassenaar Arrangement Secretariat",
     "year": "2026",
-    "dataset": "Wassenaar Arrangement participating states",
+    "dataset": "Participating states of the Wassenaar Arrangement",
     "url": "https://www.wassenaar.org/about-us/",
-    "kind": "Signatory, membership, vote or legal status list",
-    "data_line": "Wassenaar Arrangement Secretariat (2026), Wassenaar Arrangement participating states"
+    "kind": "A list of countries that signed, joined, voted on or adopted an agreement or a law",
+    "data_line": "Wassenaar Arrangement Secretariat (2026), Participating states of the Wassenaar Arrangement"
    },
-   "default_countries": []
+   "default_countries": [],
+   "citation": "Hung, J. (2026). Participants in the Wassenaar Arrangement [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/participants-in-the-wassenaar-arrangement",
+   "data_citation": "Data: Wassenaar Arrangement Secretariat (2026), Participating states of the Wassenaar Arrangement, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-074",
@@ -3126,18 +3411,20 @@
    "countries": 223,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Etalab Open Licence 2.0 (any use authorised provided the source is cited); cite Gaulier and Zignago (2010), CEPII Working Paper No. 2010-23. BACI is built from UN Comtrade data.",
+    "label": "Etalab Open Licence 2.0",
+    "text": "The data have the Etalab Open Licence 2.0, an open licence of the French government. Anyone who credits the source may use the data for any purpose.",
+    "link": "",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Etalab Open Licence 2.0.",
     "download": true
    },
    "source": {
     "id": "cepii_baci",
-    "name": "CEPII",
+    "name": "CEPII, a French research centre on the world economy",
     "year": "2026",
-    "dataset": "BACI: International Trade Database at the Product-Level (HS22, version 202601)",
+    "dataset": "BACI, a database of international trade by product",
     "url": "https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37",
     "kind": "Official statistics",
-    "data_line": "CEPII (2026), BACI: International Trade Database at the Product-Level (HS22, version 202601)"
+    "data_line": "CEPII, a French research centre on the world economy (2026), BACI, a database of international trade by product"
    },
    "default_countries": [
     "HKG",
@@ -3146,7 +3433,9 @@
     "VNM",
     "USA",
     "MEX"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Imports of processor chips [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/imports-of-processor-chips",
+   "data_citation": "Data: CEPII, a French research centre on the world economy (2026), BACI, a database of international trade by product, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-075",
@@ -3156,7 +3445,7 @@
    "domain": "patents",
    "domain_label": "Patents",
    "section": "Research and innovation",
-   "unit": "Patents",
+   "unit": "Number of patent applications",
    "type": "Count",
    "status_list": false,
    "views": [
@@ -3173,18 +3462,20 @@
    "countries": 100,
    "licence": {
     "group": 3,
-    "label": "Licence not confirmed",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Not confirmed: the OECD terms of use (https://www.oecd.org/en/about/terms-conditions.html) could not be read when the data were compiled",
+    "label": "licence not confirmed",
+    "text": "The GAID Observatory could not confirm the licence of the data. Please check the terms of the OECD before using the data again.",
+    "link": "https://www.oecd.org/en/about/terms-conditions.html",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: licence not confirmed.",
     "download": true
    },
    "source": {
     "id": "oecd_patents_ai",
-    "name": "OECD - Patents by technology",
+    "name": "Organisation for Economic Co-operation and Development",
     "year": "2026",
-    "dataset": "OECD patents in selected technologies: AI, ICT and total",
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.STI.PIE,DSD_PATENTS@DF_PATENTS_OECDSPECIFIC,/6F0.A.........AI+ICT+_T?dimensionAtObservation=AllDimensions&format=csvfilewithlabels (one query per key; see Note)",
-    "kind": "Patent and publication data",
-    "data_line": "OECD - Patents by technology (2026), OECD patents in selected technologies: AI, ICT and total"
+    "dataset": "Patents by technology",
+    "url": "https://data-explorer.oecd.org/",
+    "kind": "Records of patents or research publications",
+    "data_line": "Organisation for Economic Co-operation and Development (2026), Patents by technology"
    },
    "default_countries": [
     "USA",
@@ -3193,7 +3484,9 @@
     "JPN",
     "IND",
     "ISR"
-   ]
+   ],
+   "citation": "Hung, J. (2026). AI patent applications [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-patent-applications",
+   "data_citation": "Data: Organisation for Economic Co-operation and Development (2026), Patents by technology, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-076",
@@ -3203,7 +3496,7 @@
    "domain": "patents",
    "domain_label": "Patents",
    "section": "Research and innovation",
-   "unit": "Count",
+   "unit": "Number of patent families",
    "type": "Count",
    "status_list": false,
    "views": [
@@ -3217,18 +3510,20 @@
    "countries": 7,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (report page 4); changes: restructured into the GAID long format; WIPO’s derivative-work disclaimer applies",
+    "label": "CC BY 4.0",
+    "text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+    "link": "https://creativecommons.org/licenses/by/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.",
     "download": true
    },
    "source": {
     "id": "wipo_genai_landscape",
-    "name": "World Intellectual Property Organization (WIPO)",
+    "name": "World Intellectual Property Organization",
     "year": "2024",
-    "dataset": "Generative Artificial Intelligence: Patent Landscape Report (2024), Tables 6, 9 and 12",
+    "dataset": "Patent Landscape Report on Generative Artificial Intelligence (2024)",
     "url": "https://doi.org/10.34667/tind.49740",
-    "kind": "Patent and publication data",
-    "data_line": "World Intellectual Property Organization (WIPO) (2024), Generative Artificial Intelligence: Patent Landscape Report (2024), Tables 6, 9 and 12"
+    "kind": "Records of patents or research publications",
+    "data_line": "World Intellectual Property Organization (2024), Patent Landscape Report on Generative Artificial Intelligence (2024)"
    },
    "default_countries": [
     "CHN",
@@ -3237,7 +3532,9 @@
     "JPN",
     "IND",
     "GBR"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Generative AI patent families [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/generative-ai-patent-families",
+   "data_citation": "Data: World Intellectual Property Organization (2024), Patent Landscape Report on Generative Artificial Intelligence (2024), processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-077",
@@ -3247,7 +3544,7 @@
    "domain": "patents",
    "domain_label": "Patents",
    "section": "Research and innovation",
-   "unit": "Count of patents",
+   "unit": "Number of patents granted",
    "type": "Count",
    "status_list": false,
    "views": [
@@ -3264,18 +3561,20 @@
    "countries": 65,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY-NC 4.0 (Zenodo record; ETO terms of use, https://eto.tech/tou). Investment inputs come from Crunchbase, a commercial dataset.",
+    "label": "CC BY-NC 4.0",
+    "text": "The data have a Creative Commons Attribution-NonCommercial licence (CC BY-NC 4.0). Anyone who credits the source may share and adapt the data for non-commercial purposes.",
+    "link": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY-NC 4.0.",
     "download": true
    },
    "source": {
     "id": "cset_eto_cat",
     "name": "Emerging Technology Observatory (CSET, Georgetown University)",
     "year": "2026",
-    "dataset": "Country AI Activity Metrics (version 1.12.0)",
+    "dataset": "Country AI Activity Metrics",
     "url": "https://zenodo.org/records/22772306",
-    "kind": "Patent and publication data",
-    "data_line": "Emerging Technology Observatory (CSET, Georgetown University) (2026), Country AI Activity Metrics (version 1.12.0)"
+    "kind": "Records of patents or research publications",
+    "data_line": "Emerging Technology Observatory (CSET, Georgetown University) (2026), Country AI Activity Metrics"
    },
    "default_countries": [
     "CHN",
@@ -3284,7 +3583,9 @@
     "TWN",
     "DEU",
     "ZAF"
-   ]
+   ],
+   "citation": "Hung, J. (2026). AI patents granted [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-patents-granted",
+   "data_citation": "Data: Emerging Technology Observatory (CSET, Georgetown University) (2026), Country AI Activity Metrics, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-078",
@@ -3294,7 +3595,7 @@
    "domain": "responsible_ai",
    "domain_label": "Responsible AI",
    "section": "Governance",
-   "unit": "Score (as in the data file)",
+   "unit": "Score",
    "type": "Score",
    "status_list": false,
    "views": [
@@ -3309,18 +3610,20 @@
    "countries": 138,
    "licence": {
     "group": 5,
-    "label": "Restrictive or unstated",
-    "statement": "Data © Stanford Institute for Human-Centered AI (HAI), AI Index, shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "label": "all rights remain with the source",
+    "text": "The source states no licence for the data files. The rights remain with the organisations that collected the data.",
+    "link": "",
+    "statement": "Data © Stanford Institute for Human-Centered AI. The GAID Observatory credits the source and cannot give permission to reuse the data.",
     "download": false
    },
    "source": {
     "id": "stanford_ai_index",
-    "name": "Stanford Institute for Human-Centered AI (HAI), AI Index",
+    "name": "Stanford Institute for Human-Centered AI",
     "year": "2026",
-    "dataset": "AI Index Report 2026: public chart data",
+    "dataset": "AI Index Report 2026",
     "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
-    "kind": "Compilation of other sources",
-    "data_line": "Stanford Institute for Human-Centered AI (HAI), AI Index (2026), AI Index Report 2026: public chart data"
+    "kind": "A collection of data from other sources",
+    "data_line": "Stanford Institute for Human-Centered AI (2026), AI Index Report 2026"
    },
    "default_countries": [
     "USA",
@@ -3329,7 +3632,9 @@
     "NZL",
     "URY",
     "TWN"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Protection against AI bias and discrimination [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/protection-against-ai-bias-and-discrimination",
+   "data_citation": "Data: Stanford Institute for Human-Centered AI (2026), AI Index Report 2026, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-079",
@@ -3339,7 +3644,7 @@
    "domain": "responsible_ai",
    "domain_label": "Responsible AI",
    "section": "Governance",
-   "unit": "Score (as in the data file)",
+   "unit": "Score",
    "type": "Score",
    "status_list": false,
    "views": [
@@ -3354,18 +3659,20 @@
    "countries": 138,
    "licence": {
     "group": 5,
-    "label": "Restrictive or unstated",
-    "statement": "Data © Stanford Institute for Human-Centered AI (HAI), AI Index, shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.",
+    "label": "all rights remain with the source",
+    "text": "The source states no licence for the data files. The rights remain with the organisations that collected the data.",
+    "link": "",
+    "statement": "Data © Stanford Institute for Human-Centered AI. The GAID Observatory credits the source and cannot give permission to reuse the data.",
     "download": false
    },
    "source": {
     "id": "stanford_ai_index",
-    "name": "Stanford Institute for Human-Centered AI (HAI), AI Index",
+    "name": "Stanford Institute for Human-Centered AI",
     "year": "2026",
-    "dataset": "AI Index Report 2026: public chart data",
+    "dataset": "AI Index Report 2026",
     "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
-    "kind": "Compilation of other sources",
-    "data_line": "Stanford Institute for Human-Centered AI (HAI), AI Index (2026), AI Index Report 2026: public chart data"
+    "kind": "A collection of data from other sources",
+    "data_line": "Stanford Institute for Human-Centered AI (2026), AI Index Report 2026"
    },
    "default_countries": [
     "NLD",
@@ -3374,7 +3681,9 @@
     "DEU",
     "AUS",
     "URY"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Protection of data and privacy in AI [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/protection-of-data-and-privacy-in-ai",
+   "data_citation": "Data: Stanford Institute for Human-Centered AI (2026), AI Index Report 2026, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-080",
@@ -3384,7 +3693,7 @@
    "domain": "responsible_ai",
    "domain_label": "Responsible AI",
    "section": "Governance",
-   "unit": "Count",
+   "unit": "Number of incidents",
    "type": "Count",
    "status_list": false,
    "views": [
@@ -3401,18 +3710,20 @@
    "countries": 121,
    "licence": {
     "group": 4,
-    "label": "Share-alike or copyleft",
-    "statement": "Chart and data: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), per the AIAAIC site footer (‘AIAAIC content is available to use, copy, adapt, and redistribute under a CC BY-SA 4.0 licence’); share-alike terms differ from GAID’s CC BY-NC 4.0, flagged for legal review (share-alike terms of the source)",
+    "label": "CC BY-SA 4.0",
+    "text": "The data have a Creative Commons Attribution-ShareAlike licence (CC BY-SA 4.0). Anyone who credits the source may share and adapt the data, and an adapted version must have the same licence.",
+    "link": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "statement": "Chart and data: CC BY-SA 4.0, the licence of the source.",
     "download": false
    },
    "source": {
     "id": "aiaaic",
-    "name": "AIAAIC (AI, Algorithmic and Automation Incidents and Controversies)",
+    "name": "AI, Algorithmic and Automation Incidents and Controversies",
     "year": "2026",
-    "dataset": "AIAAIC Repository, Incidents sheet",
+    "dataset": "AIAAIC Repository of AI incidents",
     "url": "https://www.aiaaic.org/aiaaic-repository",
-    "kind": "Expert-coded or curated dataset",
-    "data_line": "AIAAIC (AI, Algorithmic and Automation Incidents and Controversies) (2026), AIAAIC Repository, Incidents sheet"
+    "kind": "A dataset that experts built from documents and other records",
+    "data_line": "AI, Algorithmic and Automation Incidents and Controversies (2026), AIAAIC Repository of AI incidents"
    },
    "default_countries": [
     "USA",
@@ -3421,7 +3732,9 @@
     "IND",
     "MEX",
     "PAK"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Recorded AI incidents and controversies [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/recorded-ai-incidents-and-controversies",
+   "data_citation": "Data: AI, Algorithmic and Automation Incidents and Controversies (2026), AIAAIC Repository of AI incidents, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-081",
@@ -3431,7 +3744,7 @@
    "domain": "trade",
    "domain_label": "Trade",
    "section": "Digital economy",
-   "unit": "% of service exports, BoP",
+   "unit": "Percentage of total service exports",
    "type": "Percentage",
    "status_list": false,
    "views": [
@@ -3448,18 +3761,20 @@
    "countries": 190,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (series metadata License_Type ‘CC BY-4.0’, https://datacatalog.worldbank.org/public-licenses#cc-by)",
+    "label": "CC BY 4.0",
+    "text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+    "link": "https://creativecommons.org/licenses/by/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.",
     "download": true
    },
    "source": {
     "id": "wdi_ict_trade",
-    "name": "World Bank - World Development Indicators",
+    "name": "World Bank",
     "year": "2026",
-    "dataset": "WDI - ICT goods and services trade",
-    "url": "https://api.worldbank.org/v2/country/all/indicator/BX.GSR.CCIS.CD;BX.GSR.CCIS.ZS;TX.VAL.ICTG.ZS.UN;TM.VAL.ICTG.ZS.UN?format=json&per_page=20000&date=1960:2026",
+    "dataset": "World Development Indicators, trade in ICT goods and services",
+    "url": "https://data.worldbank.org/indicator/BX.GSR.CCIS.CD",
     "kind": "Official statistics",
-    "data_line": "World Bank - World Development Indicators (2026), WDI - ICT goods and services trade"
+    "data_line": "World Bank (2026), World Development Indicators, trade in ICT goods and services"
    },
    "default_countries": [
     "IRL",
@@ -3468,7 +3783,9 @@
     "IND",
     "MWI",
     "URY"
-   ]
+   ],
+   "citation": "Hung, J. (2026). ICT services as a share of service exports [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ict-services-as-a-share-of-service-exports",
+   "data_citation": "Data: World Bank (2026), World Development Indicators, trade in ICT goods and services, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-082",
@@ -3478,7 +3795,7 @@
    "domain": "trade",
    "domain_label": "Trade",
    "section": "Digital economy",
-   "unit": "% of total goods exports",
+   "unit": "Percentage of total goods exports",
    "type": "Percentage",
    "status_list": false,
    "views": [
@@ -3495,18 +3812,20 @@
    "countries": 191,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (series metadata License_Type ‘CC BY-4.0’, https://datacatalog.worldbank.org/public-licenses#cc-by)",
+    "label": "CC BY 4.0",
+    "text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+    "link": "https://creativecommons.org/licenses/by/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.",
     "download": true
    },
    "source": {
     "id": "wdi_ict_trade",
-    "name": "World Bank - World Development Indicators",
+    "name": "World Bank",
     "year": "2026",
-    "dataset": "WDI - ICT goods and services trade",
-    "url": "https://api.worldbank.org/v2/country/all/indicator/BX.GSR.CCIS.CD;BX.GSR.CCIS.ZS;TX.VAL.ICTG.ZS.UN;TM.VAL.ICTG.ZS.UN?format=json&per_page=20000&date=1960:2026",
+    "dataset": "World Development Indicators, trade in ICT goods and services",
+    "url": "https://data.worldbank.org/indicator/BX.GSR.CCIS.CD",
     "kind": "Official statistics",
-    "data_line": "World Bank - World Development Indicators (2026), WDI - ICT goods and services trade"
+    "data_line": "World Bank (2026), World Development Indicators, trade in ICT goods and services"
    },
    "default_countries": [
     "HKG",
@@ -3515,7 +3834,9 @@
     "SGP",
     "MLT",
     "CYM"
-   ]
+   ],
+   "citation": "Hung, J. (2026). ICT goods as a share of goods exports [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ict-goods-as-a-share-of-goods-exports",
+   "data_citation": "Data: World Bank (2026), World Development Indicators, trade in ICT goods and services, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-083",
@@ -3525,7 +3846,7 @@
    "domain": "trade",
    "domain_label": "Trade",
    "section": "Digital economy",
-   "unit": "Index",
+   "unit": "Index (0 to 1)",
    "type": "Score",
    "status_list": false,
    "views": [
@@ -3542,18 +3863,20 @@
    "countries": 128,
    "licence": {
     "group": 3,
-    "label": "Licence not confirmed",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: Not confirmed: the OECD terms of use (https://www.oecd.org/en/about/terms-conditions.html) could not be read when the data were compiled",
+    "label": "licence not confirmed",
+    "text": "The GAID Observatory could not confirm the licence of the data. Please check the terms of the OECD before using the data again.",
+    "link": "https://www.oecd.org/en/about/terms-conditions.html",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: licence not confirmed.",
     "download": true
    },
    "source": {
     "id": "oecd_digital_stri",
-    "name": "OECD - Digital Services Trade Restrictiveness Index",
+    "name": "Organisation for Economic Co-operation and Development",
     "year": "2026",
-    "dataset": "OECD Digital STRI",
-    "url": "https://sdmx.oecd.org/public/rest/data/OECD.TAD.TPD,DSD_STRI@DF_STRI_DIGITAL,/all?dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
-    "kind": "Composite index",
-    "data_line": "OECD - Digital Services Trade Restrictiveness Index (2026), OECD Digital STRI"
+    "dataset": "Digital Services Trade Restrictiveness Index",
+    "url": "https://data-explorer.oecd.org/",
+    "kind": "An index that combines several measures into one score",
+    "data_line": "Organisation for Economic Co-operation and Development (2026), Digital Services Trade Restrictiveness Index"
    },
    "default_countries": [
     "SOM",
@@ -3562,7 +3885,9 @@
     "TUN",
     "NPL",
     "BOL"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Restrictions on trade in digital services [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/restrictions-on-trade-in-digital-services",
+   "data_citation": "Data: Organisation for Economic Co-operation and Development (2026), Digital Services Trade Restrictiveness Index, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-084",
@@ -3572,7 +3897,7 @@
    "domain": "inclusion",
    "domain_label": "Inclusion",
    "section": "People and use",
-   "unit": "Ratio",
+   "unit": "Ratio (1 = women and men are equal)",
    "type": "Ratio",
    "status_list": false,
    "views": [
@@ -3589,18 +3914,20 @@
    "countries": 213,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), per the privacy policy page (https://www.digitalgendergaps.org/privacy-policy/)",
+    "label": "CC BY 4.0",
+    "text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+    "link": "https://creativecommons.org/licenses/by/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.",
     "download": true
    },
    "source": {
     "id": "digital_gender_gaps",
-    "name": "Digital Gender Gaps project (digitalgendergaps.org)",
+    "name": "Digital Gender Gaps project",
     "year": "2026",
-    "dataset": "Digital Gender Gaps national estimates (API v2, download_csv, national level)",
-    "url": "https://www.digitalgendergaps.org/api/",
-    "kind": "Research estimates",
-    "data_line": "Digital Gender Gaps project (digitalgendergaps.org) (2026), Digital Gender Gaps national estimates (API v2, download_csv, national level)"
+    "dataset": "Digital Gender Gaps, national estimates",
+    "url": "https://www.digitalgendergaps.org/",
+    "kind": "Estimates by researchers",
+    "data_line": "Digital Gender Gaps project (2026), Digital Gender Gaps, national estimates"
    },
    "default_countries": [
     "AFG",
@@ -3609,7 +3936,9 @@
     "MLI",
     "TJK",
     "IND"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Gender gap in internet use [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/gender-gap-in-internet-use",
+   "data_citation": "Data: Digital Gender Gaps project (2026), Digital Gender Gaps, national estimates, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-085",
@@ -3619,7 +3948,7 @@
    "domain": "inclusion",
    "domain_label": "Inclusion",
    "section": "People and use",
-   "unit": "Ratio",
+   "unit": "Ratio (1 = women and men are equal)",
    "type": "Ratio",
    "status_list": false,
    "views": [
@@ -3636,18 +3965,20 @@
    "countries": 214,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), per the privacy policy page (https://www.digitalgendergaps.org/privacy-policy/)",
+    "label": "CC BY 4.0",
+    "text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+    "link": "https://creativecommons.org/licenses/by/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.",
     "download": true
    },
    "source": {
     "id": "digital_gender_gaps",
-    "name": "Digital Gender Gaps project (digitalgendergaps.org)",
+    "name": "Digital Gender Gaps project",
     "year": "2026",
-    "dataset": "Digital Gender Gaps national estimates (API v2, download_csv, national level)",
-    "url": "https://www.digitalgendergaps.org/api/",
-    "kind": "Research estimates",
-    "data_line": "Digital Gender Gaps project (digitalgendergaps.org) (2026), Digital Gender Gaps national estimates (API v2, download_csv, national level)"
+    "dataset": "Digital Gender Gaps, national estimates",
+    "url": "https://www.digitalgendergaps.org/",
+    "kind": "Estimates by researchers",
+    "data_line": "Digital Gender Gaps project (2026), Digital Gender Gaps, national estimates"
    },
    "default_countries": [
     "AFG",
@@ -3656,7 +3987,9 @@
     "SOM",
     "TJK",
     "IND"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Gender gap in mobile phone ownership [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/gender-gap-in-mobile-phone-ownership",
+   "data_citation": "Data: Digital Gender Gaps project (2026), Digital Gender Gaps, national estimates, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-086",
@@ -3666,7 +3999,7 @@
    "domain": "open_source_developers",
    "domain_label": "Open source and developers",
    "section": "Research and innovation",
-   "unit": "Developers",
+   "unit": "Number of developers",
    "type": "Count",
    "status_list": false,
    "views": [
@@ -3683,18 +4016,20 @@
    "countries": 60,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC0 1.0 Universal (LICENSE.md, github/innovationgraph)",
+    "label": "CC0 1.0 (public domain)",
+    "text": "The source has given up all rights in the data (CC0 1.0), so anyone may use the data for any purpose.",
+    "link": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC0 1.0 (public domain).",
     "download": true
    },
    "source": {
     "id": "github_innovation_graph",
-    "name": "GitHub Innovation Graph",
+    "name": "GitHub",
     "year": "2026",
-    "dataset": "GitHub Innovation Graph (developers, pushes, organisations, repositories, AI topics)",
+    "dataset": "GitHub Innovation Graph",
     "url": "https://github.com/github/innovationgraph/tree/main/data",
-    "kind": "Platform, administrative or measurement data",
-    "data_line": "GitHub Innovation Graph (2026), GitHub Innovation Graph (developers, pushes, organisations, repositories, AI topics)"
+    "kind": "Records of an online platform, a public authority or a measuring instrument",
+    "data_line": "GitHub (2026), GitHub Innovation Graph"
    },
    "default_countries": [
     "USA",
@@ -3703,7 +4038,9 @@
     "GBR",
     "JPN",
     "BRA"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Developers working on AI repositories [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/developers-working-on-ai-repositories",
+   "data_citation": "Data: GitHub (2026), GitHub Innovation Graph, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-087",
@@ -3713,7 +4050,7 @@
    "domain": "open_source_developers",
    "domain_label": "Open source and developers",
    "section": "Research and innovation",
-   "unit": "Developers",
+   "unit": "Number of developers",
    "type": "Count",
    "status_list": false,
    "views": [
@@ -3730,18 +4067,20 @@
    "countries": 231,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC0 1.0 Universal (LICENSE.md, github/innovationgraph)",
+    "label": "CC0 1.0 (public domain)",
+    "text": "The source has given up all rights in the data (CC0 1.0), so anyone may use the data for any purpose.",
+    "link": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC0 1.0 (public domain).",
     "download": true
    },
    "source": {
     "id": "github_innovation_graph",
-    "name": "GitHub Innovation Graph",
+    "name": "GitHub",
     "year": "2026",
-    "dataset": "GitHub Innovation Graph (developers, pushes, organisations, repositories, AI topics)",
+    "dataset": "GitHub Innovation Graph",
     "url": "https://github.com/github/innovationgraph/tree/main/data",
-    "kind": "Platform, administrative or measurement data",
-    "data_line": "GitHub Innovation Graph (2026), GitHub Innovation Graph (developers, pushes, organisations, repositories, AI topics)"
+    "kind": "Records of an online platform, a public authority or a measuring instrument",
+    "data_line": "GitHub (2026), GitHub Innovation Graph"
    },
    "default_countries": [
     "USA",
@@ -3750,7 +4089,9 @@
     "BRA",
     "GBR",
     "PAK"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Software developers active on GitHub [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/software-developers-active-on-github",
+   "data_citation": "Data: GitHub (2026), GitHub Innovation Graph, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-088",
@@ -3760,7 +4101,7 @@
    "domain": "research",
    "domain_label": "Research",
    "section": "Research and innovation",
-   "unit": "Count of citations",
+   "unit": "Number of citations",
    "type": "Count",
    "status_list": false,
    "views": [
@@ -3777,18 +4118,20 @@
    "countries": 191,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY-NC 4.0 (Zenodo record; ETO terms of use, https://eto.tech/tou). Investment inputs come from Crunchbase, a commercial dataset.",
+    "label": "CC BY-NC 4.0",
+    "text": "The data have a Creative Commons Attribution-NonCommercial licence (CC BY-NC 4.0). Anyone who credits the source may share and adapt the data for non-commercial purposes.",
+    "link": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY-NC 4.0.",
     "download": true
    },
    "source": {
     "id": "cset_eto_cat",
     "name": "Emerging Technology Observatory (CSET, Georgetown University)",
     "year": "2026",
-    "dataset": "Country AI Activity Metrics (version 1.12.0)",
+    "dataset": "Country AI Activity Metrics",
     "url": "https://zenodo.org/records/22772306",
-    "kind": "Patent and publication data",
-    "data_line": "Emerging Technology Observatory (CSET, Georgetown University) (2026), Country AI Activity Metrics (version 1.12.0)"
+    "kind": "Records of patents or research publications",
+    "data_line": "Emerging Technology Observatory (CSET, Georgetown University) (2026), Country AI Activity Metrics"
    },
    "default_countries": [
     "CHN",
@@ -3797,7 +4140,9 @@
     "GBR",
     "SAU",
     "TWN"
-   ]
+   ],
+   "citation": "Hung, J. (2026). Citations of AI research [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/citations-of-ai-research",
+   "data_citation": "Data: Emerging Technology Observatory (CSET, Georgetown University) (2026), Country AI Activity Metrics, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   },
   {
    "id": "W2-089",
@@ -3807,7 +4152,7 @@
    "domain": "research",
    "domain_label": "Research",
    "section": "Research and innovation",
-   "unit": "Number of works",
+   "unit": "Number of research works",
    "type": "Count",
    "status_list": false,
    "views": [
@@ -3824,18 +4169,20 @@
    "countries": 208,
    "licence": {
     "group": 1,
-    "label": "Clear",
-    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC0 (stated in the API root response, https://api.openalex.org/)",
+    "label": "CC0 (public domain)",
+    "text": "The source has given up all rights in the data (CC0), so anyone may use the data for any purpose.",
+    "link": "",
+    "statement": "Chart: GAID Observatory, CC BY-NC 4.0. Data: CC0 (public domain).",
     "download": true
    },
    "source": {
     "id": "openalex_ai_publications",
     "name": "OpenAlex",
     "year": "2026",
-    "dataset": "OpenAlex works grouped by author country and year",
-    "url": "https://api.openalex.org/works?filter=publication_year:2025,primary_topic.subfield.id:1702&group_by=authorships.countries",
-    "kind": "Patent and publication data",
-    "data_line": "OpenAlex (2026), OpenAlex works grouped by author country and year"
+    "dataset": "Research publications on AI by country of the authors",
+    "url": "https://openalex.org/",
+    "kind": "Records of patents or research publications",
+    "data_line": "OpenAlex (2026), Research publications on AI by country of the authors"
    },
    "default_countries": [
     "CHN",
@@ -3844,7 +4191,9 @@
     "GBR",
     "BRA",
     "SAU"
-   ]
+   ],
+   "citation": "Hung, J. (2026). AI research works [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-research-works",
+   "data_citation": "Data: OpenAlex (2026), Research publications on AI by country of the authors, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB"
   }
  ]
 }

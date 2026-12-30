@@ -1,6 +1,6 @@
-# Hung, J. (2027). ICT goods as a share of goods exports [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ict-goods-as-a-share-of-goods-exports
-# Data: World Bank - World Development Indicators (2026), WDI - ICT goods and services trade, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
-# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (series metadata License_Type ‘CC BY-4.0’, https://datacatalog.worldbank.org/public-licenses#cc-by)
+# Hung, J. (2026). ICT goods as a share of goods exports [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ict-goods-as-a-share-of-goods-exports
+# Data: World Bank (2026), World Development Indicators, trade in ICT goods and services, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.
 Entity,Code,Year,ICT goods exports (% of total goods exports)
 Aruba,ABW,2009,0.51
 Aruba,ABW,2010,0.4

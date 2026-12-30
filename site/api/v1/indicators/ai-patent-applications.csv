@@ -1,6 +1,6 @@
-# Hung, J. (2027). AI patent applications [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-patent-applications
-# Data: OECD - Patents by technology (2026), OECD patents in selected technologies: AI, ICT and total, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
-# Chart: GAID Observatory, CC BY-NC 4.0. Data: Not confirmed: the OECD terms of use (https://www.oecd.org/en/about/terms-conditions.html) could not be read when the data were compiled
+# Hung, J. (2026). AI patent applications [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-patent-applications
+# Data: Organisation for Economic Co-operation and Development (2026), Patents by technology, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: licence not confirmed.
 Entity,Code,Year,"Patent applications (European Patent Office, Application date, Applicant, Technologies related to artificial intelligence)","Patent applications (European Patent Office, Application date, Inventor, Technologies related to artificial intelligence)","Patent applications (World Intellectual Property Organization, Application date, Applicant, Technologies related to artificial intelligence)","Patent applications (World Intellectual Property Organization, Application date, Inventor, Technologies related to artificial intelligence)"
 Andorra,AND,1978,0.0,0.0,0.0,0.0
 Andorra,AND,1979,0.0,0.0,0.0,0.0

@@ -1,6 +1,6 @@
-# Hung, J. (2027). Largest training compute of a model published [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/largest-training-compute-of-a-model-published
-# Data: Epoch AI (2026), Epoch AI data hubs: AI models, GPU clusters, frontier AI data centres, frontier lab hiring, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
-# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/; Epoch AI data page and download READMEs: ‘free to use, distribute, and reproduce provided the source and authors are credited’)
+# Hung, J. (2026). Largest training compute of a model published [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/largest-training-compute-of-a-model-published
+# Data: Epoch AI (2026), Data on AI models, computer clusters, data centres and hiring, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.
 Entity,Code,Year,Largest training compute of a model published in the year (FLOP)
 United Arab Emirates,ARE,2023,3.76e+24
 United Arab Emirates,ARE,2024,9.654e+23

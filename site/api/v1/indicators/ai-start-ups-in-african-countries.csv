@@ -1,6 +1,6 @@
-# Hung, J. (2027). AI start-ups in African countries [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-start-ups-in-african-countries
-# Data: Harvard Dataverse deposit (AI Startups in Africa) (2026), AI Startups in Africa, version 4, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
-# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0), stated in the Dataverse dataset metadata
+# Hung, J. (2026). AI start-ups in African countries [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-start-ups-in-african-countries
+# Data: AI Startups in Africa (Harvard Dataverse) (2026), AI Startups in Africa, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY-NC 4.0.
 Entity,Code,Year,AI startups in Africa: companies listed,AI startups in Africa: companies listed as Active
 Cote D'Ivoire,CIV,2025,4.0,2.0
 Cote D'Ivoire,CIV,2026,4.0,2.0

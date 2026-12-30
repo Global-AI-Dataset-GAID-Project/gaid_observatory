@@ -1,6 +1,6 @@
-# Hung, J. (2027). Gender gap in internet use [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/gender-gap-in-internet-use
-# Data: Digital Gender Gaps project (digitalgendergaps.org) (2026), Digital Gender Gaps national estimates (API v2, download_csv, national level), processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
-# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), per the privacy policy page (https://www.digitalgendergaps.org/privacy-policy/)
+# Hung, J. (2026). Gender gap in internet use [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/gender-gap-in-internet-use
+# Data: Digital Gender Gaps project (2026), Digital Gender Gaps, national estimates, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.
 Entity,Code,Year,"Digital Gender Gaps: internet use in the past 12 months, female-to-male ratio, annual mean of model estimates","Digital Gender Gaps: men aged 15 to 49 who used the internet in the past 12 months (%), annual mean of model estimates","Digital Gender Gaps: women aged 15 to 49 who used the internet in the past 12 months (%), annual mean of model estimates"
 Aruba,ABW,2015,0.935,78.7,75.3
 Aruba,ABW,2016,0.947,80.7,77.7

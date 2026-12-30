@@ -37,11 +37,11 @@ O-35,countries-region,Sub-Saharan Africa,-5,22,2.4,36,0.0,0.0,126,20,1.0,0
 O-36,countries-region,Other territories,-15,-150,2.8,36,0.0,0.0,120,200,1.0,0
 O-37,link,How indicators are selected,35,137,1.4,36,0.0,0.85,122,90,1.0,0
 O-38,link,Why the Observatory selects indicators,38,-85,1.4,36,0.0,0.85,122,90,1.0,0
-O-39,link,Stage 1: eligibility gates,32,115,1.42,36,0.0,0.84,122,90,1.0,0
-O-40,link,Stage 2: selection by question,28,31,1.4,36,0.0,0.85,122,90,1.0,0
-O-41,link,"Result for wave 2, version 1",52,-5,1.55,36,0.0,0.0,146,160,1.0,0
+O-39,link,Step 1: Which measures are eligible,32,115,1.42,36,0.0,0.84,122,90,1.0,0
+O-40,link,Step 2: One measure for each question,28,31,1.4,36,0.0,0.85,122,90,1.0,0
+O-41,link,The 87 selected indicators,52,-5,1.55,36,0.0,0.0,146,160,1.0,0
 O-42,link,What happens to the metrics that are not selected,-22,-46,1.42,36,0.0,0.84,122,90,1.0,0
-O-43,link,Reproducing the selection,37,127,1.42,36,0.0,0.84,122,90,1.0,0
+O-43,link,Data and code,37,127,1.42,36,0.0,0.84,122,90,1.0,0
 O-44,link,GAID codebook on Harvard Dataverse,42,-71,1.6,36,0.0,0.0,145,210,1.0,0
 O-45,link,Download the GAID dataset,52,-1,1.42,36,0.0,0.84,122,90,1.0,0
 O-46,link,API,31,121,1.6,36,0.0,0.0,146,20,1.0,0

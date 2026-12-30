@@ -1,6 +1,6 @@
-# Hung, J. (2027). AI computing capacity imported [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-computing-capacity-imported
-# Data: Epoch AI - AI chip imports (2026), Data on AI chip imports (update of 2026-11-12), processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
-# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/, stated in the README of the download); cite: Epoch AI, ‘Data on AI chip imports’, https://epoch.ai/data/ai-chip-imports
+# Hung, J. (2026). AI computing capacity imported [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-computing-capacity-imported
+# Data: Epoch AI (2026), Data on AI chip imports, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.
 Entity,Code,Year,"AI chip imports, compute capacity (H100e), cumulative since 2022 Q1","AI chip imports, chip power (GW), annual total","AI chip imports, chip power (GW), cumulative since 2022 Q1","AI chip imports, compute capacity (H100e), annual total","AI chip imports, number of units, annual total","AI chip imports, number of units, cumulative since 2022 Q1","AI chip imports, trade value (USD), annual total","AI chip imports, trade value (USD), cumulative since 2022 Q1"
 Aruba,ABW,2022,4.0,4.65131835835e-06,4.65131835835e-06,4.0,11.0,11.0,274878.6,274878.6
 Aruba,ABW,2023,11.2,6.48365119962e-06,1.1134969558e-05,7.199999999999999,12.7,23.7,289170.60000000003,564049.1

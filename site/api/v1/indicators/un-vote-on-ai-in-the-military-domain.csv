@@ -1,6 +1,6 @@
-# Hung, J. (2027). UN vote on AI in the military domain [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/un-vote-on-ai-in-the-military-domain
-# Data: United Nations (UN Dag Hammarskjöld Library) (2026), United Nations General Assembly Voting Data: resolutions 1 to 81/1, version 6 (votes on AI resolutions), processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
-# Chart: GAID Observatory, CC BY-NC 4.0. Data: ‘Copyright, United Nations; Non commercial use, with attribution’ (metadata file 2026_10_15_votes_ga_1.md), referring to https://digitallibrary.un.org/pages/?ln=en&page=tos and https://www.un.org/en/about-us/terms-of-use
+# Hung, J. (2026). UN vote on AI in the military domain [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/un-vote-on-ai-in-the-military-domain
+# Data: United Nations, Dag Hammarskjöld Library (2026), General Assembly voting data on AI resolutions, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: © United Nations, non-commercial use with attribution.
 Entity,Code,Year,"UN General Assembly recorded vote, A/RES/79/239 (Artificial intelligence in the military domain and its implications for international peace and security)"
 Afghanistan,AFG,2024,4.0
 Angola,AGO,2024,1.0

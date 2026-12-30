@@ -1,0 +1,392 @@
+{
+ "adr_state_positions": {
+  "dataset": "State positions on a treaty on autonomous weapons systems",
+  "licence": "all rights remain with the source",
+  "licence_text": "The source states no licence. Please check the terms of the source before using the data again."
+ },
+ "airegulationmap": {
+  "name": "AI Regulation Map",
+  "dataset": "AI Regulation Map country scores",
+  "licence": "GPL-3.0",
+  "licence_text": "The project has the GNU General Public License, version 3 (GPL-3.0), and states no other licence for the data. Anyone may share and adapt the project, and an adapted version must have the same licence.",
+  "licence_link": "https://www.gnu.org/licenses/gpl-3.0.html"
+ },
+ "bis_wp1343_ai_firms": {
+  "dataset": "The Geography of AI Firms, BIS Working Paper 1343",
+  "licence": "all rights remain with the source",
+  "licence_text": "All rights remain with the Bank for International Settlements (BIS). The BIS allows non-commercial downloads and sharing, with limits on the length of extracts. The data on firms come from PitchBook, a commercial database.",
+  "licence_link": "https://www.bis.org/about/terms-conditions"
+ },
+ "cepii_baci": {
+  "name": "CEPII, a French research centre on the world economy",
+  "dataset": "BACI, a database of international trade by product",
+  "licence": "Etalab Open Licence 2.0",
+  "licence_text": "The data have the Etalab Open Licence 2.0, an open licence of the French government. Anyone who credits the source may use the data for any purpose."
+ },
+ "ember_yearly_electricity": {
+  "dataset": "Yearly electricity data",
+  "link": "https://ember-energy.org/data/yearly-electricity-data/",
+  "licence": "CC BY 4.0",
+  "licence_text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+  "licence_link": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "eurostat_ict_specialists": {
+  "dataset": "ICT specialists in employment",
+  "link": "https://ec.europa.eu/eurostat/databrowser/view/isoc_sks_itspt/default/table?lang=en",
+  "licence": "CC BY 4.0",
+  "licence_text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+  "licence_link": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "haip_friends_group": {
+  "dataset": "Members of the Hiroshima AI Process Friends Group",
+  "licence": "no licence stated by the source",
+  "licence_text": "The source states no licence. The GAID Observatory shows only facts from the source, namely which countries are members of the Hiroshima AI Process Friends Group."
+ },
+ "ipsos_ai_monitor": {
+  "licence": "all rights remain with the source",
+  "licence_text": "Ipsos allows the use of public opinion polls with credit to the source, but the website of Ipsos also asks for written permission for some uses. Please check the terms of Ipsos before using the data again.",
+  "licence_link": "https://www.ipsos.com/en/legal-mentions"
+ },
+ "jrc_pstw": {
+  "dataset": "Public Sector Tech Watch",
+  "licence": "CC BY 4.0",
+  "licence_text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+  "licence_link": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "mlab_monthly_stats": {
+  "dataset": "Monthly statistics on internet speed by country",
+  "licence": "CC0 1.0 (public domain)",
+  "licence_text": "The source has given up all rights in the data (CC0 1.0), so anyone may use the data for any purpose.",
+  "licence_link": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "oecd_digital_stri": {
+  "name": "Organisation for Economic Co-operation and Development",
+  "dataset": "Digital Services Trade Restrictiveness Index",
+  "link": "https://data-explorer.oecd.org/",
+  "licence": "licence not confirmed",
+  "licence_text": "The GAID Observatory could not confirm the licence of the data. Please check the terms of the OECD before using the data again.",
+  "licence_link": "https://www.oecd.org/en/about/terms-conditions.html"
+ },
+ "openalex_ai_publications": {
+  "dataset": "Research publications on AI by country of the authors",
+  "link": "https://openalex.org/",
+  "licence": "CC0 (public domain)",
+  "licence_text": "The source has given up all rights in the data (CC0), so anyone may use the data for any purpose."
+ },
+ "reuters_dnr_2026_ai_chatbots": {
+  "dataset": "Digital News Report 2026",
+  "licence": "CC BY 4.0",
+  "licence_text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+  "licence_link": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "top500": {
+  "dataset": "TOP500 lists of the fastest supercomputers, 1993 to 2026",
+  "licence": "all rights remain with the source",
+  "licence_text": "The source states no data licence and says that the lists are freely available.",
+  "licence_link": "https://www.top500.org/lists/top500/"
+ },
+ "undl_unga_votes": {
+  "name": "United Nations, Dag Hammarskjöld Library",
+  "dataset": "General Assembly voting data on AI resolutions",
+  "licence": "© United Nations, non-commercial use with attribution",
+  "licence_text": "The United Nations holds the copyright and allows non-commercial use of the data with credit to the source.",
+  "licence_link": "https://www.un.org/en/about-us/terms-of-use"
+ },
+ "wdi_ict_trade": {
+  "name": "World Bank",
+  "dataset": "World Development Indicators, trade in ICT goods and services",
+  "link": "https://data.worldbank.org/indicator/BX.GSR.CCIS.CD",
+  "licence": "CC BY 4.0",
+  "licence_text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+  "licence_link": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "afd_aiipi": {
+  "licence": "CC BY 4.0",
+  "licence_text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+  "licence_link": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "anthropic_economic_index": {
+  "dataset": "Anthropic Economic Index, June 2026",
+  "licence": "CC BY",
+  "licence_text": "The data have a Creative Commons Attribution licence (CC BY). The source does not state the version of the licence. Anyone who credits the source may share and adapt the data."
+ },
+ "bletchley_declaration": {
+  "licence": "Open Government Licence v3.0",
+  "licence_text": "The text has the Open Government Licence, version 3.0. Anyone who credits the source may share and adapt the content.",
+  "licence_link": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+ },
+ "cset_eto_cat": {
+  "dataset": "Country AI Activity Metrics",
+  "licence": "CC BY-NC 4.0",
+  "licence_text": "The data have a Creative Commons Attribution-NonCommercial licence (CC BY-NC 4.0). Anyone who credits the source may share and adapt the data for non-commercial purposes.",
+  "licence_link": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "epoch_ai": {
+  "dataset": "Data on AI models, computer clusters, data centres and hiring",
+  "licence": "CC BY 4.0",
+  "licence_text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+  "licence_link": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "eurostat_isoc_ai_iaiu": {
+  "dataset": "Individuals using generative AI tools",
+  "link": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ai_iaiu/default/table?lang=en",
+  "licence": "CC BY 4.0",
+  "licence_text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+  "licence_link": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "ilia": {
+  "name": "Centro Nacional de Inteligencia Artificial and Economic Commission for Latin America and the Caribbean",
+  "dataset": "Latin American Artificial Intelligence Index 2026",
+  "licence": "all rights remain with the source",
+  "licence_text": "The United Nations holds the copyright. Anyone except a member state of the United Nations needs permission from the Economic Commission for Latin America and the Caribbean (ECLAC) to reproduce the data."
+ },
+ "itu_idi": {
+  "dataset": "ICT Development Index, 2023 to 2026 editions",
+  "licence": "all rights remain with the source",
+  "licence_text": "The International Telecommunication Union (ITU) states no licence for the data files. Please check the terms of the ITU before using the data again."
+ },
+ "kpmg_melbourne_trust_ai": {
+  "dataset": "Trust, Attitudes and Use of Artificial Intelligence: A Global Study 2025",
+  "licence": "CC BY-NC-SA 4.0",
+  "licence_text": "The data have a Creative Commons Attribution-NonCommercial-ShareAlike licence (CC BY-NC-SA 4.0). Anyone who credits the source may share and adapt the data for non-commercial purposes, and an adapted version must have the same licence.",
+  "licence_link": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ "naaimes": {
+  "name": "AI Security Institute, United Kingdom",
+  "dataset": "Members of the International Network for Advanced AI Measurement, Evaluation and Science",
+  "licence": "no licence stated by the source",
+  "licence_text": "The source states no licence. The GAID Observatory shows only facts from the source, namely which countries have an institute in the network."
+ },
+ "oecd_gaag_2025_digital_indexes": {
+  "name": "Organisation for Economic Co-operation and Development",
+  "dataset": "Digital Government Index and OURdata Index 2025, from Government at a Glance 2025",
+  "link": "https://data-explorer.oecd.org/",
+  "licence": "licence not confirmed",
+  "licence_text": "The GAID Observatory could not confirm the licence of the data. Please check the terms of the OECD before using the data again.",
+  "licence_link": "https://www.oecd.org/en/about/terms-conditions.html"
+ },
+ "paris_ai_action_statement": {
+  "licence": "no copyright, free to reproduce",
+  "licence_text": "Official statements of the French Presidency are not protected by copyright, and anyone may reproduce the statements freely.",
+  "licence_link": "https://www.elysee.fr/en/legal"
+ },
+ "stackoverflow_dev_survey": {
+  "name": "Stack Overflow",
+  "dataset": "Stack Overflow Developer Survey",
+  "licence": "Open Database License 1.0",
+  "licence_text": "The data have the Open Database License 1.0 (ODbL 1.0). Anyone who credits the source may share and adapt the data, and an adapted database must have the same licence.",
+  "licence_link": "https://opendatacommons.org/licenses/odbl/1-0/"
+ },
+ "uis_education_ict": {
+  "dataset": "Graduates in ICT, ICT skills and ICT in schools",
+  "link": "https://databrowser.uis.unesco.org/",
+  "licence": "CC BY-SA 4.0",
+  "licence_text": "The data have a Creative Commons Attribution-ShareAlike licence (CC BY-SA 4.0). Anyone who credits the source may share and adapt the data, and an adapted version must have the same licence.",
+  "licence_link": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "us_ai_diffusion_tiers": {
+  "dataset": "Framework for Artificial Intelligence Diffusion, a rule of January 2025",
+  "licence": "public domain in the United States",
+  "licence_text": "The rule is a work of the US government, which has no copyright in the United States."
+ },
+ "wipo_genai_landscape": {
+  "dataset": "Patent Landscape Report on Generative Artificial Intelligence (2024)",
+  "licence": "CC BY 4.0",
+  "licence_text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+  "licence_link": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "ai_startups_africa": {
+  "name": "AI Startups in Africa (Harvard Dataverse)",
+  "dataset": "AI Startups in Africa",
+  "licence": "CC BY-NC 4.0",
+  "licence_text": "The data have a Creative Commons Attribution-NonCommercial licence (CC BY-NC 4.0). Anyone who credits the source may share and adapt the data for non-commercial purposes.",
+  "licence_link": "https://creativecommons.org/licenses/by-nc/4.0/"
+ },
+ "arab_digital_economy_index": {
+  "dataset": "Arab Digital Economy Index 2026",
+  "licence": "all rights remain with the source",
+  "licence_text": "All rights remain with the Arab Federation for Digital Economy. The website of the federation allows non-commercial use, such as academic research, with credit to the source and without changes to the content.",
+  "licence_link": "https://arab-digital-economy.org/?page_id=20746&lang=en"
+ },
+ "caidp_aidv": {
+  "dataset": "Artificial Intelligence and Democratic Values Index 2026",
+  "licence": "all rights remain with the source",
+  "licence_text": "The source states no licence, and the website has a copyright notice of the Center for AI and Digital Policy. Please check the terms of the source before using the data again."
+ },
+ "diesl_repository": {
+  "dataset": "Cloud Availability Zone Expansion Data",
+  "licence": "CC0 1.0 (public domain)",
+  "licence_text": "The source has given up all rights in the data (CC0 1.0), so anyone may use the data for any purpose.",
+  "licence_link": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "epoch_ai_chip_imports": {
+  "name": "Epoch AI",
+  "dataset": "Data on AI chip imports",
+  "licence": "CC BY 4.0",
+  "licence_text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+  "licence_link": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "github_innovation_graph": {
+  "name": "GitHub",
+  "dataset": "GitHub Innovation Graph",
+  "licence": "CC0 1.0 (public domain)",
+  "licence_text": "The source has given up all rights in the data (CC0 1.0), so anyone may use the data for any purpose.",
+  "licence_link": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "imf_aipi": {
+  "licence": "Terms of the International Monetary Fund, reuse with attribution",
+  "licence_text": "The International Monetary Fund (IMF) allows reuse of the data with credit to the source. Commercial reuse needs permission from the IMF.",
+  "licence_link": "https://www.imf.org/en/about/copyright-and-terms"
+ },
+ "itu_sdg441_skills": {
+  "dataset": "Share of young people and adults with ICT skills (Sustainable Development Goal indicator 4.4.1)",
+  "licence": "all rights remain with the source",
+  "licence_text": "The International Telecommunication Union (ITU) states no licence for the data file. Please check the terms of the ITU before using the data again."
+ },
+ "lrf_world_risk_poll": {
+  "licence": "CC BY-SA 4.0",
+  "licence_text": "The data have a Creative Commons Attribution-ShareAlike licence (CC BY-SA 4.0). Anyone who credits the source may share and adapt the data, and an adapted version must have the same licence.",
+  "licence_link": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "oecd_ai": {
+  "name": "Organisation for Economic Co-operation and Development",
+  "dataset": "ICT Access and Usage by Businesses",
+  "link": "https://data-explorer.oecd.org/",
+  "licence": "licence not confirmed",
+  "licence_text": "The GAID Observatory could not confirm the licence of the data. Please check the terms of the OECD before using the data again.",
+  "licence_link": "https://www.oecd.org/en/about/terms-conditions.html"
+ },
+ "oecd_patents_ai": {
+  "name": "Organisation for Economic Co-operation and Development",
+  "dataset": "Patents by technology",
+  "link": "https://data-explorer.oecd.org/",
+  "licence": "licence not confirmed",
+  "licence_text": "The GAID Observatory could not confirm the licence of the data. Please check the terms of the OECD before using the data again.",
+  "licence_link": "https://www.oecd.org/en/about/terms-conditions.html"
+ },
+ "pch_ixp_directory": {
+  "licence": "CC BY-NC-SA 3.0",
+  "licence_text": "The data have a Creative Commons Attribution-NonCommercial-ShareAlike licence (CC BY-NC-SA 3.0). Anyone who credits the source may share and adapt the data for non-commercial purposes, and an adapted version must have the same licence.",
+  "licence_link": "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+ },
+ "stanford_ai_index": {
+  "name": "Stanford Institute for Human-Centered AI",
+  "dataset": "AI Index Report 2026",
+  "licence": "all rights remain with the source",
+  "licence_text": "The source states no licence for the data files. The rights remain with the organisations that collected the data."
+ },
+ "un_egdi": {
+  "dataset": "E-Government Development Index, UN E-Government Survey 2026",
+  "licence": "licence not confirmed",
+  "licence_text": "The GAID Observatory could not confirm the licence of the data. Please check the terms of the United Nations before using the data again."
+ },
+ "wassenaar_participating_states": {
+  "dataset": "Participating states of the Wassenaar Arrangement",
+  "licence": "no licence stated by the source",
+  "licence_text": "The source states no licence. The GAID Observatory shows only facts from the source, namely which countries participate in the Wassenaar Arrangement."
+ },
+ "wipo_gii": {
+  "dataset": "Global Innovation Index 2025 and 2026",
+  "link": "https://www.wipo.int/edocs/pubdocs/en/wipo-pub-2000-2026-tech1.xlsx",
+  "licence": "CC BY 4.0",
+  "licence_text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+  "licence_link": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "aiaaic": {
+  "dataset": "AIAAIC Repository of AI incidents",
+  "licence": "CC BY-SA 4.0",
+  "licence_text": "The data have a Creative Commons Attribution-ShareAlike licence (CC BY-SA 4.0). Anyone who credits the source may share and adapt the data, and an adapted version must have the same licence.",
+  "licence_link": "https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "au_malabo_convention": {
+  "dataset": "List of countries that signed, ratified or acceded to the African Union Convention on Cyber Security and Personal Data Protection",
+  "licence": "no licence stated by the source",
+  "licence_text": "The source states no licence. The GAID Observatory shows only facts from the source, namely which countries signed, ratified or acceded to the Malabo Convention."
+ },
+ "carnegie_aigs": {
+  "name": "Carnegie Endowment for International Peace",
+  "dataset": "AI & Big Data Global Surveillance Index, 2022 edition",
+  "licence": "CC BY 4.0",
+  "licence_text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+  "licence_link": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "digital_gender_gaps": {
+  "name": "Digital Gender Gaps project",
+  "dataset": "Digital Gender Gaps, national estimates",
+  "link": "https://www.digitalgendergaps.org/",
+  "licence": "CC BY 4.0",
+  "licence_text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+  "licence_link": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "eu_adequacy_decisions": {
+  "dataset": "Adequacy decisions on the protection of personal data",
+  "licence": "CC BY 4.0",
+  "licence_text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+  "licence_link": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "global_cbpr_forum": {
+  "licence": "no licence stated by the source",
+  "licence_text": "The source states no licence. The GAID Observatory shows only facts from the source, namely which countries are members or associates of the Global CBPR Forum."
+ },
+ "indeed_ai_tracker": {
+  "name": "Indeed Hiring Lab",
+  "dataset": "AI Tracker",
+  "licence": "CC BY 4.0",
+  "licence_text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+  "licence_link": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "jagged_global_economy": {
+  "name": "The Jagged Global Economy project",
+  "dataset": "National scores of exposure to AI",
+  "licence": "all rights remain with the source",
+  "licence_text": "The project states no licence for the country scores. The research paper has a Creative Commons Attribution licence (CC BY 4.0)."
+ },
+ "microsoft_ai_diffusion": {
+  "name": "Microsoft AI Economy Institute",
+  "dataset": "AI Diffusion Report, second quarter of 2026",
+  "licence": "MIT License",
+  "licence_text": "The data have the MIT License. Anyone may use, share and adapt the data if the copies include the text of the licence.",
+  "licence_link": "https://github.com/microsoft/ai-diffusion-report"
+ },
+ "oecd_ai_recommendation_adherents": {
+  "dataset": "Adherents to the OECD AI Principles",
+  "licence": "no licence stated by the source",
+  "licence_text": "The source states no licence. The GAID Observatory shows only facts from the source, namely which countries have committed to the OECD AI Principles."
+ },
+ "openai_signals": {
+  "dataset": "OpenAI Signals",
+  "licence": "CC BY 4.0",
+  "licence_text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+  "licence_link": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "reaim2026_pathways": {
+  "dataset": "Countries that endorsed the REAIM 2026 Pathways to Action",
+  "licence": "all rights remain with the source",
+  "licence_text": "The website of the Spanish ministry allows downloads and private use, with credit to the source and without changes to the content.",
+  "licence_link": "https://exteriores.gob.es/en/Paginas/AvisoLegal.aspx"
+ },
+ "stip_compass": {
+  "name": "Organisation for Economic Co-operation and Development and European Commission",
+  "dataset": "STIP Compass, a database of science, technology and innovation policies",
+  "licence": "licence not confirmed",
+  "licence_text": "The GAID Observatory could not confirm the licence of the data. Please check the terms of the STIP Compass before using the data again."
+ },
+ "unctad_dp_legislation": {
+  "licence": "no licence stated by the source",
+  "licence_text": "The source states no licence for the data. Please check the terms of UNCTAD before using the data again."
+ },
+ "wdi_broadband": {
+  "name": "World Bank",
+  "dataset": "World Development Indicators, fixed broadband subscriptions",
+  "link": "https://data.worldbank.org/indicator/IT.NET.BBND.P2",
+  "licence": "CC BY 4.0",
+  "licence_text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+  "licence_link": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "worldbank_gtmi": {
+  "dataset": "GovTech Maturity Index",
+  "licence": "CC BY 4.0",
+  "licence_text": "The data have a Creative Commons Attribution licence (CC BY 4.0). Anyone who credits the source may share and adapt the data.",
+  "licence_link": "https://creativecommons.org/licenses/by/4.0/"
+ }
+}

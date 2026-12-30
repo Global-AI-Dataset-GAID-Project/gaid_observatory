@@ -1,6 +1,6 @@
-# Hung, J. (2027). Claude usage relative to working-age population [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/claude-usage-relative-to-working-age-population
-# Data: Anthropic (2026), Anthropic Economic Index, release 2026-06-26 (Claude.ai, by country), processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
-# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY, version not stated (‘Data released under CC-BY’, release_2026_06_26/data_documentation.md and the dataset card)
+# Hung, J. (2026). Claude usage relative to working-age population [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/claude-usage-relative-to-working-age-population
+# Data: Anthropic (2026), Anthropic Economic Index, June 2026, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY.
 Entity,Code,Year,"Anthropic Economic Index (Claude.ai usage), May 2026: usage_per_capita_index","Anthropic Economic Index (Claude.ai usage), April 2026: usage_per_capita_index"
 Angola,AGO,2026,0.1,0.08
 Albania,ALB,2026,1.02,0.83

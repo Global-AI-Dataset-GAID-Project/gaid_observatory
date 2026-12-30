@@ -397,8 +397,8 @@
 <url><loc>https://observatory.aiinsocietyhub.com/sources/haip_friends_group/</loc></url>
 <url><loc>https://observatory.aiinsocietyhub.com/sources/indeed_ai_tracker/</loc></url>
 <url><loc>https://observatory.aiinsocietyhub.com/sources/imf_aipi/</loc></url>
-<url><loc>https://observatory.aiinsocietyhub.com/sources/itu_idi/</loc></url>
 <url><loc>https://observatory.aiinsocietyhub.com/sources/itu_sdg441_skills/</loc></url>
+<url><loc>https://observatory.aiinsocietyhub.com/sources/itu_idi/</loc></url>
 <url><loc>https://observatory.aiinsocietyhub.com/sources/ipsos_ai_monitor/</loc></url>
 <url><loc>https://observatory.aiinsocietyhub.com/sources/lrf_world_risk_poll/</loc></url>
 <url><loc>https://observatory.aiinsocietyhub.com/sources/mlab_monthly_stats/</loc></url>
@@ -427,9 +427,9 @@
 <url><loc>https://observatory.aiinsocietyhub.com/sources/kpmg_melbourne_trust_ai/</loc></url>
 <url><loc>https://observatory.aiinsocietyhub.com/sources/wassenaar_participating_states/</loc></url>
 <url><loc>https://observatory.aiinsocietyhub.com/sources/worldbank_gtmi/</loc></url>
-<url><loc>https://observatory.aiinsocietyhub.com/sources/wdi_ict_trade/</loc></url>
 <url><loc>https://observatory.aiinsocietyhub.com/sources/wdi_broadband/</loc></url>
-<url><loc>https://observatory.aiinsocietyhub.com/sources/wipo_gii/</loc></url>
+<url><loc>https://observatory.aiinsocietyhub.com/sources/wdi_ict_trade/</loc></url>
 <url><loc>https://observatory.aiinsocietyhub.com/sources/wipo_genai_landscape/</loc></url>
+<url><loc>https://observatory.aiinsocietyhub.com/sources/wipo_gii/</loc></url>
 <url><loc>https://observatory.aiinsocietyhub.com/sources/paris_ai_action_statement/</loc></url>
 </urlset>

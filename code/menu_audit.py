@@ -33,7 +33,7 @@ async def main():
             bad=[]; pg.on('response',lambda r: bad.append(r.url) if r.status>=400 else None)
             await pg.route('**/globe.js*', lambda r: r.abort())   # the globe is not part of the menus and is slow to draw in software
             await pg.goto('http://localhost:8080'+PAGE)
-            if theme=='dark': await pg.evaluate("localStorage.setItem('gaid-obs-theme','nyx')"); await pg.reload()
+            if theme=='light': await pg.evaluate("localStorage.setItem('gaid-obs-theme-chosen','eos')"); await pg.reload()   # D68: pages open dark
             await pg.wait_for_selector('header.site:not(.intro)', state='attached', timeout=30000); await pg.wait_for_timeout(300)
             await pg.add_style_tag(content=HIDE)
             states=[]

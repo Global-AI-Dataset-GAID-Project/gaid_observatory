@@ -1,6 +1,6 @@
-# Hung, J. (2027). AI Preparedness Index [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-preparedness-index
-# Data: International Monetary Fund (IMF) (2024), AI Preparedness Index (AIPI), processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
-# Chart: GAID Observatory, CC BY-NC 4.0. Data: IMF Copyright and Usage, Special Terms for Statistical Data (https://www.imf.org/en/about/copyright-and-terms): reuse with attribution; commercial reuse needs IMF permission.
+# Hung, J. (2026). AI Preparedness Index [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-preparedness-index
+# Data: International Monetary Fund (2024), AI Preparedness Index (AIPI), processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: Terms of the International Monetary Fund, reuse with attribution.
 Entity,Code,Year,IMF AI Preparedness Index: overall index,IMF AI Preparedness Index: digital infrastructure pillar,IMF AI Preparedness Index: human capital and labour market policies pillar,IMF AI Preparedness Index: innovation and economic integration pillar,IMF AI Preparedness Index: regulation and ethics pillar
 Afghanistan,AFG,2023,,0.045447543263435,0.047246925532818,,0.040271706879139
 Angola,AGO,2023,0.25965924188495,0.057157389819622,0.068584576249123,0.085128732025623,0.048788543790579

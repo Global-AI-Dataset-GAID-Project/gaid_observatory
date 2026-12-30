@@ -1,6 +1,6 @@
-# Hung, J. (2027). AI Investment Potential Index score [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-investment-potential-index-score
-# Data: Agence française de développement (AFD) (2026), AI Investment Potential Index (AIIPI), 2024 to 2026 editions, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
-# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (data.gouv.fr licence ‘cc-by’, https://creativecommons.org/licenses/by/4.0)
+# Hung, J. (2026). AI Investment Potential Index score [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/ai-investment-potential-index-score
+# Data: Agence française de développement (2026), AI Investment Potential Index (AIIPI), 2024 to 2026 editions, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.
 Entity,Code,Year,"AFD AI Investment Potential Index, 2026 edition: index score","AFD AI Investment Potential Index, 2024 edition: index score","AFD AI Investment Potential Index, 2025 edition: index score"
 Afghanistan,AFG,2024,,22.56,
 Afghanistan,AFG,2025,,,27.71

@@ -37,11 +37,11 @@ countries-region,Sub-Saharan Africa,O-35
 countries-region,Other territories,O-36
 link,How indicators are selected,O-37
 link,Why the Observatory selects indicators,O-38
-link,Stage 1: eligibility gates,O-39
-link,Stage 2: selection by question,O-40
-link,"Result for wave 2, version 1",O-41
+link,Step 1: Which measures are eligible,O-39
+link,Step 2: One measure for each question,O-40
+link,The 87 selected indicators,O-41
 link,What happens to the metrics that are not selected,O-42
-link,Reproducing the selection,O-43
+link,Data and code,O-43
 link,GAID codebook on Harvard Dataverse,O-44
 link,Download the GAID dataset,O-45
 link,API,O-46

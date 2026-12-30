@@ -1,6 +1,6 @@
-# Hung, J. (2027). Software developers active on GitHub [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/software-developers-active-on-github
-# Data: GitHub Innovation Graph (2026), GitHub Innovation Graph (developers, pushes, organisations, repositories, AI topics), processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
-# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC0 1.0 Universal (LICENSE.md, github/innovationgraph)
+# Hung, J. (2026). Software developers active on GitHub [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/software-developers-active-on-github
+# Data: GitHub (2026), GitHub Innovation Graph, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC0 1.0 (public domain).
 Entity,Code,Year,"Developers who pushed code, quarterly average","Git pushes, quarterly average","Organisations with pushes, quarterly average","Repositories with pushes, quarterly average"
 Aruba,ABW,2020,1169.75,,,1165.0
 Aruba,ABW,2021,1537.5,,,1624.0

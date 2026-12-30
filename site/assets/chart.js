@@ -57,6 +57,11 @@
     if (/flop/.test(u) && !/tflop/.test(u)) return 'sci';
     return 'num';
   }
+  // a value is written in full (US$12.3 billion), so the unit beside the value drops "Millions of" or "Thousands of"
+  function unitShown(o) {
+    var u = String(o.unit || '').replace(/^(Millions|Thousands) of /, '');
+    return u.charAt(0).toUpperCase() + u.slice(1);
+  }
   function mult(o) {
     var u = (o.unit || '').toLowerCase();
     if (/^millions/.test(u)) return 1e6;
@@ -105,15 +110,9 @@
   /* ── categories for status lists ───────────────────────────── */
   function cats(o) {
     if (o.type !== 'Binary' && o.type !== 'Categorical code') return null;
-    var u = o.unit || '', m = u.match(/\(([^)]*)\)/), inner = m ? m[1] : u, out = [];
-    inner.split(',').forEach(function (p) {
-      var r = p.trim().match(/^(-?\d+(?:\.\d+)?)\s*=?\s*(.*)$/);
-      if (r && r[2] && /[a-z]/i.test(r[2]) && !/^(or|and)\s/i.test(r[2].trim())) {
-        var lab = r[2].trim(); out.push({ v: +r[1], label: lab.charAt(0).toUpperCase() + lab.slice(1) });
-      }
-    });
+    var out = (o.codes || []).map(function (c) { return { v: c[0], label: c[1] }; });
     if (o.type === 'Binary') {
-      // codebook Section 4: no inferred zeros, so an absent country is "Not listed", never "No"
+      // a country that is not on the list of the source is "Not listed", never "No"
       return [{ v: 1, label: 'Listed' }, { v: 0, label: 'Not listed' }];
     }
     if (!out.length) {
@@ -504,9 +503,10 @@
     } else {
       parts.push(srcLine(D));
       if (o.note) parts.push('<p class="muted">Note: ' + esc(o.note) + '</p>');
+      if (o.warning) parts.push('<p><b>Warning:</b> ' + esc(o.warning) + '</p>');
       parts.push('<p class="muted">' + esc(D.licence.statement) + '</p>');
     }
-    parts.push('<p class="muted">GAID Observatory | Global AI Dataset (GAID) dataset w2 v1, <a href="' + esc(D.doi) + '">doi:10.7910/DVN/CO99MB</a> | Chart by Jason Hung</p>');
+    parts.push('<p class="muted">GAID Observatory | Global AI Dataset (GAID), wave 2, version 1, <a href="' + esc(D.doi) + '">doi:10.7910/DVN/CO99MB</a> | Chart by Jason Hung</p>');
     E.foot.innerHTML = parts.join('');
   }
 
@@ -637,7 +637,7 @@
     } else {
       var vs = Object.keys(values).map(function (k) { return values[k]; }).sort(d3.ascending);
       var ramp = inkRamp(), th = [], cols;
-      if (o.unit === 'Ratio') {
+      if (/^Ratio/.test(o.unit || '')) {
         th = [0.7, 0.85, 0.95, 1.05, 1.15, 1.3];
         var p = pal(), mixA = d3.interpolateRgb(p[1], css('--stone')), mixB = d3.interpolateRgb(css('--stone'), p[0]);
         cols = [mixA(0), mixA(0.4), mixA(0.75), css('--stone'), mixB(0.25), mixB(0.6), mixB(1)];
@@ -685,7 +685,7 @@
         location.href = '/country/' + f.id + '/';
       });
     var items = legendItems.concat(notListed ? [] : [{ c: 'url(#hatch)', t: 'No data' }]);
-    var mt = wrapFit(svg, (cs && isBinary() ? 'Status in ' : '') + y + (cs ? '' : ' · ' + o.unit), 11, W - 20);
+    var mt = wrapFit(svg, (cs && isBinary() ? 'Status in ' : '') + y + (cs ? '' : ' · ' + unitShown(o)), 11, W - 20);
     multiText(svg, 10, hgt + 14, mt, 11, 14, { fill: css('--ink'), opacity: 0.65 });
     var lh = svgLegend(svg, items, 10, hgt + 10 + 14 * mt.length, W - 20, false);
     svg.attr('viewBox', '0 0 ' + W + ' ' + (hgt + 16 + 14 * mt.length + lh));
@@ -709,7 +709,7 @@
       return tipHead(nm, String(y)) + body;
     }
     body = '<div class="pc-val">' + esc(fmt(v)) + '</div>' +
-      '<div class="pc-sub">' + esc(o.unit) + ' · ' + ordinal(ranks[iso]) + ' of ' + nWith + ' countries with data</div>' + spark(iso);
+      '<div class="pc-sub">' + esc(unitShown(o)) + ' · ' + ordinal(ranks[iso]) + ' of ' + nWith + ' countries with data</div>' + spark(iso);
     return tipHead(nm, String(y)) + body + tipNote(noteFor(iso, y));
   }
 
@@ -735,7 +735,7 @@
     if (o.type === 'Rank') y = d3.scaleLinear().domain([ext[1], Math.min(1, ext[0])]).nice();
     var tf = S.rel ? function (v) { return (v > 0 ? '+' : '') + (Math.abs(v) >= 1e6 ? sci(v) : NF3.format(v)) + '%'; } : tick(o);
     // the title sits on its own line(s) above the plot; the margins come from measured label widths
-    var ttl = S.rel ? 'Relative change since the first year shown (%)' : o.unit + (logOn ? ' (logarithmic scale)' : '');
+    var ttl = S.rel ? 'Relative change since the first year shown (%)' : unitShown(o) + (logOn ? ' (logarithmic scale)' : '');
     var tlines = wrapFit(svg, ttl, 11, W - 8);
     var crowd = data.length > MANY;
     var nlines = labels ? [] : wrapFit(svg, crowd ? data.length + ' countries, coloured by World Bank region. Point at a line to pick out one country' : data.length + ' countries: labels hidden; the map and table show every country', 11, W - 8);
@@ -793,7 +793,7 @@
         withV.forEach(function (r, k) { rk[r.iso] = k + 1; });
         var top = withV.slice(0, 5), pr = pick ? withV.find(function (r) { return r.iso === pick; }) : null;
         var line1 = function (r, b) { return '<tr' + (b ? ' style="font-weight:600"' : '') + '><td><span class="k" style="background:' + colourOf(r.iso) + '"></span>' + rk[r.iso] + '. ' + esc(name(r.iso)) + '</td><td class="n">' + esc(S.rel ? (r.v > 0 ? '+' : '') + NF3.format(r.v) + '%' : fmt(r.v)) + '</td></tr>'; };
-        return tipHead(String(yy), S.rel ? 'Relative change since first year shown' : o.unit) + '<table>' + (pr ? line1(pr, true) + '<tr><td colspan="2" class="pc-note">Highest values</td></tr>' : '') +
+        return tipHead(String(yy), S.rel ? 'Relative change since the first year shown' : unitShown(o)) + '<table>' + (pr ? line1(pr, true) + '<tr><td colspan="2" class="pc-note">Highest values</td></tr>' : '') +
           top.map(function (r) { return line1(r, false); }).join('') + '</table><div class="pc-note">' + withV.length + ' of ' + rows.length + ' countries have a value in ' + yy + '</div>';
       }
       var t = '<table>' + rows.map(function (r) {
@@ -801,7 +801,7 @@
         return '<tr' + (r.iso === near && best < 30 ? ' style="font-weight:600"' : '') + '><td><span class="k" style="background:' + colourOf(r.iso) + '"></span>' + esc(name(r.iso)) + '</td><td class="n">' +
           (r.v == null ? 'No data' : esc(S.rel ? (r.v > 0 ? '+' : '') + NF3.format(r.v) + '%' : fmt(r.v))) + '</td></tr>' + (n && rows.length <= 4 ? '<tr><td colspan="2" class="pc-note">' + esc(String(n).charAt(0).toUpperCase() + String(n).slice(1)) + '</td></tr>' : '');
       }).join('') + '</table>';
-      return tipHead(String(yy), S.rel ? 'Relative change since first year shown' : o.unit) + t;
+      return tipHead(String(yy), S.rel ? 'Relative change since the first year shown' : unitShown(o)) + t;
     }
     var cur = y1;
     var ov = svg.append('rect').attr('x', M.l).attr('y', M.t).attr('width', W - M.l - M.r).attr('height', hgt - M.t - M.b).attr('fill', 'transparent').attr('tabindex', 0)
@@ -826,7 +826,7 @@
     var missing = S.sel.filter(function (i) { return !rows.some(function (r) { return r.iso === i; }); });
     if (!rows.length) return empty('None of the selected countries has data for both ' + y0 + ' and ' + y1 + '. Choose other years or countries.');
     var hgt = 440, svg = svgFor(hgt), few = rows.length <= 12;
-    var foot = wrapFit(svg, o.unit + (S.log && d3.min(rows, function (r) { return Math.min(r.a, r.b); }) > 0 ? ' (logarithmic scale)' : '') + (missing.length ? ' · not shown, no data for both years: ' + (missing.length > 12 ? missing.length + ' countries' : missing.map(name).join(', ')) : ''), 11, W - 8);
+    var foot = wrapFit(svg, unitShown(o) + (S.log && d3.min(rows, function (r) { return Math.min(r.a, r.b); }) > 0 ? ' (logarithmic scale)' : '') + (missing.length ? ' · not shown, no data for both years: ' + (missing.length > 12 ? missing.length + ' countries' : missing.map(name).join(', ')) : ''), 11, W - 8);
     // labels: "name  value" on the left and "value  name" on the right; the value is dropped and the name shortened when the side is too narrow
     var side = Math.max(70, W * 0.36), showVal = true;
     if (few) {
@@ -891,7 +891,7 @@
     var vals = rows.map(function (r) { return r.v; });
     var logOn = S.log && d3.min(vals) > 0 && !rk;
     var bh = 22, svg = svgFor(100), ink = css('--ink');
-    var tlines = wrapFit(svg, o.unit + ', ' + y + (logOn ? ' (logarithmic scale)' : '') + (rk ? ' (longer bar = higher position)' : ''), 11, W - 8);
+    var tlines = wrapFit(svg, unitShown(o) + ', ' + y + (logOn ? ' (logarithmic scale)' : '') + (rk ? ' (longer bar = higher position)' : ''), 11, W - 8);
     var nameW = d3.max(rows, function (r) { return tw(svg, name(r.iso), 11.5); }), valW = d3.max(rows, function (r) { return tw(svg, fmt(r.v), 11); });
     var M = { t: 14 * tlines.length + 10, r: Math.min(valW + 14, W * 0.3), b: 10, l: Math.min(nameW + 14, W * 0.4) }, hgt = M.t + rows.length * bh + M.b;
     svg.attr('viewBox', '0 0 ' + W + ' ' + hgt);
@@ -908,7 +908,7 @@
     g.append('text').attr('x', function (d) { return Math.max(x(d.v), x(x0)) + 6; }).attr('y', bh / 2 + 4).attr('font-size', 11).attr('fill', ink).attr('opacity', 0.8).text(function (d) { return fmt(d.v); });
     g.on('mousemove', function (ev, d) {
       d3.select(this).select('rect').attr('fill', css('--hl')).attr('fill-opacity', 1);
-      showTip(ev, tipHead(name(d.iso), String(y)) + '<div class="pc-val">' + esc(fmt(d.v)) + '</div><div class="pc-sub">' + esc(o.unit) + (rk ? '' : ' · ' + ordinal(pos[d.iso]) + ' of ' + allRows.length + ' countries with data') + '</div>' + tipNote(noteFor(d.iso, y)));
+      showTip(ev, tipHead(name(d.iso), String(y)) + '<div class="pc-val">' + esc(fmt(d.v)) + '</div><div class="pc-sub">' + esc(unitShown(o)) + (rk ? '' : ' · ' + ordinal(pos[d.iso]) + ' of ' + allRows.length + ' countries with data') + '</div>' + tipNote(noteFor(d.iso, y)));
     }).on('mouseleave', function (ev, d) { hideTip(); d3.select(this).select('rect').attr('fill', S.all && S.sel.indexOf(d.iso) >= 0 ? css('--hl') : ink).attr('fill-opacity', S.all && S.sel.indexOf(d.iso) >= 0 ? 1 : 0.55); })
       .on('click', function (ev, d) { if (S.all) toggle(d.iso); });
     E.legend.innerHTML = '';
@@ -960,7 +960,7 @@
     });
     t.appendChild(tb);
     E.chart.appendChild(h('div', { class: 'tbl-wrap table-scroll' }, [t]));
-    E.legend.innerHTML = '<span class="muted">' + rows.length + ' countries and territories · ' + esc(o.unit) + (sel.length ? ' · selected countries listed first' : '') + '</span>';
+    E.legend.innerHTML = '<span class="muted">' + rows.length + ' countries and territories · ' + esc(unitShown(o)) + (sel.length ? ' · selected countries listed first' : '') + '</span>';
   }
 
   /* scatter (decision D10) */
@@ -979,7 +979,7 @@
     var ox = X.options.find(function (q) { return q.key === kx; }), oy = Y.options.find(function (q) { return q.key === ky; });
     var txf = tick(ox), tyf = tick(oy);
     // axis titles are wrapped to the plot size; the x title sits below the tick labels, the y title left of them
-    var xtl = wrapFit(svg, X.title + ', ' + P.x_year + ' (' + ox.unit + ')' + (lx ? ', log' : ''), 11.5, W - 24 - (W < 600 ? 100 : 150));
+    var xtl = wrapFit(svg, X.title + ', ' + P.x_year + ' (' + unitShown(ox) + ')' + (lx ? ', log' : ''), 11.5, W - 24 - (W < 600 ? 100 : 150));
     var M = { t: 20, r: 24, b: 28 + 14 * xtl.length + 8, l: 0 };
     var y = (ly ? d3.scaleLog() : d3.scaleLinear()).domain(d3.extent(pts, function (p) { return p.y; })).nice().range([hgt - M.b - 9, M.t + 9]);   // 9 px inset: no dot sits on an axis
     var yt = fitTicks(svg, y, tyf, false, 11);
@@ -1113,8 +1113,8 @@
     var b = breakdownLabel();
     var foot = [D.coverage + '.'];
     if (S.tab === 'scatter') { var P = PAIRS[S.pair]; [PARTNER[P.x_indicator], PARTNER[P.y_indicator]].forEach(function (X, k) { foot.push((k ? 'y axis. ' : 'x axis. ') + 'Data source: ' + X.source.name + ' (' + X.source.year + '), ' + X.source.dataset); foot.push(X.licence.statement); }); }
-    else { foot.push('Data source: ' + D.source.name + ' (' + D.source.year + '), ' + D.source.dataset); foot.push(D.licence.statement); }
-    foot.push('GAID Observatory, AI in Society | ' + SITE + '/grapher/' + SLUG + ' | Chart by Jason Hung | Global AI Dataset (GAID) w2 v1, doi:10.7910/DVN/CO99MB');
+    else { foot.push('Data source: ' + D.source.name + ' (' + D.source.year + '), ' + D.source.dataset); if (opt().warning) foot.push('Warning: ' + opt().warning); foot.push(D.licence.statement); }
+    foot.push('GAID Observatory, AI in Society | ' + SITE + '/grapher/' + SLUG + ' | Chart by Jason Hung | Global AI Dataset (GAID), wave 2, version 1, doi:10.7910/DVN/CO99MB');
     var footL = []; foot.forEach(function (f) { footL = footL.concat(wrapText(f, 150)); });
     var top = pad + titleL.length * 30 + subL.length * 17 + (b ? 18 : 0) + 14;
     var Wt = cw + pad * 2, Ht = top + ch + 20 + footL.length * 15 + pad;
@@ -1177,7 +1177,7 @@
         [['png', 'Image (PNG)', 'Suitable for slides and documents'], ['jpeg', 'Image (JPEG)', 'Smaller file size'], ['svg', 'Vector graphic (SVG)', 'For editing and print']].forEach(function (x) {
           pane.appendChild(h('div', { class: 'row' }, [h('div', { html: esc(x[1]) + '<small>' + esc(x[2]) + '</small>' }), h('button', { class: 'btn small', text: 'Download', onclick: function () { exportImage(x[0]); } })]));
         });
-        pane.appendChild(h('p', { class: 'note', text: 'Images carry the title, the coverage statement, the data source, the licence and the chart citation. ' + D.licence.statement }));
+        pane.appendChild(h('p', { class: 'note', text: 'Each image shows the title of the chart, the number of countries with data, the source of the data and the licence. ' + D.licence.statement }));
       } else {
         var g = D.licence.group;
         if (g <= 3) {
@@ -1190,9 +1190,9 @@
             pane.appendChild(h('div', { class: 'row' }, [h('div', { html: esc(x[0]) + '<small>' + esc(x[1]) + '</small>' }), b]));
           });
         } else {
-          pane.appendChild(h('p', { html: 'The licence of this source does not allow the GAID Observatory to redistribute the data as files (licence group ' + g + '). The values can be obtained from the original source or from the full GAID dataset on Harvard Dataverse, subject to the source’s terms.' }));
+          pane.appendChild(h('p', { html: 'The licence of the source does not allow the GAID Observatory to offer the data as files. The data are available from the source and in the GAID dataset on Harvard Dataverse. The terms of the source apply to any use of the data.' }));
           if (D.source.url) pane.appendChild(h('div', { class: 'row' }, [h('div', { html: 'Original source<small>' + esc(D.source.name) + ', ' + esc(D.source.dataset) + '</small>' }), h('a', { class: 'btn small', href: D.source.url, rel: 'noopener', text: 'Open' })]));
-          pane.appendChild(h('div', { class: 'row' }, [h('div', { html: 'GAID dataset w2 v1<small>Harvard Dataverse, doi:10.7910/DVN/CO99MB</small>' }), h('a', { class: 'btn small', href: D.doi, text: 'Open' })]));
+          pane.appendChild(h('div', { class: 'row' }, [h('div', { html: 'GAID dataset, wave 2, version 1<small>Harvard Dataverse, doi:10.7910/DVN/CO99MB</small>' }), h('a', { class: 'btn small', href: D.doi, text: 'Open' })]));
         }
         pane.appendChild(h('p', { class: 'lbl', text: 'Cite this chart' }));
         pane.appendChild(h('p', { class: 'note', style: 'opacity:.9', text: D.citation }));

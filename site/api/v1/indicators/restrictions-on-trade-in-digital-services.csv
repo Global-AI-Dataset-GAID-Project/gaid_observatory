@@ -1,6 +1,6 @@
-# Hung, J. (2027). Restrictions on trade in digital services [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/restrictions-on-trade-in-digital-services
-# Data: OECD - Digital Services Trade Restrictiveness Index (2026), OECD Digital STRI, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
-# Chart: GAID Observatory, CC BY-NC 4.0. Data: Not confirmed: the OECD terms of use (https://www.oecd.org/en/about/terms-conditions.html) could not be read when the data were compiled
+# Hung, J. (2026). Restrictions on trade in digital services [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/restrictions-on-trade-in-digital-services
+# Data: Organisation for Economic Co-operation and Development (2026), Digital Services Trade Restrictiveness Index, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: licence not confirmed.
 Entity,Code,Year,Services trade restrictiveness index (Digital services),Electronic transactions (Digital services),Infrastructure and connectivity (Digital services),Intellectual property rights (Digital services),Other barriers affecting trade in digitally enabled services (Digital services),Payment system (Digital services)
 Angola,AGO,2014,0.7328940629959106,0.084949471,0.4364244788885117,0.06494127,0.1097719185054302,0.036806885
 Angola,AGO,2015,0.7328940629959106,0.084949471,0.4364244788885117,0.06494127,0.1097719185054302,0.036806885

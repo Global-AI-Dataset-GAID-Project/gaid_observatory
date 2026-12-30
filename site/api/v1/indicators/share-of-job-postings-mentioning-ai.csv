@@ -1,6 +1,6 @@
-# Hung, J. (2027). Share of job postings mentioning AI [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/share-of-job-postings-mentioning-ai
-# Data: Indeed Hiring Lab - AI Tracker (2026), Indeed Hiring Lab AI Tracker (AI_posting.csv, GenAI_posting.csv), processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
-# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (README and LICENSE file, https://github.com/hiring-lab/ai-tracker); cite Hiring Lab
+# Hung, J. (2026). Share of job postings mentioning AI [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/share-of-job-postings-mentioning-ai
+# Data: Indeed Hiring Lab (2026), AI Tracker, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.
 Entity,Code,Year,"Share of job postings mentioning AI-related terms, annual mean","Share of job postings mentioning generative AI terms, annual mean"
 Australia,AUS,2019,2.1621008006035103,0.0012793516377517
 Australia,AUS,2020,2.5806574281122994,0.0003051040582907

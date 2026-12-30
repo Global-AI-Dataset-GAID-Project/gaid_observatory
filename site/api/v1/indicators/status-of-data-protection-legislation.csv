@@ -1,6 +1,6 @@
-# Hung, J. (2027). Status of data protection legislation [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/status-of-data-protection-legislation
-# Data: UN Trade and Development (UNCTAD) (2026), Global Cyberlaw Tracker, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
-# Chart: GAID Observatory, CC BY-NC 4.0. Data: Not confirmed: the file states no licence, and the unctad.org terms of use could not be read when the data were compiled.
+# Hung, J. (2026). Status of data protection legislation [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/status-of-data-protection-legislation
+# Data: UN Trade and Development (2026), Global Cyberlaw Tracker, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: no licence stated by the source.
 Entity,Code,Year,Global Cyberlaw Tracker: Privacy and Data Protection legislation status
 Afghanistan,AFG,2026,0.0
 Angola,AGO,2026,2.0

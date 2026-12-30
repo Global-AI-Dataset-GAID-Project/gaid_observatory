@@ -1,6 +1,6 @@
-# Hung, J. (2027). GovTech Maturity Index [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/govtech-maturity-index
-# Data: World Bank (2025), GovTech Maturity Index (GTMI), GovTech Dataset, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
-# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0 (World Bank Data Catalog entry 0037889, https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)
+# Hung, J. (2026). GovTech Maturity Index [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/govtech-maturity-index
+# Data: World Bank (2025), GovTech Maturity Index, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC BY 4.0.
 Entity,Code,Year,WB GovTech: Overall Maturity Index (GTMI),WB GovTech: Core Government Systems Index (CGSI),WB GovTech: Digital Citizen Engagement Index (DCEI),WB GovTech: Government Technology Enablers Index (GTEI),WB GovTech: Public Service Delivery Index (PSDI)
 Afghanistan,AFG,2020,0.4418156439707031,0.3536141176470588,0.616075,0.2989639344262295,0.4986095238095238
 Afghanistan,AFG,2022,0.3536083918257264,0.4145695473251028,0.1313614678899082,0.321667600631584,0.5468349514563107

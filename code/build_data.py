@@ -18,6 +18,7 @@ import pyarrow.parquet as pq
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from registry_spec import TITLES, RULES
+import public_text as pt   # D75: units, menu entries, remarks and licence texts in plain words
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # D49: plain one-sentence chart definitions written for readers (replace the generic codebook definitions)
@@ -34,6 +35,8 @@ SITE = 'https://observatory.aiinsocietyhub.com'
 reg = pd.read_csv(os.path.join(ROOT, 'registry', 'indicators_w2v1.csv'))
 dic = pd.read_csv(os.path.join(DS, 'metadata', 'gaid_w2_v1_metric_dictionary.csv'))
 src = pd.read_csv(os.path.join(DS, 'gaid_w2_v1_sources.csv')).set_index('Source_ID')
+with open(os.path.join(ROOT, 'registry', 'source_display.json'), encoding='utf-8') as f:
+    DISPLAY = json.load(f)
 legal = pd.read_csv(os.path.join(PKG, 'codebook', 'gaid_w2_v1_legal_review.csv')).set_index('Source_ID')
 wb = pd.read_csv(os.path.join(ROOT, 'registry', 'inputs', 'wb_class.csv'))
 wb['region'] = wb.region.str.strip(); wb['income'] = wb.income.str.strip()
@@ -109,7 +112,7 @@ for _, r in reg.iterrows():
     heads = [n for n in dsub.Indicator if match_pattern(r.metric, n)]
     assert heads, (iid, r.metric)
 
-    # breakdown options (rule G2)
+    # breakdown options
     options = []          # list of dicts: key, metric, dims {dim: label}
     dims = []
     if iid in RULES:
@@ -117,7 +120,7 @@ for _, r in reg.iterrows():
         for n in dsub.Indicator:
             mm = rx.match(n)
             if mm:
-                options.append({'metric': n, 'dims': {k.replace('_', ' '): tidy(v) for k, v in mm.groupdict().items()}})
+                options.append({'metric': n, 'dims': {k.replace('_', ' '): pt.menu(iid, tidy(v)) for k, v in mm.groupdict().items()}})
         dims = [k.replace('_', ' ') for k in rx.groupindex]
         names_in = {o['metric'] for o in options}
         for h in heads:
@@ -146,11 +149,16 @@ for _, r in reg.iterrows():
             s[iso] = [[int(y), float(v)] for y, v in zip(g.Year, g.Value)]
         series[o['key']] = s
         nn = rows.Note.dropna().unique()
-        o['note'] = smart(nn[0]) if len(nn) == 1 else None
+        o['note'] = pt.note(iid, smart(nn[0])) if len(nn) == 1 else None
+        warn = pt.warning(iid, o.get('dims'), s)
+        if warn: o['warning'] = warn[2]
         if len(nn) > 1:
             notes[o['key']] = {'%s|%d' % (a, y): smart(n) for a, y, n in zip(rows.ISO3, rows.Year, rows.Note) if isinstance(n, str)}
         drow = dsub[dsub.Indicator == o['metric']].iloc[0]
-        o['unit'] = drow.Unit if isinstance(drow.Unit, str) else ''
+        raw_unit = drow.Unit if isinstance(drow.Unit, str) else ''
+        o['unit'] = pt.unit(iid, raw_unit)
+        if drow.Type == 'Categorical code':
+            o['codes'] = pt.codes(raw_unit)   # what each code means; the charts read the codes from here
         o['type'] = drow.Type
         o['definition'] = smart(drow.Definition) if isinstance(drow.Definition, str) else ''
 
@@ -204,28 +212,20 @@ for _, r in reg.iterrows():
     cov_w = sum(weight.get(i, 0) for i in hd)
     inc = {wb.income.get(i) for i in hd}
     missing_inc = [x for x in ['Low income', 'Lower middle income', 'Upper middle income', 'High income'] if x not in inc]
-    cov = '%d countries, which account for %d percent of global AI activity' % (n_countries, round(cov_w * 100))
-    if missing_inc:
-        cov += '; no %s country' % ' or '.join(x.lower() for x in missing_inc)
-    if r.source_kind.startswith('Survey, opt-in'):
-        cov += '. Opt-in or panel sample: it may not represent the national population'
-    if all_years and all_years[-1] < 2021:
-        cov += '. No value in the last five years'
+    cov = pt.coverage(n_countries, round(cov_w * 100), missing_inc, htype == 'Binary',
+                      r.source_kind.startswith('Survey, opt-in'), all_years[-1] if all_years else None)
 
     # source, licence, citation
     s_ = src.loc[r.Source_ID]
     lg = int(legal.loc[r.Source_ID, 'Group'])
-    lic_src = smart(s_.Licence)
-    s_name, s_dataset = smart(s_.Source), smart(s_.Dataset)   # curly marks in all text shown to readers
-    if lg <= 3:
-        lic = 'Chart: GAID Observatory, CC BY-NC 4.0. Data: %s' % lic_src
-    elif lg == 4:
-        lic = 'Chart and data: %s (share-alike terms of the source)' % lic_src
-    else:
-        lic = 'Data © %s, shown with attribution under the source’s terms; not licensed for reuse by the GAID Observatory.' % s_name
+    shown = DISPLAY[r.Source_ID]   # D75: plain names, link and licence text of each source
+    s_name = pt.source_name(shown.get('name') or smart(s_.Source))   # curly marks in all text shown to readers
+    s_dataset = shown.get('dataset') or smart(s_.Dataset)
+    s_url = shown.get('link') or s_.Source_URL
+    lic = pt.licence_line(lg, shown['licence'], s_name)
     url = '%s/grapher/%s' % (SITE, slug)
     data_line = '%s (%s), %s' % (s_name, s_.Source_Year, s_dataset)
-    citation = 'Hung, J. (2027). %s [Interactive chart]. GAID Observatory, AI in Society. %s' % (title, url)
+    citation = 'Hung, J. (2026). %s [Interactive chart]. GAID Observatory, AI in Society. %s' % (title, url)
     data_cite = 'Data: %s, processed by the GAID Observatory from %s' % (data_line, DATASET_CITATION)
 
     related = [x for x in reg[(reg.domain == r.domain) & (reg.indicator_id != iid)].indicator_id]
@@ -247,12 +247,13 @@ for _, r in reg.iterrows():
         'years': [all_years[0], all_years[-1]] if all_years else None,
         'countries': n_countries, 'coverage': cov,
         'source': {'id': r.Source_ID, 'name': s_name, 'year': str(s_.Source_Year), 'dataset': s_dataset,
-                   'url': s_.Source_URL, 'kind': r.source_kind, 'data_line': data_line},
-        'licence': {'group': lg, 'label': legal.loc[r.Source_ID, 'Group_label'], 'statement': lic, 'download': lg <= 3},
+                   'url': s_url, 'kind': pt.kind(r.source_kind, r.indicator_id), 'data_line': data_line},
+        'licence': {'group': lg, 'label': shown['licence'], 'text': shown['licence_text'], 'link': shown.get('licence_link', ''),
+                    'statement': lic, 'download': lg <= 3},
         'citation': citation, 'data_citation': data_cite, 'dataset_citation': DATASET_CITATION,
         'wave': WAVE, 'doi': DOI,
         'dims': dims,
-        'options': [{k: o[k] for k in ('key', 'metric', 'dims', 'unit', 'type', 'note')} for o in options],
+        'options': [{k: o[k] for k in ('key', 'metric', 'dims', 'unit', 'type', 'note', 'warning', 'codes') if k in o} for o in options],
         'default_countries': defaults, 'related': related, 'scatter_pairs': sp,
     }
     # D42: the site file stores each distinct note once (note_text) and points to it by number, because the
@@ -261,7 +262,17 @@ for _, r in reg.iterrows():
     def _ni(t):
         if t not in nidx: nidx[t] = len(note_text); note_text.append(t)
         return nidx[t]
-    site_notes = {k: {kk: _ni(t) for kk, t in v.items()} for k, v in notes.items()}
+    site_notes = {}
+    for k, v in notes.items():
+        plain = {kk: pt.note(iid, t) for kk, t in v.items()}
+        plain = {kk: _ni(t) for kk, t in plain.items() if t}
+        if plain:
+            site_notes[k] = plain
+    for o in options:
+        warn = pt.warning(iid, o.get('dims'), series[o['key']])
+        if warn:
+            at, own = '%s|%d' % warn[:2], site_notes.setdefault(o['key'], {})
+            own[at] = _ni(' '.join(x for x in (note_text[own[at]] if at in own else '', warn[3]) if x))
     full = dict(meta, series=series, notes=site_notes, note_text=note_text, names={i: names.get(i, i) for k in series for i in series[k]})
     with open(os.path.join(OUT, 'data', 'indicators', slug + '.json'), 'w') as f:
         json.dump(full, f, ensure_ascii=False, separators=(',', ':'))
@@ -279,7 +290,7 @@ for _, r in reg.iterrows():
             for i, y in keys:
                 w.writerow([names.get(i, i), i, y] + ['' if (i, y) not in look[o['key']] else repr(look[o['key']][(i, y)]) for o in options])
     else:
-        api['values'] = 'Not served: licence group %d. See the original source (%s) and the GAID dataset (%s).' % (lg, s_.Source_URL, DOI)
+        api['values'] = 'The licence of the source does not allow the GAID Observatory to pass on the values. The values are available from the source (%s) and in the GAID dataset (%s).' % (s_url, DOI)
     with open(os.path.join(OUT, 'api', 'v1', 'indicators', slug + '.json'), 'w') as f:
         json.dump(api, f, ensure_ascii=False, separators=(',', ':'))
 
@@ -299,7 +310,8 @@ for _, r in reg.iterrows():
                                                    'licence_group': lg})
 
     index.append({k: meta[k] for k in ('id', 'slug', 'title', 'question', 'domain', 'domain_label', 'section', 'unit', 'type',
-                                       'status_list', 'views', 'years', 'countries', 'licence', 'source', 'default_countries')})
+                                       'status_list', 'views', 'years', 'countries', 'licence', 'source', 'default_countries',
+                                       'citation', 'data_citation')})
     full_rows.append({'indicator_id': iid, 'slug': slug, 'title': title, 'domain': r.domain, 'headline_metric': head,
                       'breakdown_dimensions': '; '.join(dims), 'n_options': len(options), 'unit': meta['unit'], 'type': htype,
                       'views': ' '.join(views), 'opens_on': opens, 'log_allowed': log_ok, 'licence_group': lg,
@@ -308,11 +320,11 @@ for _, r in reg.iterrows():
                    'options': len(options), 'views': ' '.join(views), 'licence_group': lg})
 
 with open(os.path.join(OUT, 'api', 'v1', 'indicators.json'), 'w') as f:
-    json.dump({'wave': WAVE, 'doi': DOI, 'built': datetime.date.today().isoformat(), 'indicators': index}, f, ensure_ascii=False, indent=1)
+    json.dump({'wave': WAVE, 'doi': DOI, 'dataset_citation': DATASET_CITATION, 'built': datetime.date.today().isoformat(), 'indicators': index}, f, ensure_ascii=False, indent=1)
 for iso, items in country_latest.items():
     with open(os.path.join(OUT, 'api', 'v1', 'countries', iso + '.json'), 'w') as f:
         json.dump({'iso3': iso, 'name': names.get(iso, iso), 'region': wb.region.get(iso), 'income': wb.income.get(iso),
-                   'indicators': items}, f, ensure_ascii=False, separators=(',', ':'))
+                   'dataset_citation': DATASET_CITATION, 'doi': DOI, 'indicators': items}, f, ensure_ascii=False, separators=(',', ':'))
 pd.DataFrame(full_rows).to_csv(os.path.join(ROOT, 'registry', 'indicators_w2v1_full.csv'), index=False)
 pd.DataFrame(report).to_csv(os.path.join(ROOT, 'registry', 'build_report.csv'), index=False)
 print('indicators', len(index), 'values checked', checked, 'failures', check_failures, 'countries', len(country_latest))

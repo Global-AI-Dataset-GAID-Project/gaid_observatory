@@ -13,12 +13,13 @@ Writes into site/:
   sitemap.xml, robots.txt
 
 Run: python3 -P code/build_site.py <path to the unzipped gaid_w2_v1 folder>
-Text marked DRAFT awaits Jason Hung's approval (design/BUILD_BRIEF.md, approval items).
 """
 import sys, os, re, json, html, glob, datetime, shutil, urllib.parse
 import pandas as pd
 import markdown
 import openpyxl
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import public_text as pt
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PKG = sys.argv[1]
@@ -27,7 +28,7 @@ SITE = 'https://observatory.aiinsocietyhub.com'
 DOI = 'https://doi.org/10.7910/DVN/CO99MB'
 DATASET_CITATION_HTML = ('Hung, J. (2026). <i>Global AI Dataset (GAID) dataset w2 v1, 1946–2026</i> (Version 1) [Data set]. '
                          'Harvard Dataverse. <a href="%s">%s</a>' % (DOI, DOI))
-PUB_YEAR = '2027'          # first publication year; set the full date at launch (CITATION_AND_CREDIT.md, Section 4)
+PUB_YEAR = '2026'          # first publication year (the site opened on 30 December 2026)
 def _content_version():
     # D42: the version suffix is a fingerprint of every asset and data file, so a browser may keep a file for as long
     # as it likes and still always gets the new one after any change (rebuild after editing any asset)
@@ -50,8 +51,6 @@ pairs = pd.read_csv(os.path.join(ROOT, 'registry', 'scatter_pairs_w2v1.csv'))
 wb = pd.read_csv(os.path.join(ROOT, 'registry', 'inputs', 'wb_class.csv'))
 wb['region'] = wb.region.str.strip(); wb['income'] = wb.income.str.strip(); wb = wb.set_index('ISO3')
 src = pd.read_csv(os.path.join(PKG, 'GAID_w2_v1_dataset', 'gaid_w2_v1_sources.csv')).set_index('Source_ID')
-legal = pd.read_csv(os.path.join(PKG, 'codebook', 'gaid_w2_v1_legal_review.csv')).set_index('Source_ID')
-codebook = open(os.path.join(PKG, 'codebook', 'CODEBOOK_w2_v1.md'), encoding='utf-8').read()
 
 IND = {}
 for f in glob.glob(os.path.join(SITE_DIR, 'data', 'indicators', '*.json')):
@@ -196,51 +195,28 @@ def cat_labels(o):
         return {1.0: 'Listed', 0.0: 'Not listed'}
     if o['type'] != 'Categorical code':
         return None
-    u = o['unit'] or ''
-    m = re.search(r'\(([^)]*)\)', u)
-    inner = m.group(1) if m else u
-    out = {}
-    for p in inner.split(','):
-        r = re.match(r'^\s*(-?\d+(?:\.\d+)?)\s*=?\s*(.*)$', p)
-        if r and re.search('[a-z]', r.group(2), re.I) and not re.match(r'(or|and)\s', r.group(2).strip(), re.I):
-            lab = r.group(2).strip()
-            out[float(r.group(1))] = lab[0].upper() + lab[1:]
-    return out
-
-
-# ── codebook source notes (Section 9) ──────────────────────────────
-SEC9 = codebook[codebook.index('## Section 9: Source Notes'):]
-NOTES = {}
-for blk in re.split(r'\n### ', SEC9)[1:]:
-    head, _, body = blk.partition('\n')
-    sid = head.replace('\\_', '_').strip()
-    paras = [p.strip() for p in body.strip().split('\n\n') if p.strip() and not p.strip().startswith('- ') and not p.startswith('## ')]
-    NOTES[sid] = [smart(p.replace('\\_', '_').replace('\\*', '*')) for p in paras]
+    return {float(k): v for k, v in o.get('codes') or []}
 
 
 # D49: the codebook's technical source notes are replaced on the site by plain summaries written for readers
 _ss = os.path.join(ROOT, 'registry', 'source_summaries.json')
 SOURCE_SUMMARY = json.load(open(_ss, encoding='utf-8')) if os.path.exists(_ss) else {}
-
-
-def reader_note(t):
-    """D49: the note GAID attaches to every value, shown only when it tells a reader something (not table, column or code names),
-    with a capital first letter."""
-    if not t or re.search(r'\btable\b|\bcolumn\b|\bmetric\b|SDMX|WDI series|_[a-z]', t):
-        return ''
-    t = t.strip()
-    return t[0].upper() + t[1:]
+DISPLAY = json.load(open(os.path.join(ROOT, 'registry', 'source_display.json'), encoding='utf-8'))   # plain names and licences of the sources
 
 
 def source_text(sid):
-    t = SOURCE_SUMMARY.get(sid)
-    body = '<p>%s</p>' % e(t) if t else ''.join('<p>%s</p>' % md_inline(p) for p in NOTES.get(sid, []))
-    return body + ('<p>The full technical record of how this source was read and checked is in the '
-                   '<a href="%s">GAID codebook</a>, Section 9, on Harvard Dataverse.</p>' % DOI)
+    return '<p>%s</p>' % e(SOURCE_SUMMARY[sid]) + (
+        '<p>The <a href="%s">codebook of the GAID dataset</a> on Harvard Dataverse explains how the data from this source were collected and checked.</p>' % DOI)
 
 
-def md_inline(t):
-    return markdown.markdown(t).replace('<p>', '').replace('</p>', '')
+def licence_text(sid):
+    d = DISPLAY[sid]
+    t = e(d['licence_text'])
+    return t + (' <a href="%s" rel="noopener">Read the terms</a>.' % e(d['licence_link']) if d.get('licence_link') else '')
+
+
+def web_link(u):
+    return '<a href="%s" rel="noopener">%s</a>' % (e(u), e(u)) if u else ''
 
 
 # ── page template ──────────────────────────────────────────────────
@@ -295,8 +271,9 @@ def build_menus():
     search = ('<div class="mm mm-wide" id="menu-search" hidden%s>' % bg(MENU_SEARCH_IMG) + MM_BG + '<div class="mm-search"><p class="mm-label">Search the Observatory</p>'
               '<div id="mm-search-ui"></div><noscript><form action="/search/"><input name="q" type="search"></form></noscript></div></div>')
     mtoc = [('How indicators are selected', '/methodology/')]
-    for h in ['1. Why the Observatory selects indicators', '3. Stage 1: eligibility gates', '4. Stage 2: selection by question',
-              '5. Result for wave 2, version 1', '6. What happens to the metrics that are not selected', '8. Reproducing the selection']:
+    for h in ['1. Why the Observatory selects indicators', '3. Step 1: Which measures are eligible',
+              '4. Step 2: One measure for each question', '5. The 87 selected indicators',
+              '6. What happens to the metrics that are not selected', '8. Data and code']:
         mtoc.append((h.split('. ', 1)[1].capitalize() if False else h.split('. ', 1)[1], '/methodology/#' + toc_id(h)))
     mtoc.append(('GAID codebook on Harvard Dataverse', DOI))
     def small(mid, label, items):
@@ -316,15 +293,20 @@ NAV = [('Topics', '/topics/', 'menu-topics'), ('Countries', '/country/', 'menu-c
 MENUS = None
 
 
-def scholar_tags(title, url, extra=''):
+def bib_text(t):
+    """BibTeX reads & % $ # _ as commands, so each one takes a backslash in a title or note."""
+    return re.sub(r'([&%$#_])', r'\\\1', t)
+
+
+def scholar_tags(title, url, extra='', date=None):
     return ('<meta name="citation_title" content="%s">\n<meta name="citation_author" content="Hung, Jason">\n'
             '<meta name="citation_publication_date" content="%s">\n'
             '<meta name="citation_technical_report_institution" content="GAID Observatory, AI in Society">\n'
             '<meta name="citation_fulltext_html_url" content="%s">\n<meta name="citation_language" content="en">\n%s'
-            % (e(title), PUB_YEAR, e(url), extra))
+            % (e(title), (date or PUB_YEAR).replace('-', '/'), e(url), extra))
 
 
-def page(path, title, body, desc='', active=None, head_extra='', scripts='', scholar=None, typewriter=False, search_body=True, image=None):
+def page(path, title, body, desc='', active=None, head_extra='', scripts='', scholar=None, typewriter=False, search_body=True, image=None, main_class='wrap'):
     url = SITE + path
     # link preview: a chart page shows its own chart, every other page the site image (made by code/preview_images.mjs)
     img, img_alt = image or ('site', 'The globe of the GAID Observatory, AI in Society')
@@ -336,7 +318,7 @@ def page(path, title, body, desc='', active=None, head_extra='', scripts='', sch
                   '<li><a href="%s">%s</a></li>' % (h, t) for t, h, m in NAV)
     desc = e(desc or 'GAID Observatory: AI data for every country, from the Global AI Dataset (GAID) wave 2.')
     doc = '''<!DOCTYPE html>
-<html lang="en-GB" class="eos">
+<html lang="en-GB" class="eos nyx">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -347,14 +329,14 @@ def page(path, title, body, desc='', active=None, head_extra='', scripts='', sch
 <meta property="og:description" content="%(desc)s">
 <meta property="og:type" content="website">
 <meta property="og:url" content="%(url)s">
-<meta property="og:site_name" content="GAID Observatory, AI in Society">
+<meta property="og:site_name" content="GAID Observatory">
 <meta property="og:image" content="%(site)s/previews/%(img)s.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="%(img_alt)s">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="%(site)s/previews/%(img)s.png">
-<meta name="theme-color" content="#F0EBE0">
+<meta name="theme-color" content="#080808">
 <link rel="icon" href="/assets/brand/ais-logo-32.png" sizes="32x32">
 <link rel="icon" href="/assets/brand/ais-logo-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="/assets/brand/ais-logo-192.png">
@@ -363,15 +345,16 @@ def page(path, title, body, desc='', active=None, head_extra='', scripts='', sch
 <link rel="stylesheet" href="/assets/style.css?v=%(v)s">
 <script src="/assets/theme.js?v=%(v)s"></script>
 <script src="/assets/nav.js?v=%(v)s" defer></script>
+<script src="/assets/subscribe.js?v=%(v)s" defer></script>
 %(head_extra)s</head>
 <body%(tw)s>
 <header class="site%(hc)s">
   <div class="utility">
     <div class="uleft"><a class="ulogo" href="https://aiinsocietyhub.com/" title="AI in Society"><img src="/assets/brand/ais-logo-96.png" alt="AI in Society logo" width="30" height="30"></a>
-    <a class="ubar" href="https://aiinsocietyhub.com/">Subscribe</a></div>
+    <a class="ubar" href="https://aiinsocietyhub.com/" data-subscribe>Subscribe</a></div>
     <div class="uright">
       <span class="ubar">Global Edition</span>
-      <button id="theme-toggle" title="Toggle theme">Νύξ</button>
+      <button id="theme-toggle" title="Toggle theme">Ἠώς</button>
       <a class="donate-top" href="/donate/">Donate</a>
     </div>
   </div>
@@ -381,11 +364,11 @@ def page(path, title, body, desc='', active=None, head_extra='', scripts='', sch
   </div>
   <nav class="top" aria-label="Main"><ul>%(nav)s</ul>%(menus)s</nav>
 </header>
-%(intro)s<main class="wrap"%(pf)s>
+%(intro)s<main class="%(mc)s"%(pf)s>
 %(body)s
 </main>
 <footer class="site"><div class="wrap">
-  <p>GAID Observatory · Data: <a href="%(doi)s">Global AI Dataset (GAID) w2 v1, Harvard Dataverse</a> ·
+  <p>GAID Observatory · Data: <a href="%(doi)s">%(gaid_name)s, wave 2, version 1, Harvard Dataverse</a> ·
   <a href="/cite/">How to cite</a> · <a href="/api/">API</a> · <a href="/all/">All pages</a> ·
   part of <a href="https://aiinsocietyhub.com/">AI in Society</a>.</p>
 </div>
@@ -396,7 +379,8 @@ def page(path, title, body, desc='', active=None, head_extra='', scripts='', sch
 </html>
 ''' % dict(title=e(title), desc=desc, url=e(url), site=SITE, img=img, img_alt=e(img_alt), scholar=scholar or '', v=VERSION, head_extra=head_extra,
            tw=' class="typewriter"' if typewriter else '', nav=nav, body=body, doi=DOI, scripts=scripts,
-           pf=' data-pagefind-body' if search_body else '', menus=MENUS,
+           gaid_name='GAID dataset' if 'Global AI Dataset (GAID)' in body else 'Global AI Dataset (GAID)',
+           pf=' data-pagefind-body' if search_body else '', menus=MENUS, mc=main_class,
            intro=('<script src="/assets/intro.js?v=%s"></script>\n' % VERSION) if path == '/' else '',
            hc='' if path == '/' else ' compact',
            brandhref='https://aiinsocietyhub.com/' if path == '/' else '/')   # D50: once compact, the whole title links to the Observatory home   # D44: every page except the home page opens with the compact header
@@ -419,13 +403,123 @@ def card(iid, extra_q=None, href=None, label=None):
 def apa_source(sid):
     s = src.loc[sid]
     url = s.Source_URL if isinstance(s.Source_URL, str) else ''
-    return '%s (%s). <i>%s</i> [Data set]. %s' % (e(smart(s.Source)), e(str(s.Source_Year)), e(smart(s.Dataset)),
+    return '%s (%s). <i>%s</i> [Data set]. %s' % (e(pt.source_name(smart(s.Source))), e(str(s.Source_Year)), e(smart(s.Dataset)),
                                                  '<a href="%s">%s</a>' % (e(url), e(url)) if url else '')
 
 
-PENDING_ESSAY = ('<div class="pending"><b>Essay to come.</b> Each topic page carries an essay of about 400 to 700 words: '
-                 'what the domain measures, what the data show, the limits of the data, and References. '
-                 'The essay is drafted from the GAID data, rewritten by Jason Hung and published only after his approval.</div>')
+# D56: line icons of the topic article frame
+def icon(d, fill=False):
+    return ('<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" %s><path d="%s"/></svg>'
+            % ('fill="currentColor"' if fill else 'fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"', d))
+I_LIST = icon('M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01')
+I_FOLD = icon('M15 5l-7 7 7 7')
+I_QUOTE = icon('M5 7h5v5c0 3-1.6 5-4.4 6l-.6-1.6c1.5-.7 2.3-1.8 2.4-3.4H5zM14 7h5v5c0 3-1.6 5-4.4 6l-.6-1.6c1.5-.7 2.3-1.8 2.4-3.4H14z', True)
+I_SHARE = icon('M13.5 5l7 6.5-7 6.5v-4c-4.8 0-7.8 1.3-10 4.6.6-5 3.4-9 10-9.4z')
+I_PRINT = icon('M7 8V4h10v4M7 17H4V8.5h16V17h-3M7 13.5h10V20H7z')
+I_CLOCK = icon('M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17zM12 7.5V12l3 2')
+I_BOOK = icon('M5 17.5V6.5A2.5 2.5 0 0 1 7.5 4H19v16H7.5A2.5 2.5 0 0 1 5 17.5zM5 17.5A2.5 2.5 0 0 1 7.5 15H19')
+
+# D56, D70: the finalised topic articles, one file per domain in registry/topic_articles. "#" marks the title, "##" a
+# heading, "###" a subheading and *asterisks* italics; every other line is one paragraph. The wording is final, so a page
+# shows each text exactly as the file holds it.
+ARTICLE_IDS = ['measures', 'findings', 'limits', 'references']
+
+
+def article_line(t):
+    t = re.sub(r'\*([^*]+)\*', r'<i>\1</i>', e(t))
+    return re.sub(r'https?://[^\s<]*[^\s<.,)]', lambda m: '<a href="%s">%s</a>' % (m[0], m[0]), t)
+
+
+def article_parts(dom):
+    """The title of the article and its four parts, as (id, heading, HTML)."""
+    title, parts = '', []
+    for line in open(os.path.join(ROOT, 'registry', 'topic_articles', dom + '.md'), encoding='utf-8').read().split('\n'):
+        if line.startswith('### '):
+            parts[-1][1].append('<h3>%s</h3>' % article_line(line[4:]))
+        elif line.startswith('## '):
+            parts.append((line[3:], []))
+        elif line.startswith('# '):
+            title = line[2:]
+        elif line:
+            parts[-1][1].append('<p>%s</p>' % article_line(line))
+    assert title == DOMAIN_LABEL[dom] and len(parts) == 4 and parts[3][0] == 'References', dom
+    return [(i, h, '\n'.join(html)) for i, (h, html) in zip(ARTICLE_IDS, parts)]
+
+
+# The bibliographic record of each topic article. Title, date and DOI are typed here once; the Google Scholar tags,
+# the JSON-LD record, the citation on the page and the BibTeX file all read them from here.
+#   title: the title of the article (without one, the name of the domain)
+#   date:  first publication date as YYYY-MM-DD (without one, PUB_YEAR, and the page shows no publication date)
+#   doi:   the DOI of the article, for example 10.5281/zenodo.123 (without one, no DOI is shown)
+ARTICLES = {
+    'adoption': {'title': 'Adoption of artificial intelligence across countries', 'date': '2026-12-30'},
+    'composite_indices': {'title': 'Composite indices of AI preparedness, innovation and the digital economy across countries', 'date': '2026-12-30'},
+    'compute_infrastructure': {'title': 'Compute infrastructure for artificial intelligence across countries', 'date': '2026-12-30'},
+    'data_governance': {'title': 'Data governance and personal data protection across countries', 'date': '2026-12-30'},
+    'digital_foundations': {'title': 'Internet access and internet speed across countries', 'date': '2026-12-30'},
+    'energy_environment': {'title': 'Electricity demand and clean electricity across countries', 'date': '2026-12-30'},
+    'inclusion': {'title': 'Gender gaps in internet use and mobile phone ownership across countries', 'date': '2026-12-30'},
+    'international_cooperation': {'title': 'International cooperation on artificial intelligence', 'date': '2026-12-30'},
+    'investment': {'title': 'Investment in artificial intelligence across countries', 'date': '2026-12-30'},
+    'labour': {'title': 'Artificial intelligence and the labour market across countries', 'date': '2026-12-30'},
+    'military_ai': {'title': 'Positions of states on military artificial intelligence', 'date': '2026-12-30'},
+    'models_benchmarks': {'title': 'Artificial intelligence models and benchmarks across countries', 'date': '2026-12-30'},
+    'open_source_developers': {'title': 'Open source software and developers across countries', 'date': '2026-12-30'},
+    'patents': {'title': 'Patents for artificial intelligence across countries', 'date': '2026-12-30'},
+    'policy_regulation': {'title': 'Policy and regulation of artificial intelligence across countries', 'date': '2026-12-30'},
+    'public_opinion': {'title': 'Public opinion on artificial intelligence across countries', 'date': '2026-12-30'},
+    'public_sector_ai': {'title': 'Artificial intelligence in the public sector across countries', 'date': '2026-12-30'},
+    'research': {'title': 'Research on artificial intelligence across countries', 'date': '2026-12-30'},
+    'responsible_ai': {'title': 'Responsible artificial intelligence across countries', 'date': '2026-12-30'},
+    'semiconductors_supply_chain': {'title': 'Semiconductors and the semiconductor supply chain across countries', 'date': '2026-12-30'},
+    'talent_education': {'title': 'Talent and education for artificial intelligence across countries', 'date': '2026-12-30'},
+    'trade': {'title': 'Trade in digital goods and services across countries', 'date': '2026-12-30'},
+}
+ORCID = 'https://orcid.org/0000-0002-0267-3925'
+
+
+def article_record(dom):
+    a = ARTICLES.get(dom, {})
+    r = dict(title=a.get('title') or DOMAIN_LABEL[dom], date=a.get('date') or '', doi=a.get('doi') or '', path='/topics/%s/' % dom)
+    r['url'] = SITE + r['path']
+    r['year'] = r['date'][:4] or PUB_YEAR
+    r['link'] = 'https://doi.org/' + r['doi'] if r['doi'] else r['url']
+    return r
+
+
+def long_date(iso):
+    """2027-01-03 as 3 January 2027."""
+    d = datetime.date.fromisoformat(iso)
+    return '%d %s' % (d.day, d.strftime('%B %Y'))
+
+
+# D61. The hidden schema.org record of every authored page. It names Jason Hung with his ORCID, so that a database can
+# tell him from other people of the same name.
+AUTHOR = {'@type': 'Person', '@id': ORCID, 'name': 'Jason Hung', 'givenName': 'Jason', 'familyName': 'Hung',
+          'identifier': {'@type': 'PropertyValue', 'propertyID': 'ORCID', 'value': ORCID}}
+PUBLISHER = {'@type': 'Organization', 'name': 'GAID Observatory, AI in Society', 'url': SITE + '/'}
+DATASET_NAME = 'Global AI Dataset (GAID) dataset w2 v1, 1946–2026'
+# a pointer to the dataset, typed CreativeWork: only the Data page describes the dataset itself (type Dataset)
+DATASET_REF = {'@type': 'CreativeWork', '@id': DOI, 'name': DATASET_NAME, 'author': {'@type': 'Person', '@id': ORCID, 'name': 'Jason Hung'}, 'url': DOI}
+
+
+def ld_script(ld):
+    return '<script type="application/ld+json">%s</script>\n' % json.dumps(dict({'@context': 'https://schema.org'}, **ld), ensure_ascii=False).replace('</', '<\\/')
+
+
+def work_record(kind, title, url, date=None, link=None, based_on=None, **more):
+    return dict({'@type': kind, '@id': link or url, 'headline': title, 'name': title, 'author': AUTHOR, 'publisher': PUBLISHER,
+                 'datePublished': date or PUB_YEAR, 'inLanguage': 'en-GB', 'isAccessibleForFree': True, 'url': url,
+                 'mainEntityOfPage': url, 'isBasedOn': based_on or DATASET_REF}, **more)
+
+
+def article_head(r):
+    """Google Scholar tags and a schema.org record with the ORCID of the author."""
+    more = {'identifier': {'@type': 'PropertyValue', 'propertyID': 'DOI', 'value': r['doi']}} if r['doi'] else {}
+    extra = '<meta name="citation_doi" content="%s">\n' % e(r['doi']) if r['doi'] else ''
+    extra += ld_script(work_record('ScholarlyArticle', r['title'], r['url'], r['date'], r['link'], **more))
+    return scholar_tags(r['title'], r['url'], extra, r['date'])
+
 
 # ── chart pages ────────────────────────────────────────────────────
 PAIRS_OF = {i: [p for p in pairs.to_dict('records') if i in (p['x_indicator'], p['y_indicator'])] for i in ORDER}
@@ -436,38 +530,33 @@ for iid in ORDER:
     o0 = d['options'][0]
     s = d['source']
     lg = d['licence']['group']
-    know = ['<li>%s</li>' % e(d['subtitle'])]
-    know.append('<li>Unit: %s.</li>' % e(d['unit']))
-    know.append('<li>Coverage: %s.</li>' % e(d['coverage']))
+    subtitle = d['subtitle']
+    know = ['<li>%s. The <a href="/methodology/">methodology page</a> explains how the GAID Observatory estimates each country’s share of global AI activity.</li>' % e(d['coverage'])]
     if not o0.get('note') and d['notes'].get('m0'):
-        know.append('<li>Some values carry a short remark from the source, such as a sample size, an estimate range or an edition year. Point at a value on the chart to read it.</li>')
+        know.append('<li>Some values have a short remark, such as the sample size of a survey, the range of an estimate or the year of an edition. Point at a value on the chart to read the remark.</li>')
     if d['status_list']:
-        know.append('<li>Lists of signatories, members or endorsements record the countries listed. A country that is not listed has no value in GAID, because a list may be incomplete or still open; the chart shows it as “Not listed”, never as “No”.</li>')
+        know.append('<li>“Not listed” means that a country is not on the list of the source. A list can be incomplete, and more countries may join later, so “Not listed” does not mean that a country refused to join.</li>')
     if d['rank']:
-        know.append('<li>This indicator is a rank: 1 is the highest position.</li>')
+        know.append('<li>The values are ranks, and rank 1 is the highest position.</li>')
     if len(d['options']) > 1:
-        know.append('<li>The menus above the chart offer %d versions of these figures, broken down by %s. The chart first shows the main figure.</li>'
-                    % (len(d['options']), e(', '.join(x.lower() for x in d['dims']))))
-    know.append('<li>Values are shown as the source published them, without rescaling, imputation or interpolation, and GAID publishes no regional or world totals (codebook, Section 4).</li>')
+        names = ['“%s”' % x for x in d['dims']]
+        know.append('<li>Use the %s %s above the chart to see more data from the same source.</li>'
+                    % ('menu' if len(names) == 1 else 'menus', e(' and '.join(names))))
+    know.append('<li>The chart shows the values that the source published. The GAID Observatory does not estimate missing values and does not calculate totals for regions or for the world.</li>')
     yrs = d['years']
-    details = [('Indicator', '%s (%s)' % (e(d['title']), iid)), ('Question', e(d['question'])), ('Unit', e(d['unit'])),
+    details = [('Unit', e(pt.shown_unit(d['unit']))),
                ('Years', '%d to %d' % tuple(yrs) if yrs[0] != yrs[1] else str(yrs[0])),
-               ('Countries and territories', str(d['countries'])), ('Coverage', e(d['coverage'])),
-               ('Kind of source', e(s['kind'])), ('Licence', 'Group %d, %s. %s' % (lg, e(d['licence']['label']), e(d['licence']['statement']))),
-               ('Domain', '<a href="/topics/%s/">%s</a> (%s)' % (d['domain'], e(d['domain_label']), e(d['section']))),
-               ('Dataset', 'GAID wave 2, version 1 (released 3 December 2026)')]
-    srow = src.loc[s['id']]
-    proc = source_text(s['id'])
-    sources_html = ('<dl><dt>Source</dt><dd>%s</dd><dt>Dataset</dt><dd>%s</dd><dt>Link</dt><dd>%s</dd><dt>Licence as stated</dt><dd>%s</dd>'
-                    + ('<dt>Source details</dt><dd>%s</dd>' % e(reader_note(o0['note'])) if reader_note(o0.get('note')) else '') + '</dl>'
-                    '<h3 class="lbl" style="margin-top:1.2rem">How GAID processed the data</h3>%s'
-                    '<p>General rules: <a href="/methodology/">methodology</a> and the GAID codebook, Section 4. Source page: '
-                    '<a href="/sources/%s/">%s</a>.</p>') % (
-        e(s['name']), e(s['dataset']), '<a href="%s" rel="noopener">%s</a>' % (e(s['url']), e(s['url'])) if s['url'] else '',
-        e(smart(srow.Licence)), proc, s['id'], e(s['name']))
+               ('Countries and territories', str(d['countries'])),
+               ('Kind of source', e(s['kind'])),
+               ('Topic', '<a href="/topics/%s/">%s</a>' % (d['domain'], e(d['domain_label']))),
+               ('Dataset', 'GAID wave 2, version 1, released on 3 December 2026')]
+    sources_html = ('<dl><dt>Source</dt><dd>%s</dd><dt>Dataset</dt><dd>%s</dd><dt>Link</dt><dd>%s</dd><dt>Licence</dt><dd>%s</dd></dl>'
+                    '<h3 class="lbl" style="margin-top:1.2rem">About the source</h3>%s'
+                    '<p><a href="/sources/%s/">All charts from this source</a></p>') % (
+        e(s['name']), e(s['dataset']), web_link(s['url']), licence_text(s['id']), source_text(s['id']), s['id'])
     bib = ('@misc{hung_%s,\n  author = {Hung, Jason},\n  title = {%s},\n  year = {%s},\n  howpublished = {Interactive chart, GAID Observatory, AI in Society},\n'
            '  url = {%s%s},\n  note = {Data: %s. GAID dataset w2 v1, doi:10.7910/DVN/CO99MB}\n}\n') % (
-        slug.replace('-', '_')[:40], d['title'], PUB_YEAR, SITE, path, s['data_line'])
+        slug.replace('-', '_')[:40], bib_text(d['title']), PUB_YEAR, SITE, path, bib_text(s['data_line']))
     os.makedirs(os.path.join(SITE_DIR, 'grapher', slug), exist_ok=True)
     open(os.path.join(SITE_DIR, 'grapher', slug, 'citation.bib'), 'w', encoding='utf-8').write(bib)
     related = []
@@ -481,36 +570,40 @@ for iid in ORDER:
     # approved form (design/CITATION_AND_CREDIT.md, Section 3); the address follows once, after the retrieval date
     cite_text = 'Hung, J. (%s). <i>%s</i> [Interactive chart]. GAID Observatory, AI in Society.' % (PUB_YEAR, e(d['title']))
     body = '''<div class="chart-head">
-<p class="crumbs"><a href="/topics/">Topics</a> › %(section)s › <a href="/topics/%(domain)s/">%(dlabel)s</a></p>
+<p class="crumbs"><a href="/topics/">Topics</a> › %(section)s<a href="/topics/%(domain)s/">%(dlabel)s</a></p>
 <h1>%(title)s</h1>
 <p class="author-line">Jason Hung</p>
 <p class="subtitle">%(subtitle)s</p>
 <p class="question">%(question)s</p>
 </div>
-<div id="grapher" data-slug="%(slug)s" data-site="%(site)s"><noscript><p>This interactive chart needs JavaScript. The data are described below and can be obtained from the <a href="%(doi)s">GAID dataset</a>.</p></noscript></div>
+<div id="grapher" data-slug="%(slug)s" data-site="%(site)s"><noscript><p>This interactive chart needs JavaScript. The text below describes the data, and the <a href="%(doi)s">Global AI Dataset (GAID)</a> has the values.</p></noscript></div>
 <div class="below">
 <section><h2>What you should know about this data</h2><div class="divider"></div><ul>%(know)s</ul></section>
 <section><h2>Data details</h2><div class="divider"></div><dl>%(details)s</dl></section>
-<section><h2>Sources and processing</h2><div class="divider"></div>%(sources)s</section>
+<section><h2>Source of the data</h2><div class="divider"></div>%(sources)s</section>
 <section><h2>How to cite this chart</h2><div class="divider"></div>
 <div class="cite-box" id="cite-chart">%(cite)s Retrieved <span class="retrieved"></span>, from %(site)s/grapher/%(slug)s</div>
 <div class="cite-box">%(datacite)s</div>
 <p><button class="btn small" data-copy="cite-chart">Copy citation</button> <a class="btn small" href="%(path)scitation.bib" download>BibTeX</a></p>
-<p class="note">Please cite both the chart and the original data source. The chart is by Jason Hung; the data remain the work of %(sname)s.</p>
+<p class="note">Please cite both the chart and the source of the data.</p>
 </section>
 <section><h2>Related charts</h2><div class="divider"></div><div class="cards">%(related)s</div></section>
 <section class="refs"><h2>References</h2><div class="divider"></div><p>%(apa)s</p><p>%(gaid)s</p></section>
-</div>''' % dict(section=e(d['section']), domain=d['domain'], dlabel=e(d['domain_label']), title=e(d['title']),
-                 subtitle=e(d['subtitle']), question=e(d['question']), slug=slug, site=SITE, doi=DOI, know=''.join(know),
+</div>''' % dict(section='' if d['section'] == d['domain_label'] else e(d['section']) + ' › ', domain=d['domain'], dlabel=e(d['domain_label']), title=e(d['title']),
+                 subtitle=e(subtitle), question=e(d['question']), slug=slug, site=SITE, doi=DOI, know=''.join(know),
                  details=''.join('<dt>%s</dt><dd>%s</dd>' % x for x in details), sources=sources_html, cite=cite_text,
-                 datacite=e(d['data_citation']), path=path, sname=e(s['name']), related=''.join(related),
+                 datacite=e(d['data_citation']), path=path, related=''.join(related),
                  apa=apa_source(s['id']), gaid=DATASET_CITATION_HTML)
     # D42: the chart's scripts and data start downloading with the page head, all in parallel
     pre = ''.join('<link rel="preload" href="%s?v=%s" as="fetch" crossorigin="anonymous">\n' % (u, VERSION) for u in
                   ('/data/indicators/%s.json' % slug, '/data/countries.json', '/assets/vendor/world.json', '/data/scatter_pairs.json'))
     pre += '<link rel="preload" href="/assets/vendor/d3.min.js?v=%s" as="script">\n<link rel="preload" href="/assets/chart.js?v=%s" as="script">\n' % (VERSION, VERSION)
-    page(path, '%s | GAID Observatory' % d['title'], body, desc=d['question'] + ' ' + d['subtitle'][:200], active='Topics',
-         scholar=scholar_tags(d['title'], SITE + path), head_extra=pre,
+    page(path, '%s | GAID Observatory' % d['title'], pt.one_introduction(body), desc=d['question'] + ' ' + d['subtitle'][:200], active='Topics',
+         scholar=scholar_tags(d['title'], SITE + path, ld_script(work_record(
+             'CreativeWork', d['title'], SITE + path, genre='Interactive chart', description=d['question'],
+             image='%s/previews/%s.png' % (SITE, slug),
+             based_on=[DATASET_REF, dict({'@type': 'CreativeWork', 'name': s['dataset'], 'creator': {'@type': 'Organization', 'name': s['name']}},
+                                         **({'url': s['url']} if s['url'] else {}))]))), head_extra=pre,
          image=(d['slug'], 'Chart: %s. Data source: %s (%s).' % (d['title'], d['source']['name'], d['source']['year'])),
          scripts='<script src="/assets/vendor/d3.min.js?v=%s"></script>\n<script src="/assets/chart.js?v=%s"></script>\n<script src="/assets/page.js?v=%s"></script>' % (VERSION, VERSION, VERSION))
 
@@ -548,26 +641,48 @@ for dom, ids in DOMAIN_IDS.items():
                     href='/grapher/%s/?tab=scatter&pair=%d' % (IND[host]['slug'], k), label='Scatter plot')
     rel = [x for x in SECTIONS[SECTION_OF[dom]] if x != dom]
     reld = ''.join('<li><a href="/topics/%s/">%s</a></li>' % (x, e(DOMAIN_LABEL[x])) for x in rel) or '<li>No other domain in this section.</li>'
-    sids = []
-    for i in ids:
-        if IND[i]['source']['id'] not in sids:
-            sids.append(IND[i]['source']['id'])
-    refs = ''.join('<p>%s</p>' % apa_source(x) for x in sorted(sids, key=lambda x: src.loc[x].Source)) + '<p>%s</p>' % DATASET_CITATION_HTML
-    cite = 'Hung, J. (%s). <i>%s</i> [Topic page]. GAID Observatory, AI in Society. %s%s' % (PUB_YEAR, e(lab), SITE, path)
-    body = '''<div class="page-title"><p class="crumbs"><a href="/topics/">Topics</a> › %(sec)s</p><h1>%(lab)s</h1><p class="author-line">Jason Hung</p></div>
-<div class="prose">%(pending)s</div>
-<h2 class="sec-title">Key questions</h2><div class="divider"></div><ul class="ind-list">%(qs)s</ul>
-<h2 class="sec-title">All charts in this domain</h2><div class="divider"></div><div class="cards">%(cards)s</div>
-%(sp)s
-<h2 class="sec-title">Related domains</h2><div class="divider"></div><ul class="ind-list">%(reld)s</ul>
-<h2 class="sec-title">How to cite this page</h2><div class="divider"></div><div class="cite-box" id="cite-topic">%(cite)s</div>
-<p><button class="btn small" data-copy="cite-topic">Copy citation</button></p>
-<section class="refs"><h2 class="sec-title">References</h2><div class="divider"></div>%(refs)s</section>''' % dict(
-        sec=e(SECTION_OF[dom]), lab=e(lab), pending=PENDING_ESSAY, qs=qs, cards=cards,
-        sp=('<h2 class="sec-title">Scatter plots</h2><div class="divider"></div><div class="cards">%s</div>' % spc) if spc else '',
-        reld=reld, cite=cite, refs=refs)
-    page(path, '%s | GAID Observatory' % lab, body, desc='%s: %d indicators from the Global AI Dataset (GAID) wave 2.' % (lab, len(ids)),
-         active='Topics', scholar=scholar_tags(lab, SITE + path), scripts='<script src="/assets/page.js?v=%s"></script>' % VERSION)
+    rec = article_record(dom)
+    cite = 'Hung, J. (%s). <i>%s</i> [Topic page]. GAID Observatory, AI in Society. %s' % (rec['year'], e(rec['title']), rec['link'])
+    os.makedirs(os.path.join(SITE_DIR, 'topics', dom), exist_ok=True)
+    open(os.path.join(SITE_DIR, 'topics', dom, 'citation.bib'), 'w', encoding='utf-8').write(
+        '@misc{hung_topic_%s,\n  author = {Hung, Jason},\n  title = {%s},\n  year = {%s},\n  howpublished = {Topic page, GAID Observatory, AI in Society},\n%s  url = {%s}\n}\n'
+        % (dom, bib_text(rec['title']), rec['year'], '  doi = {%s},\n' % rec['doi'] if rec['doi'] else '', rec['url']))
+    text = article_parts(dom)
+    parts = [(a, b, c, 'prose') for a, b, c in text[:3]]
+    parts += [('questions', 'Key questions', '<ul class="ind-list">%s</ul>' % qs, ''),
+              ('charts', 'All charts in this domain', '<div class="cards">%s</div>' % cards, 'tp-wide')]
+    if spc:
+        parts.append(('scatter-plots', 'Scatter plots', '<div class="cards">%s</div>' % spc, 'tp-wide'))
+    parts += [('related', 'Related domains', '<ul class="ind-list">%s</ul>' % reld, ''),
+              ('cite', 'How to cite this page', '<div class="cite-box" id="cite-topic">%s</div><p><button class="btn small" data-copy="cite-topic">Copy citation</button> <a class="btn small" href="%scitation.bib" download>BibTeX</a></p>' % (cite, path), ''),
+              text[3] + ('refs',)]
+    toc = ''.join('<li><a href="#%s" data-t="%s"><span>%s</span></a></li>' % (a, e(b), e(b)) for a, b, _, _ in parts)
+    secs = '\n'.join('<section class="tp-sec %s" id="%s"><h2>%s</h2>%s</section>' % (k, a, e(b), c) for a, b, c, k in parts)
+    date = '<span class="tp-date">%s%s</span>' % (I_CLOCK, long_date(rec['date'])) if rec['date'] else ''
+    body = '''<div class="tp-bar" id="tp-bar" data-pagefind-ignore inert><div class="tp-bar-in">
+<button class="tp-tool tp-bar-list" type="button" aria-controls="tp-toc" aria-expanded="false" aria-label="In this article" title="In this article">%(i_list)s</button>
+<a class="tp-bar-title" href="#article">%(title)s</a>
+<span class="tp-said" role="status"></span>
+<a class="tp-tool" href="#cite" aria-label="Cite this article" title="Cite this article">%(i_quote)s</a>
+<button class="tp-tool" type="button" id="tp-share" aria-label="Share this article" title="Share this article">%(i_share)s</button>
+<button class="tp-tool" type="button" id="tp-print" aria-label="Print this article" title="Print this article">%(i_print)s</button>
+</div></div>
+<div class="tp-band"><p class="crumbs"><a href="/">Home</a> › <a href="/topics/">Topics</a> › %(sec)s</p></div>
+<article class="tp-sheet" id="article">
+<header class="page-title tp-head"><h1>%(title)s</h1>
+<p class="author-line">By Jason Hung</p>
+<p class="tp-meta">%(date)s<a href="#cite">%(i_book)sCite this article</a></p></header>
+<div class="tp-grid">
+<div class="tp-side" data-pagefind-ignore><nav class="tp-toc" id="tp-toc" aria-label="In this article">
+<button class="tp-toc-head" type="button" aria-controls="tp-toc-list" aria-expanded="true">%(i_list)s<span>In this article</span>%(i_fold)s</button>
+<ol id="tp-toc-list">%(toc)s</ol></nav></div>
+<div class="tp-text">
+%(secs)s
+</div></div></article>''' % dict(sec=e(SECTION_OF[dom]), title=e(rec['title']), toc=toc, secs=secs, i_list=I_LIST, i_fold=I_FOLD, i_quote=I_QUOTE,
+                                  i_share=I_SHARE, i_print=I_PRINT, date=date, i_book=I_BOOK)
+    page(path, '%s | GAID Observatory' % rec['title'], body, desc='%s: %d indicators from the Global AI Dataset (GAID) wave 2.' % (lab, len(ids)),
+         active='Topics', scholar=article_head(rec), main_class='topic',
+         scripts='<script src="/assets/page.js?v=%s"></script>\n<script src="/assets/topic.js?v=%s"></script>' % (VERSION, VERSION))
 
 # topics index
 blocks = ''
@@ -576,7 +691,7 @@ for sec, doms in SECTIONS.items():
                     '<div class="cbody"><p class="cq">%s</p><p class="cmeta">%d charts</p></div></a>' % (x, thumb_img(x), e(sec), e(DOMAIN_LABEL[x]), len(DOMAIN_IDS[x]))
                     for x in doms)
     blocks += '<h2 class="sec-title">%s</h2><div class="divider"></div><div class="domain-grid">%s</div>' % (e(sec), cards)
-page('/topics/', 'Topics | GAID Observatory', '<div class="page-title"><h1>Topics</h1><p class="lede">The domains of the Global AI Dataset (GAID) wave 2, in six sections.</p></div>' + blocks, active='Topics')
+page('/topics/', 'Topics | GAID Observatory', '<div class="page-title"><h1>Topics</h1><p class="lede">The GAID Observatory groups its 87 charts into 22 topics and six sections.</p></div>' + blocks, active='Topics')
 
 # ── country pages ──────────────────────────────────────────────────
 def spark_svg(pts):
@@ -592,6 +707,7 @@ def spark_svg(pts):
 
 
 country_counts = {}
+ROW_WARN = {}       # D76: warning at one value on a country page, by (country, indicator)
 GLOBE_VALS = {}   # D40: the same values, years and ranks as the country pages, kept for the home-page globe
 for iso in COUNTRIES:
     with_data, without = {}, []
@@ -625,6 +741,9 @@ for iso in COUNTRIES:
         pos = [i for i, _ in vals].index(iso) + 1
         posn = '' if o['type'] == 'Rank' else '%s of %d countries with data' % (ordinal(pos), len(vals))
         with_data.setdefault(d['domain'], []).append((iid, '%s (%d)' % (fmt(v, o), y), posn, spark_svg(pts)))
+        warn = pt.warning(iid, o.get('dims'), d['series']['m0'])
+        if warn and warn[:2] == (iso, y):
+            ROW_WARN[iso, iid] = '<p class="row-warn"><b>Warning:</b> %s</p>' % e(warn[2])
         GLOBE_VALS.setdefault(iso, {})[iid] = {'v': fmt(v, o), 'y': y, 'p': posn if o['type'] != 'Rank' else '', 's': [[a_, round(b_, 6)] for a_, b_ in pts]}
     n = sum(1 for dom in with_data for r in with_data[dom] if r[1] != 'Not listed')
     country_counts[iso] = n
@@ -637,16 +756,16 @@ for iso in COUNTRIES:
             for iid, txt, posn, sv in with_data[dom]:
                 d = IND[iid]
                 rows += ('<div class="country-row"><div><a href="/grapher/%s/?country=%s">%s</a><small>%s · %s</small></div>'
-                         '<div class="v">%s%s<small>%s</small></div></div>') % (d['slug'], iso, e(d['title']), e(d['source']['name']), e(d['unit']),
-                                                                                e(txt), sv, e(posn))
+                         '<div class="v">%s%s<small>%s</small></div>%s</div>') % (d['slug'], iso, e(d['title']), e(d['source']['name']), e(pt.shown_unit(d['unit'])),
+                                                                                e(txt), sv, e(posn), ROW_WARN.get((iso, iid), ''))
     nod = ''.join('<li><a href="/grapher/%s/">%s</a></li>' % (IND[i]['slug'], e(IND[i]['title'])) for i in without)
     reg_, inc_ = wb.region.get(iso), wb.income.get(iso)
     body = ('<div class="page-title"><p class="crumbs"><a href="/country/">Countries</a></p><h1>%s</h1>'
-            '<p class="lede">%s%s · Data on %d of 87 indicators in GAID wave 2 v1</p></div>%s'
-            '<h2 class="sec-title">No data in GAID wave 2 v1</h2><div class="divider"></div><ul class="ind-list">%s</ul>'
-            '<p class="note">Values are the latest year available for the main figure of each indicator. Status lists show “Listed” with the year of listing, or “Not listed”. Licence and source terms for each value are on its chart page.</p>') % (
-        e(SHOWN[iso]), e(reg_ or 'Region not classified'), (' · ' + e(inc_)) if isinstance(inc_, str) else '', n, rows, nod or '<li>None</li>')
-    page('/country/%s/' % iso, '%s | GAID Observatory' % SHOWN[iso], body, desc='AI data for %s: %d indicators from the Global AI Dataset (GAID) wave 2.' % (SHOWN[iso], n), active='Countries')
+            '<p class="lede">%s%s · Data for %d of the 87 indicators</p></div>%s'
+            '<h2 class="sec-title">Indicators without data</h2><div class="divider"></div><ul class="ind-list">%s</ul>'
+            '<p class="note">The year of each value is in brackets. For a list of countries, such as the members of an international agreement, “Listed” means that the country is on the list and “Not listed” means that the country is not on the list. The page of each chart describes the source of the data and the licence.</p>') % (
+        e(SHOWN[iso]), e(reg_ or 'Region not classified'), (' · ' + e(inc_)) if isinstance(inc_, str) else '', n, rows, nod or '<li>All 87 indicators have data.</li>')
+    page('/country/%s/' % iso, '%s | GAID Observatory' % SHOWN[iso], pt.one_introduction(body), desc='AI data for %s: %d indicators from the Global AI Dataset (GAID) wave 2.' % (SHOWN[iso], n), active='Countries')
 
 # ── globe data (D40): one headline figure per section, the first listed indicator with data for the country ──
 GLOBE_PICKS = [('Frontier capability', ['W2-031', 'W2-074', 'W2-072']),
@@ -662,7 +781,7 @@ for iso in COUNTRIES:
     for sec, ids in GLOBE_PICKS:
         iid = next((i for i in ids if i in gv and 'v' in gv[i]), None)
         if iid:
-            cards.append(dict(gv[iid], sec=sec, t=IND[iid]['title'], u=IND[iid]['unit'], g=IND[iid]['slug']))
+            cards.append(dict(gv[iid], sec=sec, t=IND[iid]['title'], u=pt.shown_unit(IND[iid]['unit']), g=IND[iid]['slug']))
     st = gv.get(GLOBE_STATUS, {}).get('t') if GLOBE_STATUS else None
     globe[iso] = {'n': SHOWN[iso], 'r': wb.region.get(iso) or '', 'i': wb.income.get(iso) if isinstance(wb.income.get(iso), str) else '',
                   'k': country_counts[iso], 'c': cards, 'st': st}
@@ -670,80 +789,94 @@ json.dump(globe, open(os.path.join(SITE_DIR, 'data', 'globe.json'), 'w', encodin
 
 clist = ''.join('<div class="country-row"><div><a href="/country/%s/">%s</a><small>%s</small></div><div class="v">%d indicators</div></div>'
                 % (i, e(SHOWN[i]), e(wb.region.get(i) or ''), country_counts[i]) for i in COUNTRIES)
-page('/country/', 'Countries | GAID Observatory', '<div class="page-title"><h1>Countries and territories</h1><p class="lede">Countries and territories with data in GAID wave 2 v1.</p></div><div class="prose" style="max-width:none">%s</div>' % clist, active='Countries')
+page('/country/', 'Countries | GAID Observatory', '<div class="page-title"><h1>Countries and territories</h1><p class="lede">Choose a country or territory to see all its data. The number shows how many of the 87 indicators have data.</p></div><div class="prose" style="max-width:none">%s</div>' % clist, active='Countries')
 
 # ── source pages ───────────────────────────────────────────────────
 SIDS = sorted({IND[i]['source']['id'] for i in ORDER}, key=lambda x: src.loc[x].Source)
 for sid in SIDS:
-    s = src.loc[sid]; lgp = legal.loc[sid]
+    s = src.loc[sid]; d = DISPLAY[sid]
+    name, dset = pt.source_name(d.get('name') or smart(s.Source)), d.get('dataset') or smart(s.Dataset)
     inds = ''.join('<li><a href="/grapher/%s/">%s</a></li>' % (IND[i]['slug'], e(IND[i]['title'])) for i in ORDER if IND[i]['source']['id'] == sid)
-    url = s.Source_URL if isinstance(s.Source_URL, str) else ''
+    url = d.get('link') or (s.Source_URL if isinstance(s.Source_URL, str) else '')
     body = ('<div class="page-title"><p class="crumbs">Sources</p><h1>%s</h1><p class="lede">%s</p></div><div class="prose">'
-            '<dl class="below"><dt>Link</dt><dd>%s</dd><dt>Licence as stated</dt><dd>%s</dd><dt>Licence group</dt><dd>%d, %s</dd>'
-            '<dt>Kind</dt><dd>%s</dd><dt>Values in GAID</dt><dd>%s</dd></dl><h2 class="sec-title">How GAID processed the data</h2><div class="divider"></div>%s'
+            '<dl class="below"><dt>Link</dt><dd>%s</dd><dt>Licence</dt><dd>%s</dd>'
+            '<dt>Kind of source</dt><dd>%s</dd><dt>Number of values in the Global AI Dataset (GAID)</dt><dd>%s</dd></dl><h2 class="sec-title">About the source</h2><div class="divider"></div>%s'
             '<h2 class="sec-title">Charts from this source</h2><div class="divider"></div><ul class="ind-list">%s</ul>'
             '<h2 class="sec-title">Reference</h2><div class="divider"></div><div class="refs"><p>%s</p></div></div>') % (
-        e(smart(s.Source)), e(smart(s.Dataset)), '<a href="%s">%s</a>' % (e(url), e(url)) if url else '', e(smart(s.Licence)),
-        int(lgp.Group), e(lgp.Group_label), e(s.Source_Kind), '{:,}'.format(int(s.Rows)),
+        e(name), e(dset), web_link(url), licence_text(sid), e(pt.kind(s.Source_Kind, sid)), '{:,}'.format(int(s.Rows)),
         source_text(sid), inds, apa_source(sid))
-    page('/sources/%s/' % sid, '%s | GAID Observatory' % smart(s.Source), body, active='Data')
+    page('/sources/%s/' % sid, '%s | GAID Observatory' % name, pt.one_introduction(body), active='Data')
 
 page('/sources/', 'Sources | GAID Observatory', '<div class="page-title"><h1>Sources</h1><p class="lede">The sources of the indicators shown on the GAID Observatory, with their licences.</p></div><div class="prose" style="max-width:none">%s</div>' % ''.join(
-    '<div class="country-row"><div><a href="/sources/%s/">%s</a><small>%s</small></div><div class="v">Licence group %d</div></div>' % (
-        x, e(smart(src.loc[x].Source)), e(smart(src.loc[x].Dataset)), int(legal.loc[x].Group)) for x in SIDS), active='Data')
+    '<div class="country-row"><div><a href="/sources/%s/">%s</a><small>%s</small></div><div class="v">%s</div></div>' % (
+        x, e(pt.source_name(DISPLAY[x].get('name') or smart(src.loc[x].Source))), e(DISPLAY[x].get('dataset') or smart(src.loc[x].Dataset)),
+        e(DISPLAY[x]['licence'][0].upper() + DISPLAY[x]['licence'][1:])) for x in SIDS), active='Data')
 
 # ── methodology ────────────────────────────────────────────────────
 mtext = open(os.path.join(ROOT, 'methodology', 'METHODOLOGY_indicator_selection.md'), encoding='utf-8').read()
-# the paragraphs that record the state of the document (its approval, its purpose) stay in the file and off the page
-mtext = '\n\n'.join(p for p in mtext.split('\n\n') if not p.startswith(('Status:', 'This document is written so that')))
 mhtml = markdown.markdown(mtext, extensions=['tables', 'toc'])
 mhtml = mhtml.replace('<table>', '<div class="table-scroll" tabindex="0"><table>').replace('</table>', '</table></div>')
 mtitle = 'GAID Observatory: How indicators are selected'
 mhtml = re.sub(r'<h1[^>]*>.*?</h1>', '', mhtml, count=1)
+# the References section goes to the end of the page, after the citation, as on the chart and topic pages
+mhtml, mrefs = mhtml.split('<h2 id="references">References</h2>')
 page('/methodology/', '%s | GAID Observatory' % mtitle,
      '<div class="page-title"><h1>%s</h1><p class="author-line">Jason Hung</p></div><div class="prose methodology">%s'
-     '<h2>How to cite</h2><div class="cite-box">Hung, J. (%s). <i>%s</i> (Version 1). GAID Observatory, AI in Society. %s/methodology/</div>'
-     '<p class="note">A Zenodo DOI will be added once Jason Hung publishes the methodology on Zenodo.</p></div>' % (
-         e(mtitle), mhtml, PUB_YEAR, e(mtitle), SITE),
-     active='Methodology', scholar=scholar_tags(mtitle, SITE + '/methodology/'))
+     '<h2>How to cite</h2><div class="cite-box" id="cite-methodology">Hung, J. (%s). <i>%s</i> (Version 1). GAID Observatory, AI in Society. %s/methodology/</div>'
+     '<p><button class="btn small" data-copy="cite-methodology">Copy citation</button> <a class="btn small" href="/methodology/citation.bib" download>BibTeX</a></p>'
+     '<section class="refs"><h2 id="references">References</h2>%s</section></div>' % (
+         e(mtitle), mhtml, PUB_YEAR, e(mtitle), SITE, mrefs),
+     active='Methodology', scholar=scholar_tags(mtitle, SITE + '/methodology/', ld_script(work_record(
+         'Report', mtitle, SITE + '/methodology/', version='1'))),
+     scripts='<script src="/assets/page.js?v=%s"></script>' % VERSION)
+# the Copy citation button and the BibTeX file of every citation box (design/CITATION_AND_CREDIT.md, Section 3)
+open(os.path.join(SITE_DIR, 'methodology', 'citation.bib'), 'w', encoding='utf-8').write(
+    '@misc{hung_observatory_methodology,\n  author = {Hung, Jason},\n  title = {%s},\n  year = {%s},\n'
+    '  howpublished = {Version 1, GAID Observatory, AI in Society},\n  url = {%s/methodology/}\n}\n' % (bib_text(mtitle), PUB_YEAR, SITE))
 
 # ── download and API ───────────────────────────────────────────────
 n_open = sum(1 for i in ORDER if IND[i]['licence']['group'] <= 3)
 ex = IND[ORDER[1]]['slug']
-api_body = '''<div class="page-title"><h1>API</h1><p class="lede">Two public interfaces, both free and without keys: the Harvard Dataverse API for the whole GAID dataset, and the Observatory API for the 87 indicators shown on this site.</p></div>
+api_body = '''<div class="page-title"><h1>API</h1><p class="lede">An application programming interface (API) is a set of web addresses from which a computer program can load data. Harvard Dataverse has an API for the full Global AI Dataset (GAID), and the GAID Observatory has an API for the 87 indicators on this site. Both are free.</p></div>
 <div class="prose">
-<h2>1. The whole GAID dataset: Harvard Dataverse API</h2><div class="divider"></div>
-<p>The GAID wave 2 v1 record on Harvard Dataverse (<a href="%(doi)s">doi:10.7910/DVN/CO99MB</a>) can be read through the Dataverse API without a key. It serves whole files: the 68 MB package with all 24,622 metrics and the codebook.</p>
+<h2>1. The full GAID dataset</h2><div class="divider"></div>
+<p>The API of Harvard Dataverse works without a key and gives complete files from the record of the dataset (<a href="%(doi)s">doi:10.7910/DVN/CO99MB</a>). The first file is a package of 68 MB with all 24,622 metrics, and the second file is the codebook.</p>
 <pre class="code">https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/CO99MB
 https://dataverse.harvard.edu/api/access/datafile/14506924   (gaid_w2_v1.zip)
 https://dataverse.harvard.edu/api/access/datafile/14506925   (CODEBOOK_w2_v1.pdf)</pre>
-<h2>2. The 87 Observatory indicators: Observatory API</h2><div class="divider"></div>
-<p>Static files in the manner of Our World in Data’s chart data links. No key, no registration and no rate plan.</p>
+<h2>2. The 87 indicators on the GAID Observatory</h2><div class="divider"></div>
+<p>The GAID Observatory API gives the data of each chart as a file. A user needs no key, no registration and no payment.</p>
 <table class="data"><thead><tr><th>Address</th><th>Returns</th></tr></thead><tbody>
-<tr><td><code>/api/v1/indicators.json</code></td><td>The list of the 87 indicators, with title, question, domain, unit, source, licence and years</td></tr>
-<tr><td><code>/api/v1/indicators/&lt;slug&gt;.json</code></td><td>One indicator: metadata, breakdowns and, for licence groups 1 to 3, every value</td></tr>
-<tr><td><code>/api/v1/indicators/&lt;slug&gt;.csv</code></td><td>Values as CSV, one column per breakdown (licence groups 1 to 3)</td></tr>
-<tr><td><code>/api/v1/indicators/&lt;slug&gt;.xlsx</code></td><td>Values as an Excel workbook (licence groups 1 to 3)</td></tr>
-<tr><td><code>/api/v1/countries/&lt;ISO3&gt;.json</code></td><td>One country: the latest value of each indicator (values for licence groups 1 to 3)</td></tr>
+<tr><td><code>/api/v1/indicators.json</code></td><td>The list of the 87 indicators, with the title, question, topic, unit, source, licence and years of each</td></tr>
+<tr><td><code>/api/v1/indicators/&lt;slug&gt;.json</code></td><td>One indicator: the description, the menus of the chart and, where the licence of the source allows it, every value</td></tr>
+<tr><td><code>/api/v1/indicators/&lt;slug&gt;.csv</code></td><td>The values of one indicator as a CSV file, where the licence of the source allows it</td></tr>
+<tr><td><code>/api/v1/indicators/&lt;slug&gt;.xlsx</code></td><td>The values of one indicator as an Excel workbook, where the licence of the source allows it</td></tr>
+<tr><td><code>/api/v1/countries/&lt;ISO3&gt;.json</code></td><td>One country: the latest value of each indicator, where the licence of the source allows it</td></tr>
 </tbody></table>
 <p>Example:</p>
 <pre class="code">curl %(site)s/api/v1/indicators/%(ex)s.csv
 python3 -c "import pandas as pd; print(pd.read_csv('%(site)s/api/v1/indicators/%(ex)s.csv', comment='#').head())"</pre>
 <h2>Licence limits</h2><div class="divider"></div>
-<p>The Observatory API serves values for the %(nopen)d indicators whose sources allow redistribution (licence groups 1 to 3). For the other %(nclosed)d indicators it returns the description, the source link and the citation, but no values; those values are obtained from the original source or from the full GAID dataset, under the source’s terms. GAID itself is released under CC BY-NC 4.0.</p>
+<p>The GAID Observatory API gives values for the %(nopen)d indicators whose sources allow other websites to offer the data as files. For the other %(nclosed)d indicators, the API gives the description, the link to the source and the citation, but no values. The values of the %(nclosed)d indicators are available from the sources and in the full GAID dataset, under the terms of each source. The licence of the GAID dataset is CC BY-NC 4.0.</p>
 <h2>Citation</h2><div class="divider"></div>
-<p>Each file carries its citation. Please cite the chart, the original source and the GAID dataset:</p><div class="cite-box">%(gaid)s</div>
+<p>Each file includes the citation of the chart. Please cite the chart, the original source and the GAID dataset:</p><div class="cite-box">%(gaid)s</div>
 </div>''' % dict(doi=DOI, site=SITE, ex=ex, nopen=n_open, nclosed=87 - n_open, gaid=DATASET_CITATION_HTML)
 page('/api/', 'API | GAID Observatory', api_body, active='Data')
 page('/download/', 'Data | GAID Observatory', '''<div class="page-title"><h1>Data</h1><p class="lede">Every chart on this site comes from one dataset: the Global AI Dataset (GAID), wave 2, version 1.</p></div>
 <div class="prose"><h2>The full dataset</h2><div class="divider"></div>
-<p>Download the complete GAID wave 2 v1 package (master file in CSV and Parquet, metric dictionary, sources table, codebook and code) from Harvard Dataverse.</p>
-<p><a class="cta-link" href="%s">GAID wave 2 v1 on Harvard Dataverse</a></p>
+<p>The complete package on Harvard Dataverse includes all values in one file (as CSV and as Parquet), a list of all metrics, a list of all sources, the codebook and the code.</p>
+<p><a class="cta-link" href="%s">Download the full GAID dataset from Harvard Dataverse</a></p>
 <div class="cite-box">%s</div>
 <h2>One indicator</h2><div class="divider"></div><p>Every chart has a Download button with the data of that chart, where the source’s licence allows it, and an image of the chart.</p>
-<h2>By program</h2><div class="divider"></div><p>See the <a href="/api/">API page</a> for the Harvard Dataverse API and the Observatory API.</p>
+<h2>For computer programs</h2><div class="divider"></div><p>The <a href="/api/">page on the application programming interface (API)</a> lists the web addresses from which a computer program can load the data.</p>
 <h2>Sources</h2><div class="divider"></div><ul class="ind-list">%s</ul></div>''' % (
-    DOI, DATASET_CITATION_HTML, ''.join('<li><a href="/sources/%s/">%s</a></li>' % (x, e(smart(src.loc[x].Source))) for x in SIDS)), active='Data')
+    DOI, DATASET_CITATION_HTML, ''.join('<li><a href="/sources/%s/">%s</a></li>' % (x, e(pt.source_name(DISPLAY[x].get('name') or smart(src.loc[x].Source)))) for x in SIDS)), active='Data',
+     # D61: the record of the dataset itself, as registered under its DOI. No Google Scholar tags here: this page is not an authored work.
+     scholar=ld_script({'@type': 'Dataset', '@id': DOI, 'name': DATASET_NAME, 'alternateName': 'GAID',
+                        'description': 'The Global AI Dataset (GAID) dataset wave 2, version 1, records 4,833,438 values for 24,622 metrics from 126 sources, covering 250 countries and territories from 1946 to 2026.',
+                        'creator': AUTHOR, 'publisher': {'@type': 'Organization', 'name': 'Harvard Dataverse', 'url': 'https://dataverse.harvard.edu/'},
+                        'identifier': DOI, 'url': DOI, 'sameAs': DOI, 'version': '1', 'datePublished': '2026-12-03', 'temporalCoverage': '1946/2026',
+                        'license': 'https://creativecommons.org/licenses/by-nc/4.0/', 'isAccessibleForFree': True}))
 
 def _used_for(k):
     if k.startswith('D-'):
@@ -756,10 +889,9 @@ IMAGE_CREDITS = ''.join('<li>%s <a href="%s">%s</a> (%s; %s)</li>' % (
     e(r['author']), 'CC0' if 'cc' in r['licence_template'] else 'public domain')
     for k, r in sorted(IMAGES.items(), key=lambda kv: (not kv[0].startswith('D-'), kv[0])))
 
-# ── about, cite (DRAFT text for Jason Hung's approval) ──────────────
+# ── about, cite ──────────────
 page('/about/', 'About | GAID Observatory', '''<div class="page-title"><h1>About</h1></div><div class="prose">
-<div class="pending"><b>Draft.</b> The text of this page awaits Jason Hung’s approval.</div>
-<p>The GAID Observatory presents 87 indicators on artificial intelligence for countries and territories worldwide, selected from the Global AI Dataset (GAID) wave 2, version 1, by the method set out on the <a href="/methodology/">methodology page</a>. Each indicator answers one question about AI, and each chart offers the breakdowns that the source publishes.</p>
+<p>The GAID Observatory presents 87 indicators on artificial intelligence (AI) for countries and territories worldwide, selected from the Global AI Dataset (GAID) wave 2, version 1, by the method set out on the <a href="/methodology/">methodology page</a>. Each indicator answers one question about AI, and each chart offers the breakdowns that the source publishes.</p>
 <p>The Observatory and the GAID dataset are the work of Jason Hung (ORCID <a href="https://orcid.org/0000-0002-0267-3925">0000-0002-0267-3925</a>). The Observatory is part of <a href="https://aiinsocietyhub.com/">AI in Society</a>.</p>
 <h2>Image credits</h2><div class="divider"></div><p>The photographs on the cards come from Wikimedia Commons. Each is in the public domain or released under CC0, so none requires a credit; each is listed here with its Commons page.</p>
 <ul class="img-credits">%s</ul>
@@ -775,20 +907,27 @@ page('/cite/', 'How to cite | GAID Observatory', '''<div class="page-title"><h1>
 <p>Please also cite the original source, named under each chart.</p>
 <h2>A topic page</h2><div class="divider"></div><div class="cite-box">Hung, J. (%(y)s). <i>Name of the domain</i> [Topic page]. GAID Observatory, AI in Society. %(site)s/topics/&lt;domain&gt;</div>
 <h2>The methodology</h2><div class="divider"></div><div class="cite-box">Hung, J. (%(y)s). <i>GAID Observatory: How indicators are selected</i> (Version 1). GAID Observatory, AI in Society. %(site)s/methodology/</div>
-<h2>The GAID dataset</h2><div class="divider"></div><div class="cite-box">%(gaid)s</div></div>''' % dict(y=PUB_YEAR, site=SITE, gaid=DATASET_CITATION_HTML), active='About')
+<h2>The Global AI Dataset (GAID)</h2><div class="divider"></div><div class="cite-box">%(gaid)s</div></div>''' % dict(y=PUB_YEAR, site=SITE, gaid=DATASET_CITATION_HTML), active='About')
 
-# ── donate (D37, D38; DRAFT text) ─────────────────────────────────
+# ── donate (D37, D38) ─────────────────────────────────
 # Text on the left, the donation form on the right, as on Our World in Data. The visitor picks a frequency and an amount
-# and goes straight to the payment page. The payment links stay empty until Jason Hung chooses the channel: fill
-# DONATE_LINKS (one link per frequency and amount, e.g. Stripe Payment Links; 'other' is a pay-what-you-want link
-# for one-off gifts) and rebuild. Amounts without a link leave the Donate button inactive.
-DONATE_CURRENCY = {'code': 'USD', 'symbol': '$'}
+# and goes straight to the payment page on Open Collective, where Open Source Europe receives the money (D54, D55).
+# DONATE_OPEN stays False until Open Source Europe approves the project: while False there are no links and the Donate
+# button is inactive. Set DONATE_OPEN to True and rebuild to switch on every link and show the amounts in euros,
+# the currency of the Open Collective page.
+DONATE_OPEN = False
+DONATE_PAGE = 'https://opencollective.com/global-ai-dataset-gaid-project'
+DONATE_CURRENCY = {'code': 'EUR', 'symbol': '€'} if DONATE_OPEN else {'code': 'USD', 'symbol': '$'}
 # D39: three frequencies, annual first and selected; each has five amounts plus Other (the donor enters the amount on the payment page)
 DONATE_FREQS = [('annually', 'Annually', ' a year'), ('monthly', 'Monthly', ' a month'), ('once', 'One-time', '')]
 DONATE_FREQ_DEFAULT = 'annually'
 DONATE_AMOUNTS = {'annually': [50, 100, 250, 500, 1000], 'monthly': [5, 10, 25, 50, 100], 'once': [5, 10, 25, 50, 100]}
 DONATE_DEFAULT = {'annually': 100, 'monthly': 10, 'once': 10}
-DONATE_LINKS = {f: dict({a: '' for a in DONATE_AMOUNTS[f]}, other='') for f, _, _ in DONATE_FREQS}
+_oc_interval = {'annually': 'interval=year', 'monthly': 'interval=month', 'once': ''}
+def donate_link(freq, amount):
+    query = '&'.join(x for x in (_oc_interval[freq], '' if amount == 'other' else 'amount=%d' % amount) if x)
+    return DONATE_PAGE + ('/donate' if amount == 'other' else '/donate/profile') + ('?' + query if query else '')
+DONATE_LINKS = {f: {a: donate_link(f, a) if DONATE_OPEN else '' for a in DONATE_AMOUNTS[f] + ['other']} for f, _, _ in DONATE_FREQS}
 _dconf = json.dumps({'cur': DONATE_CURRENCY, 'amounts': DONATE_AMOUNTS, 'def': DONATE_DEFAULT,
                      'suffix': {f: x for f, _, x in DONATE_FREQS},
                      'links': {f: {str(k): v for k, v in m.items()} for f, m in DONATE_LINKS.items()}})
@@ -796,8 +935,9 @@ _fd = DONATE_FREQ_DEFAULT
 _amt_btns = ''.join('<label class="dn-amt"><input type="radio" name="dn-amount" value="%d"%s><span>%s%s</span></label>'
                     % (a, ' checked' if a == DONATE_DEFAULT[_fd] else '', DONATE_CURRENCY['symbol'], '{:,}'.format(a)) for a in DONATE_AMOUNTS[_fd])
 _freq_btns = ''.join('<label><input type="radio" name="dn-freq" value="%s"%s><span>%s</span></label>' % (f, ' checked' if f == _fd else '', t) for f, t, _ in DONATE_FREQS)
-donate_body = """<div class="pending donate-pending"><b>Draft.</b> The text of this page awaits Jason Hung’s approval. The form is not yet connected to a payment provider, so its Donate button is inactive; the page will name who receives donations once the payment channel is chosen.</div>
-<div class="donate-page">
+DONATE_BAR = '' if DONATE_OPEN else ('<div class="beta-bar" role="note">This GAID Observatory is launching in the beta phase. '
+                                        'During the beta phase, the donation link is not activated yet.</div>\n')
+donate_body = DONATE_BAR + """<div class="donate-page">
 <div class="dn-intro">
 <h1 class="dn-title">Donate to support the GAID Observatory</h1>
 <p class="dn-lede">The GAID Observatory is free to use, with no advertising and no paywall. The GAID Observatory is built, run and managed voluntarily. Donations help cover the operational costs and scale-up work in the long term.</p>
@@ -834,7 +974,7 @@ function upd(){var fr=v('dn-freq');if(fr!==last){if(last!==null)amounts(fr);last
  var a=v('dn-amount');n.hidden=a!=='other';fine.hidden=fr==='once';
  b.textContent=a==='other'?'Donate'+C.suffix[fr].replace(/^ a /,' every '):'Donate '+fmt(a)+C.suffix[fr];
  if(a==='other'&&fr==='once')b.textContent='Donate';
- var ok=!!link();b.disabled=!ok;b.title=ok?'':'Not yet connected to a payment provider';}
+ var ok=!!link();b.disabled=!ok;b.title=ok?'':'The donation link is not activated yet.';}
 f.addEventListener('change',upd);f.addEventListener('submit',function(ev){ev.preventDefault();var u=link();if(u)location.href=u;});upd();})();</script>""" % _dconf
 page('/donate/', 'Donate | GAID Observatory', donate_body, scripts=donate_js,
      desc='Support the GAID Observatory, a free source of data on artificial intelligence for every country.')
@@ -877,13 +1017,17 @@ GLOBE_HERO = '''<section class="globe-hero" id="globe-hero" data-v="%s" aria-lab
 home = GLOBE_HERO + '''<div class="page-title" id="observatory"><h1>GAID Observatory</h1>
 <p class="lede">Data on artificial intelligence for every country: who builds it, who uses it, who governs it, and what it needs. Selected from the Global AI Dataset (GAID), wave 2.</p></div>
 <form class="search-box" action="/search/"><input name="q" type="search" placeholder="Search for a chart, a topic or a country" aria-label="Search"></form>
-<div class="pending" style="max-width:720px;margin:0 auto 2rem"><b>Draft.</b> The opening sentence, the six featured charts, the photographs and the six figures shown for each country on the globe await Jason Hung’s approval.</div>
 <h2 class="sec-title">Featured charts</h2><div class="divider"></div><div class="cards">%s</div>
 <h2 class="sec-title">Explore the domains</h2><div class="divider"></div>%s
 <h2 class="sec-title">Method and data</h2><div class="divider"></div>
 <p>How the indicators were chosen: <a class="cta-link" href="/methodology/">Methodology</a> &nbsp; The full dataset: <a class="cta-link" href="%s">GAID on Harvard Dataverse</a> &nbsp; <a class="cta-link" href="/api/">API</a></p>''' % (
     ''.join(card(i) for i in featured), blocks, DOI)
+# D60. The name Google shows above a search result. It belongs on the home page only, once, and must match og:site_name and the heading.
+# Without it Google may fall back to the name it holds for aiinsocietyhub.com.
+SITE_NAME = json.dumps({'@context': 'https://schema.org', '@type': 'WebSite', 'name': 'GAID Observatory',
+                        'alternateName': ['GAID Observatory, AI in Society'], 'url': SITE + '/'}, ensure_ascii=False)
 page('/', 'GAID Observatory | AI in Society', home, typewriter=True, search_body=False,
+     scholar='<script type="application/ld+json">%s</script>\n' % SITE_NAME,
      head_extra=('<link rel="preload" href="/assets/globe/day_1k.webp?v=%(v)s" as="image" type="image/webp" crossorigin="anonymous" fetchpriority="high">\n'
                 '<link rel="modulepreload" href="/assets/vendor/three/three.module.min.js">\n'
                 '<link rel="modulepreload" href="/assets/globe.js?v=%(v)s">\n') % {'v': VERSION},
@@ -895,5 +1039,41 @@ urls += ['/topics/%s/' % x for x in DOMAIN_LABEL] + ['/grapher/%s/' % IND[i]['sl
 urls += ['/country/%s/' % i for i in COUNTRIES] + ['/sources/%s/' % x for x in SIDS]
 open(os.path.join(SITE_DIR, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s</urlset>\n'
                                                       % ''.join('<url><loc>%s%s</loc></url>\n' % (SITE, u) for u in urls))
+# Server settings for the Apache-compatible host. Files asked for with a build version (?v=...) never change under that
+# address, so browsers keep them; pages are checked on each visit. AI in Society loads the globe from this address and the
+# data files are open to every site, so other sites may read them (Access-Control-Allow-Origin).
+HTACCESS = '''Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+AddDefaultCharset utf-8
+AddType application/x-bibtex .bib
+AddType application/vnd.openxmlformats-officedocument.spreadsheetml.sheet .xlsx
+AddType image/webp .webp
+AddType text/javascript .js .mjs
+
+RewriteEngine On
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteRule ^ https://observatory.aiinsocietyhub.com%{REQUEST_URI} [R=301,L]
+RewriteRule ^(default\.php$|_speed(/|$)) - [R=404,L]
+RewriteCond %{QUERY_STRING} (^|&)v=
+RewriteRule ^(assets|data|grapher|country)/ - [E=VERSIONED:1]
+
+<IfModule mod_headers.c>
+Header set Access-Control-Allow-Origin "*"
+Header set X-Content-Type-Options "nosniff"
+Header set Referrer-Policy "strict-origin-when-cross-origin"
+Header set Cache-Control "no-cache"
+<FilesMatch "\\.(webp|png|svg|woff2|bib|xlsx|csv|pf_fragment|pf_index|pf_meta)$">
+Header set Cache-Control "public, max-age=3600"
+</FilesMatch>
+Header set Cache-Control "public, max-age=31536000, immutable" env=VERSIONED
+</IfModule>
+
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css text/plain text/csv text/javascript application/javascript application/json application/xml image/svg+xml
+</IfModule>
+'''
+open(os.path.join(SITE_DIR, '.htaccess'), 'w').write(HTACCESS)
 open(os.path.join(SITE_DIR, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n' % SITE)
 print('pages written:', len(urls) + 3, '| countries', len(COUNTRIES), '| sources', len(SIDS), '| xlsx', n_open, '| featured', featured)

@@ -2,7 +2,7 @@
 
 The GAID Observatory is a website that presents data on artificial intelligence (AI) from the Global AI Dataset (GAID). The website has 87 charts in 22 topics and 248 country pages. The GAID Observatory is created and maintained by Jason Hung.
 
-The website will open at https://observatory.aiinsocietyhub.com and is not live yet. Pages that carry a note marked “Draft” are still being written.
+The website is open at https://observatory.aiinsocietyhub.com.
 
 ## Data
 
@@ -12,7 +12,7 @@ All data come from GAID wave 2, version 1, on Harvard Dataverse: https://doi.org
 
 - `site`: the finished website, with its pages, charts, images, data files and search index
 - `code`: the scripts that build the data and the pages
-- `registry`: the list of indicators, chart texts, source summaries and image credits
+- `registry`: the list of indicators, chart texts, topic articles, source summaries and image credits
 - `methodology`: how the indicators were selected
 - `design`: notes on the data build and the chart colours
 - `notes`: working images and lists

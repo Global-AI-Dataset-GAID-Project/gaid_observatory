@@ -1,7 +1,7 @@
 """Registry specification for the 87 approved indicators (GAID w2 v1).
 
 For each indicator: the chart title (a noun phrase; the slug is derived from it and must never
-change once published) and the breakdown rule (rule G2). A breakdown rule is a regular expression
+change once published) and the breakdown rule. A breakdown rule is a regular expression
 over the metric names of the indicator's source; its named groups are the breakdown dimensions
 (shown as dropdown menus), and HEAD gives the value of each dimension for the headline metric.
 Indicators without a rule have no breakdowns. Titles are drafts for Jason Hung's approval

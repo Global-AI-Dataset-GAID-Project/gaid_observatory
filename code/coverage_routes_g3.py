@@ -1,7 +1,9 @@
 """COVERAGE ROUTES FOR GATE G3 ONLY. The tier assignment in this script is the first version of the
 selection rule, rejected by Jason Hung on 2026-12-21 because it admitted 99.1 percent of metrics.
-Use only the AI activity weight and the routes A, B, C, E and F computed here. See
-methodology/METHODOLOGY_indicator_selection.md."""
+Use only the AI activity weight and the routes A, B, C, E and F computed here. In Step 1 of
+methodology/METHODOLOGY_indicator_selection.md, route A is the test "Many countries", route B is
+"High AI activity", route C is "Official data", route E is "List of countries" and route F is
+"One region"."""
 """GAID Observatory inclusion rule (GOIR), version 1.
 
 Assigns every metric of a GAID wave to one presentation tier:

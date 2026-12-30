@@ -1,6 +1,6 @@
-# Hung, J. (2027). Share of the working-age population using AI [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/share-of-the-working-age-population-using-ai
-# Data: Microsoft AI Economy Institute - AI Diffusion Report (2026), AI Diffusion Report, Q2 2026 update, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
-# Chart: GAID Observatory, CC BY-NC 4.0. Data: MIT (repository licence, microsoft/ai-diffusion-report); the report asks users to cite the technical paper, arXiv 2511.02781
+# Hung, J. (2026). Share of the working-age population using AI [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/share-of-the-working-age-population-using-ai
+# Data: Microsoft AI Economy Institute (2026), AI Diffusion Report, second quarter of 2026, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: MIT License.
 Entity,Code,Year,"AI diffusion, share of the working-age population using AI (Q2 2026)","AI diffusion, share of the working-age population using AI (H1 2025)","AI diffusion, share of the working-age population using AI (H2 2025)","AI diffusion, share of the working-age population using AI (Q1 2026)"
 Afghanistan,AFG,2025,,5.1,5.6,
 Afghanistan,AFG,2026,6.3,,,6.1

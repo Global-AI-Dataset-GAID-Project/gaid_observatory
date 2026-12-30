@@ -1,6 +1,6 @@
-# Hung, J. (2027). Median internet download speed [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/median-internet-download-speed
-# Data: Measurement Lab (M-Lab) (2026), M-Lab Monthly Stats (NDT), by country, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
-# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC0 1.0 Universal, stated on https://measurementlab.net/data/monthly-stats/ (cite as ‘The M-Lab Monthly Stats, 2009-01-01 to present’)
+# Hung, J. (2026). Median internet download speed [Interactive chart]. GAID Observatory, AI in Society. https://observatory.aiinsocietyhub.com/grapher/median-internet-download-speed
+# Data: Measurement Lab (2026), Monthly statistics on internet speed by country, processed by the GAID Observatory from Hung, J. (2026). Global AI Dataset (GAID) dataset w2 v1, 1946–2026 (Version 1) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/CO99MB
+# Chart: GAID Observatory, CC BY-NC 4.0. Data: CC0 1.0 (public domain).
 Entity,Code,Year,M-Lab NDT median download speed,M-Lab NDT median minimum RTT,M-Lab NDT median upload speed
 Aruba,ABW,2010,2.400162862463008,94.0,0.1800613472910902
 Aruba,ABW,2011,2.5577909792224256,95.5,0.3624515410897426
