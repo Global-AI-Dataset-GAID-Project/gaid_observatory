@@ -23,10 +23,12 @@
   // D50: once compact, “AI in Society” and “GAID Observatory” both link to the Observatory home page
   function homeLink() { var b = head.querySelector('.brand'); if (b) b.setAttribute('href', '/'); }
   function compactNow() { homeLink(); head.classList.add('compact'); head.classList.remove('intro'); measureFinal(); }
-  // D44: the full masthead and the move are shown once per visit; afterwards the home page opens compact, like every other page
-  var seen = false; try { seen = sessionStorage.getItem('gaid-intro-seen') === '1'; } catch (e) {}
-  if (reduce || seen || window.scrollY > 40) { compactNow(); return; }
-  try { sessionStorage.setItem('gaid-intro-seen', '1'); } catch (e) {}
+  // D80: the full masthead and the move are shown at every opening of the home page, except with reduced motion or on a scrolled page
+  // at the top of the page the browser must not hold its place by an element on the page, because a reload would then scroll down by the
+  // height of the full masthead and the move would not play
+  function hold() { document.body.style.overflowAnchor = window.scrollY > 40 ? '' : 'none'; }
+  hold(); window.addEventListener('scroll', hold, { passive: true });
+  if (reduce || window.scrollY > 40) { compactNow(); return; }
 
   function play() {
     if (head.classList.contains('compact')) return;

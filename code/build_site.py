@@ -29,6 +29,7 @@ DOI = 'https://doi.org/10.7910/DVN/CO99MB'
 DATASET_CITATION_HTML = ('Hung, J. (2026). <i>Global AI Dataset (GAID) dataset w2 v1, 1946–2026</i> (Version 1) [Data set]. '
                          'Harvard Dataverse. <a href="%s">%s</a>' % (DOI, DOI))
 PUB_YEAR = '2026'          # first publication year (the site opened on 30 December 2026)
+HOME_FILES = ('intro.js', 'globe.js')   # used by the home page only, so a change to one of them renews only the home page (D80)
 def _content_version():
     # D42: the version suffix is a fingerprint of every asset and data file, so a browser may keep a file for as long
     # as it likes and still always gets the new one after any change (rebuild after editing any asset)
@@ -40,10 +41,16 @@ def _content_version():
             for f in sorted(fn):
                 if base == 'data' and f == 'globe.json':
                     continue
+                if base == 'assets' and f in HOME_FILES:
+                    continue   # each home page file has a fingerprint of its own (_own_version)
                 q = os.path.join(dp, f); st = os.stat(q)
                 h.update(('%s|%d|%d' % (os.path.relpath(q, SITE_DIR), st.st_size, st.st_mtime_ns)).encode())
     return h.hexdigest()[:10]
 VERSION = _content_version()   # cache-busting suffix for assets and data
+def _own_version(name):
+    import hashlib
+    with open(os.path.join(SITE_DIR, 'assets', name), 'rb') as f:
+        return hashlib.sha1(f.read()).hexdigest()[:10]
 e = html.escape
 
 reg = pd.read_csv(os.path.join(ROOT, 'registry', 'indicators_w2v1.csv'))
@@ -381,7 +388,7 @@ def page(path, title, body, desc='', active=None, head_extra='', scripts='', sch
            tw=' class="typewriter"' if typewriter else '', nav=nav, body=body, doi=DOI, scripts=scripts,
            gaid_name='GAID dataset' if 'Global AI Dataset (GAID)' in body else 'Global AI Dataset (GAID)',
            pf=' data-pagefind-body' if search_body else '', menus=MENUS, mc=main_class,
-           intro=('<script src="/assets/intro.js?v=%s"></script>\n' % VERSION) if path == '/' else '',
+           intro=('<script src="/assets/intro.js?v=%s"></script>\n' % _own_version('intro.js')) if path == '/' else '',
            hc='' if path == '/' else ' compact',
            brandhref='https://aiinsocietyhub.com/' if path == '/' else '/')   # D50: once compact, the whole title links to the Observatory home   # D44: every page except the home page opens with the compact header
     out = os.path.join(SITE_DIR, path.strip('/'), 'index.html') if path.endswith('/') else os.path.join(SITE_DIR, path.strip('/'))
@@ -1030,8 +1037,8 @@ page('/', 'GAID Observatory | AI in Society', home, typewriter=True, search_body
      scholar='<script type="application/ld+json">%s</script>\n' % SITE_NAME,
      head_extra=('<link rel="preload" href="/assets/globe/day_1k.webp?v=%(v)s" as="image" type="image/webp" crossorigin="anonymous" fetchpriority="high">\n'
                 '<link rel="modulepreload" href="/assets/vendor/three/three.module.min.js">\n'
-                '<link rel="modulepreload" href="/assets/globe.js?v=%(v)s">\n') % {'v': VERSION},
-     scripts='<script type="module" src="/assets/globe.js?v=%s"></script>' % VERSION)
+                '<link rel="modulepreload" href="/assets/globe.js?v=%(g)s">\n') % {'v': VERSION, 'g': _own_version('globe.js')},
+     scripts='<script type="module" src="/assets/globe.js?v=%s"></script>' % _own_version('globe.js'))
 
 # ── sitemap, robots ────────────────────────────────────────────────
 urls = ['/', '/topics/', '/methodology/', '/country/', '/download/', '/api/', '/about/', '/cite/', '/donate/', '/all/', '/sources/']

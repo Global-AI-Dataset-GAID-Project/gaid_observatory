@@ -37,10 +37,17 @@ function start() {
   const maxTex = renderer.capabilities.maxTextureSize, aniso = Math.min(8, renderer.capabilities.getMaxAnisotropy());
   const loader = new THREE.TextureLoader();
   function tex(url, srgb) {
-    return new Promise((ok, bad) => loader.load(url, t => {
+    const set = t => {
       t.anisotropy = aniso; t.colorSpace = srgb ? THREE.SRGBColorSpace : THREE.NoColorSpace;
-      t.wrapS = THREE.RepeatWrapping; ok(t);
-    }, undefined, bad));
+      t.wrapS = THREE.RepeatWrapping; return t;
+    };
+    const plain = () => new Promise((ok, bad) => loader.load(url, t => ok(set(t)), undefined, bad));
+    /* Chrome and Edge unpack the sharper maps in the background, so the page does not freeze; other browsers load the maps the usual way */
+    if (!navigator.userAgentData || !window.createImageBitmap || !/_[48]k\./.test(url)) return plain();
+    return fetch(url).then(r => r.ok ? r.blob() : Promise.reject(r.status))
+      .then(f => createImageBitmap(f, { imageOrientation: 'flipY', premultiplyAlpha: 'none', colorSpaceConversion: 'none' }))
+      .then(m => { const t = set(new THREE.Texture(m)); t.flipY = false; t.needsUpdate = true; t.addEventListener('dispose', () => m.close()); return t; })
+      .catch(plain);
   }
   const G = '/assets/globe/';
   const blank = new THREE.DataTexture(new Uint8Array([0, 0, 0, 255]), 1, 1); blank.needsUpdate = true;
@@ -403,15 +410,24 @@ function start() {
 
   /* ── loading: a 48 KB map shows the globe at once; sharper maps, night lights, clouds and borders follow ── */
   const big = maxTex >= 8192 && innerWidth * (devicePixelRatio || 1) >= 1100, wide = innerWidth * (devicePixelRatio || 1) >= 1100;
+  /* a sharper map holds the page still for a moment while it goes to the graphics chip, so the sharper maps wait until the title has moved (D80) */
+  const calm = new Promise(ok => {
+    const t0 = Date.now(), look = () => {
+      const h = document.querySelector('header.site');
+      if (!h || Date.now() - t0 > 4000 || (h.classList.contains('compact') && !h.classList.contains('moving'))) ok();
+      else setTimeout(look, 80);
+    };
+    look();
+  });
   let cloudsIn = false;
   function swap(u, t) { const old = u.value; u.value = t; if (old !== blank && old.dispose) old.dispose(); }
   tex(G + 'day_1k.webp?v=' + V, true).then(t => {
     if (U.dayTex.value === blank) U.dayTex.value = t;
     hero.classList.add('gh-ready');
-    tex(G + 'day_4k.webp?v=' + V, true).then(t4 => { swap(U.dayTex, t4); if (big) tex(G + 'day_8k.webp?v=' + V, true).then(t8 => swap(U.dayTex, t8)); });
+    tex(G + 'day_4k.webp?v=' + V, true).then(async t4 => { await calm; swap(U.dayTex, t4); if (big) tex(G + 'day_8k.webp?v=' + V, true).then(t8 => swap(U.dayTex, t8)); });
   }).catch(noGL);
-  tex(G + 'night_2k.webp?v=' + V, true).then(t => { swap(U.nightTex, t); if (wide) tex(G + 'night_4k.webp?v=' + V, true).then(t4 => swap(U.nightTex, t4)); });
-  tex(G + 'clouds_2k.webp?v=' + V, false).then(t => { swap(U.cloudTex, t); cloudsIn = true; if (wide) tex(G + 'clouds_4k.webp?v=' + V, false).then(t4 => swap(U.cloudTex, t4)); });
+  tex(G + 'night_2k.webp?v=' + V, true).then(t => { swap(U.nightTex, t); if (wide) tex(G + 'night_4k.webp?v=' + V, true).then(async t4 => { await calm; swap(U.nightTex, t4); }); });
+  tex(G + 'clouds_2k.webp?v=' + V, false).then(t => { swap(U.cloudTex, t); cloudsIn = true; if (wide) tex(G + 'clouds_4k.webp?v=' + V, false).then(async t4 => { await calm; swap(U.cloudTex, t4); }); });
   tex(G + 'water_2k.png?v=' + V, false).then(t => swap(U.waterTex, t));
   Promise.all([
     fetch('/data/globe_countries.json?v=' + V).then(r => r.json()).then(j => {
