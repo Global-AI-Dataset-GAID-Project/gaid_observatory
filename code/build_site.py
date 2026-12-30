@@ -484,6 +484,8 @@ ARTICLES = {
     'talent_education': {'title': 'Talent and education for artificial intelligence across countries', 'date': '2026-12-30', 'doi': '10.5281/zenodo.25781543'},
     'trade': {'title': 'Trade in digital goods and services across countries', 'date': '2026-12-30', 'doi': '10.5281/zenodo.25781635'},
 }
+# The methodology: one record on Zenodo, as for the articles (without a DOI, no DOI is shown)
+METHODOLOGY = {'title': 'GAID Observatory: How indicators are selected', 'version': '1', 'date': '2026-12-30', 'doi': '10.5281/zenodo.25784851'}
 ORCID = 'https://orcid.org/0000-0002-0267-3925'
 
 
@@ -700,7 +702,8 @@ for sec, doms in SECTIONS.items():
                     '<div class="cbody"><p class="cq">%s</p><p class="cmeta">%d charts</p></div></a>' % (x, thumb_img(x), e(sec), e(DOMAIN_LABEL[x]), len(DOMAIN_IDS[x]))
                     for x in doms)
     blocks += '<h2 class="sec-title">%s</h2><div class="divider"></div><div class="domain-grid">%s</div>' % (e(sec), cards)
-page('/topics/', 'Topics | GAID Observatory', '<div class="page-title"><h1>Topics</h1><p class="lede">The GAID Observatory groups its 87 charts into 22 topics and six sections.</p></div>' + blocks, active='Topics')
+page('/topics/', 'Topics | GAID Observatory', '<div class="page-title"><h1>Topics</h1><p class="lede">The GAID Observatory groups its 87 charts into 22 topics and six sections.</p></div>' + blocks,
+     desc='The 22 topics of the GAID Observatory include AI adoption, investment, semiconductors and military AI. Each topic page has an article and charts with data for countries and territories.', active='Topics')
 
 # ── country pages ──────────────────────────────────────────────────
 def spark_svg(pts):
@@ -798,10 +801,31 @@ json.dump(globe, open(os.path.join(SITE_DIR, 'data', 'globe.json'), 'w', encodin
 
 clist = ''.join('<div class="country-row"><div><a href="/country/%s/">%s</a><small>%s</small></div><div class="v">%d indicators</div></div>'
                 % (i, e(SHOWN[i]), e(wb.region.get(i) or ''), country_counts[i]) for i in COUNTRIES)
-page('/country/', 'Countries | GAID Observatory', '<div class="page-title"><h1>Countries and territories</h1><p class="lede">Choose a country or territory to see all its data. The number shows how many of the 87 indicators have data.</p></div><div class="prose" style="max-width:none">%s</div>' % clist, active='Countries')
+page('/country/', 'Countries | GAID Observatory', '<div class="page-title"><h1>Countries and territories</h1><p class="lede">Choose a country or territory to see all its data. The number shows how many of the 87 indicators have data.</p></div><div class="prose" style="max-width:none">%s</div>' % clist,
+     desc='Data on artificial intelligence (AI) for %d countries and territories. Each country page shows the data of up to 87 indicators from the Global AI Dataset (GAID).' % len(COUNTRIES), active='Countries')
 
 # ── source pages ───────────────────────────────────────────────────
 SIDS = sorted({IND[i]['source']['id'] for i in ORDER}, key=lambda x: src.loc[x].Source)
+# The description of each source page for search engines and link previews. The wording for the source is in
+# registry/source_page_descriptions.json; the charts, countries and years come from the data. Sources whose
+# name is on several pages also have their own page title there. The text on the page itself does not change.
+SOURCE_PAGE = json.load(open(os.path.join(ROOT, 'registry', 'source_page_descriptions.json'), encoding='utf-8'))
+assert set(SIDS) == set(SOURCE_PAGE), set(SIDS) ^ set(SOURCE_PAGE)
+
+
+def source_description(sid):
+    charts = [IND[i] for i in ORDER if IND[i]['source']['id'] == sid]
+    names = ['“%s”' % c['title'] for c in charts[:3]]
+    listed = names[0] if len(names) == 1 else ', '.join(names[:-1]) + ' and ' + names[-1]
+    uses = 'The GAID Observatory uses ' + SOURCE_PAGE[sid]['uses']
+    if len(charts) == 1:
+        y0, y1 = charts[0]['years']
+        return '%s in the chart %s. The chart has data for %s countries and territories %s.' % (
+            uses, listed, charts[0]['countries'], 'in %s' % y1 if y0 == y1 else 'from %s to %s' % (y0, y1))
+    number = {2: 'two', 3: 'three', 5: 'five', 8: 'eight'}[len(charts)]
+    return '%s in %s charts, %s %s.' % (uses, number, 'which are' if len(charts) <= 3 else 'including', listed)
+
+
 for sid in SIDS:
     s = src.loc[sid]; d = DISPLAY[sid]
     name, dset = pt.source_name(d.get('name') or smart(s.Source)), d.get('dataset') or smart(s.Dataset)
@@ -814,34 +838,39 @@ for sid in SIDS:
             '<h2 class="sec-title">Reference</h2><div class="divider"></div><div class="refs"><p>%s</p></div></div>') % (
         e(name), e(dset), web_link(url), licence_text(sid), e(pt.kind(s.Source_Kind, sid)), '{:,}'.format(int(s.Rows)),
         source_text(sid), inds, apa_source(sid))
-    page('/sources/%s/' % sid, '%s | GAID Observatory' % name, pt.one_introduction(body), active='Data')
+    page('/sources/%s/' % sid, '%s | GAID Observatory' % SOURCE_PAGE[sid].get('title', name), pt.one_introduction(body),
+         desc=source_description(sid), active='Data')
 
 page('/sources/', 'Sources | GAID Observatory', '<div class="page-title"><h1>Sources</h1><p class="lede">The sources of the indicators shown on the GAID Observatory, with their licences.</p></div><div class="prose" style="max-width:none">%s</div>' % ''.join(
     '<div class="country-row"><div><a href="/sources/%s/">%s</a><small>%s</small></div><div class="v">%s</div></div>' % (
         x, e(pt.source_name(DISPLAY[x].get('name') or smart(src.loc[x].Source))), e(DISPLAY[x].get('dataset') or smart(src.loc[x].Dataset)),
-        e(DISPLAY[x]['licence'][0].upper() + DISPLAY[x]['licence'][1:])) for x in SIDS), active='Data')
+        e(DISPLAY[x]['licence'][0].upper() + DISPLAY[x]['licence'][1:])) for x in SIDS),
+     desc='The GAID Observatory uses %d sources for its 87 charts on artificial intelligence (AI), including the World Bank, Eurostat and Epoch AI. The page lists every source and its licence.' % len(SIDS), active='Data')
 
 # ── methodology ────────────────────────────────────────────────────
 mtext = open(os.path.join(ROOT, 'methodology', 'METHODOLOGY_indicator_selection.md'), encoding='utf-8').read()
 mhtml = markdown.markdown(mtext, extensions=['tables', 'toc'])
 mhtml = mhtml.replace('<table>', '<div class="table-scroll" tabindex="0"><table>').replace('</table>', '</table></div>')
-mtitle = 'GAID Observatory: How indicators are selected'
+mtitle = METHODOLOGY['title']
+METHODOLOGY_LINK = 'https://doi.org/' + METHODOLOGY['doi']
 mhtml = re.sub(r'<h1[^>]*>.*?</h1>', '', mhtml, count=1)
 # the References section goes to the end of the page, after the citation, as on the chart and topic pages
 mhtml, mrefs = mhtml.split('<h2 id="references">References</h2>')
 page('/methodology/', '%s | GAID Observatory' % mtitle,
      '<div class="page-title"><h1>%s</h1><p class="author-line">Jason Hung</p></div><div class="prose methodology">%s'
-     '<h2>How to cite</h2><div class="cite-box" id="cite-methodology">Hung, J. (%s). <i>%s</i> (Version 1). GAID Observatory, AI in Society. %s/methodology/</div>'
+     '<h2>How to cite</h2><div class="cite-box" id="cite-methodology">Hung, J. (%s). <i>%s</i> (Version 1). GAID Observatory, AI in Society. %s</div>'
      '<p><button class="btn small" data-copy="cite-methodology">Copy citation</button> <a class="btn small" href="/methodology/citation.bib" download>BibTeX</a></p>'
      '<section class="refs"><h2 id="references">References</h2>%s</section></div>' % (
-         e(mtitle), mhtml, PUB_YEAR, e(mtitle), SITE, mrefs),
-     active='Methodology', scholar=scholar_tags(mtitle, SITE + '/methodology/', ld_script(work_record(
-         'Report', mtitle, SITE + '/methodology/', version='1'))),
+         e(mtitle), mhtml, PUB_YEAR, e(mtitle), METHODOLOGY_LINK, mrefs),
+     desc='The report explains how 87 indicators on artificial intelligence (AI) were selected from the Global AI Dataset (GAID). A table gives the source of each indicator, the number of countries and territories and the years with data.',
+     active='Methodology', scholar=scholar_tags(mtitle, SITE + '/methodology/', '<meta name="citation_doi" content="%s">\n' % METHODOLOGY['doi'] + ld_script(work_record(
+         'Report', mtitle, SITE + '/methodology/', METHODOLOGY['date'], METHODOLOGY_LINK, version='1',
+         identifier={'@type': 'PropertyValue', 'propertyID': 'DOI', 'value': METHODOLOGY['doi']})), METHODOLOGY['date']),
      scripts='<script src="/assets/page.js?v=%s"></script>' % VERSION)
 # the Copy citation button and the BibTeX file of every citation box (design/CITATION_AND_CREDIT.md, Section 3)
 open(os.path.join(SITE_DIR, 'methodology', 'citation.bib'), 'w', encoding='utf-8').write(
     '@misc{hung_observatory_methodology,\n  author = {Hung, Jason},\n  title = {%s},\n  year = {%s},\n'
-    '  howpublished = {Version 1, GAID Observatory, AI in Society},\n  url = {%s/methodology/}\n}\n' % (bib_text(mtitle), PUB_YEAR, SITE))
+    '  howpublished = {Version 1, GAID Observatory, AI in Society},\n  doi = {%s},\n  url = {%s/methodology/}\n}\n' % (bib_text(mtitle), PUB_YEAR, METHODOLOGY['doi'], SITE))
 
 # ── download and API ───────────────────────────────────────────────
 n_open = sum(1 for i in ORDER if IND[i]['licence']['group'] <= 3)
@@ -870,7 +899,8 @@ python3 -c "import pandas as pd; print(pd.read_csv('%(site)s/api/v1/indicators/%
 <h2>Citation</h2><div class="divider"></div>
 <p>Each file includes the citation of the chart. Please cite the chart, the original source and the GAID dataset:</p><div class="cite-box">%(gaid)s</div>
 </div>''' % dict(doi=DOI, site=SITE, ex=ex, nopen=n_open, nclosed=87 - n_open, gaid=DATASET_CITATION_HTML)
-page('/api/', 'API | GAID Observatory', api_body, active='Data')
+page('/api/', 'API | GAID Observatory', api_body,
+     desc='The free application programming interface (API) of the GAID Observatory lets a computer program load data on artificial intelligence (AI) by country as JSON, CSV and Excel files.', active='Data')
 page('/download/', 'Data | GAID Observatory', '''<div class="page-title"><h1>Data</h1><p class="lede">Every chart on this site comes from one dataset: the Global AI Dataset (GAID), wave 2, version 1.</p></div>
 <div class="prose"><h2>The full dataset</h2><div class="divider"></div>
 <p>The complete package on Harvard Dataverse includes all values in one file (as CSV and as Parquet), a list of all metrics, a list of all sources, the codebook and the code.</p>
@@ -879,7 +909,8 @@ page('/download/', 'Data | GAID Observatory', '''<div class="page-title"><h1>Dat
 <h2>One indicator</h2><div class="divider"></div><p>Every chart has a Download button with the data of that chart, where the source’s licence allows it, and an image of the chart.</p>
 <h2>For computer programs</h2><div class="divider"></div><p>The <a href="/api/">page on the application programming interface (API)</a> lists the web addresses from which a computer program can load the data.</p>
 <h2>Sources</h2><div class="divider"></div><ul class="ind-list">%s</ul></div>''' % (
-    DOI, DATASET_CITATION_HTML, ''.join('<li><a href="/sources/%s/">%s</a></li>' % (x, e(pt.source_name(DISPLAY[x].get('name') or smart(src.loc[x].Source)))) for x in SIDS)), active='Data',
+    DOI, DATASET_CITATION_HTML, ''.join('<li><a href="/sources/%s/">%s</a></li>' % (x, e(pt.source_name(DISPLAY[x].get('name') or smart(src.loc[x].Source)))) for x in SIDS)),
+     desc='Download the Global AI Dataset (GAID), wave 2, version 1, from Harvard Dataverse. The dataset has 4,833,438 values from 126 sources for 250 countries and territories.', active='Data',
      # D61: the record of the dataset itself, as registered under its DOI. No Google Scholar tags here: this page is not an authored work.
      scholar=ld_script({'@type': 'Dataset', '@id': DOI, 'name': DATASET_NAME, 'alternateName': 'GAID',
                         'description': 'The Global AI Dataset (GAID) dataset wave 2, version 1, records 4,833,438 values for 24,622 metrics from 126 sources, covering 250 countries and territories from 1946 to 2026.',
@@ -909,14 +940,16 @@ page('/about/', 'About | GAID Observatory', '''<div class="page-title"><h1>About
 <li>Night lights: NASA, <a href="https://commons.wikimedia.org/wiki/File:The_earth_at_night.jpg">The earth at night.jpg</a> (NASA Earth Observatory; public domain)</li>
 <li>Clouds: taken from NASA Blue Marble, <a href="https://commons.wikimedia.org/wiki/File:Land_ocean_ice_cloud_hires.jpg">Land ocean ice cloud hires.jpg</a> (public domain)</li>
 <li>Country shapes and water: <a href="https://www.naturalearthdata.com/">Natural Earth</a> 1:50m admin-0 countries (public domain)</li>
-<li>3-D drawing: <a href="https://threejs.org/">three.js</a> (MIT licence)</li></ul></div>''' % IMAGE_CREDITS, active='About')
+<li>3-D drawing: <a href="https://threejs.org/">three.js</a> (MIT licence)</li></ul></div>''' % IMAGE_CREDITS,
+     desc='The GAID Observatory is the work of Jason Hung and presents 87 indicators on artificial intelligence (AI) from the Global AI Dataset (GAID). The page also gives the image credits.', active='About')
 page('/cite/', 'How to cite | GAID Observatory', '''<div class="page-title"><h1>How to cite</h1></div><div class="prose">
 <h2>A chart</h2><div class="divider"></div><p>Each chart page gives its citation, with a Copy button and a BibTeX file. The form is:</p>
 <div class="cite-box">Hung, J. (%(y)s). <i>Title of the chart</i> [Interactive chart]. GAID Observatory, AI in Society. Retrieved day month year, from %(site)s/grapher/&lt;slug&gt;</div>
 <p>Please also cite the original source, named under each chart.</p>
 <h2>A topic page</h2><div class="divider"></div><div class="cite-box">Hung, J. (%(y)s). <i>Name of the domain</i> [Topic page]. GAID Observatory, AI in Society. %(site)s/topics/&lt;domain&gt;</div>
-<h2>The methodology</h2><div class="divider"></div><div class="cite-box">Hung, J. (%(y)s). <i>GAID Observatory: How indicators are selected</i> (Version 1). GAID Observatory, AI in Society. %(site)s/methodology/</div>
-<h2>The Global AI Dataset (GAID)</h2><div class="divider"></div><div class="cite-box">%(gaid)s</div></div>''' % dict(y=PUB_YEAR, site=SITE, gaid=DATASET_CITATION_HTML), active='About')
+<h2>The methodology</h2><div class="divider"></div><div class="cite-box">Hung, J. (%(y)s). <i>GAID Observatory: How indicators are selected</i> (Version 1). GAID Observatory, AI in Society. %(mdoi)s</div>
+<h2>The Global AI Dataset (GAID)</h2><div class="divider"></div><div class="cite-box">%(gaid)s</div></div>''' % dict(y=PUB_YEAR, site=SITE, gaid=DATASET_CITATION_HTML, mdoi=METHODOLOGY_LINK),
+     desc='The page gives the citation of a chart, a topic article and the methodology of the GAID Observatory, and the citation of the Global AI Dataset (GAID).', active='About')
 
 # ── donate (D37, D38) ─────────────────────────────────
 # Text on the left, the donation form on the right, as on Our World in Data. The visitor picks a frequency and an amount
@@ -996,7 +1029,8 @@ page('/search/', 'Search | GAID Observatory', '<div class="page-title"><h1>Searc
 allp = '<h2 class="sec-title">Topics</h2><ul class="ind-list">%s</ul>' % ''.join('<li><a href="/topics/%s/">%s</a></li>' % (x, e(DOMAIN_LABEL[x])) for s_ in SECTIONS.values() for x in s_)
 allp += '<h2 class="sec-title">Charts</h2><ul class="ind-list">%s</ul>' % ''.join('<li><a href="/grapher/%s/">%s</a></li>' % (IND[i]['slug'], e(IND[i]['title'])) for i in ORDER)
 allp += '<h2 class="sec-title">Other</h2><ul class="ind-list"><li><a href="/methodology/">Methodology</a></li><li><a href="/country/">Countries</a></li><li><a href="/download/">Data</a></li><li><a href="/api/">API</a></li><li><a href="/cite/">How to cite</a></li><li><a href="/about/">About</a></li><li><a href="/donate/">Donate</a></li></ul>'
-page('/all/', 'All pages | GAID Observatory', '<div class="page-title"><h1>All pages</h1></div><div class="prose">%s</div>' % allp, search_body=False)
+page('/all/', 'All pages | GAID Observatory', '<div class="page-title"><h1>All pages</h1></div><div class="prose">%s</div>' % allp,
+     desc='The page lists the 22 topics and the 87 charts on artificial intelligence (AI) of the GAID Observatory, with links to the methodology, the countries and the data.', search_body=False)
 page('/404.html', 'Page not found | GAID Observatory', '<div class="page-title"><h1>This page does not exist</h1><p class="lede">The link may be mistyped, or the page may have moved.</p></div>'
      '<form class="search-box" action="/search/"><input name="q" type="search" placeholder="Search the GAID Observatory" aria-label="Search"></form><p style="text-align:center"><a class="cta-link" href="/">Go to the home page</a></p>', search_body=False)
 
