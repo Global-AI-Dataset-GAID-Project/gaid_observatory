@@ -163,7 +163,7 @@ def make(chrome, dom, record):
     chrome.pdf(title, top + body, os.path.join(OUT, 'pdf', dom + '.pdf'))
     return dict(
         domain=dom, file='pdf/%s.pdf' % dom, title=title, resource_type='Report', publication_date=date, doi=doi,
-        creator=dict(name='Hung, Jason', orcid=ORCID), publisher=PUBLISHER, language='eng',
+        creator=dict(name='Hung, Jason', orcid=ORCID), publisher=PUBLISHER, language='eng', licence='cc-by-4.0',
         description=first + ['The article is also on the website of the GAID Observatory, with charts, at %s' % page],
         keywords=['artificial intelligence', name.lower().replace(' ai', ' AI'), 'cross-country data', 'Global AI Dataset (GAID)'],
         related=[dict(relation='is variant form of', identifier=page), dict(relation='references', identifier='https://doi.org/' + DATASET_DOI)])
