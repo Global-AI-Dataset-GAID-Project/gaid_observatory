@@ -29,6 +29,8 @@ DOI = 'https://doi.org/10.7910/DVN/CO99MB'
 DATASET_CITATION_HTML = ('Hung, J. (2026). <i>Global AI Dataset (GAID) dataset w2 v1, 1946–2026</i> (Version 1) [Data set]. '
                          'Harvard Dataverse. <a href="%s">%s</a>' % (DOI, DOI))
 PUB_YEAR = '2026'          # first publication year (the site opened on 30 December 2026)
+LAST_UPDATED = '2026-12-30'  # day of the last change to the text or data of the pages; search services read it in sitemap.xml
+INDEXNOW_KEY = '02a3d45f2ae037967b89af8c4234c6b7'  # public by design: the file of this name on the site shows IndexNow that the site sent the addresses
 HOME_FILES = ('intro.js', 'globe.js')   # used by the home page only, so a change to one of them renews only the home page (D80)
 def _content_version():
     # D42: the version suffix is a fingerprint of every asset and data file, so a browser may keep a file for as long
@@ -1045,7 +1047,7 @@ urls = ['/', '/topics/', '/methodology/', '/country/', '/download/', '/api/', '/
 urls += ['/topics/%s/' % x for x in DOMAIN_LABEL] + ['/grapher/%s/' % IND[i]['slug'] for i in ORDER]
 urls += ['/country/%s/' % i for i in COUNTRIES] + ['/sources/%s/' % x for x in SIDS]
 open(os.path.join(SITE_DIR, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s</urlset>\n'
-                                                      % ''.join('<url><loc>%s%s</loc></url>\n' % (SITE, u) for u in urls))
+                                                      % ''.join('<url><loc>%s%s</loc><lastmod>%s</lastmod></url>\n' % (SITE, u, LAST_UPDATED) for u in urls))
 # Server settings for the Apache-compatible host. Files asked for with a build version (?v=...) never change under that
 # address, so browsers keep them; pages are checked on each visit. AI in Society loads the globe from this address and the
 # data files are open to every site, so other sites may read them (Access-Control-Allow-Origin).
@@ -1082,5 +1084,6 @@ AddOutputFilterByType DEFLATE text/html text/css text/plain text/csv text/javasc
 </IfModule>
 '''
 open(os.path.join(SITE_DIR, '.htaccess'), 'w').write(HTACCESS)
+open(os.path.join(SITE_DIR, INDEXNOW_KEY + '.txt'), 'w').write(INDEXNOW_KEY)
 open(os.path.join(SITE_DIR, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n' % SITE)
 print('pages written:', len(urls) + 3, '| countries', len(COUNTRIES), '| sources', len(SIDS), '| xlsx', n_open, '| featured', featured)
