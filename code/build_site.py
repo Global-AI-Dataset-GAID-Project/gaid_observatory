@@ -31,6 +31,7 @@ DATASET_CITATION_HTML = ('Hung, J. (2026). <i>Global AI Dataset (GAID) dataset w
 PUB_YEAR = '2026'          # first publication year (the site opened on 30 December 2026)
 LAST_UPDATED = '2026-12-30'  # day of the last change to the text or data of the pages; search services read it in sitemap.xml
 INDEXNOW_KEY = '02a3d45f2ae037967b89af8c4234c6b7'  # public by design: the file of this name on the site shows IndexNow that the site sent the addresses
+OWN_FILES = ('analytics.js',)   # the visit counter has a fingerprint of its own (_own_version)
 HOME_FILES = ('intro.js', 'globe.js')   # used by the home page only, so a change to one of them renews only the home page (D80)
 def _content_version():
     # D42: the version suffix is a fingerprint of every asset and data file, so a browser may keep a file for as long
@@ -43,7 +44,7 @@ def _content_version():
             for f in sorted(fn):
                 if base == 'data' and f == 'globe.json':
                     continue
-                if base == 'assets' and f in HOME_FILES:
+                if base == 'assets' and f in HOME_FILES + OWN_FILES:
                     continue   # each home page file has a fingerprint of its own (_own_version)
                 q = os.path.join(dp, f); st = os.stat(q)
                 h.update(('%s|%d|%d' % (os.path.relpath(q, SITE_DIR), st.st_size, st.st_mtime_ns)).encode())
@@ -382,6 +383,7 @@ def page(path, title, body, desc='', active=None, head_extra='', scripts='', sch
 <script src="/assets/theme.js?v=%(v)s"></script>
 <script src="/assets/nav.js?v=%(v)s" defer></script>
 <script src="/assets/subscribe.js?v=%(v)s" defer></script>
+<script src="/assets/analytics.js?v=%(av)s" defer></script>
 %(head_extra)s</head>
 <body%(tw)s>
 <header class="site%(hc)s">
@@ -413,7 +415,7 @@ def page(path, title, body, desc='', active=None, head_extra='', scripts='', sch
 %(scripts)s
 </body>
 </html>
-''' % dict(title=e(title), desc=desc, url=e(url), site=SITE, img=img, img_alt=e(img_alt), scholar=records, v=VERSION,
+''' % dict(title=e(title), desc=desc, url=e(url), site=SITE, img=img, img_alt=e(img_alt), scholar=records, v=VERSION, av=_own_version('analytics.js'),
                  robots='index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1' if index else 'noindex, follow', kind=kind,
                  dates='<meta property="article:published_time" content="%s">\n<meta property="article:modified_time" content="%s">\n' % (date, date) if date else '', head_extra=head_extra,
            tw=' class="typewriter"' if typewriter else '', nav=nav, body=body, doi=DOI, scripts=scripts,

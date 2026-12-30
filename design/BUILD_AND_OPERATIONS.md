@@ -27,4 +27,4 @@ Rules:
 
 ## 3. Visitor counting and privacy
 
-Cloudflare Web Analytics (D13): it sets no cookies, so no cookie banner is needed, it costs nothing, and the aiinsocietyhub.com domain already runs through Cloudflare. The existing gaid.aiinsocietyhub.com site uses Google Analytics (ID G-ZJ38JRD4BZ); the Observatory does not, unless Jason Hung later asks for its visits to be counted together with the other AI in Society sites, which would require a cookie banner.
+Google Analytics (D87, in place of the choice in D13). The Observatory has its own property in Google Analytics, with the measurement ID G-TY6V3BGZ8J. The script `site/assets/analytics.js` shows a small notice with the buttons “Allow” and “Decline”, and asks Google for nothing before a visitor presses “Allow”. “Decline” deletes the Google Analytics cookies of the Observatory. The “Cookies” button at the bottom of every page opens the notice again. The cookies belong to observatory.aiinsocietyhub.com only, and Google’s advertising features are off. Charts shown inside other websites have no notice and count no visits. The script counts visits only on the live address, so a local copy never adds visits.
